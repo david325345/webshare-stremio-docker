@@ -28,7 +28,7 @@ function normalize(str) {
 // Řadové číslovky a římská čísla → číslice, aby "Druhá světová válka" = "2.světová válka";
 // stejná slova v různém zápisu: "Ford vs Ferrari" = "Ford v Ferrari", "Doktor House" = "Dr. House"
 const ORDINALS = { prvni: '1', druha: '2', druhy: '2', druhe: '2', treti: '3', ctvrta: '4', ctvrty: '4', ii: '2', iii: '3',
-    vs: 'v', versus: 'v', doktor: 'dr', doctor: 'dr' };
+    vs: 'v', versus: 'v', doktor: 'dr', doctor: 'dr', volume: 'vol' };
 
 function tokens(str) {
     const n = normalize(str);
@@ -469,7 +469,11 @@ function isNonVideo(fileName) {
 // Slova, kterými v názvu souboru začíná popis, ne název (žánry, poznámky uploaderů)
 const DESC_WORDS = new Set(('akcni akcia akcny krimi drama thriller scifi sci fi fantasy horor horror komedie komedia ' +
     'rodinny animovany animak dobrodruzny valecny western dokument dokumentarni romanticky mysteriozni zivotopisny sportovni ' +
-    'hudebni historicky psychologicky erotic novinky novinka novinkа kino kinorip kinoverze csfd imdb hodnoceni by from ' +
+    'hudebni historicky psychologicky ' +
+    // tvary přídavných jmen a zkratky žánrů ("válečné drama", "romant.komedie", "histor.drama", "animovaná pohádka")
+    'valecne romanticke romanticka romant historicke historicka histor rodinne rodinna animovane animovana ' +
+    'dobrodruzne psychologicke psychologicka kriminalni zivotopisne ' +
+    'erotic novinky novinka novinkа kino kinorip kinoverze csfd imdb hodnoceni by from ' +
     'upload uploaded rip tvrip hdrip dvdscr screener dvbt dvb koukatelne verze verzia rezie usa uk cr sr').split(' '));
 
 // Jiný podtitul za názvem = jiné dílo ("Batman se vrací", "Temný rytíř povstal", "House of the Dragon").

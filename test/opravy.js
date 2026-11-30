@@ -98,4 +98,30 @@ assert.strictEqual(E.decodeEntities('Law &amp; Order Toronto: Criminal Intent'),
 assert.strictEqual(E.decodeEntities('Tom &quot;Kid&quot; &#39;x&#39; &#x2013; y'), 'Tom "Kid" \'x\' – y');
 assert.strictEqual(E.decodeEntities('R&D &unknown; Fast&Furious'), 'R&D &unknown; Fast&Furious');
 
+// ── report 2026-11-30 ──
+// 1) anime 2. řada, kterou TMDB vede jako pokračování 1. řady (Blue Box: TMDB S1E26 = "Ao no Hako Season 2" díl 1)
+const boxNames = [{ text: 'Mládí na hřišti', kind: 'franchise' }, { text: 'Ao no Hako Season 2', kind: 'anime' }];
+boxNames.push(...E.seasonBaseNames(boxNames));
+assert.deepStrictEqual(boxNames.slice(2), [{ text: 'Ao no Hako', kind: 'anime', seasonOnly: 2 }]);
+const box = { type: 'series', isAnime: true, names: boxNames, allow: new Set(boxNames.flatMap(n => M.nameTokens(n.text))),
+    year: 2024, season: 1, episode: 26, alSeason: 1, alEpisode: 1 };
+ok(box, 'Ao no Hako Season 2 - 01 CZ.mkv');
+ok(box, '[Erai-raws] Ao no Hako Season 2 - 01 [1080p NF WEB-DL AVC EAC3][MultiSub].mkv');
+ok(box, 'Ao no Hako S2 - 01.mkv');
+ok(box, '[Judas] Ao no Hako - S02E01.mkv');
+no(box, 'Ao no Hako - 02 CZ.mkv');        // díl 1. řady – bez značky 2. řady
+no(box, 'Ao no Hako S2 - 02.mkv');        // jiný díl 2. řady
+no(box, 'Ao no Hako - 01 CZ.mkv');        // 1. díl 1. řady
+
+// 2) žánr jako přídavné jméno nebo zkratka za názvem
+ok(plan('movie', ['Komáří pohár'], { year: 2026 }), 'Komáří pohár - válečné drama USA (2026) CZdab.UHDR.mkv');
+ok(plan('movie', ['Vánoce na sílu'], { year: 2026 }), 'Vánoce na sílu - romant.komedie USA (2026) CZdab.UHDR.mkv');
+ok(plan('movie', ['Hrbáč, duch města Paříže'], { year: 2026 }), 'Hrbáč, duch města Paříže - histor.drama Francie (2026) CZdab.1080p.BluRay.mkv');
+no(plan('movie', ['Komáří pohár'], { year: 2026 }), 'Komáří pohár - Návrat (2026) CZdab.mkv');   // jiný podtitul dál ne
+
+// 3) Vol. = Volume
+const gotg = plan('movie', ['Strážci Galaxie: Volume 3', 'Guardians of the Galaxy Vol. 3'], { year: 2023 });
+ok(gotg, 'Strážci Galaxie Vol. 3 2023 CZ dab.mkv');
+ok(gotg, 'Strážci Galaxie Volume 3 - Guardians Of The Galaxy Volume 3 2023 1080p.mkv');
+
 console.log('opravy: ✓');

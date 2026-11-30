@@ -22,19 +22,26 @@ for (const r of byId.values()) {
     const full = names.find(x => !x.short && x.kind === n.kind && nt.every(t => M.nameTokens(x.text).includes(t)));
     n.full = full ? full.text : n.text;
   }
-  if (r.anime && r.type === 'series' && NEW.seasonBase) {
-    const have = new Set(names.map(n => M.nameTokens(n.text).join(' ')));
-    for (const n of names.filter(x => x.kind === 'anime' && !x.short)) {
-      const sb = NEW.seasonBase(n.text);
-      if (!sb || sb.season !== (r.alSeason || r.season)) continue;
-      const k = M.nameTokens(sb.base).join(' ');
-      if (have.has(k)) continue; have.add(k);
-      names.push({ text: sb.base, kind: 'anime', seasonOnly: sb.season });
+  // základní anime názvy bez značky sezóny skládá každá verze po svém (seasonBaseNames od 8.16.0)
+  const planFor = S => {
+    const nm = names.map(n => ({ ...n }));
+    if (r.anime && r.type === 'series') {
+      if (S.seasonBaseNames) nm.push(...S.seasonBaseNames(nm));
+      else if (S.seasonBase) {
+        const have = new Set(nm.map(n => M.nameTokens(n.text).join(' ')));
+        for (const n of nm.filter(x => x.kind === 'anime' && !x.short)) {
+          const sb = S.seasonBase(n.text);
+          if (!sb || sb.season !== (r.alSeason || r.season)) continue;
+          const k = M.nameTokens(sb.base).join(' ');
+          if (have.has(k)) continue; have.add(k);
+          nm.push({ text: sb.base, kind: 'anime', seasonOnly: sb.season });
+        }
+      }
     }
-  }
-  const allow = new Set(names.flatMap(n => M.nameTokens(n.full || n.text)));
-  const plan = { type: r.type, id: r.id, isAnime: !!r.anime, names, allow, year: r.year, season: r.season, episode: r.episode,
-                 alEpisode: r.alEpisode, alSeason: r.alSeason, runtime: r.runtime || RT[r.id.split(':')[0]] || null, epRuntime: r.epRuntime || null, sameName: r.sameName || SN[r.id.split(':')[0]] || null, coll: r.coll || null };
+    const allow = new Set(nm.flatMap(n => M.nameTokens(n.full || n.text)));
+    return { type: r.type, id: r.id, isAnime: !!r.anime, names: nm, allow, year: r.year, season: r.season, episode: r.episode,
+             alEpisode: r.alEpisode, alSeason: r.alSeason, runtime: r.runtime || RT[r.id.split(':')[0]] || null, epRuntime: r.epRuntime || null, sameName: r.sameName || SN[r.id.split(':')[0]] || null, coll: r.coll || null };
+  };
   const out = [];
   const at = new Date(r.t || Date.now());
   // posouzení názvu po souborech + délková pravidla nad celou sadou (starší verze jen po souborech)
@@ -50,7 +57,7 @@ for (const r of byId.values()) {
       : new Map(items.filter(it => it.info && S.durationMismatch && S.durationMismatch(p2, it)).map(it => [it.f.ident, S.durationMismatch(p2, it)]));
     return js.map((j, i) => j.ok && bad.has(i) ? { ok: false, reason: bad.get(i) } : j);
   };
-  const oldJ = judgeAll(OLD, plan), newJ = judgeAll(NEW, plan);
+  const oldJ = judgeAll(OLD, planFor(OLD)), newJ = judgeAll(NEW, planFor(NEW));
   for (const [i, f] of r.files.entries()) {
     const oldOk = oldJ[i].ok;
     const n = newJ[i];

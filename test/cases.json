@@ -88369,5 +88369,5815 @@
    }
   ],
   "at": "2026-11-25T19:03:19.373Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt32639706:1:26",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Mládí na hřišti",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Blue Box",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako Season 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako (2026)",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako 2nd Season",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako Season2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Blue Box Season 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako",
+     "kind": "anime",
+     "seasonOnly": 2
+    }
+   ],
+   "allow": [
+    "mladi",
+    "na",
+    "hristi",
+    "blue",
+    "box",
+    "ao",
+    "no",
+    "hako",
+    "season",
+    "2",
+    "2026",
+    "2nd",
+    "season2"
+   ],
+   "year": 2024,
+   "season": 1,
+   "episode": 26,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "Ao no Hako Season 2 - 01 CZ.mkv",
+    "len": 1540,
+    "ok": true
+   },
+   {
+    "n": "Zlatá Sedmdesátá S03E04 Příliš staří na koledování, příliš mladí na smrt",
+    "ok": false
+   },
+   {
+    "n": "1x05.Zločin na hřišti.avi",
+    "ok": false
+   },
+   {
+    "n": "MenZONE-(19)---Kryštof-na-hřišti.flv",
+    "ok": false
+   },
+   {
+    "n": "Vampirina S02E06 Narozeninový dárek - Vee na hřišti 1080p WEB-DL CZ-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "3x22 Dědeček na hřišti.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážmistr Topinka 1x05 Zločin na hřišti.mp4",
+    "ok": false
+   },
+   {
+    "n": "FZ 41 1987 Paragrafy na hřištích - O úrazech při fotbale nižších lig a přeborů.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážmistr Topinka 5 Zločin na hřišti - Robert Mikluš, Gabriela Marcinková 2019 Cz.-.mp4",
+    "ok": false
+   },
+   {
+    "n": "Najmenší slon na svete_-_S01E26_SK_(Najväčší melón).mp4",
+    "ok": false
+   },
+   {
+    "n": "Příliš mladí na lásku (1980).avi",
+    "ok": false
+   },
+   {
+    "n": "Strážmistr Topinka e05 - Zločin na hřišti.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zlata sedmdesata -  S03E04 Příliš staří na koledování, příliš mladí na smrt (Too Old to Trick or Treat, Too Young to Die).mkv",
+    "ok": false
+   },
+   {
+    "n": "Obóz na wyspie_S01E26_Kosmiczna inwazja.mkv",
+    "ok": false
+   },
+   {
+    "n": "Prasátko Peppa S03E22 - Deda na hristi cz dab 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "S03E22 - Deda na hristi.mp4",
+    "ok": false
+   },
+   {
+    "n": "Damages.2x09.Zbouchnul.si.svuj.doprovod.na.maturitak.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "plivu.na.vas.hrob.2010.tvrip.divx.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Dexter-02x11-Na nejbli",
+    "ok": false
+   },
+   {
+    "n": "Dexter-05x09-Mlad",
+    "ok": false
+   },
+   {
+    "n": "Dexter-05x10-Na za",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 02x05 - Mrtvola na kolej",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 02x06 - Revolver na ",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 03x05 - Past na policajta.avi",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 03x02 - Na ",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-03-04.avi",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-09-10.avi",
+    "ok": false
+   },
+   {
+    "n": "Stesti-na-dosah-DVDRip-CZ--(DD-5,1)-Petr3007.avi",
+    "ok": false
+   },
+   {
+    "n": "Robocop-01x16-Sestry na scest",
+    "ok": false
+   },
+   {
+    "n": "Superman-L&C-02x21-Za dobrotu na ",
+    "ok": false
+   },
+   {
+    "n": "VP.E07.S01E07.Nezapomen.na.mne.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "28. Smrt na konci světa.rm",
+    "ok": false
+   },
+   {
+    "n": "09x22 - Vlak na vecnost.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-22- Tunel na konci světa.avi",
+    "ok": false
+   },
+   {
+    "n": "Pes a jeho blog S01E02 S packou na volantu (The Fast and the Furriest).avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S01E09 Na stromě (Up a Tree).AVI",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S01E26 Řidič paní Dabneyové (Driving Mrs. Dabney).AVI",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S02E13 Na parket, Charlie (Charlie Shakes It Up).AVI",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S02E30 Teddy na ledě (Teddy on Ice).avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S03E01 Bude nás víc (Make Room for Baby).avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S03E04 Šaty na ples (Dress Mess).avi",
+    "ok": false
+   },
+   {
+    "n": "Na kus řeči se zvířaty (5) (SUPER dokument BBC-2009)-27min..avi",
+    "ok": false
+   },
+   {
+    "n": "Míša Kulička (6)- Na toulkách městem (anim.)-25min..avi",
+    "ok": false
+   },
+   {
+    "n": "Na kus řeči se zvířaty (6) (SUPER dokument BBC-2009)-28min..avi",
+    "ok": false
+   },
+   {
+    "n": "Jessie S01E23 Děsivá Connie opět na scéně (Creepy Connie Comes a Callin).avi",
+    "ok": false
+   },
+   {
+    "n": "Jessie S01E26 Kiplingův tajný život (The Secret Life of Mr. Kipling).avi",
+    "ok": false
+   },
+   {
+    "n": "Na kus řeči se zvířaty (7) (SUPER dokument BBC-2009)-28min..avi",
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E01 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E02 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E03 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E04 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1472,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E05 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E06 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E07 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E08 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E09 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E10 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E11 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E12 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E13 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E14 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1482,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E15 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E16 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1484,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E17 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E18 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E19 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E20 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1480,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E21 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1490,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E22 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E23 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E24 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E25 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1465,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E01 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E02 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E03 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E04 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1472,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E07 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E06 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E05 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E08 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E10 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E09 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E11 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E13 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E12 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E14 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1482,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E16 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1484,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E15 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E17 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E18 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E19 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E20 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1480,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E21 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1490,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E22 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E23 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E24 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E25 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1465,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako Season 2 - 01 CZ",
+    "len": 1540,
+    "ok": true
+   },
+   {
+    "n": "[AsukaRaws] Ao no Hako S2 - 01 (26) (WEB-DL 1280x720 x264 AAC).mp4",
+    "ok": true
+   },
+   {
+    "n": "[NanakoRaws] Ao no Hako S2 - 01 (CBC TV 1080p HEVC AAC).mkv",
+    "ok": true
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [01][WebRip][HEVC-10bit 1080p AAC][JPSC].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [01][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4",
+    "ok": true
+   },
+   {
+    "n": "Ao no Hako S2 - 01.mkv",
+    "ok": true
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [01][WebRip][HEVC-10bit 1080p AAC ASSx2].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Haruhana] Ao no Hako S2 - 01 [WebRip][HEVC-10bit 1080p][CHT_JPN].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Haruhana] Ao no Hako S2 - 01 [WebRip][HEVC-10bit 1080p][CHI_JPN].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Haruhana] Ao no Hako S2 - 01 [WebRip][HEVC-10bit 1080p][CHS_JPN].mp4",
+    "ok": true
+   },
+   {
+    "n": "Futago_no_Haha_Seihonnou_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 02 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 03 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 04 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 05 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 06 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 07 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 08 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 09 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 10 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 11 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 14 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 13 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 15 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 16 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 18 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 17 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 19 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 20 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 21 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 22 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 23 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 24 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 25 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ao no Miburo S2 - 01 (1080p) [3230BB17].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ao no Miburo S2 - 01 (720p) [4046C021].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ao no Miburo S2 - 01 (480p) [5934BEC9].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Miburo S2 - 01 CZ - Divoká rvačka.mkv",
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Ao no Orchestra S2 - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[AniBaza] Ao no Orchestra TV2 [01].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 01 [540p AMZN WEB-DL AVC EAC3][MultiSub][02231BAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 01 [1080p AMZN WEB-DL AVC EAC3][MultiSub][EAA3575F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 01 [720p AMZN WEB-DL AVC EAC3][MultiSub][A3D27203].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 01 [1080p AMZN WEBRip HEVC EAC3][MultiSub][A2435101].mkv",
+    "ok": false
+   },
+   {
+    "n": "[AniSubber] Mamonogurai no Boukensha (2026) - 01 [WEB-DL.H264.AC3] [DA2EEAAD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Ao no Miburo S2 - 01 (TV 1080p HEVC AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Ao no Orchestra S2 - 01 (NHKE 1920x1080 x265 AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 01 [1080p NF WEB-DL AVC EAC3][MultiSub][54AB16DB].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 01 [1080p NF WEBRip HEVC EAC3][MultiSub][C7A0D4EE].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 26 (ABEMA 1920x1080 AVC AAC MKV) [0D25EEA2].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 27 (ABEMA 1920x1080 AVC AAC MKV) [50700C83].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 02 [1080p NF WEB-DL AVC EAC3][MultiSub][74A6E640].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 02 [1080p NF WEBRip HEVC EAC3][MultiSub][3220BC7A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 28 (ABEMA 1920x1080 AVC AAC MKV) [2FFE0890].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 03 [1080p NF WEB-DL AVC EAC3][MultiSub][5D4DCDDF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 03 [1080p NF WEBRip HEVC EAC3][MultiSub][A693EAF6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 03 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 03 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 04 [1080p NF WEB-DL AVC EAC3][MultiSub][4F8D84BF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 29 (ABEMA 1920x1080 AVC AAC MKV) [7145A651].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 04 [1080p NF WEBRip HEVC EAC3][MultiSub][BFC35CE3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 04 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 04 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 05 [1080p NF WEB-DL AVC EAC3][MultiSub][57A15D1A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 30 (ABEMA 1920x1080 AVC AAC MKV) [D17558BC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 05 [1080p NF WEBRip HEVC EAC3][MultiSub][EDB9FC02].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 05 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 05 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 31 (ABEMA 1920x1080 AVC AAC MKV) [8ECD9119].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 06 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 06 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 06 [1080p NF WEBRip HEVC EAC3][MultiSub][9975721D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 06 [1080p NF WEB-DL AVC EAC3][MultiSub][5E5F72E9].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 32 (ABEMA 1920x1080 AVC AAC MKV) [C41EDA00].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 07 [1080p NF WEB-DL AVC EAC3][MultiSub][97A19E7C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 07 [1080p NF WEBRip HEVC EAC3][MultiSub][2D0E87EF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 07 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 07 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AnimeRG] Nanatsu no Taizai Season 2 -  -  01 [x265 720p 10bit] [JRR].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Beatrice-Raws] Shingeki no Kyojin Season 2 - 01 [BDRip 1920x1080 x264 FLAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou Gakuin no Futekigousha - Season 2 - 01 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kakkou no Iinazuke Season 2 - 01 CZ - Kdo je Uminova první láska.mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Yofukashi no Uta Season 2_-_01_(Dual Audio_10bit_BD1080p_x265).mkv",
+    "ok": false
+   },
+   {
+    "n": "[WF] Yofukashi no Uta Season 2 - 01 [BD 1080p x265 OPUS][AF1236A6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Mahoutsukai no Yome Season 2_-_01_(Dual Audio_10bit_BD1080p_x265).mkv",
+    "ok": false
+   },
+   {
+    "n": "[FênixFansub] Yofukashi no Uta Season 2 - 01 [BD][1080p][FLAC][BEB66D9E].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tsue_to_Tsurugi_no_Wistoria_Season_2_[01].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tsue_to_Tsurugi_no_Wistoria_Season_2_[01]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 20 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 10 CZ",
+    "len": 1440,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 24 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 11 CZ",
+    "len": 1446,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 21 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 13 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 15 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 01 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 09 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 04 CZ",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 23 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 12 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 22 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 08 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 03 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 19 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 05 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 16 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 07 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 02 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 06 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Miburo - 15 CZ - Jako tok řeky",
+    "len": 1430,
+    "ok": false
+   },
+   {
+    "n": "Haló haló 40 CZdab",
+    "len": 1463,
+    "ok": false
+   },
+   {
+    "n": "Haló haló 20 CZdab",
+    "len": 2085,
+    "ok": false
+   },
+   {
+    "n": "Ako ukradnut 50 milionov cz",
+    "len": 4664,
+    "ok": false
+   },
+   {
+    "n": "Mako-Mermaids-(20)",
+    "len": 1444,
+    "ok": false
+   },
+   {
+    "n": "Najlepšie halo 20 SK",
+    "len": 1817,
+    "ok": false
+   },
+   {
+    "n": "Ako malé deti 19+20 SK Dabing",
+    "len": 2477,
+    "ok": false
+   },
+   {
+    "n": "Haló tady Indie (20)",
+    "len": 1206,
+    "ok": false
+   },
+   {
+    "n": "Mako-Mermaids 40.diel",
+    "len": 1447,
+    "ok": false
+   },
+   {
+    "n": "Mako-Mermaids 50.diel",
+    "len": 1438,
+    "ok": false
+   },
+   {
+    "n": "20.Kremienok a Chocholúšik - Ako išli na ryby(sk dab Jozef Kroner 1970)",
+    "len": 377,
+    "ok": false
+   },
+   {
+    "n": "Kremienok a Chocholúšik - Ako išli na ryby 20",
+    "len": 377,
+    "ok": false
+   },
+   {
+    "n": "Bydlet jako - 50. díl - Na výsluní",
+    "len": 1525,
+    "ok": false
+   },
+   {
+    "n": "Haibara-kun no Tsuyokute Seishun New Game - 02 CZ + SK - Sny ako dni",
+    "len": 1455,
+    "ok": false
+   },
+   {
+    "n": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru - 03 SK - Návrh sladší ako Med",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Ako mačka na dialnici (2017) SK",
+    "len": 5992,
+    "ok": false
+   },
+   {
+    "n": "Ako som prežil 10",
+    "len": 2404,
+    "ok": false
+   },
+   {
+    "n": "Ako vo sne - 10 SKtitulky",
+    "len": 8530,
+    "ok": false
+   },
+   {
+    "n": "90 - Moja mama vari lepsie ako tvoja",
+    "len": 2903,
+    "ok": false
+   },
+   {
+    "n": "70 - Moja mama vari lepsie ako tvoja",
+    "len": 2778,
+    "ok": false
+   },
+   {
+    "n": "60 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2814,
+    "ok": false
+   },
+   {
+    "n": "50 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2853,
+    "ok": false
+   },
+   {
+    "n": "40 - Moja mama vari lepsie ako tvoja",
+    "len": 2721,
+    "ok": false
+   },
+   {
+    "n": "70 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2778,
+    "ok": false
+   },
+   {
+    "n": "20 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2711,
+    "ok": false
+   },
+   {
+    "n": "90 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2903,
+    "ok": false
+   },
+   {
+    "n": "80 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2729,
+    "ok": false
+   },
+   {
+    "n": "40 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2721,
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Blue Lock - 26 (720p) [9C9B9F78].mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue Bluey 1-26.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue Bluey 3-26.mkv",
+    "ok": false
+   },
+   {
+    "n": "NCAAM 2026 Louisville Cardinals vs Duke Blue Devils 26 01 720pEN60fps ESPN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E08 Narozky na trosky (Birthdazed).AVI",
+    "ok": false
+   },
+   {
+    "n": "04. Hitlerova invaze na Východ (Hitler strikes East).mkv",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E17 Rockeři na moři (Weasels on Deck).AVI",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E20 Hardrock na japonský způsob (Happy Fun Metal Rock Time).AVI",
+    "ok": false
+   },
+   {
+    "n": "Na doživotí - 26. Matčino srdce (WEBRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Život na zámku 26.Konečně Začátek FHD43 (1995) Cz (78PT) HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hailey jde na to! (26) Mimotělní zkušenost - Uzdrav se, velrybo (540p_50fps_H264-64kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Volání na ďábla 26.m4a",
+    "ok": false
+   },
+   {
+    "n": "[Techmod] Youkai Apaato no Yuuga na Nichijou - 26 (BD 1080P) [C76057A6].mkv",
+    "ok": false
+   },
+   {
+    "n": "Poslední na seznamu 26.m4a",
+    "ok": false
+   },
+   {
+    "n": "[ABR12] Tenshi na Konamaiki - 26 [1280x720 H.265 AAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Láska na prenájom 26.mp4",
+    "ok": false
+   },
+   {
+    "n": "26. Hryzouni.rm",
+    "ok": false
+   },
+   {
+    "n": "cetnicke-humoresky-26-slavnost.avi",
+    "ok": false
+   },
+   {
+    "n": "26 Jsme Robin Hood ( by kobra5 ).avi",
+    "ok": false
+   },
+   {
+    "n": "HNS_Ao_no_Exorcist_S02_E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako S02E01 Deja Vu 1080p NF WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": true
+   },
+   {
+    "n": "ao.no.hako.s02e01.multi.1080p.web.x264-amb3r.mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao no Hako S02E01 Deja Vu 1080p NF WEB-DL DD 5 1 H 264-playWEB[EZTVx.to].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Judas] Ao no Hako - S02E01.mkv",
+    "ok": true
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako - 26 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[DKB] Ao no Hako - S02E01 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs][B53BC902].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Onalrie] Ao no Hako - S02E01 [1080p WEBRip AV1].mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[01].mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[01]_[HEVC].mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao.No.Hako.S02E01.mp4",
+    "ok": true
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako - 26 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Judas] Ao no Hako - S02E02.mkv",
+    "ok": false
+   },
+   {
+    "n": "[AsukaRaws] Ao no Hako S2 - 02 (27) (WEB-DL 1280x720 x264 AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "ao.no.hako.s02e02.multi.1080p.web.x264-amb3r.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubDesu-H]_Tsuma_no_Haha_Sayuri_-_2_[cen]_(DVD_H264_1024x576).mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 03.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 04.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 06.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 08.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 09.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 10.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 11.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 12.mp4",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Kuroko no Basket 2 - 01 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Akagami no Shirayuki 2 - 01 CZ tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou Gakuin no Futekigousha 2 - 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[WF] Mato Seihei no Slave 2 - 01 [ADN WEB-DL 1080p AVC AAC] [07DF5BF7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[LoliHouse] Mato Seihei no Slave 2 - 01 [WebRip 1080p HEVC-10bit AAC SRTx2].mkv",
+    "ok": false
+   },
+   {
+    "n": "Mato Seihei no Slave 2 - 01 (WEBRip 1920x1080 x264 AAC Rus + Jap).mkv",
+    "ok": false
+   },
+   {
+    "n": "[BakeSubs-Diogo4D] [WEB][1080p] Mato Seihei no Slave 2 - 01 [2492B497].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 01 [1080p HIDIVE WEB-DL AVC AAC][541A263D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 01 [480p HIDIVE WEB-DL AVC AAC][E0C0FD3F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 01 [720p HIDIVE WEB-DL AVC AAC][C7820BD5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 01 [720p ADN WEB-DL AVC AAC][MultiSub][9A427EF5].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[02].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[02]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[03].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[03]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[04].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[04]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[05].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[05]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[06]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[06].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[07].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[07]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "HNS Yuukoku no Moriarty 2nd Season - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Yuukoku no Moriarty 2nd Season - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Oshi no Ko 2nd Season - 01 CZ - Tokio Blade.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Kusuriya no Hitorigoto 2nd Season - 01 [480p CR WEB-DL AVC AAC][MultiSub][38A2020E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 01 [720p CR WEB-DL AVC AAC][MultiSub][C8FC839E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 01 [480p CR WEB-DL AVC AAC][MultiSub][6919741D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 01 [1080p CR WEB-DL AVC AAC][MultiSub][D38EF19D].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ako mačka na diaľnici 2 - 2021 SK",
+    "len": 6497,
+    "ok": false
+   },
+   {
+    "n": "Ako.macka.na.dialnici.2.2021.480p.BluRay.SK.dabing.MIKI",
+    "len": 6514,
+    "ok": false
+   },
+   {
+    "n": "11 Podmínka_1 ANO _vysíláno jako NE",
+    "len": 113,
+    "ok": false
+   },
+   {
+    "n": "338 Moja-mama-vari-lepsie-ako-tvoja-20.2 2017",
+    "len": 2567,
+    "ok": false
+   },
+   {
+    "n": "317 Moja-mama-vari-lepsie-ako-tvoja-20.1 2017",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Ako mačka na dialnici 2 (Komédie, Itálie, 2021) SK dabing MSSL",
+    "len": 6497,
+    "ok": false
+   },
+   {
+    "n": "Pinocchio - Ako prišiel Pinocchio na svet 1-3",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "323 Moja-mama-vari-lepsie-ako-tvoja-30.1 2017",
+    "len": 2698,
+    "ok": false
+   },
+   {
+    "n": "332 - Moja mama vari lepsie ako tvoja (10.2. 2017)",
+    "len": 2764,
+    "ok": false
+   },
+   {
+    "n": "332 Moja-mama-vari-lepsie-ako-tvoja-10.2 2017",
+    "len": 2764,
+    "ok": false
+   },
+   {
+    "n": "Sedem výmyselných budíkov - Ako liezla myš budíku na nervy _ )-2",
+    "len": 497,
+    "ok": false
+   },
+   {
+    "n": "Představení deskovek - 02. díl - Bulánci jako karetní hra Ano, i takovou pecku můžete mezi deskovkami najít",
+    "len": 542,
+    "ok": false
+   },
+   {
+    "n": "Na slovíčko s tomášem - 60. díl - V dětství Dasha pilovala jazyky, pomohlo jí to jako zpěvačce i ke Karlu Gottovi",
+    "len": 1382,
+    "ok": false
+   },
+   {
+    "n": "ČESKÝ PRÍPAD Týrali DETI! Šialená SEKTA na Morave sa tvárila ako nevinný detský spolok (2. časť)",
+    "len": 1999,
+    "ok": false
+   },
+   {
+    "n": "Ako malé deti 9+10 SK Dabing",
+    "len": 2442,
+    "ok": false
+   },
+   {
+    "n": "Ako na vec (About a Boy) (2002) - [1080p WEB-DL AVC] {SK AAC 2.0}",
+    "len": 5820,
+    "ok": false
+   },
+   {
+    "n": "379 Moja-mama-vari-lepsie-ako-tvoja-20.4 2017",
+    "len": 2660,
+    "ok": false
+   },
+   {
+    "n": "420 Moja-mama-vari-lepsie-ako-tvoja-20.6 2017",
+    "len": 2817,
+    "ok": false
+   },
+   {
+    "n": "358 Moja-mama-vari-lepsie-ako-tvoja-20.3 2017",
+    "len": 2831,
+    "ok": false
+   },
+   {
+    "n": "435 - Moja mama vari lepsie ako tvoja (20.9. 2017)",
+    "len": 2630,
+    "ok": false
+   },
+   {
+    "n": "302 Moja-mama-vari-lepsie-ako-tvoja-20.12 2016",
+    "len": 2794,
+    "ok": false
+   },
+   {
+    "n": "V jako_viteztvi_20-scifi,serial(1984-5).czdab-vhs",
+    "len": 2865,
+    "ok": false
+   },
+   {
+    "n": "Jako pavouk (USA 2001). Be.20.8.",
+    "len": 5929,
+    "ok": false
+   },
+   {
+    "n": "Není houba jako houba. Be.20.8.",
+    "len": 4314,
+    "ok": false
+   },
+   {
+    "n": "Sám sebe lekárom 90 - Prekyslenie a ako z toho von",
+    "len": 8899,
+    "ok": false
+   },
+   {
+    "n": "Matko a Kubko ako hrali_na_fujare",
+    "len": 361,
+    "ok": false
+   },
+   {
+    "n": "Ako na vec / Jak na věc / About a Boy. 2002 (sk)",
+    "len": 5820,
+    "ok": false
+   },
+   {
+    "n": "Jak jsem potkal vaši matku 104 - Na háku. Be.20.8.",
+    "len": 1242,
+    "ok": false
+   },
+   {
+    "n": "Slimák Maťo a škriatok Klinček - 20 - Ako mato s klincekom presekavali lad",
+    "len": 430,
+    "ok": false
+   },
+   {
+    "n": "28.Kremienok a Chocholúšik - Ako sedeli na vajíčkach(sk dab Jozef Kroner 1972)",
+    "len": 500,
+    "ok": false
+   },
+   {
+    "n": "31.Kremienok a Chocholúšik - Ako zakúrili do pece(sk dab Jozef Kroner 1972)",
+    "len": 405,
+    "ok": false
+   },
+   {
+    "n": "Pásli ovce valasi 10. Ako Kubko a Maťko hrali na fujare",
+    "len": 366,
+    "ok": false
+   },
+   {
+    "n": "Pasli-ovce-valasi-10 Ako-Kubko-a-Matko-hrali-na-fujare",
+    "len": 364,
+    "ok": false
+   },
+   {
+    "n": "8-Kazma jako Yes Man říká na všechno ano ONE MAN SHOW Stream",
+    "len": 1546,
+    "ok": false
+   },
+   {
+    "n": "391 Moja-mama-vari-lepsie-ako-tvoja-10.5 2017",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "247 Moja-mama-vari-lepsie-ako-tvoja-30.9 2016",
+    "len": 3052,
+    "ok": false
+   },
+   {
+    "n": "252 Moja-mama-vari-lepsie-ako-tvoja-7.10 2016",
+    "len": 2817,
+    "ok": false
+   },
+   {
+    "n": "262 Moja-mama-vari-lepsie-ako-tvoja-21.10 2016",
+    "len": 2702,
+    "ok": false
+   }
+  ],
+  "at": "2026-11-29T08:29:28.543Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt32639706:1:30",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Mládí na hřišti",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Blue Box",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako Season 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako (2026)",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako 2nd Season",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako Season2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Blue Box Season 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ao no Hako",
+     "kind": "anime",
+     "seasonOnly": 2
+    }
+   ],
+   "allow": [
+    "mladi",
+    "na",
+    "hristi",
+    "blue",
+    "box",
+    "ao",
+    "no",
+    "hako",
+    "season",
+    "2",
+    "2026",
+    "2nd",
+    "season2"
+   ],
+   "year": 2024,
+   "season": 1,
+   "episode": 30,
+   "alEpisode": 5,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "[Trix] Blue Box S01E01 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E02 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E03 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E04 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1472,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E05 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E06 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E07 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E08 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E09 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E10 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E11 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E12 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E13 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E14 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1482,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E15 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E16 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1484,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E17 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E18 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E19 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E20 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1480,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E21 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1490,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E22 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E23 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E24 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "[Trix] Blue Box S01E25 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1465,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E01 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E02 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E03 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1466,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E04 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1472,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E07 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E06 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E05 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E08 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E10 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E09 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E11 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E13 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E12 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E14 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1482,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E16 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1484,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E15 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E17 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E18 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E19 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E20 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1480,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E21 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1490,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E22 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1486,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E23 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E24 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1478,
+    "ok": false
+   },
+   {
+    "n": "Blue Box S01E25 [BD 1080p AV1 Opus] (Dual Audio, Multi Subs).mkv",
+    "len": 1465,
+    "ok": false
+   },
+   {
+    "n": "Zlatá Sedmdesátá S03E04 Příliš staří na koledování, příliš mladí na smrt",
+    "ok": false
+   },
+   {
+    "n": "1x05.Zločin na hřišti.avi",
+    "ok": false
+   },
+   {
+    "n": "MenZONE-(19)---Kryštof-na-hřišti.flv",
+    "ok": false
+   },
+   {
+    "n": "Vampirina S02E06 Narozeninový dárek - Vee na hřišti 1080p WEB-DL CZ-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "3x22 Dědeček na hřišti.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážmistr Topinka 1x05 Zločin na hřišti.mp4",
+    "ok": false
+   },
+   {
+    "n": "FZ 41 1987 Paragrafy na hřištích - O úrazech při fotbale nižších lig a přeborů.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážmistr Topinka 5 Zločin na hřišti - Robert Mikluš, Gabriela Marcinková 2019 Cz.-.mp4",
+    "ok": false
+   },
+   {
+    "n": "Příliš mladí na lásku (1980).avi",
+    "ok": false
+   },
+   {
+    "n": "Strážmistr Topinka e05 - Zločin na hřišti.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zlata sedmdesata -  S03E04 Příliš staří na koledování, příliš mladí na smrt (Too Old to Trick or Treat, Too Young to Die).mkv",
+    "ok": false
+   },
+   {
+    "n": "Obóz na wyspie_S01E30_Niech żyje mop.mkv",
+    "ok": false
+   },
+   {
+    "n": "Prasátko Peppa S03E22 - Deda na hristi cz dab 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "S03E22 - Deda na hristi.mp4",
+    "ok": false
+   },
+   {
+    "n": "Damages.2x09.Zbouchnul.si.svuj.doprovod.na.maturitak.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "plivu.na.vas.hrob.2010.tvrip.divx.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Dexter-02x11-Na nejbli",
+    "ok": false
+   },
+   {
+    "n": "Dexter-05x09-Mlad",
+    "ok": false
+   },
+   {
+    "n": "Dexter-05x10-Na za",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 02x05 - Mrtvola na kolej",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 02x06 - Revolver na ",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 03x05 - Past na policajta.avi",
+    "ok": false
+   },
+   {
+    "n": "Julie Lescaut - 03x02 - Na ",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-03-04.avi",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-09-10.avi",
+    "ok": false
+   },
+   {
+    "n": "Stesti-na-dosah-DVDRip-CZ--(DD-5,1)-Petr3007.avi",
+    "ok": false
+   },
+   {
+    "n": "Robocop-01x16-Sestry na scest",
+    "ok": false
+   },
+   {
+    "n": "Superman-L&C-02x21-Za dobrotu na ",
+    "ok": false
+   },
+   {
+    "n": "VP.E07.S01E07.Nezapomen.na.mne.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "28. Smrt na konci světa.rm",
+    "ok": false
+   },
+   {
+    "n": "09x22 - Vlak na vecnost.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-22- Tunel na konci světa.avi",
+    "ok": false
+   },
+   {
+    "n": "Pes a jeho blog S01E02 S packou na volantu (The Fast and the Furriest).avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S01E09 Na stromě (Up a Tree).AVI",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S02E13 Na parket, Charlie (Charlie Shakes It Up).AVI",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S02E30 Teddy na ledě (Teddy on Ice).avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S03E01 Bude nás víc (Make Room for Baby).avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S03E04 Šaty na ples (Dress Mess).avi",
+    "ok": false
+   },
+   {
+    "n": "Na kus řeči se zvířaty (5) (SUPER dokument BBC-2009)-27min..avi",
+    "ok": false
+   },
+   {
+    "n": "Míša Kulička (6)- Na toulkách městem (anim.)-25min..avi",
+    "ok": false
+   },
+   {
+    "n": "Na kus řeči se zvířaty (6) (SUPER dokument BBC-2009)-28min..avi",
+    "ok": false
+   },
+   {
+    "n": "Jessie S01E23 Děsivá Connie opět na scéně (Creepy Connie Comes a Callin).avi",
+    "ok": false
+   },
+   {
+    "n": "Na kus řeči se zvířaty (7) (SUPER dokument BBC-2009)-28min..avi",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E08 Narozky na trosky (Birthdazed).AVI",
+    "ok": false
+   },
+   {
+    "n": "04. Hitlerova invaze na Východ (Hitler strikes East).mkv",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E17 Rockeři na moři (Weasels on Deck).AVI",
+    "ok": false
+   },
+   {
+    "n": "[AsukaRaws] Ao no Hako S2 - 05 (30) (WEB-DL 1280x720 x264 AAC).mp4",
+    "ok": true
+   },
+   {
+    "n": "[NanakoRaws] Ao no Hako S2 - 05 (CBC TV 1080p HEVC AAC).mkv",
+    "ok": true
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [05][WebRip][HEVC-10bit 1080p AAC][JPSC].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [05][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [05][WebRip][HEVC-10bit 1080p AAC ASSx2].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Haruhana] Ao no Hako S2 - 05 [WebRip][HEVC-10bit 1080p][CHS_JPN].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Haruhana] Ao no Hako S2 - 05 [WebRip][HEVC-10bit 1080p][CHT_JPN].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Haruhana] Ao no Hako S2 - 05 [WebRip][HEVC-10bit 1080p][CHI_JPN].mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao no Hako - 02 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 03 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 04 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 05 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 06 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 07 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 08 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 09 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 10 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 11 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 14 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 13 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 15 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 16 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 18 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 17 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 19 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 20 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 21 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 22 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 23 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 24 CZ.mkv",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 25 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ao no Miburo S2 - 05 (720p) [2A25734D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ao no Miburo S2 - 05 (480p) [AC6EB2AD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Ao no Miburo S2 - 05 (WEB-DL 1920x1080 x264 AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ao no Miburo S2 - 05 (1080p) [06291CC4].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Ao no Miburo S2 - 05 [1080p HEVC][D66A2AF8].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Miburo S2 - 05 CZ - Záře světlušek.mkv",
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Ao no Orchestra S2 - 05.mkv",
+    "ok": false
+   },
+   {
+    "n": "[AniBaza] Ao no Orchestra TV2 [05].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 05 [540p AMZN WEB-DL AVC EAC3][MultiSub][66DDA9FC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 05 [720p AMZN WEB-DL AVC EAC3][MultiSub][9561ED2E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 05 [1080p AMZN WEB-DL AVC EAC3][MultiSub][4D0E1EF5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Hokuto no Ken (2026) - 05 [1080p AMZN WEBRip HEVC EAC3][MultiSub][8E8F55CF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Ao no Miburo S2 - 05 (TVer WEB-DL 1080p AVC AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Ao no Orchestra S2 - 05 (NHKE 1920x1080 x265 AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 05 [1080p NF WEB-DL AVC EAC3][MultiSub][57A15D1A].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 05 [1080p NF WEBRip HEVC EAC3][MultiSub][EDB9FC02].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 05 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 05 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": true
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 26 (ABEMA 1920x1080 AVC AAC MKV) [0D25EEA2].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 01 [1080p NF WEB-DL AVC EAC3][MultiSub][54AB16DB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 01 [1080p NF WEBRip HEVC EAC3][MultiSub][C7A0D4EE].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako Season 2 - 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 27 (ABEMA 1920x1080 AVC AAC MKV) [50700C83].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 02 [1080p NF WEB-DL AVC EAC3][MultiSub][74A6E640].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 02 [1080p NF WEBRip HEVC EAC3][MultiSub][3220BC7A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 28 (ABEMA 1920x1080 AVC AAC MKV) [2FFE0890].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 03 [1080p NF WEB-DL AVC EAC3][MultiSub][5D4DCDDF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 03 [1080p NF WEBRip HEVC EAC3][MultiSub][A693EAF6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 03 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 03 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 04 [1080p NF WEB-DL AVC EAC3][MultiSub][4F8D84BF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 29 (ABEMA 1920x1080 AVC AAC MKV) [7145A651].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 04 [1080p NF WEBRip HEVC EAC3][MultiSub][BFC35CE3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 04 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 04 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 30 (ABEMA 1920x1080 AVC AAC MKV) [D17558BC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 31 (ABEMA 1920x1080 AVC AAC MKV) [8ECD9119].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 06 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 06 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 06 [1080p NF WEBRip HEVC EAC3][MultiSub][9975721D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 06 [1080p NF WEB-DL AVC EAC3][MultiSub][5E5F72E9].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Ao no Hako Season 2 - 32 (ABEMA 1920x1080 AVC AAC MKV) [C41EDA00].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 07 [1080p NF WEB-DL AVC EAC3][MultiSub][97A19E7C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Ao no Hako Season 2 - 07 [1080p NF WEBRip HEVC EAC3][MultiSub][2D0E87EF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 07 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako Season 2 - 07 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AnimeRG] Nanatsu no Taizai Season 2 -  -  05 [x265 720p 10bit] [JRR].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou Gakuin no Futekigousha - Season 2 - 05 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Yofukashi no Uta Season 2 - 05 CZ - Pátá noc - Ty roky, co jsem s tebou prožila...mkv",
+    "ok": false
+   },
+   {
+    "n": "Kakkou no Iinazuke Season 2 - 05 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Yofukashi no Uta Season 2_-_05_(Dual Audio_10bit_BD1080p_x265).mkv",
+    "ok": false
+   },
+   {
+    "n": "[WF] Yofukashi no Uta Season 2 - 05 [BD 1080p x265 OPUS][EB15E5B7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Mahoutsukai no Yome Season 2_-_05_(Dual Audio_10bit_BD1080p_x265).mkv",
+    "ok": false
+   },
+   {
+    "n": "[FênixFansub] Yofukashi no Uta Season 2 - 05 [BD][1080p][FLAC][105A76CC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tsue_to_Tsurugi_no_Wistoria_Season_2_[05].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tsue_to_Tsurugi_no_Wistoria_Season_2_[05]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako Season 2 - 01 CZ",
+    "len": 1540,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 05 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "05 - Mafiani (Sumrak bossov) - Baki Sadiki - zločin ako droga (26.10. 2017).mp4",
+    "len": 1654,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 20 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "405 Moja-mama-vari-lepsie-ako-tvoja-30.5 2017",
+    "len": 2848,
+    "ok": false
+   },
+   {
+    "n": "columbo-dvd-50-vrazda-jako-autoportret-murder-a-self-portrait-1080p",
+    "len": 5304,
+    "ok": false
+   },
+   {
+    "n": "Jak správně cvičit - 50. díl - Lukša brousí formu a odhazuje přebytečná kila jako činky. Dokáže vyhrát na závodech",
+    "len": 1533,
+    "ok": false
+   },
+   {
+    "n": "Představení deskovek - 02. díl - Bulánci jako karetní hra Ano, i takovou pecku můžete mezi deskovkami najít",
+    "len": 542,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 10 CZ",
+    "len": 1440,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 24 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 11 CZ",
+    "len": 1446,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 21 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 13 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 15 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 01 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 09 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 04 CZ",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 23 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 12 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 22 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 08 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 03 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 19 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 16 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 07 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 02 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako - 06 CZ",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Ao no Miburo - 15 CZ - Jako tok řeky",
+    "len": 1430,
+    "ok": false
+   },
+   {
+    "n": "Haló haló 40 CZdab",
+    "len": 1463,
+    "ok": false
+   },
+   {
+    "n": "Haló haló 20 CZdab",
+    "len": 2085,
+    "ok": false
+   },
+   {
+    "n": "Ako ukradnut 50 milionov cz",
+    "len": 4664,
+    "ok": false
+   },
+   {
+    "n": "Mako-Mermaids-(20)",
+    "len": 1444,
+    "ok": false
+   },
+   {
+    "n": "Najlepšie halo 20 SK",
+    "len": 1817,
+    "ok": false
+   },
+   {
+    "n": "Ako malé deti 19+20 SK Dabing",
+    "len": 2477,
+    "ok": false
+   },
+   {
+    "n": "Haló tady Indie (20)",
+    "len": 1206,
+    "ok": false
+   },
+   {
+    "n": "Mako-Mermaids 40.diel",
+    "len": 1447,
+    "ok": false
+   },
+   {
+    "n": "Mako-Mermaids 50.diel",
+    "len": 1438,
+    "ok": false
+   },
+   {
+    "n": "20.Kremienok a Chocholúšik - Ako išli na ryby(sk dab Jozef Kroner 1970)",
+    "len": 377,
+    "ok": false
+   },
+   {
+    "n": "Kremienok a Chocholúšik - Ako išli na ryby 20",
+    "len": 377,
+    "ok": false
+   },
+   {
+    "n": "Bydlet jako - 50. díl - Na výsluní",
+    "len": 1525,
+    "ok": false
+   },
+   {
+    "n": "Haibara-kun no Tsuyokute Seishun New Game - 02 CZ + SK - Sny ako dni",
+    "len": 1455,
+    "ok": false
+   },
+   {
+    "n": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru - 03 SK - Návrh sladší ako Med",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Ako mačka na dialnici (2017) SK",
+    "len": 5992,
+    "ok": false
+   },
+   {
+    "n": "Ako som prežil 10",
+    "len": 2404,
+    "ok": false
+   },
+   {
+    "n": "Ako vo sne - 10 SKtitulky",
+    "len": 8530,
+    "ok": false
+   },
+   {
+    "n": "90 - Moja mama vari lepsie ako tvoja",
+    "len": 2903,
+    "ok": false
+   },
+   {
+    "n": "70 - Moja mama vari lepsie ako tvoja",
+    "len": 2778,
+    "ok": false
+   },
+   {
+    "n": "60 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2814,
+    "ok": false
+   },
+   {
+    "n": "50 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2853,
+    "ok": false
+   },
+   {
+    "n": "40 - Moja mama vari lepsie ako tvoja",
+    "len": 2721,
+    "ok": false
+   },
+   {
+    "n": "70 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2778,
+    "ok": false
+   },
+   {
+    "n": "20 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2711,
+    "ok": false
+   },
+   {
+    "n": "90 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2903,
+    "ok": false
+   },
+   {
+    "n": "80 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2729,
+    "ok": false
+   },
+   {
+    "n": "40 Moja-mama-vari-lepsie-ako-tvoja",
+    "len": 2721,
+    "ok": false
+   },
+   {
+    "n": "1080p.WebRip.Marvel's Daredevil S02E10 - The Man in the Box-30NAMA by_UgarE.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Blue Lock - 30 (720p) [FCCADCF0].mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue Bluey 1-30.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue Bluey 3-30.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E20 Hardrock na japonský způsob (Happy Fun Metal Rock Time).AVI",
+    "ok": false
+   },
+   {
+    "n": "Vraždy na severu - 30. Přes palubu (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Vraždy-na-severu-30-Přes-palubu.avi",
+    "ok": false
+   },
+   {
+    "n": "Na doživotí - 30. 5.litrů krve (WEBRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "04 - Vtedy na zapade (30.4. 2016).flv",
+    "ok": false
+   },
+   {
+    "n": "669__Za svobodu proti pandemickému zákonu & občanská práva! část 1.  Demonstrace na Václaváku...  30.1.2022 Václavské náměstí,  Praha 1 Pořádá ÚL Svobody.mp4",
+    "ok": false
+   },
+   {
+    "n": "Na love (30.6. 2022).mp4",
+    "ok": false
+   },
+   {
+    "n": "Písničky včera, dnes a na zítřek - 30. léta 20. století (1983).mkv",
+    "ok": false
+   },
+   {
+    "n": "Život na zámku 30.Náledí FHD43 (1997) CZ (78PT) HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hailey jde na to! (30) Tanec s přítelem (540p_50fps_H264-64kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Volání na ďábla 30.m4a",
+    "ok": false
+   },
+   {
+    "n": "Poslední na seznamu 30.m4a",
+    "ok": false
+   },
+   {
+    "n": "[ABR12] Tenshi na Konamaiki - 30 [1280x720 H.265 AAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "30.Minutes.or.Less.2011.BRRip.XviD.CZ-LEADERs.avi",
+    "ok": false
+   },
+   {
+    "n": "30.Rock.409.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "30.Rock.410.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "30.Rock.411.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "30.Rock.413.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "30.Rock.417.dvdrip.xvid.cz.bedameda.avi",
+    "ok": false
+   },
+   {
+    "n": "HNS_Ao_no_Exorcist_S02_E05.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AsukaRaws] Ao no Hako S2 - 01 (26) (WEB-DL 1280x720 x264 AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako S02E01 Deja Vu 1080p NF WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "ao.no.hako.s02e01.multi.1080p.web.x264-amb3r.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako S02E01 Deja Vu 1080p NF WEB-DL DD 5 1 H 264-playWEB[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Judas] Ao no Hako - S02E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako - 26 [WebRip 1080P AVC-8bit AAC][CHS&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "[DKB] Ao no Hako - S02E01 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs][B53BC902].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Onalrie] Ao no Hako - S02E01 [1080p WEBRip AV1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[01].mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Ao no Hako S2 - 01 (CBC TV 1080p HEVC AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[01]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [01][WebRip][HEVC-10bit 1080p AAC][JPSC].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Studio GreenTea] Ao no Hako S2 [01][WebRip][HEVC-10bit 1080p AAC][JPTC].mp4",
+    "ok": false
+   },
+   {
+    "n": "Ao.No.Hako.S02E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Tsukigakirei] Ao no Hako - 26 [WebRip 1080P AVC-8bit AAC][CHT&JPN].mp4",
+    "ok": false
+   },
+   {
+    "n": "Ao no Hako S2 - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Judas] Ao no Hako - S02E02.mkv",
+    "ok": false
+   },
+   {
+    "n": "[AsukaRaws] Ao no Hako S2 - 02 (27) (WEB-DL 1280x720 x264 AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "ao.no.hako.s02e02.multi.1080p.web.x264-amb3r.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubDesu-H]_Tsuma_no_Haha_Sayuri_-_2_[cen]_(DVD_H264_1024x576).mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 03.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 04.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 06.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 08.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 09.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 10.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 11.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 2 - 12.mp4",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Kuroko no Basket 2 - 05 CZ tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Akagami no Shirayuki 2 - 05 CZ tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou Gakuin no Futekigousha 2 - 05 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[BakeSubs] Oshi no Ko 2 - 05 [BD][1080p][9778A972].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 05 [1080p HIDIVE WEB-DL AVC AAC][50413657].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 05 [720p HIDIVE WEB-DL AVC AAC][CEA4CCB0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 05 [480p HIDIVE WEB-DL AVC AAC][A29832FE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 05 [1080p ADN WEB-DL AVC AAC][MultiSub][C9790E3B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Mato Seihei no Slave 2 - 05 [480p ADN WEB-DL AVC AAC][MultiSub][5BBF8027].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ako mačka na diaľnici 2 - 2021 SK",
+    "len": 6497,
+    "ok": false
+   },
+   {
+    "n": "Ako.macka.na.dialnici.2.2021.480p.BluRay.SK.dabing.MIKI",
+    "len": 6514,
+    "ok": false
+   },
+   {
+    "n": "338 Moja-mama-vari-lepsie-ako-tvoja-20.2 2017",
+    "len": 2567,
+    "ok": false
+   },
+   {
+    "n": "V jako_viteztvi_20-scifi,serial(1984-5).czdab-vhs",
+    "len": 2865,
+    "ok": false
+   },
+   {
+    "n": "Ako mačka na dialnici 2 (Komédie, Itálie, 2021) SK dabing MSSL",
+    "len": 6497,
+    "ok": false
+   },
+   {
+    "n": "391 Moja-mama-vari-lepsie-ako-tvoja-10.5 2017",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "332 - Moja mama vari lepsie ako tvoja (10.2. 2017)",
+    "len": 2764,
+    "ok": false
+   },
+   {
+    "n": "ROASTED! #5： Insidious - Ako nechtiac zmeniť horor na komédiu",
+    "len": 827,
+    "ok": false
+   },
+   {
+    "n": "332 Moja-mama-vari-lepsie-ako-tvoja-10.2 2017",
+    "len": 2764,
+    "ok": false
+   },
+   {
+    "n": "Sedem výmyselných budíkov - Ako liezla myš budíku na nervy _ )-2",
+    "len": 497,
+    "ok": false
+   },
+   {
+    "n": "11 Podmínka_1 ANO _vysíláno jako NE",
+    "len": 113,
+    "ok": false
+   },
+   {
+    "n": "ČESKÝ PRÍPAD Týrali DETI! Šialená SEKTA na Morave sa tvárila ako nevinný detský spolok (2. časť)",
+    "len": 1999,
+    "ok": false
+   },
+   {
+    "n": "Ako malé deti 9+10 SK Dabing",
+    "len": 2442,
+    "ok": false
+   },
+   {
+    "n": "Ako na vec (About a Boy) (2002) - [1080p WEB-DL AVC] {SK AAC 2.0}",
+    "len": 5820,
+    "ok": false
+   },
+   {
+    "n": "379 Moja-mama-vari-lepsie-ako-tvoja-20.4 2017",
+    "len": 2660,
+    "ok": false
+   },
+   {
+    "n": "420 Moja-mama-vari-lepsie-ako-tvoja-20.6 2017",
+    "len": 2817,
+    "ok": false
+   },
+   {
+    "n": "358 Moja-mama-vari-lepsie-ako-tvoja-20.3 2017",
+    "len": 2831,
+    "ok": false
+   },
+   {
+    "n": "435 - Moja mama vari lepsie ako tvoja (20.9. 2017)",
+    "len": 2630,
+    "ok": false
+   },
+   {
+    "n": "317 Moja-mama-vari-lepsie-ako-tvoja-20.1 2017",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Jako pavouk (USA 2001). Be.20.8.",
+    "len": 5929,
+    "ok": false
+   },
+   {
+    "n": "Není houba jako houba. Be.20.8.",
+    "len": 4314,
+    "ok": false
+   },
+   {
+    "n": "Sám sebe lekárom 90 - Prekyslenie a ako z toho von",
+    "len": 8899,
+    "ok": false
+   },
+   {
+    "n": "Matko a Kubko ako hrali_na_fujare",
+    "len": 361,
+    "ok": false
+   },
+   {
+    "n": "Ako na vec / Jak na věc / About a Boy. 2002 (sk)",
+    "len": 5820,
+    "ok": false
+   },
+   {
+    "n": "Jak jsem potkal vaši matku 104 - Na háku. Be.20.8.",
+    "len": 1242,
+    "ok": false
+   },
+   {
+    "n": "Slimák Maťo a škriatok Klinček - 20 - Ako mato s klincekom presekavali lad",
+    "len": 430,
+    "ok": false
+   },
+   {
+    "n": "28.Kremienok a Chocholúšik - Ako sedeli na vajíčkach(sk dab Jozef Kroner 1972)",
+    "len": 500,
+    "ok": false
+   },
+   {
+    "n": "31.Kremienok a Chocholúšik - Ako zakúrili do pece(sk dab Jozef Kroner 1972)",
+    "len": 405,
+    "ok": false
+   },
+   {
+    "n": "Pinocchio - Ako prišiel Pinocchio na svet 1-3",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Pásli ovce valasi 10. Ako Kubko a Maťko hrali na fujare",
+    "len": 366,
+    "ok": false
+   },
+   {
+    "n": "Pasli-ovce-valasi-10 Ako-Kubko-a-Matko-hrali-na-fujare",
+    "len": 364,
+    "ok": false
+   },
+   {
+    "n": "8-Kazma jako Yes Man říká na všechno ano ONE MAN SHOW Stream",
+    "len": 1546,
+    "ok": false
+   },
+   {
+    "n": "247 Moja-mama-vari-lepsie-ako-tvoja-30.9 2016",
+    "len": 3052,
+    "ok": false
+   },
+   {
+    "n": "252 Moja-mama-vari-lepsie-ako-tvoja-7.10 2016",
+    "len": 2817,
+    "ok": false
+   },
+   {
+    "n": "352 Moja-mama-vari-lepsie-ako-tvoja-10.3 2017",
+    "len": 2914,
+    "ok": false
+   },
+   {
+    "n": "323 Moja-mama-vari-lepsie-ako-tvoja-30.1 2017",
+    "len": 2698,
+    "ok": false
+   },
+   {
+    "n": "366 Moja-mama-vari-lepsie-ako-tvoja-30.3 2017",
+    "len": 2703,
+    "ok": false
+   },
+   {
+    "n": "248 Moja-mama-vari-lepsie-ako-tvoja-3.10 2016",
+    "len": 2808,
+    "ok": false
+   },
+   {
+    "n": "Matko a Kubko ako sa do_popuku_slaniny_najedli",
+    "len": 382,
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[05].mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[05]_[HEVC].mkv",
+    "ok": true
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[02].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[02]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[03].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[03]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[04].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[04]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[06]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[06].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[07].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ao_no_Hako_2nd_Season_[07]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Oshi no Ko 2nd Season - 05 CZ - Opona se zvedá.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Kusuriya no Hitorigoto 2nd Season - 05 [480p CR WEB-DL AVC AAC][MultiSub][FD28761C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 05 [720p CR WEB-DL AVC AAC][MultiSub][9EFB8126].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 05 [480p CR WEB-DL AVC AAC][MultiSub][A2629742].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 05 [1080p CR WEB-DL AVC AAC][MultiSub][42940134].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Sousou no Frieren 2nd Season - 05 [1080p CR WEBRip HEVC AAC][MultiSub][D3077C54].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren 2nd Season - 05 CZ - Logistika na Severní náhorní plošině.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-11-29T08:29:40.755Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt36413910",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Komáří pohár",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Mosquito Bowl",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Mosquito Bowl: A Game of Life and Death in World War II",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "komari",
+    "pohar",
+    "mosquito",
+    "bowl",
+    "game",
+    "life",
+    "death",
+    "in",
+    "world",
+    "war",
+    "2"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 129,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026)(CZ-EN).mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komari pohar - The Mosquito Bowl 2026 CZ DABING.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár _ The Mosquito Bowl (2026)(CZ)_720p.mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl (2026) 1080p_CZ.TIT.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (The Mosquito Bowl 2026) 1080p h264 5.1 CZ -válečný.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026) Válečný, Historický, Drama - CZ titulky.mp4",
+    "len": 6411,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026)(CZ-EN dabing)1080p by_PHDTeam.mp4",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026) válečný historický czdab.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026) CZ-EN Dabing 5.1 + forced 1080p.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.SD720x576 CTtit.mp4",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.HD1080p.CZtit.mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.720p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.2160p.NF.WEB-DL.DV.HDR.MULTi[Ben The Men].mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "SKT_Komáří pohár _ The Mosquito Bowl (2026)(CZ)_480p.mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026)HEVC SDR (CZ-EN 5.1 dabing)1080p by_PHDTeam.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (The Mosquito Bowl) (2026) - (tt36413910) - [CS+EN].WEBDL-1080p.h265 EAC3 - 5.1.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár {2026} CZ.mp4",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ EN dabing.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 4K.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) CZ dab..mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - 2026 cz.mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - válečné drama USA (2025) CZdab.1080p.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - válečné drama USA (2026) CZdab.UHDR.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - válečné drama USA (2025) CZdab.UHDR.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - válečné drama USA (2026) CZdab.1080p.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 1080p NF WEBRip DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) CZ-EN Dabing 5.1 + forced 1080p.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 4K  NF WEBRip HDR10 DV DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 4K  NF WEB-DL SDR DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 1080p NF WEB-DL DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 1080p NF WEB-DL HEVC DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 1080p NF WEB-DL H264 DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 4K  NF WEB-DL HDR10 DV DDP5.1 Atmos EN CZ DABING!!!.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl  CZ dab.2026.720p.mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár The Mosquito Bowl CZ.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) CZ dab.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026) cz dabing.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 1080p cz dabing.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár CZ dabing (2026).mkv",
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár  2026 CZ Dab. 480p.mp4",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár CZ  2026.mkv",
+    "ok": true
+   },
+   {
+    "n": "Komari pohar - valecny,historicky,drama - 2026 - cz dab..mkv",
+    "ok": true
+   },
+   {
+    "n": "Komáří.pohár.2026.AV1.1080.10bits.CZ,ENG-2.0.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl Komáří pohár 2160p CZ.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Světový pohár v lovu kaprů - Francie Orient 2007 CZ by Stifler.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár (SpeedManT) .avi",
+    "ok": false
+   },
+   {
+    "n": "Pokemon_15x44.Sbohem, Juniorský Poháre, vítej dobrodružství.MPG",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a ohnivý pohár by P!.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 Ohnivý pohár DVDRip XviD CZ Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 - Ohnivy pohar.avi",
+    "ok": false
+   },
+   {
+    "n": "4.Harry-Potter-a-Ohnivy-pohar.avi",
+    "ok": false
+   },
+   {
+    "n": "S10E14 - Stanleyho pohár .mkv",
+    "ok": false
+   },
+   {
+    "n": "4-Harry-Potter-a-Ohnivy-pohar-cz-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "4-Harry-Potter-a-Ohnivy-pohar-cz-dabing-2005.avi",
+    "ok": false
+   },
+   {
+    "n": "4.Harry-Potter-a-Ohnivy-pohar CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter-Ohnivý Pohár-CZ-dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Pokémon - 15x41.Juniorský Pohár Začíná.MPG",
+    "ok": false
+   },
+   {
+    "n": "Pokémon - 15x44.Sbohem, Juniorský Poháre, vítej dobrodružství.MPG",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-Ohnivy-Pohar-CZ-dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Ohnivy Pohar CZ dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Klapzubova jedenáctka - 08. O pohár mistrů (DVDRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.4.a.Ohnivý.pohár.2005.1080p.Bluray.x264.AC3.5.1.CZ.Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "3.Harry-Potter-a-Ohnivy-pohar-cz-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "4-Harry Potter a ohnivý pohár.avi",
+    "ok": false
+   },
+   {
+    "n": "Komáří pohár (2026).mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Plastická chirurgie - 4x11. Conor McNamara 2026 (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Komáří pohár / The.Mosquito.Bowl.2026.1080p cz dabing",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl WEB-DLCZ 5 1 EN 5 1 2026 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.WEB-DLCZ.5.1.EN.5.1.2026",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.WEB-DLCZ.5.1.EN.5.1.2026.1080p.MP4 (H.264)",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.WEB-DLCZ.5.1.EN.5.1.2026.1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.WEB-DLCZ.5.1.EN.5.1.2026.1080p.mkv",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito Bowl (2026)(CZ-EN dabing)1080p by_PHDTeam",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl (2026) CZ Dabing 1080p.mkv",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.camrip.360p.mp4",
+    "len": 6784,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.camrip.720p.mp4",
+    "len": 6784,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.camrip.1080p.mkv",
+    "len": 6784,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.720p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl (2026) 1080p WEBRip x265 DDP 5.1 [ Hin, Eng ] Esub.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.1080p.ITA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.720p.NF.WEB-DL.DDP5.1.H.264-FHC.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl 2026 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "the.mosquito.bowl.2026.1080p.web.h264-cupcakes.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264.HuN-Mafi10.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.2160p.DV.HDR.ITA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The Mosquito Bowl 10bit 4KDS 1080p SVT-AV1-Tritium.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.2026.1080p.CZ dabing.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "The.Mosquito.Bowl.WEB-DLCZ.5.1.2026.1080p.mkv",
+    "ok": true
+   },
+   {
+    "n": "2026.The.Mosquito.Bowl.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Miska_komárov_(The_Mosquito_Bowl)_2026_cz.dab_H264.mkv",
+    "ok": false
+   },
+   {
+    "n": "According.To.Jim.S01E08.The.Turkey.Bowl.avi",
+    "ok": false
+   },
+   {
+    "n": "U2 360 ° at the Rose Bowl - Blu-Ray - 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Linkin Park & Friends Celebrate Life in Honor of Chester Bennington - [LIVE from the Hollywood Bowl].mp4",
+    "ok": false
+   },
+   {
+    "n": "Jeff.Beck.Live.At.The.Hollywood.Bowl.2017.1080p.Bluray.x264.DTS-SARTRE.mkv",
+    "ok": false
+   },
+   {
+    "n": "11 - the mosquito.avi",
+    "ok": false
+   },
+   {
+    "n": "Tom a Jerry - 052 - The Hollywood Bowl [DVDrip][MP3][XVID][1950][3E15684F].avi",
+    "ok": false
+   },
+   {
+    "n": "The.Mosquito.Coast.1986.1080p.BluRay.MULTi.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dead.End.Paranormal.Park.S02E01.Take.the.Angels.Bowling.720p.NF.WEB-DL.DDP5.1.H.264-SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bookie_S01E07_The Super Bowl- Gods Gift to Bookies.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pobřeží moskytů (The Mosquito Coast) 1986_BRRip_HEVC_Audio.Cz,Eng_Tit.Cz,Eng,Ro_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "sorority-babes-in-the-slimeball-bowl-o-rama-1988 pres MultiLoad.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Priatelia.Friends.S02E12.The.One.After.the.Super.Bowl.Part.1.SK.CZ.EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Joe Bonamassa - Live At The Hollywood Bowl (2024) 1080p BluRay AC3 x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Joe Bonamassa - Live At The Hollywood Bowl (2024) 1080p BluRay DTS-HD.MA x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Joe Bonamassa -  LIVE AT THE HOLLYWOOD BOWL 2023.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Big.Bang.Theory.S10E08.The.Brain.Bowl.Incubation.1080p.HMAX.WEB-DL.DD5.1.H.264-DeDo.mkv",
+    "ok": false
+   },
+   {
+    "n": "Komáří_pohár_2026_CZ_DABING.ťuk-a-bzuk",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "#Komáří_pohár_2026_CZ_DABING",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár CZ Dab (2026) HD.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing 1080p Full HD",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) UHD 4K 2160p CZ",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár HD. (2026) CZ Dabing",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) CZ Dabing Full HD",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) CZ Dabing 1080p Full HD",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "#Komáří_pohár_2026_CZ_DABING.válečné,drama",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komari pohar 2026 CZ Dabing .mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ dabing 1080p FHD",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing EAC3 5.1 H264 AVC 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dab EAC3 5.1 H264 AVC 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ EN dabing.mkv",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár CZ dabing (2026)",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 1080p Cz dab moukin.mkv",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "K0máří_pohár_2026_CZ_DABING",
+    "len": 7729,
+    "ok": false
+   },
+   {
+    "n": ".komáří_pohár_2026_CZ_DABING.očekávaná.novinka",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) CZ Dabing 1080p.mkv",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komari pohar - valecny,historicky,drama - 2026 - cz dab mkv",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) - CZ",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří_pohár_2026_CZ",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 1080p CZ",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár - The Mosquito-2x-TRAILER-2027-moukin.mp4",
+    "len": 236,
+    "ok": false
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing EAC3 5.1 H265 HEVC 2160p 4K UHD HDR10 DV",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dab EAC3 5.1 H265 HEVC HQ 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026)_CZ.mkv",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing EAC3 5.1 H265 HEVC 2160p 4K UHD HDR10 Dolby Vision",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dab EAC3 5.1 H265 HEVC 2160p 4K UHD HDR10 Dolby Vision",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ DABING NOVINKA",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár (2026) 4K",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dab. EAC3 5.1 H265 HEVC HQ 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ 5.1 H265 HEVC 4K UHD HDR10 DV",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ  5.1 HEVC 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing EAC3 5.1 H264 HQ AVC 1080p",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dab EAC3 5.1 H264 HQ AVC 1080p",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ Dabing EAC3 5.1 H265 HEVC HQ 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ EAC3 5.1 H265 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ  5.1 H265 1080p",
+    "len": 7729,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ 5.1 H265 HEVC 2160p 4K UHD HDR10 DV",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Komáří pohár 2026 CZ 5.1 HEVC 4K UHD HDR DV",
+    "len": 7730,
+    "ok": true
+   },
+   {
+    "n": "Mosquito.Bowl.2026.1080p.WEB.H264.mkv",
+    "len": 7731,
+    "ok": true
+   },
+   {
+    "n": "Nagasaki A Record Of Life And Death DVB Xvid CZ ANT.avi",
+    "ok": false
+   },
+   {
+    "n": "S04E01 (The Stilted Perch, A Game of Cat and Monster).mp4",
+    "ok": false
+   },
+   {
+    "n": "Wallace-A-Gromit---A-Matter-Of-Loaf-And-Death-CZ-TITULKY.avi",
+    "ok": false
+   },
+   {
+    "n": "2.22. Za hranicemi života a smrti (Beyond life and death).avi",
+    "ok": false
+   },
+   {
+    "n": "Seven.Seconds.S01E03.Cz.sub.Matters.of.Life.and.Death.720p.NF.WEB-DL.DD5.1.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Wallace.And.Gromit.A.Matter.Of.Loaf.And.Death.avi",
+    "ok": false
+   },
+   {
+    "n": "Space 1999.S01E13. Matter Of Life And Death.mp4",
+    "ok": false
+   },
+   {
+    "n": "02x22 Za hranicemi života a smrti-Beyond life and death.avi",
+    "ok": false
+   },
+   {
+    "n": "KHC Concentration Camps Exhibit Film 2_ Inside the Camps and Ghettos during World War II (1080.avi",
+    "ok": false
+   },
+   {
+    "n": "Honey West [x264] [t] S01E04 A Matter of Wife and Death.m4v",
+    "ok": false
+   },
+   {
+    "n": "ARTE.Voyage.of.the.Continents.Series.1.2of5.Asia.The.Tectonics.of.Life.and.Death.1080p.WEB.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "Life and Death in 96 Hours (2016) chinese war-sk tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Volunteers.The.Battle.Of.Life.And.Death.2024.720p.BluRay.x264.AAC-[YTS.MX]-sk tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Wallace a Gromit 5 Otazka bochniku a smrti [Wallace and Gromit - A Matter of Loaf and Death 2008] (cz 1080p WEBRip).mp4",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E01 1080p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E01 1080p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Volunteers The Battle of Life and Death 2024 1080p Chinese BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons.A.Matter.of.Life.or.Death.S03E01.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter Of Life Or Death S03E01 720p WEB H264-JFF[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter Of Life Or Death S03E01 720p WEB H264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons.A.Matter.of.Life.or.Death.S03E01.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dusk.Beyond.the.End.of.the.World.S01E04.A.Game.of.Lime.and.Allegiance.1080p.HIDIVE.WEB-DL.DUAL.AAC2.0.H.264.ESub-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dusk.Beyond.the.End.of.the.World.S01E04.A.Game.of.Lime.and.Allegiance.1080p.HIDI.WEB-DL.DUAL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E02 1080p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E02 1080p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons.A.Matter.of.Life.or.Death.S03E02.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "surgeons.a.matter.of.life.or.death.s03e01.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "surgeons.a.matter.of.life.or.death.s03e02.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "A.Matter.Of.Wife....And.Death.1975.720p.BluRay.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "A.Matter.Of.Wife....And.Death.1975.1080p.BluRay.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "A.Matter.Of.Wife.And.Death.1975.1080p.BluRay.x264.AAC-LAMA.mp4",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E03 720p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E03 1080p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons.A.Matter.of.Life.or.Death.S03E03.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E03 1080p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E03 720p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "surgeons.a.matter.of.life.or.death.s03e03.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E04 1080p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E04 1080p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons.A.Matter.of.Life.or.Death.S03E04.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "surgeons.a.matter.of.life.or.death.s03e04.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "A Matter Of Wife And Death 1975 1080p BluRay x264-GeneMige.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gintama S07E29 Afros of Life and Death 1080p CR WEB-DL DUAL DDP2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons.A.Matter.of.Life.or.Death.S03E05.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter Of Life Or Death S03E05 720p HDTV H264-JFF[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E05 720p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter of Life or Death S03E05 720p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Surgeons A Matter Of Life Or Death S03E05 720p HDTV H264-JFF.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-11-29T14:12:59.431Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 3,
+    "n": 3,
+    "w": [
+     "guardians",
+     "galaxy",
+     "strazci",
+     "galaxie",
+     "vol",
+     "2"
+    ]
+   },
+   "type": "movie",
+   "id": "tt6791350",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Strážci Galaxie: Volume 3",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Strážcovia Galaxie 3",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Guardians of the Galaxy Vol. 3",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Marvel Studios' Guardians of the Galaxy Vol. 3",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Strážci Galaxie",
+     "kind": "franchise",
+     "short": true,
+     "full": "Strážci Galaxie: Volume 3"
+    },
+    {
+     "text": "Volume 3",
+     "kind": "franchise",
+     "short": true,
+     "full": "Strážci Galaxie: Volume 3"
+    }
+   ],
+   "allow": [
+    "strazci",
+    "galaxie",
+    "vol",
+    "3",
+    "strazcovia",
+    "guardians",
+    "galaxy",
+    "marvel",
+    "studios"
+   ],
+   "year": 2023,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 150,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Strážcovia galaxie 3.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3, Strážci Galaxie - Volume 3 (Guardians of the Galaxy Vol.3) (2023) CZ.mkv",
+    "len": 7200,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023    .mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3  Guardians of the Galaxy Vol. 3 (2023) SK TITULKY.mp4",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 -  Guardians of the Galaxy Vol. 3 (2023) SK TITULKY.mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strazcovia galaxie 3 2023 1080p cz.sk.5.1.x264.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 2023 SK dabing 1080p.mp4",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia Galaxie 3 / Guardians of the Galaxy Vol. 3 (2023) - WEBRip - 720p - SK dabing.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 / Guardians of the Galaxy Vol. 3 (2023) - KINORip - 720p - SK dabing.mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 - Guardians of the Galaxy Vol. 3 sci-fi USA 2023 SK TITULKY.mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 Strazcovia galaxie 3 Guardians of the Galaxy Vol 3 2023 HD 5.1 Atmos CZ SK Dabing.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023.CZdabing FHD.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci.Galaxie.Volume.3.CZ.SK.EN.2023.1080p.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Vol. 3 2023 CZ dab.mkv",
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie  Vol. 3 2023 CZ Dab. 480p.mp4",
+    "ok": true
+   },
+   {
+    "n": "Minuscule Volume 3.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jackass - Volume 3.avi",
+    "ok": false
+   },
+   {
+    "n": "Strazce_Dusi_1_3 - Demoni noci.avi",
+    "ok": false
+   },
+   {
+    "n": "Strazce_Dusi_2_3 - Neviditelný zabiják.avi",
+    "ok": false
+   },
+   {
+    "n": "Ratchet a Clank Strážci galaxie (2016) BDRip CZ SK dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Max Dance Volume 3 (90s EURODANCE VIDEOMIX)(720P_HD).mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál - The Guardians of the Galaxy Holiday Special (2022)(FullHD 1080p)(CZ-SK Dabing).mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál (2022)(FullHD 1080p)(CZ-SK Dabing).mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie -  Sváteční speciál CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strazci_Galaxie_Svatecni_special _(The.Guardians.of.the.Galaxy.Holiday Special)_2022_CZ_Dabing_(Dobrodružný.Sci-fi.Vánoční)_720p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál -  2022FullHD 1080pCZ-SK Dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál  (2022).mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie - Sváteční speciál CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ratchet a Clank_ Strážci galaxie - Animovaný _ Komedie _ Rodinný (2016) CZ dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci-galaxie-Sváteční-speciál-WEBRip-CZ-2022.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál The Guardians of the Galaxy Holiday Special 2022 HD CZ Dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál (2022)(FullHD 1080p)(CZ SK Dabing).mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál The Guardians of the Galaxy Holiday Special (2022) FULL HD 1080p EN CZ SK dabing R.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál The Guardians of the Galaxy Holiday Special (2022) 4K 2160p EN CZ SK dabing R.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál - 2022.1080p x264.5.1.CZ-Dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Philizz Videomix 2012 - Volume 3 (1080HD).mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 3 - Sváteční speciál (2022) cz dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál (2022).mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie - Sváteční speciál CZ (2022).mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E08 - Gatos en conflictos [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E05 - El baron ataca de nuevo [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E09 - Doble personalidad [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E10 - Filet gatuno [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E06 - El ninero [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E11 - Persecucion a control remoto [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E07 - Salven a ese raton [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E12 - Raton embrujado [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E08 - Erasmo el perico [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E13 - Loco por Jerry [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E09 - Escuela para gatos [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E10 - Lucha helada [476p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E12 - Estrategia en el escenario [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E01 - El abominable hombre de nieve [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Strazcovia-Galaxie--cz-dabing-akcni-scifi-komedie-2014.avi",
+    "ok": false
+   },
+   {
+    "n": "Strážcovia Galaxie online film 2014.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážcovia Galaxie 2 (2017) SK.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážcovia galaxie 2 (2017) CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "STRÁŽCOVIA GALAXIE - vianočný špeciál, cz dabing, MANKY1.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážcovia-galaxie-Sviatočný-špeciál-WEBRip-CZ_2022.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážcovia galaxie Sviatočný špeciál WEBRip CZ 2022.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 3 2023.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Ratchet.a.Clank.Strazcovia.Galaxie.[Ratchet.and.Clank].2016.1080p.AVC.SK.AC3[5.1].EN.AC3[2.0].mkv",
+    "ok": false
+   },
+   {
+    "n": "LEGO Star Wars-Přestavba galaxie 3-cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Stražcovia Galaxie 2 r.2017 4K Dave Bautista,  Kurt Russell, CZ, EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Stražcovia Galaxie r.2014 4K Dave Bautista, Vin Diesel, CZ, SK, EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážcovia Galaxie Sviatočný špeciál r.2022 HD Dave Bautista, Vin Diesel, CZ, SK, EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ratchet a Clank 3D Strazcovia galaxie (2016) 1080p CZ SK EN H-SBS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 3 2023 HD cz.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "033 Strážci Galaxie 3.mp4",
+    "ok": false
+   },
+   {
+    "n": "Stražci galaxie 3.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Wars_ Přestavba galaxie (3) (576p_25fps_H264-128kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Ratchet a Clank Strážcovia galaxie.avi",
+    "ok": false
+   },
+   {
+    "n": "Madagaskar-3-utěk-do-Evropy-(2012)-CZ-BRRip-XviD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Taking.of.Pelham.1.2.3.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Final.Destination.3.2006.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "REC.3.Genesis.2012.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "navrat do budoucnosti - 3.avi",
+    "ok": false
+   },
+   {
+    "n": "Lake.Placid.3.2010_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Z archivu Sherlocka Holmese - 2.3. Stavitel z Norwoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.3. Musgraveský rituál.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E02.1.1.3.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Teenage.Mutant.Ninja.Turtles.3-Turtles.In.Time[1993]_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-02.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-03.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-04.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-05.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-06.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-08.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-09.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-10.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-11.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-12.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-13.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-14.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-15.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-16.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-17.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-18.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-19.avi",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 43 (Ser 1) SK (1.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "06hospotalnask06-23blava2.3.2023",
+    "ok": false
+   },
+   {
+    "n": "Modrá krev S03 E07 - Strachwitzové-1.3.2023 ČT2.mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 46 (Ser 1) SK (2.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "16 - DJVKS (Seria 1) (2.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 47 (Ser 1) SK (3.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 48 (Ser 1) SK (3.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Gra 03 (Ser 1) SK - HD (4.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Gra 05 (Ser 1) SK - HD (5.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Gra 06 (Ser 1) SK - HD (5.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "38 - MNMRP (Seria 1) (1.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "39 - MNMRP (Seria 1) (2.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "40 - MNMRP (Seria 1) (3.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "02 - ESTNE (Seria 1) (5.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "49 - Hrncac (Seria 2) (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "03 - KLSTM (Seria 1) (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "01 - LTSDC (Seria 8) (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "04 - NNZNZ (Seria 1) (1.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "22 - Nmcncac (Seria 6) (2.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Gra 04 (Ser 1) SK - HD (4.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "06hospotalnask06-24blava8.3.2023",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 51 (Ser 1) SK (7.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 52 (Ser 1) SK (7.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 49 (Ser 1) SK (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie: Volume 3 / Guardians of the Galaxy Vol. 3 (2023) - WEBRip - 720p - CZ titulky v obraze.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians of the Galaxy Vol. 3 SK.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie 3 - Guardians Of The Galaxy Vol. 3 2023 CZ,EN H264 Ezio.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians of the Galaxy Vol 3 [2023].mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Guardians of the Galaxy vol.3 (2023).mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie 3 Guardians of the Galaxy Vol. 3  2023  2160p.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians of the Galaxy Vol. 3 (2023) CZ EN 1080p (Artard).mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "(28) 2023 Guardians of the Galaxy Vol. 3 1080p cz.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians of the Galaxy Vol 3 2023 IMAX EDITION DSNP WEBRip 2160p TrueHD 7.1 Atmos DoVi HDR H.265 cz sk.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians of the Galaxy Vol. 3 (2023) CZ Dab..mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "32. Guardians of the Galaxy Vol.3 2023 CZ.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie: Volume 3 / Guardians of the Galaxy Vol. 3 (2023) - WEBRip - CZ dabing.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie_ Volume 3 _ Guardians of the Galaxy Vol. 3 (2023) - WEBRip - 720p - CZ dabing.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 - Guardians of the Galaxy Vol. 3 (2023) KINOrip SK dabing 1080p.mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie_ Volume 3 _ Guardians of the Galaxy Vol. 3 (2023) - WEBRip - 720p - CZ dabing (1).mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.Vol.3  (2023) CZ,SKtit V OBRAZE 1080p.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.Vol.3  (2023) CZ,SKtit V OBRAZE 2160p.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "guardians.of.the.galaxy.vol.3.2023.hdr.2160p.web.h265-groot.mkv",
+    "len": 9139,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie: Volume 3 / Guardians of the Galaxy Vol. 3.1080p.WEBRip.x265-INFINITY.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 Guardians of the Galaxy Vol 3 2023 2160p 5.1 Atmos EN Dab.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 Guardians of the Galaxy Vol 3 2023 HD 5.1 Atmos EN Dab.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 Guardians of the Galaxy Vol 3 2023 HD 5.1 Atmos CZ Dabing.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.Vol.3.2023.IMAX.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA-EN-CZdab.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "2023 - Strazci Galaxie Volume 3 CZ Dabing - Guardians Of The Galaxy Vol  III CzDab - 1080p Akcni, Dobrodruzny, Sci-Fi, novinka.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.Vol.3.2023.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA-CZtit.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Guardians.Of.The.Galaxy.Vol.3.2023.1080p.WEBRip.x264.AAC5.1-LeON.[EN+Subs-CZ,EN].mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Skr vá 50 (Ser 1) SK (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Modrá krev - S03 E08 - Zejdlicové ze Šenfeldu(8.3.2023 ČT2).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 53 (Ser 1) SK (8.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 54 (Ser 1) SK (8.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "06hospotalnask06-25blava10.3.2023",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 55 (Ser 1) SK (9.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 56 (Ser 1) SK (9.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Skr vá 58 (Ser 1) SK (10.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "01 - NVZRP (Seria 1) (3.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 05 (1.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 07 (2.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 08 (2.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 09 (3.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 10 (3.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 11 (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 12 (6.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "VD 14 (7.3. 2023).mp4",
+    "ok": false
+   },
+   {
+    "n": "Guardians Of The Galaxy Vol 3 Clip Open The Door Audience Reaction.mp4",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.Vol.2.2017.Extended.Edition.BDRip.1080p.by.Martokc.mp4",
+    "ok": false
+   },
+   {
+    "n": "ultimate.spider-man.web.warriors.s03.special.return.of.the.guardians.of.the.galaxy.hdtv.x264-w4f.mp4",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E01.Road.to.Knowhere.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E02.Knowhere.to.Run.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E04.Take.the.Milano.and.Run.1080p.WEB-DL.AC3.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E09.We.Are.Family.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E11.Space.Cowboys.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E13.Stuck.in.the.Metal.with.You.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E14.Dont.Stop.Believin.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E05.Cant.Fight.this.Seedling.1080p.WEB-DL.AAC.x265 HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E06.Undercover.Angle.1080p.WEB-DL.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E15..Accidents.Will.Happen.1080p.WEB-DL.EN.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E17.Come.and.Gut.Your.Love.1080p.WEB-DL.EN.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.The.Galaxy.S01E19.Asgard.War.Part.Two.Rescue.Me.1080p.WEB-DL.EN.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.The.Galaxy.S01E18.Asgard.War.Part.1.Lightnin.Strikes.1080p.WEB-DL.EN.AAC.x265.HEVC_My.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E01.Road.to.Knowhere.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E02.Knowhere.to.Run.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E04.Take.the.Milano.and.Run.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E05.Cant.Fight.this.Seedling.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E06.Undercover.Angle.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E09.We.Are.Family.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E10.Bad.Moon.Rising.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E11.Space.Cowboys.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E13.Stuck.in.the.Metal.with.You.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E14.Dont.Stop.Believin.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN2.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E16.We.are.the.World.Tree.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E17.Come.and.Gut.Your.Love.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E20.Fox.on.the.Run.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E21.Inhuman.Touch.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E22.Welcome.Back.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E23.Ive.Been.Searching.So.Long.1080p.WEB-DL.DD5.1.AAC2.0.H.264-YFN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E24.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E25.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S01E26.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E01.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E02.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E03.720p.HDTV.x264-BRISK[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E04.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E05.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E06.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E07.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E08.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E09.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E10.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E11.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E12.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E13.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E14.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians.of.the.Galaxy.S02E15.720p.HDTV.x264-W4F[eztv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Guardians of the Galaxy Vol. 3 4K CZ Dabing",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 (2023) CZ Dabing",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 CZ Dabing",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 (2023)(FullHD 1080p)(CZ-SK Dabing)",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "#Strážci Galaxie Volume 3 2023 C DABING_TOPKVALITA",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 C DABING_TOPKVALITA",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 2023 SK dabing 1080p",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 2023 (4K, SKdabing)",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia.galaxie.3.SK.dabing.2023",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia_galaxie_3_2023_SK_dabing_1080p",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023 (BOU)",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023  T.O.P Movie",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023 (BoBo)",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023 (Kvalitni)",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023  T.O.P",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023 ROY",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023  T.O.P-M-",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023 GO",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia_galaxie_3_2023_SK_dabing_1080p Dop.",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia_galaxie_3_2023_SK_dabing_1080p OGGY",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023     (Top Movie)",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia_galaxie_3_2023_SK_dabing_1080p O.G.",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strážcovia galaxie 3 SK dabing 2023",
+    "len": 9002,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 (2023).mkv",
+    "len": 8561,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 Cz  dab 2023.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strazci galaxie volume 3.dabing..mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci_Galaxie_Volume_3_2023_CZ.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 (2023) CZ dabing 1080p.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3-2023-CZ.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 tit.mp4",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "STRÁŽCI GALAXIE - Volume 3 (2023).mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "STRÁŽCI GALAXIE - Volume 3 (2023).mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 (2023).mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 2023 CZ.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 - 2023 CZ.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 -  2023 - czdab.mp4",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 Cz.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 CZ 1080p.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 (2023) cz 1080p.mp4",
+    "len": 9208,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 - 2023 CZ dabing.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie - Volume 3 2023 CZ dab.mkv",
+    "len": 7200,
+    "ok": true
+   },
+   {
+    "n": "Strážci+Galaxie+Volume+3+(2023)+CZ+Dabing.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 CZ dab°.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie: Volume 3 (2023) CZ Dabing.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 (2023) CZ Titulky 1080p.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 SK dabing 1080p.mp4",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 CZ DAB  ....mp4",
+    "len": 7200,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3 2023 CZ dabing 1080p.mkv",
+    "len": 7200,
+    "ok": true
+   },
+   {
+    "n": "33 Strážci Galaxie Volume 3 2023 CZ Dabing.avi",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "2023 - Strážci Galaxie Volume 3. - Sci-fi - 80%.avi",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci_Galaxie_Volume_3_(2023)_CZ_Dabing_h265.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 (2023) SK - KINO CAM 1080p.mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3-(S.STALLONE)-Akcni-2023-CZ.mp4",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 - Guardians Of The Galaxy Volume 3 2023 1080p V2 Cam H264 Will1869 SK titulky.mp4",
+    "len": 8970,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie Volume 3.2023.CZ.EN.Audio.1080p.WebRip.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 720p 10bit WEBRip 6CH x265 CZ dabing.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie 3 - Guardians.Of.The.Galaxy.Volume.3.2023.1080p.Trial.HDTC.x264.AC-3.YG (CZ Titulky).mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 INTERNAL 1080p 10bit WEBRip 6CH x265 CZ dabing.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie - Volume 3 --akční.dobrodr.sci-fi.US.2023.TVRip.CZ.mkv",
+    "len": 8053,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie 3 - Guardians of Galaxy Volume 3 (2023) 1080p NEW Source TS-Rip 2GB H264 AAC - HushRips (CZ Titulky).mkv",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie-Volume 3 (Chris Pratt,Dave Bautista-2023 Dobrodružný Akční Thriller Bdrip.-1080p.) Cz dabing.avi",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie-Volume 3 (Chris Pratt,Dave Bautista-2023 Dobrodružný Akční Thriller Bdrip.-1080p.) Cz dabing.mp4",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 kinorip.mp4",
+    "len": 8969,
+    "ok": true
+   },
+   {
+    "n": "Strážci Galaxie Volume 3 2023 CZ Dabing.mkv",
+    "len": 9213,
+    "ok": true
+   },
+   {
+    "n": "Strážci galaxie volume 3 (2023) CZ Dabing.mkv",
+    "len": 9003,
+    "ok": true
+   },
+   {
+    "n": "Strážci_Galaxie_Volume_3_(2023)_CZ_dabing_sci-fi_by_Tyrian.mkv",
+    "len": 9214,
+    "ok": true
+   },
+   {
+    "n": "Strazci Galaxie - Svatecni special 2022 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie (Chris Pratt,Zoe Saldana,Dave Bautista,Vin Diesel,Bradley Cooper-2014 Akční-Dobrodružný-Sci-Fi-Fantasy-Komedie-1080p.) Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie (Chris Pratt,Zoe Saldana,Dave Bautista,Vin Diesel,Bradley Cooper-2014 Akční-Dobrodružný-Sci-Fi-Fantasy-Komedie-1080p.) Cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie_ Sváteční speciál (2022).mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál (2022) cz 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál (2022) sk 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci galaxie - Svatecni special.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strazci Galaxie - Svatecni special - The.Guardians.of.the.Galaxy.Holiday.Special.2022.1080p cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie-Sváteční speciál (Chris Pratt,Vin Diesel,Bradley Cooper-2022 Akční-Dobrodružný-Komedie-Sci-Fi-Bdrip.1080p.) Cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie-Sváteční speciál (Chris Pratt,Vin Diesel,Bradley Cooper-2022 Akční-Dobrodružný-Komedie-Sci-Fi-Bdrip.1080p.) Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie-Sváteční speciál (Chris Pratt,Vin Diesel,Bradley Cooper-2022 Akční-Dobrodružný-Komedie-Sci-Fi-Bdrip.1080p.) Cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Sváteční speciál,CZ Dabing 2022.avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie - Sváteční speciál 2022 CZ dab.avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 1 CZ dabing HD (2014) akcni scifi.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 2 Cz Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 1-2014-CZ(09).avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 2-2017-cz(14).avi",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie - Sváteční speciál (2022) cz dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Vol. 1 2014 CZ dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie 2014 CZ Dab. 480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Strážci Galaxie Vol. 2 CZ Dab. 480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nageki no Kenkou Yuuryouji [05.08.1994 till 13.10.1995][OVA, 3 episodes][a158]Nageki_no_Kenkou_Yuuryouji_-_3_-_Volume_3_[HL](078356C9).ogm",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S03E13 - Super alamcenista [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E02 - Avanza y mecanizate [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E14 - El sonambulo [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E03 - Ah la historia de un raton [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E15 - Aventura en el circo [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E04 - Mal dia en Gato Roca [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E16 - Amame raton [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E05 - Los hermanos ratones [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E17 - Vamos al cine [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E06 - Ruedor canario [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E18 - Guerra ultamoderna [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E07 - Gato y duplicado [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S01E19 - La esclavitud felina [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E01 - Puro chance de sonar [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E02 - El gato con botas [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E03 - Rock y raton [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E04 - Guerra sin cuartel [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E05 - El gato surfista [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E06 - El ano del raton [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E07 - El gato violinista [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E08 - Un raton de Connecticut en la corte del Rey Arturo [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E09 - Adios dulce raton [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E10 - Diviertete Jerry [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E11 - Tom y el topo [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E12 - El peso de la cultura [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E13 - El increible gato que encoge [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E14 - La invasion de marcianos [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E15 - El primo de Jerry [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 3 S02E16 - El gatito volador [480p].mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-11-28T21:50:08.207Z"
  }
 ]

@@ -124,4 +124,41 @@ const gotg = plan('movie', ['Strážci Galaxie: Volume 3', 'Guardians of the Gal
 ok(gotg, 'Strážci Galaxie Vol. 3 2023 CZ dab.mkv');
 ok(gotg, 'Strážci Galaxie Volume 3 - Guardians Of The Galaxy Volume 3 2023 1080p.mkv');
 
+// ── report 2026-12-02 ──
+const named = (type, list, extra) => {
+    const names = list.map(([text, kind = 'franchise', more = {}]) => ({ text, kind, ...more }));
+    return { type, names, allow: new Set(names.flatMap(n => M.nameTokens(n.full || n.text))), ...extra };
+};
+// 1) kratší název nepřebije delší, který soubor nese celý
+const keroro = named('series', [['Keroro gunsó'], ['Keroro Gunsou', 'anime'], ['Keroro', 'anime']],
+    { isAnime: true, year: 2004, season: 1, episode: 1, alEpisode: 1, alSeason: 1 });
+no(keroro, '[SubsPlease] Keroro Gunsou (2026) - 01 (1080p) [ABCD1234].mkv');
+ok(keroro, 'Keroro Gunsou - 01 [DVD].mkv');
+const bleach = named('series', [['Bleach'], ['Bleach: Thousand-Year Blood War']], { year: 2004, season: 1, episode: 1 });
+no(bleach, 'Bleach.Thousand-Year.Blood.War.2022.S01E01.1080p.WEB.mkv');
+ok(bleach, 'Bleach S01E01 CZ tit.mkv');
+const apo = named('series', [['Apokalypsa: 1. světová válka'], ['Apokalypsa', 'franchise', { short: true, full: 'Apokalypsa: 1. světová válka' }]],
+    { year: 2014, season: 1, episode: 1 });
+no(apo, 'Apokalypsa 1. světová válka 4. Zuřivost.avi');
+// výjimka: delší název = kratší + značka sezóny ("… World II") – kratší se značkou pokračování dál platí
+assert.deepStrictEqual(E.seasonSuffix('Log Horizon 2', { names: [{ text: 'Log Horizon' }] }), { base: 'Log Horizon', season: 2 });
+assert.strictEqual(E.seasonSuffix('Kobra 11', { names: [{ text: 'Kobra' }] }), null);
+assert.strictEqual(E.seasonSuffix('World War II', { names: [{ text: 'World War II' }] }), null);   // základ není v plánu
+
+// 2) "wo" × "o" v opravě zkomoleného anime názvu
+const darling = named('series', [['My Dress-Up Darling'], ['Sono Bisque Doll wa Koi wo Suru Season 2', 'anime']],
+    { isAnime: true, year: 2022, season: 2, episode: 8, alEpisode: 8, alSeason: 1 });
+ok(darling, 'Sono Bisque Doll wa Koi o Suru Season 2 - 08 CZ - Dokážu vyjádřit svoji vděčnost jedině penězi.mkv');
+no(darling, 'Sono Bisque Doll wa Koi o Suru Season 2 - 09 CZ.mkv');
+
+// 3) oprava překlepu i u "jiný podtitul"
+const loghora = named('series', [['Log Horizon: Hra bez konce'], ['Log Horizon'], ['Log Horizon 2'], ['Hra bez konce']],
+    { year: 2013, season: 1, episode: 1 });
+ok(loghora, 'Log horizon hra bez konca - 01x01 - 1. epizóda.mp4');
+no(loghora, 'Log horizon hra bez konca - 01x02 - 2. epizóda.mp4');
+
+// 4) "Log Horizon 2" (alias franšízy, v plánu je i "Log Horizon") = 2. řada
+no(loghora, 'Log Horizon II 01.mp4');
+ok(named('series', [['Log Horizon'], ['Log Horizon 2']], { year: 2013, season: 2, episode: 1 }), 'Log Horizon 2 - 01.mkv');
+
 console.log('opravy: ✓');

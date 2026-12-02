@@ -80008,7 +80008,7 @@
    },
    {
     "n": "(Lena BL) Junjou Romantica OVA 1 CZ tit.mp4",
-    "ok": true
+    "ok": false
    },
    {
     "n": "(Lena BL) Junjou Romantica OVA 3 Chinese.mp4",
@@ -80762,7 +80762,7 @@
    {
     "n": "Junjou Romantica 1 OVA CZ tit (Lena BL)",
     "len": 1329,
-    "ok": true
+    "ok": false
    },
    {
     "n": "junjou romantica 2x08 cz",
@@ -94179,5 +94179,2903 @@
    }
   ],
   "at": "2026-11-28T21:50:08.207Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt31940008:1:2",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "An Archdemon's Dilemma: How to Love Your Elf Bride",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "An Archdemon's Dilemma",
+     "kind": "franchise",
+     "short": true,
+     "full": "An Archdemon's Dilemma: How to Love Your Elf Bride"
+    },
+    {
+     "text": "How to Love Your Elf Bride",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Madome",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "archdemons",
+    "dilemma",
+    "how",
+    "to",
+    "love",
+    "your",
+    "elf",
+    "bride",
+    "maou",
+    "no",
+    "ore",
+    "ga",
+    "dorei",
+    "wo",
+    "yome",
+    "ni",
+    "shitanda",
+    "dou",
+    "medereba",
+    "2",
+    "madome"
+   ],
+   "year": 2024,
+   "season": 1,
+   "episode": 2,
+   "alEpisode": 2,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "Dragons.Riders.of.Berk.S01E07.How.To.Pick.Your.Dragon.WEB-DL.x264.AAC.mp4",
+    "ok": false
+   },
+   {
+    "n": "How-to-Train-Your-Dragon-2010-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "How To Kill Your Neighbors Dog.avi",
+    "ok": false
+   },
+   {
+    "n": "How to Force Your Boyfriend to Crossdress Step 3 Shaved legs Stockings and Garter Belt.mp4",
+    "ok": false
+   },
+   {
+    "n": "How-to-Train-Your-Dragon-1-2010-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "How.To.Train.Your.Dragon.2010.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jak-vycvičit-draka-(How-to-Train-Your-Dragon)-2010_CZ-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "How to train your Dragon 3 NEW HDCAM.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jak vycvičit draka 3How to Train Your Dragon_ The Hidden World 2019 HD vložené titulky cz novinka .mp4",
+    "ok": false
+   },
+   {
+    "n": "How.to.Sell.Drugs.Online.Fast.S01E02.720p.WEB.H264.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.To.Train.Your.Dragon.Homecoming.2019.angl..mkv",
+    "ok": false
+   },
+   {
+    "n": "How.To.Sell.Drugs.Online.Fast.S01E02.1080p.NF.WEB-DL.DDP5.1.x264-ExREN.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.to.Sell.Drugs.Online.Fast.S01E02.Lifes.Not.Fair.Get.Used.to.It.1080p.NF.WEB-DL.DDP5.1.H.264CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Replace Your Vsett 10  Suspension.mp4",
+    "ok": false
+   },
+   {
+    "n": "1x07.Jak si vybrat draka (How to Pick Your Dragon).avi",
+    "ok": false
+   },
+   {
+    "n": "Jak vycvičit draka - Návrat (How to Train Your Dragon Homecoming 2019 CZ dab).mkv",
+    "ok": false
+   },
+   {
+    "n": "Jak vycvičit draky S1 Riders of Berk 01x07 Jak si vybrat draka (How to Pick Your Dragon).mkv",
+    "ok": false
+   },
+   {
+    "n": "How.to.Change.Your.Mind.S01E01.Chapter.1.LSD.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.to.Change.Your.Mind.S01E02.Chapter.2.Psilocybin.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.to.Change.Your.Mind.S01E03.Chapter.3.MDMA.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.to.Change.Your.Mind.S01E04.Chapter.4.Mescaline.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Change Your Mind S01E02 Chapter 2 Psilocybin 1080p NF WEB DL DDP5 1 x264 SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Change Your Mind S01E01 Chapter 1 LSD 1080p NF WEB DL DDP5 1 x264 SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Change Your Mind S01E04 Chapter 4 Mescaline 1080p NF WEB DL DDP5 1 x264 SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Change Your Mind S01E03 Chapter 3 MDMA 1080p NF WEB DL DDP5 1 x264 SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.To.Train.Your.Dragon.2010.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": false
+   },
+   {
+    "n": "02_Just_Show_me_how_to_love_you.wma",
+    "ok": false
+   },
+   {
+    "n": "Ako.Vycvicit.Draka.[How.to.Train.Your.Dragon].2010.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "how.to.become.a.mob.boss.s01e02.cztit.avi",
+    "ok": false
+   },
+   {
+    "n": "How.to.Become.a.Mob.Boss.S01E02.Build.a.Better.Operation.1080p.NF.WEB-DL.DDP5.1.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jak zabít svou ženu_How to Murder Your Wife.1965.CZE.eng.1080p.BRRip.x264.ac3.mkv",
+    "ok": false
+   },
+   {
+    "n": "Petula Clark - I Don't Know How To Love Him (Live) (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "TRAXXAS TRX4 3D Print Scale Offroad Kit Assembly - How to build your own CRAWLER dream.mp4",
+    "ok": false
+   },
+   {
+    "n": "How to Murder Your Wife (1965) CZ EN 1080p (Artard).mkv",
+    "ok": false
+   },
+   {
+    "n": "Yvonne Elliman - I Don't Know How To Love Him (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "Jak_vycvicit_draka_1_How.to.Train.Your.Dragon.3D.SBS.1080p.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jak-vycvičit-draka-2-How.to.Train.Your.Dragon.2.2014.1080p.3D.BluRay.Half-SBS.DTS-ES.x264-VietHD.DD2.0.CZ.SK-FTU.mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Train Your Dragon - Jak vycvicit draka 2025 sk dabing KINORIP.mp4",
+    "ok": false
+   },
+   {
+    "n": "How to Train Your Dragon 2 (2014) [CZ EN][Remux-2160p][DTS-X 7.1][HDR][HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "How to Train Your Dragon 3 The Hidden World (2019) [CZ EN][Remux-2160p][TrueHD Atmos 7.1][HDR][HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "How.to.Train.Your.Dragon.2025.2160p.WEB-DL.DDP5.1.Atmos.HDR.x265-BYNDR.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 02 (1080p Hi10p AAC) [C4FFAB08].mkv",
+    "len": 1421,
+    "ok": true
+   },
+   {
+    "n": "[fools] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii - 01 (1080p) [BB5350C7].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 02.mkv",
+    "ok": true
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 01 (1080p Hi10p AAC) [095AF19B].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 03 (1080p Hi10p AAC) [35E5EC4A].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 04 (1080p Hi10p AAC) [5896EC08].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 05 (1080p Hi10p AAC) [B91C1161].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 06 (1080p Hi10p AAC) [6DA5C6F2].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 07 (1080p Hi10p AAC) [C43119CB].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 08 (1080p Hi10p AAC) [5AE15B74].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 09 (1080p Hi10p AAC) [C9F9340C].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 10 (1080p Hi10p AAC) [67B05C58].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 11 (1080p Hi10p AAC) [B1A877B2].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga Dou Medereba Ii - 12 (1080p Hi10p AAC) [DF755075].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 03.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 04.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 06.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 07.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 08.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 10.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 11.mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii - 12.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou - 01 (1080p) [D6790A70].mkv",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 1 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou - 02 (1080p) [E7465C94].mkv",
+    "len": 1421,
+    "ok": true
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 2 en tit.mp4",
+    "len": 1421,
+    "ok": true
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 3 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 4 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou - 05 (1080p) [62908C68].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 5 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou - 06 (1080p) [5975D959].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 6 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou - 07 (1080p) [69836138].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 7 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 9 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou - 09 (1080p) [34EA7FEA].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 10 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 11 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou 12 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[IceEyes] Ore ga Ojou-sama Gakkou ni [Shomin Sample] Toshite Gets-sareta Ken - 02 Chceme být jako lejdy Reiko.mp4",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 1 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 2 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 3 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 4 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 5 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 6 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 7 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 8 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sokushi Cheat ga Saikyou sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga. 9 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Anno 1790 s01e01.avi",
+    "ok": false
+   },
+   {
+    "n": "Break Blade 3 Scars from an Assassin's Blade.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pandemic.How.to.Prevent.an.Outbreak.S01E01.iNTERNAL.1080p.WEB.X264-AMRAP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pandemic.How.to.Prevent.an.Outbreak.S01E02.iNTERNAL.1080p.WEB.X264-AMRAP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pandemic.How.to.Prevent.an.Outbreak.S01E03.iNTERNAL.1080p.WEB.X264-AMRAP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pandemic.How.to.Prevent.an.Outbreak.S01E04.iNTERNAL.1080p.WEB.X264-AMRAP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pandemic.How.to.Prevent.an.Outbreak.S01E05.iNTERNAL.1080p.WEB.X264-AMRAP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pandemic.How.to.Prevent.an.Outbreak.S01E06.iNTERNAL.1080p.WEB.X264-AMRAP.mkv",
+    "ok": false
+   },
+   {
+    "n": "S05E04 - The Prisoner's Dilemma.mkv",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít - Andy 2022 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít - Andy 2022 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít - Andy 2022 S01E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít - Andy 2022 S01E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít - Andy 2022 S01E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít - Andy 2022 S01E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít   Andy 2022 S01E06 (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít   Andy 2022 S01E03 (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít   Andy 2022 S01E04 (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Umění přežít   Andy 2022 S01E05 (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Kri-minalka An-del S05E09 ( cely dil-Vykradač hrobů).avi",
+    "ok": false
+   },
+   {
+    "n": "Anna & Šimon | Svatební klip.mp4",
+    "ok": false
+   },
+   {
+    "n": "Anna Karenina S01e02.mkv",
+    "ok": false
+   },
+   {
+    "n": "Anna Karenina S01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S02E01.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S02E02.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S02E03.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S02E04.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S02E05.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S02E06.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S03E01.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S03E02.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S03E03.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.I.Became.an.Animal.S03E04.1080p.VIKI.WEB-DL.AAC.x264-RSG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Andy Warhol's Super 8 Films.mpg",
+    "ok": false
+   },
+   {
+    "n": "Manhattan [01x02] Vězeňské dilema - The Prisoner's Dilemma (2014) CZ,EN [1080p.BluRay.x265.RCVR].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Corpse Of Anna Fritz - El cadáver de Anna Fritz ŠPANĚLSKO 2015 ČS-tit 720x384.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hollywood Caricatures And Parodies - 1937 She Was An Acrobat's Daughter NTSC DVD-JCH.mkv",
+    "ok": false
+   },
+   {
+    "n": "Goblin Slayer as an 80's Dark Fantasy TV Show.mp4",
+    "ok": false
+   },
+   {
+    "n": "Disney Animated Shorts - 1947x07 - Donald's Dilemma.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e01 - Episode 1-13.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e02 - Episode 2-14.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e03 - Episode 3-15.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e04 - Episode 4-16.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e05 - Episode 5-17.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e06 - Episode 6-18.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e07 - Episode 7-19.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e08 - Episode 8-20.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e09 - Episode 9-21.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e10 - Episode 10-22.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blutige Anfänger - S02e11 - Episode 11-23.mp4",
+    "ok": false
+   },
+   {
+    "n": "Be Cool, Scooby-Doo! - S02E04 - How to Train Your Coward.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Moaning of Life 2013 S02E03 How to Live Your Life 1080p BluRay HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "How.To.with.John.Wilson.S03E06.How.to.Track.Your.Package.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "30.Rock.S02E06.Somebody.to.Love.HDTV.XviD-soagg.avi",
+    "ok": false
+   },
+   {
+    "n": "11x24 Svatba s blbcem (How to marry a Moron) dvdrip-hgr.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragons.Riders.of.Berk.S01E01.How.To.Start.A.Dragon.Academy.WEB-DL.x264.AAC.mp4",
+    "ok": false
+   },
+   {
+    "n": "Heroes-S01E23-How-to-Stop-an-Exploding-Man-1080p-x265-Joy.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Dangerous.Book.for.Boys.S01E01.How.To.Walk.on.the.Moon.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Dangerous.Book.for.Boys.S01E03.How.To.Be.An.Explorer.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Dangerous.Book.for.Boys.S01E05.How.to.Talk.to.Girls.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "S07E04. How to Do Life   CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Monty Python's Flying Circus - S01E03 - How to Recognise Different Types of Trees from Quite a Long Way Away.avi",
+    "ok": false
+   },
+   {
+    "n": "Orange.Is.the.New.Black.S07E04.How.To.Do.Life.1080p.NF.WEBRip.DDP5.1.x264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Columbo S07E04 How to Dial a Murder .mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Mind.Explained.S02E01.How.to.Focus.1080p.NF.WEB-DL.DDP5.1.x264-AGLET.mkv",
+    "ok": false
+   },
+   {
+    "n": "Emily in Paris S03E07 How to Lose a Designer in 10 Days 1080p NF WEB DL DDP5 1 DV HDR10 H 265 SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Emily in Paris S03E07 How to Lose a Designer in 10 Days 1080p NF WEB DL DDP5 1 H 264 SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Emily in Paris S03E07 How to Lose a Designer in 10 Days 1080p cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "S02E10 How To Kill Friends And Influence People.mkv",
+    "ok": false
+   },
+   {
+    "n": "[ReinForce] Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga 02 (BDRip 1920x1080 x264 FLAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Nande Koko ni Sensei ga - 02 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari - 02 (720p) [8E9C2B1B].mp4",
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii? - S1E3 The Quieter They Are, The Devastatingly Scarier They Are When Mad JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii? - S1E1 JA",
+    "len": 831,
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Madome - 02 (1080p) [E7465C94]",
+    "len": 1420,
+    "ok": true
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E9 JA",
+    "len": 703,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E8 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E12 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E7 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E10 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E1 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E3 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E5 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Maó no ore ga dorei elf o jome ni šitanda ga, dó medereba ii? - S1E4 JA",
+    "len": 1420,
+    "ok": false
+   }
+  ],
+  "at": "2026-11-02T19:36:47.547Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt15765670:2:8",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "My Dress-Up Darling",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Sono Bisque Doll wa Koi wo Suru Season 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "KiseKoi 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "More Than a Doll 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "My Dress-Up Darling 2nd Season",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "My Dress-Up Darling Season 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Sono Bisque Doll wa Koi wo Suru",
+     "kind": "anime",
+     "short": false,
+     "seasonOnly": 2
+    }
+   ],
+   "allow": [
+    "my",
+    "dress",
+    "up",
+    "darling",
+    "sono",
+    "bisque",
+    "doll",
+    "wa",
+    "koi",
+    "wo",
+    "suru",
+    "season",
+    "2",
+    "kisekoi",
+    "more",
+    "than",
+    "2nd"
+   ],
+   "year": 2022,
+   "season": 2,
+   "episode": 8,
+   "alEpisode": 8,
+   "alSeason": 2,
+   "runtime": null,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Tondemo Skill de Isekai Hourou Meshi 2 - 08 CZ.mkv",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Isekai Nonbiri Nouka TV-2 - 08 (WEBRip 1920x1080 x264 AAC Rus + Jap).mkv",
+    "len": 1433,
+    "ok": false
+   },
+   {
+    "n": "Gaikotsu Kishi-sama Tadaima Isekai e Odekake-chuu 2 - 08 CZ - Moře naslouchá příběhu o minulosti tragické kunoichi.mkv",
+    "len": 1431,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E08 - The Only Way I Can Think of to Express That Gratitude Is with Money - JA",
+    "len": 1420,
+    "ok": true
+   },
+   {
+    "n": "my dress-up darling s02e08",
+    "len": 1420,
+    "ok": true
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 18",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 05 CZ - 800 milionů",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 08 CZ - Dokážu vyjádřit svoji vděčnost jedině penězi",
+    "len": 1420,
+    "ok": true
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 02 CZ - Můžeš si nasadit prsa",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 07 CZ - Zachyťte si ty nádherné vzpomínky!",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 04 CZ - Zapamatoval si všechny moje míry",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 06 CZ - Ať se stane cokoliv, udělám to sám",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 08",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru 08",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 20 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 20",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 14",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 15",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 16",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 17",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 19",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 13",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - ED",
+    "len": 92,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 23",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 21",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 22",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru Season 2 - 24",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 10 CZ - Takže, to budeme dělat hned teď!",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 12 CZ - Dear My Dress-Up Darling",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 01 CZ - Wakana Godžó, 15 let, puberťák",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 03 CZ - Scény jako ze života přímo lovískuju",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 09 CZ - Protože nemám v úmyslu dnes v noci spát",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi o Suru Season 2 - 11 CZ - Nenapadlo mě, že se mi vůbec někdy stane něco dobrého",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 18 V2",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 21 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 18 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 24 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 24 (720p)",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 23 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 22 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E09 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E07 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E05 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E08 CZ",
+    "len": 1420,
+    "ok": true
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E02 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E03 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru S02E01 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E10 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E11 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 19 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 17 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 14 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 15 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 13 (720p) CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E07.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E12.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E11.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E08.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E06.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E04 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E06 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru  S02E12 CZ",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 14 (1080p)",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru - 13 (1080p)",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E05.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E02.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E04.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1429,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru S02E01",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru S02E07",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E01.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E03.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Sono Bisque Doll wa Koi wo Suru S02E02",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Sono.Bisque.Doll.wa.Koi.wo.Suru.S01E10.1080p.BluRay.HEVC.10bit.x265-R.i",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "KiseKoi - S02E07",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "my.dress-up.darling.s02e01.1080p.web.h264-kawaii.mkv",
+    "len": 1422,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E01 CZtitulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E06 CZtitulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E03 CZtitulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E07 CZtitulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E05 CZtitulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E04 CZtitulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E12 - 12. epizoda CZ Titulky",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S01E10",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E03 - 3. epizoda CZ Titulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E06 - 6. epizoda CZ Titulky",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E05 - 5. epizoda CZ Titulky",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E07",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S01E09",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E07 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR)",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S01E12",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S01E05",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S01E08",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S01E07",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E01 - Wakana Gojo, 15 Years Old, Teenager - JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E04 - Has All My Measurements Memorized - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E11 - I Didn't Think Anything Good Would Ever Happen to Me - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E03 - I Wuuuuv Slice-of-Life Scenes! ♡♡♡ - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E06 - I'll Make It Happen, No Matter What with These Two Hands - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E07 - Capture Those Delicious Memories! - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E09 - Because I Don't Intend to Sleep Tonight - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E05 - 800 Million - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S02E10 - So We're Gonna Do It All Right Now?! - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E10 - Everyone Has A Lot Going On - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E04 - Does This Belong to Your Girlfriend? - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E06 - For Real?! - JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E11 - I Am Currently at a Love Hotel - JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E07 - Holy Crap, I'm on a Date at Home With the Guy I Wuv - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E05 - Probably Because It's the Best Boob Bag Here - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My dress-up darling s02e19",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E09 - Because There Was a Lot That I Saw in That Photo - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E02 - Wanna Hurry Up, and Do It? - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E03 - Then Why Don't We? - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress-Up Darling S01E01 - Someone Who Lives in the Exact Opposite World as Me - JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress Up Darling S02E07.Capture.Those.Delicious.Memories_JAP.dub_ENG.sub",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My.Dress-Up.Darling.S02E02.1080p.AV1.10bit-MeGusta",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My.Dress.Up.Darling.S02E06.I’ll.Make.It.Happen No.Matter.What.with.These.Two.Hands_JAP.dub_ENG.sub",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "My Dress Up Darling S02E10",
+    "len": 1420,
+    "ok": false
+   }
+  ],
+  "at": "2026-11-30T17:08:43.409Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt2942218:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Log Horizon: Hra bez konce",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Log Horizon",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Log Horizon 2",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Hra bez konce",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "loghora",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "log",
+    "horizon",
+    "hra",
+    "bez",
+    "konce",
+    "2",
+    "loghora"
+   ],
+   "year": 2013,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 25
+  },
+  "files": [
+   {
+    "n": "Log horizon hra bez konca - 01x01 - 1. epizóda.mp4",
+    "ok": true
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x02 - 2. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x03 - 3. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x04 - 4. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x05 - 5. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x06 - 6. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x07 - 7. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x08 - 8. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x09 - 9. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x10 - 10. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x11 - 11. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x12 - 12. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x13 - 13. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x14 - 14. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x15 - 15. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x16 - 16. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x17 - 17. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x18 - 18. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x19 - 19. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x20 - 20. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x21 - 21. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x22 - 22. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x23 - 23. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x24 - 24. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x25 - 25. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x01 - 1. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x02 - 2. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x03 - 3. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x04 - 4. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x05 - 5. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x06 - 6. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x07 - 7. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x08 - 8. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x09 - 9. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x10 - 10. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x11 - 11. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x12 - 12. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x13 - 13. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x14 - 14. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x15 - 15. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x16 - 16. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x17 - 17. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x18 - 18. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x19 - 19. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x20 - 20. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x21 - 21. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x22 - 22. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x23 - 23. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x24 - 24. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 02x25 - 25. epizóda.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E01 [x265 1080p].mkv",
+    "len": 1473,
+    "ok": true
+   },
+   {
+    "n": "[ThanksAgainBB] Log Horizon - S01E01  [BD 1080p AV1 Opus Dual-Audio] [BAD34DD5].mkv",
+    "len": 1471,
+    "ok": true
+   },
+   {
+    "n": "Log Horizon - S03E01 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E02 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E03 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E04 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E05 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E06 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E07 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E08 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E09 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E10 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E11 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S03E12 (Fin) [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E01 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E02 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E03 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E04 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E06 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E05 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E07 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E08 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E09 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E10 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E13 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E11 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E12 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E16 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E14 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E15 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E17 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E18 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E19 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E20 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E21 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E22 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E23 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E24 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S02E25 (Fin) [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E02 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E03 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E04 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E05 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E07 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E06 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E08 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E09 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E10 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - S01E11 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Titanic (2012) 01 DVB-TRip CZ - SvE.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.Continental.Drift.2012.PLDUB.MD.TS.XviD-BiDA-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm-s1-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-01.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "01. Zloduch Mollache.rm",
+    "ok": false
+   },
+   {
+    "n": "01.Prorok ktery zmenil Svet (A Propeth changes the World).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 01.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-01- Rozšiřující se spirála.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-01- Potmě.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Hodlate se s tim smirit.avi",
+    "ok": false
+   },
+   {
+    "n": "Zaklinac 01 - Detstvi.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_01_[0B164A9D].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.1).avi",
+    "ok": false
+   },
+   {
+    "n": "Cestománie 01 - Indonesie-sumatra.neni kam spechat.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Experiment Kolonie I.avi",
+    "ok": false
+   },
+   {
+    "n": "01. Po líbánkách.avi",
+    "ok": false
+   },
+   {
+    "n": "6_01-Valkyry_z_Vallhaly_1.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "01 - V hadim hnizde .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Pod palbou .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Navrat ztraceneho syna .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Avalon, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Z masa a kosti .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 01. díl - BUŠENÍ SRDCE.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 01 Hasičák Burák (Rescue Squad Mater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Zla krev_1986_01_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Trestny-prapor_Shtrafbat_2004_cz_dil_01.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.01] Do-Over.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_01_(6F68CC7E).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_01_[720p][F64F0332].mkv",
+    "ok": false
+   },
+   {
+    "n": "[joseole99][Frostii] K-On! - 01 (1280x720 h264 AC3 AAC) [72C908C7].mkv",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_01[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Okna do sveta (Windows on the World).avi",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-01.Vandrovník.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-01-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_01_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "P90X+ 01 - Interval X Plus.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hannibal-01---04-CZ-dabing---axn.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x01 - Hrichy otcu 01. doktor Divny.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x09 - Tajne valky 01. prichod.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x12 - Spider valky 01. klony vazne  nemam v lasce.mp4",
+    "ok": false
+   },
+   {
+    "n": "Policajti z centra (01) - Než řekneš švec.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bokura ga Ita 01 CZ-titulky (by vahrner).avi",
+    "ok": false
+   },
+   {
+    "n": "Neon Genesis Evangelion 01 CZ-titulky (by vahrner).avi",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon - Hra bez konce S01E01-25 2013 CZ titulky 1080p FHD - Apokalypsa",
+    "len": 1413,
+    "ok": true
+   },
+   {
+    "n": "[ThanksAgainBB] Log Horizon 2 - S02E25  [BD 1080p AV1 Opus Dual-Audio] [F20CECA3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ThanksAgainBB] Log Horizon 2 - S02E02  [BD 1080p AV1 Opus Dual-Audio] [F2E6B439].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ThanksAgainBB] Log Horizon 2 - S02E03  [BD 1080p AV1 Opus Dual-Audio] [1E7E2438].mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E13 2 14 A Sweet Trap 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E15 A New Journey 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E11 Retry 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E07 The Maidens of Watermaple 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E21 The Skylarks Take Flight 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E24 Sleep of the Eternal Moth 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E06 A Lost Child at Dawn 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E08 Akihabara Raid 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E16 The Midday Vampire 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E22 Stranger 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E02 The Outlaw and Mithril Eyes 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E23 Isaac and Iselus 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E14 Kanami Go East 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E04 Shattered Wings 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E17 Odyssey Knights 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E09 The Changing Battlefield 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E10 Guild Master 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E20 Birthday Song 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E03 The Abyssal Shaft 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E05 Christmas Eve 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E18 When the Concert Ends 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E01 Shiroe of the Northern Lands 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E19 The Red Night 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E25 The Pioneers 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Log Horizon S02E12 The Gold of the Kunie 1080p FLAC 2 0 AVC HYBRID REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tom & Jerry Volume 2 S01E01 - Folies ratoniles [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "2 Moons 2 - S01E01 - BL Series. Thajsko, 2019, CZ Titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Soundtrack.2.S01E01.1080p.DSNP.WEB-DL.DDP5.1.H264-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tatra kolem světa 2 S01E01-10 2020 CZ dab 1080p - Epizoda 1.mp4",
+    "ok": false
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x01 - 1",
+    "len": 1413,
+    "ok": true
+   },
+   {
+    "n": "Log Horizon 1x1",
+    "len": 1472,
+    "ok": true
+   },
+   {
+    "n": "Log horizon hra bez konca - 01x01 - 1. epizóda",
+    "len": 1413,
+    "ok": true
+   },
+   {
+    "n": "Log Horizon - S1E1 The Apocalypse EN",
+    "len": 1472,
+    "ok": true
+   },
+   {
+    "n": "Log Horizon S01E01 - 1. epizoda CZ Titulky",
+    "len": 1472,
+    "ok": true
+   },
+   {
+    "n": "Log.Horizon.S01E01.1080p-Hi10p.BluRay.FLAC2.0-CTR.[3BBB5073]",
+    "len": 1472,
+    "ok": true
+   },
+   {
+    "n": "Log-Horizon-01.mp4",
+    "len": 1473,
+    "ok": true
+   },
+   {
+    "n": "Log Horizon II 01.mp4",
+    "len": 1471,
+    "ok": false
+   },
+   {
+    "n": "Hooligans - Zákon tribuny E01 TVrip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Robocop.E01.Budoucnost.a.zakon.DVDRip.Xvid.cz-iNG_1.avi",
+    "ok": false
+   },
+   {
+    "n": "Hannibal.S01.E01.TVrip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01.E01.TVrip.Xvid.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Příběhy Alfreda Hitchcocka E01 - Malý omyl v malém městě.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Cape.S01.E01.DVDrip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "TeorieVelkehoTresku S1.E01 Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "TeorieVelkehoTresku S5.E01 Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alias.s01.e01-Popravde receno.avi",
+    "ok": false
+   },
+   {
+    "n": "Planeta.dinosauru.E01.Novi.obri.2011.TVRip.x264.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "0101Sestej_smysl_S01_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "[Commie] Zetsuen no Tempest - 04 [E01E5381].mkv",
+    "ok": false
+   },
+   {
+    "n": "Everwood S02 E01 The Last of Summer.mpg",
+    "ok": false
+   },
+   {
+    "n": "Everwood S03 E01 For Every Action.....avi",
+    "ok": false
+   },
+   {
+    "n": "Umeni_prezit_S01_E01_CZ by Kaliber.avi",
+    "ok": false
+   },
+   {
+    "n": "Umeni_prezit_S02_E01_CZ by kaliber.avi",
+    "ok": false
+   },
+   {
+    "n": "Naves.2005.e01.Blondak.avi",
+    "ok": false
+   },
+   {
+    "n": "Nova_holka_S02_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Kamaradi.1969.e01.DVDRip.XviD.CZ-SAGiTTARiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Ha.e01.Zavet.544p.TV.Xvid.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Jak proste S02 E01 CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Trava---Weeds---S4-E01.avi",
+    "ok": false
+   },
+   {
+    "n": "Trava---Weeds---S05-E01.avi",
+    "ok": false
+   },
+   {
+    "n": "Trava---Weeds---S7-E01---CZ.avi.crdownload",
+    "ok": false
+   },
+   {
+    "n": "Ceske_stoleti_E01_720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Plny_dum_S02_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Plny_dum_S03_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Bluestone 42 - S01 - E01.avi",
+    "ok": false
+   },
+   {
+    "n": "Matrjoški.E01.CZ.Xvid.720x404.avi",
+    "ok": false
+   },
+   {
+    "n": "[OZC]Ghost in the Shell S.A.C. 2nd GIG E01 'Reembody'.mkv",
+    "ok": false
+   },
+   {
+    "n": "Matrjoški.II.E01.CZ.Xvid.720x400.avi",
+    "ok": false
+   },
+   {
+    "n": "Ray_Donovan_S01_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Hlavni-podezrely-Prime-suspect-S05-E01-Chybne-usudky-Errors-of-Judgement-1996-CZ-TVrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Farma E01 (24.6.2012) DVB-T CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "PRsGM_E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hatfields.&.McCoys.2012.E01.480p.BDrip.SK.avi",
+    "ok": false
+   },
+   {
+    "n": "Charlieho andílci E01.avi",
+    "ok": false
+   },
+   {
+    "n": "The-Untold-History-of-the-United-States-E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Keith.Barry.Brain.Hacker.S01.E01.PDTV.XviD.spinzes.avi",
+    "ok": false
+   },
+   {
+    "n": "Sons.of.Liberty.2015.E01.A.Dangerous.Game.HDTV.x264-FUM.mp4",
+    "ok": false
+   },
+   {
+    "n": "S.Nigellou.ve.vánoční.kuchyni.E01.SDTV.x264-PiP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Arrow S01_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Jak rozpętałem II Wojnę Światową E01 - Ucieczka (1969)[720p.HDTVRip.x264.AC3].mkv",
+    "ok": false
+   },
+   {
+    "n": "E01 - Vítejte v Republic City (Welcome to Republic City).mkv",
+    "ok": false
+   },
+   {
+    "n": "Divoká Kanada  Wild Canada 1080p HDTV E01 - Vnitřní Hranice CZ dab 2014.mkv",
+    "ok": false
+   },
+   {
+    "n": "Inteligence_S01_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "01.Ultimate_Force_S01_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "01.Ultimate_Force_S02_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "01.Ultimate_Force_S03_E01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "20 - Bez konce .avi",
+    "ok": false
+   },
+   {
+    "n": "Everwood - 02x17 - Příběh bez konce.avi",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidiel (My Best Friend's Girl 2008) Cz -komedie.avi",
+    "ok": false
+   },
+   {
+    "n": "Nije-kraj-(Bez-konce)-2008.mp4",
+    "ok": false
+   },
+   {
+    "n": "SG1 1020 Bez konce.avi",
+    "ok": false
+   },
+   {
+    "n": "Skladiste-13-05x06-Bez-konce-WEB-DL.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Odpadlik - 2x07 Leto bez konce.avi",
+    "ok": false
+   },
+   {
+    "n": "Odpadlík s02e07-Léto bez konce (akcni serial) czdab.avi",
+    "ok": false
+   },
+   {
+    "n": "S05E06---Bez-konce--konec-V-serie-aj-serialu-.mkv",
+    "ok": false
+   },
+   {
+    "n": "O kralovstvi z nudli a stesti bez konce (2009) CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Skladiště 13 05x06 Bez konce.wmv",
+    "ok": false
+   },
+   {
+    "n": "Bez-poskvrnyt.S01E01.1080p.BDRip.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel cz ☼   1967.mpg",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel kamaradova holka  komedie.avi",
+    "ok": false
+   },
+   {
+    "n": "Bez konce (1985).mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel (1967) -Top krimi ČSSR-'propr'.avi",
+    "ok": false
+   },
+   {
+    "n": "Stargate S10E20 bez-konce.avi",
+    "ok": false
+   },
+   {
+    "n": "10x20 - StarGate SG1 - Unending (Bez Konce) [CZ,EN].avi",
+    "ok": false
+   },
+   {
+    "n": "Odpadlík 02x07 Léto bez konce.avi",
+    "ok": false
+   },
+   {
+    "n": "Stargate-SG1-10x20---Bez-konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel (1967) Cz krimi (16.9).mkv",
+    "ok": false
+   },
+   {
+    "n": "10x20 Bez konce.avi",
+    "ok": false
+   },
+   {
+    "n": "214.Bez konce.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hvězdná brána 10x20 - Bez konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "ČT1 – O království z nudlí a štěstí bez konce HD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na Oliheň - S01E01 - 1080p HDR - CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na Olihen - S01E01 - CZ tit - Full HD - HDR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na Oliheň - S01E01 - 4K - CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň S01E01 CZ titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Zivi mrtvi Pocatek konce S01E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň_S01E01_Červená zelená CZ.Dab.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň S01E01 Červená zelená CZ.Dab.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ulven kommer - Vykrik bez ozveny S01E01 CZ dabing top kvalita.mkv",
+    "ok": false
+   },
+   {
+    "n": "hra-bez-pravidel-1967.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hvezdna-brana-SG1---10x20.-Bez-konce-DVDRip-Cz-SS23-bt_xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň S01E01 - Červená, zelená - CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň S01E01   Červená  zelená   CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hvězdná brána s10e20  Bez konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bez poskvrny S01E01 FHD CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel (1967)(CZ)[1080p][TVrip].mp4",
+    "ok": false
+   },
+   {
+    "n": "Hvězdná.brána.SG-1-Stargate SG-1 - s10e20 - Bez konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň S01E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pohádka bez konce (1986),ceske pohadky,pohadky nejen pro deti.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hra na oliheň_S01E01_Červená, zelená_Cz_Full-HD_1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "HNS_Kyoukai_Senjou_no_Horizon_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HNS] Kyoukai Senjou no Horizon - 01 CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ane Log - OVA 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Utek z MS-1-CZ-Titulky.BRRip.XviD-(2011)-Akcni.Thriller.Sci-Fi.avi",
+    "ok": false
+   },
+   {
+    "n": "Malery_pana_ucetniho_1.mkv",
+    "ok": false
+   },
+   {
+    "n": "MD-2012-CZ-5.1.avi",
+    "ok": false
+   },
+   {
+    "n": "20130108 0129 - Prima COOL - Řeka (1).mpa",
+    "ok": false
+   },
+   {
+    "n": "Giganti Patagonie 3D SBS(CZ-EN 2007) (1)-002.mkv",
+    "ok": false
+   },
+   {
+    "n": "Stesti-na-dosah-DVDRip-CZ--(DD-5,1)-Petr3007.avi",
+    "ok": false
+   },
+   {
+    "n": "201-pripad-havran-cast-1.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Taking.of.Pelham.1.2.3.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "AFro samurai BRip 720p - Episode 1. Number Two.mp4",
+    "ok": false
+   },
+   {
+    "n": "policejni-akademie-1-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Rudolf-(1)-sob-s-cervenym-nosem-(1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Titanic - Metal Celebration Live 2011.DVDRip(1).avi",
+    "ok": false
+   },
+   {
+    "n": "Incredible Hulk - 1x01 - Return of the Beast (part 1) [vpc].avi",
+    "ok": false
+   },
+   {
+    "n": "Ace Ventura 1.avi",
+    "ok": false
+   },
+   {
+    "n": "Saw 1.avi",
+    "ok": false
+   },
+   {
+    "n": "stan.grof-1.mp4",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.2. Opatské sídlo.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.3. Musgraveský rituál.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.5. Ohyzdný žebrák.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.6. Škola v Priory.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.7. Šest Napoleonů.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 2.1. Ďáblovo kopyto.avi",
+    "ok": false
+   },
+   {
+    "n": "Zmeškaný-hovor-1-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E02.1.1.3.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E07.Rickys.Tacos.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pretty.Little.Liars.S02E03.My.Name.Is.Trouble.720p.WEB-DL.DD5.1.H.264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pretty.Little.Liars.S02E16.Let.The.Water.Hold.Me.Down.720p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Parenthood.S03E01.I.Dont.Want.to.Do.This.Without.You.720p.WEB-DL.DD5.1.H.264-NT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Parenthood.S03E06.Tales.from.the.Luncheonette.720p.WEB-DL.DD5.1.H.264-NT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Parenthood.S03E11.Missing.720p.WEB-DL.DD5.1.H.264-NT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Parenthood.S03E18.My.Brothers.Wedding.720p.WEB-DL.DD5.1.H.264-NT.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S02E06.Halloween.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alphas.S02E09.720p.WEB-DL.DD5.1.H.264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Doctor.Who.2005.S07E05.720p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E05.Do.You.Believe.in.Ghosts...Yes!.720p.WEB-DL.DD5.1.H.264-ScT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sons.of.Anarchy.S05E04.Stolen.Huffy.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E02.720p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alphas.S02E11.720p.WEB-DL.DD5.1.H.264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "New.Girl.S02E04.720p.WEB-DL.DD5.1.H.264-HWD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E06.Big.League.Chew.720p.WEB-DL.DD5.1.H.264-ScT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Animal.Practice.S01E01.1080p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Good.Wife.S02E07.720p.WEB-DL.DD5.1.H.264-POD.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Good.Wife.S02E08.720p.WEB-DL.DD5.1.H.264-POD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alphas.S02E12.720p.WEB-DL.DD5.1.H.264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E06.720p.WEB-DL.DD5.1.H.264-NFHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E13.720p.WEB-DL.DD5.1.H.264-NFHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E14.720p.WEB-DL.DD5.1.H.264-NFHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E15.720p.WEB-DL.DD5.1.H.264-NFHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E07.Any.Given.Birthday.720p.WEB-DL.DD5.1.H.264-ScT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tron.Uprising.S01E01.Becks.Beginning.1080p.WEB-DL.DD5.1.H264-iT00NZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bazén bez konce (2023)1080p. cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Bazén bez konce (2023)1080p. cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bazén bez konce (2023)1080p. cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hvezdna brana - SG1 10x20 - Bez konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hvězdná brána s10e20 -Bez konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel (1967).mp4",
+    "ok": false
+   },
+   {
+    "n": "Bez konce (Polsko 1985, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel (1966).avi",
+    "ok": false
+   },
+   {
+    "n": "Hra bez pravidel (Jindřich Polák, 1967, celý film).mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-01T20:59:31.081Z"
  }
 ]

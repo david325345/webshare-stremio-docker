@@ -595,6 +595,9 @@ function levOne(a, b) {
     if (a.length === b.length) return a.slice(i + 1) === b.slice(i + 1);
     return a.length > b.length ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
 }
+// slova spojená bez mezer, samostatné "wo" jako "o" (japonská částice を v přepisu)
+const woJoin = ts => ts.map(t => (t === 'wo' ? 'o' : t)).join('');
+
 function repairName(fileName, names, season, episode, { anime = false, alEpisode = null } = {}) {
     const raw = stripLeadingGroups(fileName);
     const ft = normalize(raw).split(' ').filter(Boolean);
@@ -628,9 +631,11 @@ function repairName(fileName, names, season, episode, { anime = false, alEpisode
         const ck = t => t.replace(/c/g, 'k').replace(/w/g, 'v');
         const swap = !same && !near && nc.length >= 5 && compact.length === nc.length &&
             compact !== nc && ck(compact) === ck(nc) && levOne(compact, nc);
-        // anime: jiný přepis japonštiny bez dlouhých samohlásek ("Kyutei Mahoshi" = "Kyuutei Mahoushi"), dlouhé názvy
+        // anime: jiný přepis japonštiny bez dlouhých samohlásek ("Kyutei Mahoshi" = "Kyuutei Mahoushi")
+        // nebo částice "wo" jako "o" ("Koi o Suru" = "Koi wo Suru"), dlouhé názvy
         const lv = t => t.replace(/ou/g, 'o').replace(/uu/g, 'u').replace(/oo/g, 'o');
-        const romaji = !same && !near && !swap && anime && nc.length >= 15 && lv(compact) === lv(nc);
+        const romaji = !same && !near && !swap && anime && nc.length >= 15 &&
+            (lv(compact) === lv(nc) || lv(woJoin(head)) === lv(woJoin(tokens(name))));
         if (!same && !near && !swap && !romaji) continue;
         const text = [name, ...years, ...ft.slice(mk)].join(' ');
         return { name, text, how: same ? 'spojený' : romaji ? 'přepis' : 'překlep' };
@@ -646,11 +651,16 @@ function repairAbsolute(raw, names, eps) {
     while ((m = re.exec(raw))) {
         const ep = +m[1];
         if (!eps.includes(ep)) continue;
-        const compact = tokens(raw.slice(0, m.index)).join('');
+        const pt = tokens(raw.slice(0, m.index));
+        const compact = pt.join('');
         for (const name of names) {
-            const nc = tokens(name).join('');
-            if (nc.length < 15 || compact !== nc) continue;
-            return { name, text: `${name} - ${m[1]}${raw.slice(m.index + m[0].length)}`, how: 'spojený' };
+            const nt = tokens(name);
+            const nc = nt.join('');
+            if (nc.length < 15) continue;
+            const same = compact === nc;
+            // částice "wo" jako "o" ("Maou no Ore ga Dorei Elf o Yome ni …" = "… Elf wo Yome ni …")
+            if (!same && woJoin(pt) !== woJoin(nt)) continue;
+            return { name, text: `${name} - ${m[1]}${raw.slice(m.index + m[0].length)}`, how: same ? 'spojený' : 'přepis' };
         }
     }
     return null;

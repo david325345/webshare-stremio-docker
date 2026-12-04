@@ -161,4 +161,17 @@ no(loghora, 'Log horizon hra bez konca - 01x02 - 2. epizóda.mp4');
 no(loghora, 'Log Horizon II 01.mp4');
 ok(named('series', [['Log Horizon'], ['Log Horizon 2']], { year: 2013, season: 2, episode: 1 }), 'Log Horizon 2 - 01.mkv');
 
+// ── report 2026-12-04 ──
+const vietnam = named('series', [['Válka ve Vietnamu'], ['The Vietnam War']], { year: 2017, season: 1, episode: 5 });
+// 2) jiné dílo za pomlčkou: soubor nese rok a žádný není náš
+no(vietnam, 'Zlomové okamžiky - Válka ve Vietnamu S01E05 (2025)_dokument_CZdabing_1080p.mp4');
+// 3) rozsah let s měsícem uprostřed je období děje, ne rok vydání
+ok(vietnam, 'Válka ve Vietnamu S01E05 - Tohle je naše práce (Červenec 1967 - Prosinec 1967) CZ Dabing.mkv');
+ok(named('series', [['The Vietnam War']], { year: 2017, season: 1, episode: 7 }), 'The.Vietnam.War.S01E07.The.Veneer.of.Civilization.June.1968-May.1969.1080p.CZE.SUB.mkv');
+assert.deepStrictEqual(M.fileYears('X (Červenec 1967 - Prosinec 1967) 2017', { noRanges: true }), [2017]);
+// 4) celý náš název v závorce a přesně náš rok
+const mosquito = named('movie', [['Komáří pohár'], ['The Mosquito Bowl']], { year: 2026 });
+ok(mosquito, 'Miska_komárov_(The_Mosquito_Bowl)_2026_cz.dab_H264.mkv');
+no(mosquito, 'Miska_komárov_(The_Mosquito_Bowl)_2019_cz.dab_H264.mkv');
+
 console.log('opravy: ✓');

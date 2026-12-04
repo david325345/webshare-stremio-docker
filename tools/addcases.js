@@ -11,7 +11,10 @@ for(const id of process.argv[3].split(',')){
   // základní anime názvy bez značky sezóny jako v buildPlan (starší záznamy je nemají celé)
   if(r.anime&&r.type==='series'&&E&&E.seasonBaseNames) names.push(...E.seasonBaseNames(names.filter(n=>!n.seasonOnly)).filter(b=>!names.some(n=>M.nameTokens(n.text).join(' ')===M.nameTokens(b.text).join(' '))));
   const allow=[...new Set(names.flatMap(n=>M.nameTokens(n.full||n.text)))];
-  const plan={sameName:r.sameName||null,coll:r.coll||null,type:r.type,id:r.id,isAnime:!!r.anime,names,allow,year:r.year,season:r.season,episode:r.episode,alEpisode:r.alEpisode,alSeason:r.alSeason,runtime:r.runtime||null,epRuntime:r.epRuntime||null};
+  // SH='naruto,pokemon' – zkrácené názvy, kterými se jmenuje jiný seriál (pro záznamy bez pole shadowed)
+  const SH=new Set((process.env.SH||'').split(',').map(t=>M.nameTokens(t).join(' ')).filter(Boolean));
+  const shadowed=r.shadowed||(r.type==='series'?names.filter(n=>n.short).map(n=>M.nameTokens(n.text).join(' ')).filter(k=>SH.has(k)):[]);
+  const plan={sameName:r.sameName||null,coll:r.coll||null,...(shadowed.length?{shadowed}:{}),type:r.type,id:r.id,isAnime:!!r.anime,names,allow,year:r.year,season:r.season,episode:r.episode,alEpisode:r.alEpisode,alSeason:r.alSeason,runtime:r.runtime||null,epRuntime:r.epRuntime||null};
   const seen=new Set();const files=r.files.filter(f=>!seen.has(f.n)&&seen.add(f.n)).map(f=>({n:f.n,...(f.len?{len:f.len}:{}),ok:false}));
   const c={plan,files,...(r.t?{at:r.t}:{})};   // at = datum hledání (pravidlo „nový film“ závisí na roce)
   const i=cases.findIndex(c=>c.plan.id===id); if(i>=0) cases[i]=c; else cases.push(c);

@@ -92171,7 +92171,7 @@
    },
    {
     "n": "Miska_komárov_(The_Mosquito_Bowl)_2026_cz.dab_H264.mkv",
-    "ok": false
+    "ok": true
    },
    {
     "n": "According.To.Jim.S01E08.The.Turkey.Bowl.avi",
@@ -97077,5 +97077,3105 @@
    }
   ],
   "at": "2026-12-01T20:59:31.081Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "shadowed": [
+    "naruto"
+   ],
+   "type": "series",
+   "id": "tt0988824:1:21",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Naruto: Šippúden",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Naruto: Shippūden",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Naruto",
+     "kind": "franchise",
+     "short": true,
+     "full": "Naruto: Šippúden"
+    },
+    {
+     "text": "Naruto: Shippuuden",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "NARUTO Shippuuden TV",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Naruto 2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Naruto Hurricane Chronicles",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Naruto Kronika Hurikánu",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "naruto",
+    "sippuden",
+    "shippuden",
+    "shippuuden",
+    "tv",
+    "2",
+    "hurricane",
+    "chronicles",
+    "kronika",
+    "hurikanu"
+   ],
+   "year": 2007,
+   "season": 1,
+   "episode": 21,
+   "alEpisode": 21,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 23
+  },
+  "files": [
+   {
+    "n": "Naruto Shippuden (2007) - S01E21 - 021 - Sasoris Real Face [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "len": 1370,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S01E21 - Sasoris Real Face [DVD-480p][Opus 2.0][Dual Audio][AV1]-BlackRabbit.mkv",
+    "len": 1390,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E26 - 484 - Naruto Shippuden Sasuke’s Story Sunrise Part 1 The Exploding Human [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E27 - 485 - Naruto Shippuden Sasuke’s Story Sunrise Part 2 Coliseum [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E28 - 486 - Naruto Shippuden Sasuke’s Story Sunrise Part 3 Fuushin [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E29 - 487 - Naruto Shippuden Sasuke’s Story Sunrise Part 4 The Ketsuryugan [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E30 - 488 - Naruto Shippuden Sasuke’s Story Sunrise Part 5 The Last One [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S17E16 - 377 - Naruto vs. Mecha Naruto [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S17E16 - Naruto vs. Mecha Naruto [Bluray-1080p][Opus 2.0][Dual Audio][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S01E14 - 014 - Narutos Growth [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S08E23 - 174 - Tale of Naruto Uzumaki [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S09E06 - 181 - Narutos School of Revenge [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S09E08 - 183 - Naruto Outbreak [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S09E15 - 190 - Naruto and the Old Soldier [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S10E04 - 200 - Narutos Plea [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S11E11 - 233 - Narutos Imposter [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S11E12 - 234 - Narutos Favorite Student [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S11E20 - 242 - Narutos Vow [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S12E03 - 245 - The Next Challenge! Naruto vs. Nine Tails!! [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S14E01 - 296 - Naruto Enters the Battle! [HDTV-720p][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S14E03 - 298 - Contact! Naruto vs. Itachi [HDTV-720p][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S17E19 - 380 - The Day Naruto Was Born [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S19E10 - 423 - Narutos Rival [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E01 - 432 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Loser Ninja [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E02 - 433 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Search Mission [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E03 - 434 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Team Jiraiya [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E04 - 435 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Order of Priority [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E05 - 436 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Masked Man [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E06 - 437 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Sealed Power [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E07 - 438 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Rules or a Comrade [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E09 - 440 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Caged Bird [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E10 - 441 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Returning Home [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E11 - 442 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Mutual Path [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E12 - 443 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero The Difference in Power [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E13 - 444 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Leaving the Village [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E14 - 445 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Pursuers [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E15 - 446 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Collision [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E16 - 447 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Another Moon [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S20E19 - 450 - Jiraiya Ninja Scrolls The Tale of Naruto the Hero Rivals [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E19 - 477 - Naruto and Sasuke [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E21 - 479 - Naruto Uzumaki!! [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E22 - 480 - Naruto and Hinata [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden (2007) - S22E36 - 494 - Hidden Leaf Story The Perfect Day for a Wedding Part 1 Naruto’s Wedding [HDTV-720p][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S09E06 - Naruto, maestro di vendetta [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S09E15 - Naruto e il vecchio soldato [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S10E04 - L'appello di Naruto [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S14E03 - Contatto! Naruto contro Itachi [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S14E01 - Naruto entra in guerra [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S13E35 - Naruto perde il controllo [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S12E03 - Naruto contro la Volpe a Nove Code [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S01E21 - 021 - Identify Yourself Powerful New Rivals [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden S01E21.mkv",
+    "len": 1370,
+    "ok": true
+   },
+   {
+    "n": "Naruto (2002) - S01E21 - Identify Yourself Powerful New Rivals [DVD-480p][Opus 2.0][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "svatba-naruby-cz..avi",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 298 [Hokage.cz].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Hokage.cz] Naruto Shippuuden - 299.avi",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 302 [Hokage.cz].mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 304.mkv",
+    "ok": false
+   },
+   {
+    "n": "Person.of.Interest.S01E21.HDTV.XviD.AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E21.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E21.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Secret.Circle.s01e21-AMR.avi",
+    "ok": false
+   },
+   {
+    "n": "Farma R.A.K. S01E21 Muzikál (you're the one that I wANT).avi",
+    "ok": false
+   },
+   {
+    "n": "Upíří-deníky---S01E21-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "legend.of.the.seeker.s01e21.hdtv.xvid-nogrp.avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S01E21 Zlomené srdce (Teddy's Broken Heart Club Band).AVI",
+    "ok": false
+   },
+   {
+    "n": "Jessie S01E21 Strachy (A Doll's Outhouse).avi",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E21 Reality show (Last Weasel Standing).AVI",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_Movie_6_Road_to_Ninja_[2DFD6658].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_306_[72F14284].mkv",
+    "ok": false
+   },
+   {
+    "n": "Královská dvojčata S01E21 Cesta do hlubin hory Chrchel (Journey to the Center of Mt. Spew).avi",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_313_[310B8243].mkv",
+    "ok": false
+   },
+   {
+    "n": "Nakopni to S01E21 Rváč Rudy (Rowdy Rudy).avi",
+    "ok": false
+   },
+   {
+    "n": "Zeke a Luther S01E21 Jsme tým (Skate Squad).AVI",
+    "ok": false
+   },
+   {
+    "n": "cheers.s01e21.dvdrip.xvid.cz-vid.avi",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_314_[452D382F].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sladký život Zacka a Codyho S01E21 Vánoce v Tiptonu (Christmas At The Tipton).AVI",
+    "ok": false
+   },
+   {
+    "n": "Scrubs.S01E21.DVDRip.XviD-FoV.avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a pul chlapa S01E21.avi",
+    "ok": false
+   },
+   {
+    "n": "Joey S01E21.avi",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci z Waverly Place S01E21 Zasloužené zásluhy (Credit Check).avi",
+    "ok": false
+   },
+   {
+    "n": "Elementary.S01E21.720p.HDTV.X264-DIMENSION.mkv",
+    "ok": false
+   },
+   {
+    "n": "JAG S01E21 - Ares CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "CSI Kriminálka Las Vegas s01e21.avi",
+    "ok": false
+   },
+   {
+    "n": "Domácnost naruby CZ dabing 2008.avi",
+    "ok": false
+   },
+   {
+    "n": "Domacnost naruby DVDRip czdub.avi",
+    "ok": false
+   },
+   {
+    "n": "Záblesk budoucnosti S01E21 a S01E22 - CZ DABING.avi",
+    "ok": false
+   },
+   {
+    "n": "Jake a Blake S01E21 Jsem já, já (Am I... Me).AVI",
+    "ok": false
+   },
+   {
+    "n": "Ringer.S01E21.HDTV.x264-LOL.[VTV].mp4",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_SD_48_[EF66BC70].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_321_[A94D92D4].mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm - S01E21 - Big Feet.mkv",
+    "ok": false
+   },
+   {
+    "n": "New.Girl.S01E21.720p.HDTV.ReEnc-Max.mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_324_[663D346B].mkv",
+    "ok": false
+   },
+   {
+    "n": "CNT_Naruto_Shippuuden_324_663D346B.mkv",
+    "ok": false
+   },
+   {
+    "n": "Everwood-S01E21-episode-20.avi",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_325_[4D29BAEE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_327_[0EE7638B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_328_[55A9302C].mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto.S01E21.CZdab.avi",
+    "len": 1371,
+    "ok": false
+   },
+   {
+    "n": "[Naruto-Kun.Hu] Kyou Kara Maou! S01E21 [1080p][BD][SRT].mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Spin-Off Rock Lee & His Ninja Pals (2012) - S01E21 - A Hot Night for a Chilling Tale - The Hokage Tears aren't for Decoration.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto 1x21 - Identifikujte se! Přicházejí noví protivníci!! (CZ Dabing) D.Ivan.avi",
+    "len": 1371,
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 377 Naruto vs. Mecha-Naruto CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Spin-Off Rock Lee & His Ninja Pals (2012) - S01E17 - The new Naruto Movie Premiere! Please go see the new Naruto Movie!.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Spin-Off Rock Lee & His Ninja Pals (2012) - S01E23 - Naruto is Lee, Lee is Naruto! I Dream of Taking the Nine-Tails for a Walk!.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 380 – Den, kdy se narodil Naruto.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden Special - Naruto vs Konohamaru.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 296-naruto se zapojuje do valky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 298- konecne se setkavaji! Naruto vs Itachi.avi",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 477 - Naruto a Sasuke.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto 1x01 - Přichází Uzumaki Naruto (CZ Dabing) - D.Ivan.mp4",
+    "len": 1272,
+    "ok": false
+   },
+   {
+    "n": "Naruto 1x28 - Sežrat nebo být sežrán. Naruto je návnada (CZ Dabing) D.Ivan.avi",
+    "ok": false
+   },
+   {
+    "n": "Naruto 1x29 - Naruto vrací úder! Já neuteču! (CZ Dabing) D.Ivan.avi",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Boruto - Naruto  - Den kdy se Naruto stal Hokage OVA SK tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 001 Přichází Uzumaki Naruto! CZ tit.mkv",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 014 Nejlepší v překvapování okolí, Naruto přisvištěl! CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 026 + 027 Nepropásněte! Reportáž před vstupem do Lesa smrti! Pro školní noviny z Listové vesnice! a Naruto 027 Všichni kolem jsou nepřátelé! Druhá zkouška začíná! CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 028 Sežrat nebo být sežrán. Naruto je návnada CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 078 Výbuch! Kronika ninji Naruta! CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 103 Naruto se topí! Oceán víří zradou CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 014 Naruto dospěl CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 183 Naruto Vzpoura CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 190 Naruto a starý voják CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 233 Podvodník na návštěvě Naruto CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 245 Další výzva! Naruto vs Kyuubi! CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 296 Naruto se zapojuje do války CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 380 Den, kdy se narodil Naruto CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 477 Naruto a Sasuke CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 479 Uzumaki Naruto CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto Shippuuden 480 Naruto - Hinata CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Naruto 066 - 067 Ten, který vyvolá bouři! Sasukeho bojový styl á la Tlustoobočnatec Naruto  067 Nezpozdil jsem se jen tak! Ultimativní hmat - Chidori!.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S01E01 - 001 - Enter Naruto Uzumaki! [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S01E29 - 029 - Narutos Counterattack Never Give In! [SDTV][8bit][x264][AAC 2.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S02E10 - 045 - Surprise Attack! Narutos Secret Weapon! [SDTV][8bit][h264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S02E17 - 052 - Ebisu Returns Narutos Toughest Training Yet! [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S02E43 - 078 - Narutos Ninja Handbook [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S02E48 - 083 - Jiraiya Narutos Potential Disaster! [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S03E14 - 097 - Kidnapped! Narutos Hot Spring Adventure! [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S03E24 - 107 - The Battle Begins Naruto vs. Sasuke [SDTV][8bit][x264][AAC 2.0]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto (2002) - S05E19 - 198 - The ANBU Gives Up Narutos Recollection [SDTV][8bit][x264][AAC 1.0][JA]-CNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 21.mkv",
+    "ok": true
+   },
+   {
+    "n": "[Hokage.cz]-Naruto-Shippuuden---326.avi",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_329_[785B6AE5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_329.mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_330_[17F95EB0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_331_[2D1AE53A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_326_v2_[A47B2658].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_330_v2_[15794C30].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_331_v2_[58C47B86].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_332_[2AFB1FBA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_333_[CA489E5C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_334_[6E2C562F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_335_[2273820B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_335_v2_[A88C770B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_336_[9530AE32].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_336_v2_[F5F40920].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Anime Land] Naruto Shippuuden 336 [720p][E70501F9].mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Naruto Shippuuden - 337 [480p]_arc11.mp4",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_337_[743262B8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Anime-Land]_Naruto Shippuuden_337_[1080p_10bit][67507763].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Anime-Land]_Naruto Shippuuden_337_[720p_10bit][009D97A3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_338_[13AC1A65].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_339_[8291C016].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Anime-Land]_Naruto Shippuuden_339_[720p][708455C7].mp4",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_340_[D5FE1215].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Anime-Land]_Naruto Shippuuden_340_[480p][1C00A6D8].mp4",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_341_[AE29A2C3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Anime Land]_Naruto Shippuuden_341_[480p][4ACF2C10].mp4",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_342_[9F328E96].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_343_v1_[F6A7C7A7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_343_v2_[D1C987FF].mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto-Shippuuden-movie-5-Krvave-vězeni.avi.avi",
+    "ok": false
+   },
+   {
+    "n": "[Anime-Land]_Naruto Shippuuden 343_[720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden movie - Road to Ninja.avi",
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_344_[34C58D6E].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rusty_S01E21_Auto_(Auto).mp4",
+    "len": 301,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - s01e21 byDejv",
+    "len": 1389,
+    "ok": true
+   },
+   {
+    "n": "Naruto: Shippûden - S1E21 Sasori's Real Face JA",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuden - s01e21",
+    "len": 1389,
+    "ok": true
+   },
+   {
+    "n": "Naruto: Shippūden 1x21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto: Šippúden - S1E21 21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden S01E21 Boyd",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto 01x21",
+    "len": 1187,
+    "ok": false
+   },
+   {
+    "n": "Boruto: Naruto Next Generations - S1E21 Sasuke And Sarada EN",
+    "len": 1360,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden S01E21 +SaŠa+",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden S01E21By DRAGOUN",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto_CZ_01x21",
+    "len": 1187,
+    "ok": false
+   },
+   {
+    "n": "Naruto S01E21 - CZ TITULKY",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto - S01E21 - Identifikujte se! Přicházejí noví protivníci!",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto - S1E21 Sasuke And Sarada CS",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto_Shippuuden_S01E21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto_CZ_021-01x21 byDejv",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden S01E21 GG",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto.Shippuuden.S01E21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto S1E21 cz",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto.Shippuuden.S01E21 MUI",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto - S1E21 Sasuke And Sarada EN",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto - S1E21 Identifikujte se! Přicházejí noví protivníci! CS",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto_CZ_021-01x21",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto-Shippuuden-S01E21-apu-",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto - S1E21 Identify Yourself: Powerful New Rivals JA",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto 1x21",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto CZ 01x21",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto S01E21 - Identifikujte se! Přicházejí noví protivníci CZ Titulky.mp4",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Boruto: Naruto Next Generations 1x21",
+    "len": 1429,
+    "ok": false
+   },
+   {
+    "n": "Naruto 021-01x21",
+    "len": 1370,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden s01e21 Sasoriho tvář cz titulky",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden S01E21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_345_[2869E59E].mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto-Shippuuden-21.mkv",
+    "len": 1370,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuden 21..mkv",
+    "len": 1370,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuden 21.-BeDobi.mkv",
+    "len": 1370,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden 216 Prvotřídní nindžové",
+    "len": 1385,
+    "ok": false
+   },
+   {
+    "n": "naruto  shippuuden  21 ",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden 219",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 219 Hokage, Hatake Kakashi",
+    "len": 1385,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 215",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 214",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 216",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 215 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 21 CZ tit (Lena)",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden 212 CZ-tit Banineg.mkv",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 219 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 214 Břímě",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 218 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 217 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 213 CZ tit (Lena)",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 211 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 214 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 213 Ztracená pouta",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 216 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 210",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 218v2 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 212",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 213 CZ-tit Banineg.mkv",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 217 Špeh",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "naruto shippuuden 21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden 211 Shimura Danzou",
+    "len": 1385,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 212 Sakuřino rozhodnutí",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 217 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 218",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 219v2 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 215 CZ tit (Lena)",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 210 CZ tit (Lena)",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 211 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 212 CZ tit (Lena)",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 215 Dva osudy",
+    "len": 1385,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 211",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 210 Zakázaná oční technika",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "naruto_shippuuden_21",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuuden 218 Pět velkých zemí mobilizuje",
+    "len": 1385,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 213",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 214 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 210 CZ-tit Banineg.mkv",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 217",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuuden 216 CZ-tit Banineg.mkv",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 212 To.p.",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 28 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 210 To.p.",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 216 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 291 To.p.",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 40-41 To.p.",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 27 To.p.",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 24 To.p.",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 271 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 51-52 To.p.",
+    "len": 1556,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 218 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 217 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 201 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 213 To.p.",
+    "len": 1389,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 251 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 21 To.p.",
+    "len": 1369,
+    "ok": true
+   },
+   {
+    "n": "Naruto Shippuden 219 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 29-30 To.p.",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 20 To.p.",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 281 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 241 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 421 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 261 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 61 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 26 To.p.",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 25 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "[Hokage.cz]Naruto-Shippuuden-movie-Road-to-Ninja. Be.20.8.",
+    "len": 6596,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 211 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 221 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 215 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden 214 To.p.",
+    "len": 1384,
+    "ok": false
+   },
+   {
+    "n": "[CNT]_Naruto_Shippuuden_Movie_6_Road_to_Ninja_[2DFD6658]. Be.20.8.",
+    "len": 6596,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-03T17:36:05.938Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "shadowed": [
+    "death note"
+   ],
+   "type": "series",
+   "id": "tt6332396:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Death Note: New Generation",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Death Note",
+     "kind": "franchise",
+     "short": true,
+     "full": "Death Note: New Generation"
+    },
+    {
+     "text": "New Generation",
+     "kind": "franchise",
+     "short": true,
+     "full": "Death Note: New Generation"
+    }
+   ],
+   "allow": [
+    "death",
+    "note",
+    "new",
+    "generation"
+   ],
+   "year": 2016,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "The.Traitors.New.Gen.FR.Les.Traitres.Nouvelle.Generation.S01E01.1080p.WEB.h264.ENsubs.mkv",
+    "ok": false
+   },
+   {
+    "n": "Property Brothers Forever Home S07E10 New Generation New Design 1080p AMZN WEB-DL DDP2 0 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gokudô.sengokushi - Fudoh.The.New.Generation.1996.DVDivX-AEN.avi",
+    "ok": false
+   },
+   {
+    "n": "VA-Energy Italo Disco New Generation - Best Disco Dance Songs Megamix - Eurodisco.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 01 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 02 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 04 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 06 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 07 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 09 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 10 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 11 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 12 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 13 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 14 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 15 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 16 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 17 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 18 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 19 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 20 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 21 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 22 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 23 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 24 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Yowamushi Pedal - New Generation - 25 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Fudoh - The New Generation- Gokudô - sengokushi Fudô (1996) JAP eng hardsub.mp4",
+    "ok": false
+   },
+   {
+    "n": "Amityville A New Generation (1993) DVDRip MKV - Fatnan69.sk tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Amityville.A.New.Generation.1993.720p.BluRay.x264.AAC-[YTS.MX]-sk tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Amityville-Image-zla---Amityville-A-New-Generation-(1993).mkv",
+    "ok": false
+   },
+   {
+    "n": "Ultraman Taiga - New Generation Climax.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Rododendron] Change!! Getter Robo Sekai Saigo no Hi 05 - The New Generation  (BD 720p) [Dual] [450603D9].mkv",
+    "ok": false
+   },
+   {
+    "n": "Fudoh.The.New.Generation.1996.720p.BluRay.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "Fudoh.The.New.Generation.1996.1080p.BluRay.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E07.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E08.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E09.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E04.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E06.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E11.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E05.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E06.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E10.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E09.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E08.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E07.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E04.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E05.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "O11CE.New.Generation.S01E10.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 720p CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death_Note_S01E01_720p_CZ_h265.mkv",
+    "len": 1359,
+    "ok": false
+   },
+   {
+    "n": "Death_Note_S01E01_Rebirth_h265.mkv",
+    "len": 1378,
+    "ok": false
+   },
+   {
+    "n": "DEATH NOTE S01E01 Rebirth 1080p NF WEB-DL DDP2 0 H 264-Kitsune.mkv",
+    "len": 1369,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 Rebirth 1080p BD REMUX MULTi-END.mkv",
+    "len": 1378,
+    "ok": false
+   },
+   {
+    "n": "DEATH.NOTE.S01E01.Rebirth.NF.WEB-DL.MULTi.AAC2.0.H.264-VARYG.mkv",
+    "len": 1368,
+    "ok": false
+   },
+   {
+    "n": "Death Note - Zápisník smrti S01E01-37 2006 CZ dabing 720p HD - Znovuzrození.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death.Note.2006.S01E01.GERMAN.ML.720p.BD.Opus.5.1.10bit.AV1-PHTMini.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death of the Pastors Wife S01E01 A Note From Your Pastor 1080p NF WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "len": 2580,
+    "ok": false
+   },
+   {
+    "n": "Death of the Pastors Wife S01E01 A Note From Your Pastor 2160p NF WEB-DL DD 5 1 DoVi HDR H 265-playWEB.mkv",
+    "len": 2598,
+    "ok": false
+   },
+   {
+    "n": "www.1TamilMV.ing - Death of the Pastors Wife S01E01 A Note From Your Pastor.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zápisník-smrti--Death-note-1.-scifi-thriller,-cz.dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-01.mkv",
+    "len": 1368,
+    "ok": false
+   },
+   {
+    "n": "Death-Note-02.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-04.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-06.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-08.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-11.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-12.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-14.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-17.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-18.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-19.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-22.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-25.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-26.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-27.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-29.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-31.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-34.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death-Note-37.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 02.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 03.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 04.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 05.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 06.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 07.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 08.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 10.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 11.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 12.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 13.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 14.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 15.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 16.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 17.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 18.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 19.avi",
+    "ok": false
+   },
+   {
+    "n": "New.Girl.S01E01.720p.HDTV.ReEnc-Max.mkv",
+    "ok": false
+   },
+   {
+    "n": "New.Girl.S01E01.DVDRip.XviD-CLUE.avi",
+    "ok": false
+   },
+   {
+    "n": "Orange.Is.The.New.Black.S01E01.720p.WEBRip.AAC2.0.H.264-Abjex.mkv",
+    "ok": false
+   },
+   {
+    "n": "Orange Is The New Black S01E01-I Wasn't Ready.mkv",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 20.avi",
+    "ok": false
+   },
+   {
+    "n": "Death Note - 21.avi",
+    "ok": false
+   },
+   {
+    "n": "Death_Note_01.mp4",
+    "len": 1368,
+    "ok": false
+   },
+   {
+    "n": "Death_Note_02.mp4",
+    "ok": false
+   },
+   {
+    "n": "Death_Note_06.mp4",
+    "ok": false
+   },
+   {
+    "n": "Death_Note_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "Death_Note_15.mp4",
+    "ok": false
+   },
+   {
+    "n": "Star Trek The New Generation S01E01-02 - Encounter At Farpoint (by Nexsus)",
+    "len": 5481,
+    "ok": false
+   },
+   {
+    "n": "Desu nóto NEW GENERATION - S1E1 JA",
+    "len": 1237,
+    "ok": false
+   },
+   {
+    "n": "[JSM] Death Note - S01E01 [DUB]",
+    "len": 1377,
+    "ok": false
+   },
+   {
+    "n": "[JSM] Death Note - S01E01 [SUB]",
+    "len": 1377,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 720p CZ Dabing",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). (SuB)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. (Sub)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK).",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "DEATH NOTE S01E01 720p CZ Dabing.mkv",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. 2026",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). Top2026",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). TopCZ",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note (Zápisník smrti) S01E01 -  Znovuzrození (720p CZ Dabing)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK) BeDobi",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). BeKubino",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). CZ-SK-(CZ)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK) TOP.nov.V2",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). - (T.o.P)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). TopKvalita",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. Like",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). (S)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). Be.20.8.",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p ) (",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (B.H.)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p [Anime CZ SK] (TOP KVALITA)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p TOP KVALITA",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). (M)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. BeBehe",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note CZdab S01E01 GG",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death_Note_S01E01_CZ_Dabing_1080p.",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. 4K,HD,CZ,SK,ENG,XD",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p 4K,HD,CZ,SK",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. (B.ehe)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p [Anime CZ SK].",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). ByAr",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. (Subnaut)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. -(SmrtJ)-",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). SubNaut",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. (BeHe)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. (RaFf)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p. (Meff)",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). Love",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note CZdab S01E01 GG Boyd",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "+ Death Note CZdab S01E01 ",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK). ByArm",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK) To.p.",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Death Note S01E01 CZ Dabing 1080p (Anime CZ SK) V.2.",
+    "len": 1358,
+    "ok": false
+   }
+  ],
+  "at": "2026-11-04T20:45:50.773Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt1877514:1:5",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Válka ve Vietnamu",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Vietnam War",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Vietnam War: A Film By Ken Burns & Lynn Novick",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "valka",
+    "ve",
+    "vietnamu",
+    "vietnam",
+    "war",
+    "film",
+    "by",
+    "ken",
+    "burns",
+    "lynn",
+    "novick"
+   ],
+   "year": 2017,
+   "season": 1,
+   "episode": 5,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 86
+  },
+  "files": [
+   {
+    "n": "The Vietnam War S01E05 CZtit V OBRAZE.avi",
+    "len": 5115,
+    "ok": true
+   },
+   {
+    "n": "Vietnam the war that changed America - S01E05 - Homecoming.mkv",
+    "len": 2341,
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E05.The.End.of.the.Road.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "len": 5063,
+    "ok": false
+   },
+   {
+    "n": "Vietnamská válka_S01E05_This Is What We Do_The Vietnam War_2017_HC.titulky.CZ.avi",
+    "len": 5094,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E05 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 5063,
+    "ok": false
+   },
+   {
+    "n": "Války a zbraně - 20. Letecká válka ve Vietnamu (TVRip-Cz SS23 - horší kvalta obrazu).avi",
+    "ok": false
+   },
+   {
+    "n": "Války a zbraně - 21. Pozemní válka ve Vietnamu (TVRip-Cz SS23 - horší kvalta obrazu).avi",
+    "ok": false
+   },
+   {
+    "n": "07. Na pokraji zkazy (1961 Invaze v Zátoce sviní, 1964-73 Válka ve Vietnamu, 1967 Šestidenní válka).avi",
+    "ok": false
+   },
+   {
+    "n": "vaz20.letecka.valka.ve.vietnamu.DVDRip.XviD.Cz.monnat.avi",
+    "ok": false
+   },
+   {
+    "n": "vaz42.ricni.valka.ve.vietnamu.DVDRip.XviD.Cz.monnat.avi",
+    "ok": false
+   },
+   {
+    "n": "vaz46.pozemni.valka.ve.vietnamu.DVDRip.XviD.Cz.monnat.avi",
+    "ok": false
+   },
+   {
+    "n": "Válečné stroje 7 Válka ve Vietnamu.mkv",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř války ve Vietnamu 3.avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitr valky ve Vietnamu 2 2008 cz (zero).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitr valky ve Vietnamu 1 2008 cz (zero).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř války ve Vietnamu 2.avi",
+    "ok": false
+   },
+   {
+    "n": "MírCast #2 Robin Ferro-Nemůžeš zaměňovat hádku o cenu na vietnamské tržnici s válkou ve Vietnamu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky Válka ve Vietnamu S01E02 (2025) CZdabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky Válka ve Vietnamu S01E04 (2025) CZdabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 01 Déja vu (dokument USA 2017)_.mkv",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 02 Na hřbetu tygra (dokument USA 2017)_.mkv",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 03 Na zemi přichází peklo (dokument USA 2017)_.mkv",
+    "len": 3398,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 05 Tohle je naše práce (dokument USA 2017)_.mkv",
+    "len": 3242,
+    "ok": true
+   },
+   {
+    "n": "Válka ve Vietnamu 07 Honba za přízraky (dokument USA 2017)_.mkv",
+    "len": 3262,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 08 Moře v plamenech (dokument USA 2017)_ (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-10-Tíha vzpomínek_2017_hev©_®.mp4",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-6-Situace se hroutí_2017_hev©_®.mp4",
+    "ok": false
+   },
+   {
+    "n": "Detektivové bitevního pole, S2E02 Krvavé tajemství války ve Vietnamu.avi",
+    "ok": false
+   },
+   {
+    "n": "odtajneno-operace-teet-valka-ve-vietnamu_clip0.avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř-války-ve-Vietnamu-1-(-2502-).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř-války-ve-Vietnamu-2-(-2503-).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř-války-ve-Vietnamu-3-(-2504-).avi",
+    "ok": false
+   },
+   {
+    "n": "Letečtí stíhači v boji - 2x13. Kanonové sestřely ve Vietnamu (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Letečtí stíhači v boji-s02e04-Kanonové sestřely ve Vietnamu-(valečný seriál 2008) CZ dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "2x13-Letečtí-stíhači-v-boji---Kanonové-sestřely-ve-Vietnamu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Letečtí-stíhači-v-boji---Kanonové-sestřely-ve-Vietnamu.CZ-Dabing-SUPER-DOKUMENT!!!.avi",
+    "ok": false
+   },
+   {
+    "n": "Kojak - 2x12. Válka ve městě (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vězněm v cizině - John McCain a Ernie Brace (Valecni zajatci ve Vietnamu) [CZ EN].mkv",
+    "ok": false
+   },
+   {
+    "n": "Travel Journal (136) - S Davidem Uličníkem ve Vietnamu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Léto ve Vietnamu - 1.část 2018 DVB-T cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Léto ve Vietnamu - 2.část 2018 DVB-T cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf-Zpátky ve hře.S01E05.Stroj na příšery-Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jamieho.revoluce.ve.stravování.S01E05.SDTV.x264-PiP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf - Zpátky ve hře s01e05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Transformers - Války o Cybertron.S01E05.2020.CZ titulky vložené do obrazu.Animovaný,  Akční..mkv",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf-Zpátky ve hře.S01E05.Stroj na příšery-Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf - Zpátky ve hře S01E05-edwaldr.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Valla.La.Barriera S01E05 (ESP.1080p.WEBMux.H264)-(cz sub).mkv",
+    "ok": false
+   },
+   {
+    "n": "The Vietnam War S01E05 CZ Dabing by_(UgarE)",
+    "len": 5115,
+    "ok": true
+   },
+   {
+    "n": "The Vietnam War S01E05",
+    "len": 5115,
+    "ok": true
+   },
+   {
+    "n": "The Vietnam War S01E05 CZtit V OBRAZE",
+    "len": 5114,
+    "ok": true
+   },
+   {
+    "n": "Turning Point: The Vietnam War S01E05 The End of the Road 1080p CZ Dabing",
+    "len": 5062,
+    "ok": false
+   },
+   {
+    "n": "The Vietnam War S01E05 CZ Dabing",
+    "len": 5115,
+    "ok": true
+   },
+   {
+    "n": "Turning.Point-The.Vietnam.War.2025.S01E05.2160p.NF.WEB-DL.Hybrid.HDR.DV.HEVC.DDP5.1.CZ",
+    "len": 5066,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky: Válka ve Vietnamu S01E05 - Konec cesty 1080p CZ Dabing.mp4",
+    "len": 5062,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu - S1E5 This Is What We Do (July 1967 – December 1967) EN",
+    "len": 5138,
+    "ok": true
+   },
+   {
+    "n": "Válka ve Vietnamu S01E05 1080p EN",
+    "len": 5114,
+    "ok": true
+   },
+   {
+    "n": "Válka ve Vietnamu - S1E5 EN",
+    "len": 5114,
+    "ok": true
+   },
+   {
+    "n": "Válka ve Vietnamu S01E05 - Tohle je naše práce (Červenec 1967 - Prosinec 1967) CZ Dabing",
+    "len": 5062,
+    "ok": true
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E05 - Konec cesty (2025) dokumentární historický válečný czdab.mp4",
+    "len": 5062,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky: Válka ve Vietnamu S01E05 - Konec cesty CZ Dabing",
+    "len": 5062,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky Válka ve Vietnamu S01E05 2025 DOCU CZ dabing 1080p",
+    "len": 5062,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky: Válka ve Vietnamu - S1E5 EN",
+    "len": 5066,
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E05.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "len": 5063,
+    "ok": true
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E05.The.End.of.the.Road.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E05 The End of the Road 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E05.Homecoming.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E05 (Homecoming).mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E01.America.Goes.To.War.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E02.Civil.War.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E02 Civil War 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E01 America Goes To War 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E03.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "len": 4362,
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E01.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E04.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E02.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "ok": false
+   },
+   {
+    "n": "Inside the Vietnam War 2 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Inside the Vietnam War 3 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Inside the Vietnam War 1 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E06.1080p.WEB.x264-iNSPiRiT.mkv",
+    "ok": false
+   },
+   {
+    "n": "the.vietnam.war.2017.part06.1080p.bluray.x264-brmp.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Vietnam War.mp4",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E03.Life.Is.Cheap.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E04.Why.Are.We.Even.Here.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part02..cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part04-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part05-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part06-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part07-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part08-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part09-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part10-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part3-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E04 Why Are We Even Here 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E03 Life Is Cheap 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guns Up!_ A Firsthand Account of the Vietnam War [B002V1M432].m4b",
+    "ok": false
+   },
+   {
+    "n": "The Boondocks S04E09 Stinkmeaner Begun the Clone War Has 1080p AMZN WEB-DL DDP5 1 H 264-ViETNAM.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E03.Not.My.War.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E03 (Not My War).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E01.Boots.on.the.Ground.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E06.The.Endgame.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E01 (Boots on the Ground).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E06 (The Endgame).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E02.Uprising.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E02 (Uprising).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E04 (Mutiny).mkv",
+    "ok": false
+   },
+   {
+    "n": "Paragon.The.Shadow.Wars.S01E05.720p.WEBRip.x264-GalaxyTV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Bomb.and.the.Cold.War.S01E05.War.Games.1080p.NF.WEB-DL.DDP5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Bomb and the Cold War - S01E05 - War Games - CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Operation Safed Sagar - The Untold Story of the Kargil War S01E05 Bombs Away.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Bomb and the Cold War S01E05 2024 2160p NF WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e03.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e01.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e02.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e04.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e05.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e06.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e08.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e07.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e09.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e11.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e10.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "HOMECOMING.A.film.by.Beyonce.2019.Cz.sub.1080p.NF.WEB-DL.DDP5.1.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "HOMECOMING.A.film.by.Beyonce.2019.1080p.NF.WEB-DL.DDP5.1.x264-NTG.mkv",
+    "ok": false
+   },
+   {
+    "n": "HOME - a film by Yann Arthus-Bertrand (2009) [English] [HD MP4].mp4",
+    "ok": false
+   },
+   {
+    "n": "Renaissance_ A Film by Beyoncé (BOOTLEG).mov",
+    "ok": false
+   },
+   {
+    "n": "The Fox and the Bird - CGI short film by Fred and Sam Guillaume.mkv",
+    "ok": false
+   },
+   {
+    "n": "My Mom Jayne A Film by Mariska Hargitay, (2025-06-27).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Yearling 1946 a film directed by Clarence Brown wi.mp4",
+    "ok": false
+   },
+   {
+    "n": "ASA ??? Plucking the Daisy (1956) a film directed by Marc Allégret with Brigitte Bardot, Daniel Gélin, Robert Hirsch, Jacques Dumesnil, Yves-Marie Maurin.mp4",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 1x01.Déja vu.XviD.DVB-HyKR.CZ.avi",
+    "len": 3347,
+    "ok": false
+   },
+   {
+    "n": "06. Valka ve Vietnamu.avi",
+    "len": 3440,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-7-Honba za přízraky_2017_h264_®.mp4",
+    "len": 3262,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější bitvy_S01E03_Válka ve Vietnamu sk 1080p.mkv",
+    "len": 2632,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-10-Tíha vzpomínek_2017_h264_®.mp4",
+    "len": 3352,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 1x09.Bratrovražda.XviD.DVB-HyKR.CZ.avi",
+    "len": 3330,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-8-Moře v plamenech_2017_h264_®.mp4",
+    "len": 3312,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-6-Situace se hroutí_2017_h264_®.mp4",
+    "len": 3105,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E03 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4362,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E02 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4393,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E04 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4847,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E01 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4373,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 1x03.Na zemi přichází peklo.XviD.DVB-HyKR.CZ.avi",
+    "len": 3396,
+    "ok": false
+   },
+   {
+    "n": "Spartakus_valka zatracenych 04_05 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 05. Bitva u Kurska (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 05. Bouřlivé rudé slunce (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Valky-a-zbrane---05.-Vysadkari-TVRip-Cz-SS23---horsi-kvalta-obrazu.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E20-Už sú veľkí (05.05.2016)_720p.flv",
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-05-barbarossa--15'-DVBT-(romin).mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Val x Love - 05 [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Válka a já - 05 Romek.mp4",
+    "ok": false
+   },
+   {
+    "n": "1973 - Svět ve válce - 05 - Barbarossa 1941 červen - prosinec.mp4",
+    "ok": false
+   },
+   {
+    "n": "Vesnice ve Francii - 1x05. Prosazování pravidel (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Vraždy ve Stratfordu 1x05 - Tuplem klopot.avi",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x05 - Three Men and a Smoking Diaper.avi",
+    "ok": false
+   },
+   {
+    "n": "11. Ostrovní válka (The island war).mkv",
+    "ok": false
+   },
+   {
+    "n": "UFO, lzi a studena valka (UFO's and the Cold War) 2005.avi",
+    "ok": false
+   },
+   {
+    "n": "Full Metal Alchemist Brotherhood.E30.The Ishbalan War of Extermination.flv",
+    "ok": false
+   },
+   {
+    "n": "05x04 The Soft War.avi",
+    "ok": false
+   },
+   {
+    "n": "The-O.C.-1x05-.mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E11 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "ČT3 – Kojak II (12) Válka ve městě FULLHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "ČT3 – Kojak II (12) Válka ve městě HD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E13 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E14 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E11 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E13 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E14 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E15 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E16 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E17 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E18 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "[joseole99] The Twelve Kingdoms - 05 (1440x1080 h264 AC3 AAC) [37D04ADF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Shogen] Black Lagoon - The Second Barrage 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Magnificent World - 05.mkv",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Alternative World - 05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Atelier Escha & Logy - Alchemists of the Dusk Sky 05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Farscape-The-Peacekeeper-Wars-cast-1-2004-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Seraph of the End S2 - 05 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Lodoss-tou Senki - Record of Lodoss War - 05 [BD.720p] [Iznjie Biznjie] [674640AE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Shirσ]_From_the_New_World_05_[Blu-Ray][720p][Hi10][849BC898].mkv",
+    "ok": false
+   },
+   {
+    "n": "Dawn Of The Croods 2 - 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dawn of the Croods 3 - 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rail Wars! - 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gravity Falls s02e03 The Golf War.mkv",
+    "ok": false
+   },
+   {
+    "n": "[ACX]Guyver_The_Bioboosted_Armor_-_05_-_The_Third_Shadow_[[Saiyan]BrollY]_[A4A7B7A1].mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-02T20:37:48.718Z"
  }
 ]

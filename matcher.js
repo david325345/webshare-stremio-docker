@@ -112,7 +112,8 @@ function shortTitle(str) {
 // - víceslovný název musí být na začátku; před ním smí stát jen číslo/značka dílu/rok
 //   nebo jiný náš název (CZ "Válka ve Vietnamu - The Vietnam War"), jinak by
 //   "Inside the Vietnam War" / "Turning Point The Vietnam War" sedělo na "The Vietnam War"
-function titleMatches(fileName, name, others, year) {
+// year = rok titulu, maxYear = nejpozdější rok, který soubor ještě smí nést (u seriálu i pozdější řady)
+function titleMatches(fileName, name, others, year, maxYear = year ? year + 1 : null) {
     const ft = fileTokens(fileName);
     const nt = nameTokens(name);
     if (!nt.length || !ft.length) return false;
@@ -141,6 +142,17 @@ function titleMatches(fileName, name, others, year) {
     // jedno slovo před názvem ("Batman 5 Temný rytíř", "HNS_Rokudenashi…") – kromě dokumentárních;
     // název začínající předložkou je za cizím slovem skoro vždy konec jiného názvu ("Právník na doživotí", "Veganka na útěku")
     if (words.length === 1 && !PREFIX_BAD.has(words[0]) && !PREPOSITIONS.has(nt[0])) return true;
+    // celý náš (víceslovný) název v závorce a přesně náš rok ("Miska_komárov_(The_Mosquito_Bowl)_2026",
+    // "Siete francotiradores (Seven Snipers) (2026)") – slovenský / španělský název souboru
+    const years = year ? fileYears(fileName, { noRanges: true }) : [];
+    if (year && nt.length >= 2 && years.includes(year)) {
+        const par = /[(\[]([^()[\]]+)[)\]]/g;
+        let p;
+        while ((p = par.exec(fileName))) if (nameTokens(p[1]).join(' ') === nt.join(' ')) return true;
+    }
+    // soubor nese rok a žádný není náš → text za pomlčkou není náš název, ale jiné dílo
+    // ("Zlomové okamžiky - Válka ve Vietnamu S01E05 (2025)" × Válka ve Vietnamu 2017)
+    if (year && years.length && !years.some(y => y >= year - 1 && y <= (maxYear || year + 1))) return false;
     // název oddělený pomlčkou ("Filmy od LM --- Temný rytíř povstal") – ne za značkou dílu, před kterou stojí
     // jiný název ("All Creatures Great & Small - s01e02 - Dog Days" je díl jiného seriálu);
     // značka na začátku nevadí ("S01E10 Operace Overlord - Druhá světová válka, Cena říše")
@@ -181,8 +193,9 @@ function fileYears(fileName, { noRanges = false } = {}) {
     const re = /(?:^|[^0-9x])((?:19|20)\d{2})(?![0-9]|p\b|x\d)/gi;
     let m;
     let s = String(fileName).replace(/\[[0-9A-F]{8}\]/gi, ' ');
-    // rozsah let ("1858 - 1961", "2004-2005") = období děje / vysílání, ne rok vydání
-    if (noRanges) s = s.replace(/(?<![0-9])[12]\d{3}\s*[-–]\s*[12]\d{3}(?![0-9])/g, ' ');
+    // rozsah let ("1858 - 1961", "2004-2005", "Červenec 1967 - Prosinec 1967", "June.1968-May.1969")
+    // = období děje / vysílání, ne rok vydání
+    if (noRanges) s = s.replace(/(?<![0-9])[12]\d{3}[\s._]*[-–][\s._]*(?:\p{L}+[\s._]+)?[12]\d{3}(?![0-9])/gu, ' ');
     while ((m = re.exec(s))) {
         const y = parseInt(m[1], 10);
         if (y >= 1920 && y <= 2035) out.push(y);

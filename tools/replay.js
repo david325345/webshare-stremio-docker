@@ -1,6 +1,7 @@
 // Přehraje archivy hledání starou a novou verzí parseru a vypíše rozdíly.
 //   node tools/replay.js <adresář staré verze> <adresář nové verze> archiv1.jsonl[.gz] …
 //   SN='{"tt40197357":[2001]}' – ruční seznam stejnojmenných seriálů pro starší záznamy bez pole sameName
+//   SH='naruto,death note' – zkrácené názvy, kterými se jmenuje jiný seriál (pro záznamy bez pole shadowed)
 process.env.ARCHIVE = '0'; process.env.CACHE_DIR = require('os').tmpdir() + '/webshare-replay-cache';
 require('../test/stub-deps');   // bez node_modules se express/needle nahradí
 const fs = require('fs'), path = require('path'), zlib = require('zlib');
@@ -14,6 +15,7 @@ const byId = new Map(); recs.forEach(r => byId.set(r.id, r));
 // délky filmů z TMDB (archivy je zatím neobsahují) – jen pro ukázku kontroly délky
 const RT = { tt1877830: 176, tt0468569: 152, tt1345836: 165, tt23572848: 96, tt2250912: 133, tt0111161: 142, tt36983905: null, tt31450459: null, tt1230385: 156 };
 const SN = JSON.parse(process.env.SN || '{}');
+const SH = new Set((process.env.SH || '').split(',').map(s => M.nameTokens(s).join(' ')).filter(Boolean));
 let changed = 0, fixedOut = 0, newIn = 0;
 for (const r of byId.values()) {
   const names = r.names.map(n => ({ ...n }));
@@ -40,7 +42,8 @@ for (const r of byId.values()) {
     }
     const allow = new Set(nm.flatMap(n => M.nameTokens(n.full || n.text)));
     return { type: r.type, id: r.id, isAnime: !!r.anime, names: nm, allow, year: r.year, season: r.season, episode: r.episode,
-             alEpisode: r.alEpisode, alSeason: r.alSeason, runtime: r.runtime || RT[r.id.split(':')[0]] || null, epRuntime: r.epRuntime || null, sameName: r.sameName || SN[r.id.split(':')[0]] || null, coll: r.coll || null };
+             alEpisode: r.alEpisode, alSeason: r.alSeason, runtime: r.runtime || RT[r.id.split(':')[0]] || null, epRuntime: r.epRuntime || null, sameName: r.sameName || SN[r.id.split(':')[0]] || null, coll: r.coll || null,
+             shadowed: r.shadowed || (r.type === 'series' ? nm.filter(n => n.short).map(n => M.nameTokens(n.text).join(' ')).filter(k => SH.has(k)) : null) };
   };
   const out = [];
   const at = new Date(r.t || Date.now());

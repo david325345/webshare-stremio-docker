@@ -1,6 +1,6 @@
 // Webshare "visí": sonda s kratším limitem (wsBudgetMs) – runQueries nečeká na zaseknuté dotazy (report 2026-12-04).
 process.env.ARCHIVE = '0';
-process.env.HELLSPY_PROXY = '';
+process.env.HELLSPY_PROXY = 'direct';   // Hellspy zapnutý (P.hsRequest se níž nahradí)
 process.env.CACHE_DIR = require('os').tmpdir() + `/webshare-probe-test-${process.pid}`;
 const Module = require('module');
 const assert = require('assert');
@@ -37,6 +37,16 @@ const keep = setInterval(() => {}, 1000);   // časovače hledání jsou unref()
     assert.strictEqual(probe.wsTimedOut, true);
     assert.strictEqual(probe.deg.ws.timeout, true);
     assert.strictEqual(E.wsDown(), false, 'stav výpadku nastavuje až findFiles po dvou hledáních');
-    console.log('sonda Webshare: ✓');
+    // Hellspy: sonda stejně (hsBudgetMs); hsSearch jde přes P.hsRequest – tady visí
+    const P = require('../lib/platform');
+    P.hsRequest = () => new Promise(() => {});
+    t = Date.now();
+    const hsProbe = await E.runQueries({ hellspy: true }, q, { budgetMs: 4000, hsBudgetMs: 300 });
+    {
+        assert.ok(Date.now() - t < 1500, `Hellspy sonda skončí po ~300 ms (${Date.now() - t} ms)`);
+        assert.strictEqual(hsProbe.dead.hs, true);
+    }
+    assert.strictEqual(E.hsSlow(), false);
+    console.log('sonda Webshare a Hellspy: ✓');
     clearInterval(keep);
 })().catch(e => { console.error(e); process.exit(1); });

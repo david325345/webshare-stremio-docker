@@ -150,6 +150,16 @@ function titleMatches(fileName, name, others, year, maxYear = year ? year + 1 : 
         let p;
         while ((p = par.exec(fileName))) if (nameTokens(p[1]).join(' ') === nt.join(' ')) return true;
     }
+    // celý náš víceslovný název hned před naším rokem a jiný rok soubor nenese
+    // ("Vietnamská válka_S01E01_Deja.Vu_The Vietnam War_2017_titulky.CZ", "Zakerny.Kapitola.2.Insidious.Chapter.2.2013");
+    // ne předložka na začátku ("Hřebík v hlavě - 2015" × "V hlavě")
+    if (year && nt.length >= 2 && !PREPOSITIONS.has(nt[0]) && years.length && years.every(y => y === year)) {
+        const ft = tokens(fileName);
+        for (let i = 1; i + nt.length < ft.length; i++) {
+            if (ft[i + nt.length] !== String(year)) continue;
+            if (nt.every((t, k) => ft[i + k] === t)) return true;
+        }
+    }
     // soubor nese rok a žádný není náš → text za pomlčkou není náš název, ale jiné dílo
     // ("Zlomové okamžiky - Válka ve Vietnamu S01E05 (2025)" × Válka ve Vietnamu 2017)
     if (year && years.length && !years.some(y => y >= year - 1 && y <= (maxYear || year + 1))) return false;
@@ -193,6 +203,9 @@ function fileYears(fileName, { noRanges = false } = {}) {
     const re = /(?:^|[^0-9x])((?:19|20)\d{2})(?![0-9]|p\b|x\d)/gi;
     let m;
     let s = String(fileName).replace(/\[[0-9A-F]{8}\]/gi, ' ');
+    // podpis uploadera s rokem na úplném konci ("… Top2026", "… BeDev2026", "…-[Feranki1980].mp4"):
+    // slovo s velkým a pak malým písmenem a hned rok – ne "CZdabing1985", "DABING2015", "úteku2025"
+    s = s.replace(/([\s.\-[_])(\p{Lu}\p{Ll}\p{L}*)(?:19|20)\d{2}(\]?(?:\.[A-Za-z0-9]{2,4})?)\s*$/u, '$1$2$3');
     // rozsah let ("1858 - 1961", "2004-2005", "Červenec 1967 - Prosinec 1967", "June.1968-May.1969")
     // = období děje / vysílání, ne rok vydání
     if (noRanges) s = s.replace(/(?<![0-9])[12]\d{3}[\s._]*[-–][\s._]*(?:\p{L}+[\s._]+)?[12]\d{3}(?![0-9])/gu, ' ');
@@ -635,7 +648,9 @@ function repairName(fileName, names, season, episode, { anime = false, alEpisode
     const compact = head.join('');
     const digits = s => s.replace(/[^0-9]/g, '');
     for (const name of names) {
-        const nc = tokens(name).join('');
+        // tokeny názvu stejně jako u souboru (normalize) – tokens() by "Ii" převedl na "2" a shoda by nenastala
+        const nt = normalize(name).split(' ').filter(Boolean);
+        const nc = nt.join('');
         if (nc.length < 4) continue;
         const same = compact === nc;
         const near = !same && nc.length >= 9 && compact.slice(0, 3) === nc.slice(0, 3) &&
@@ -648,7 +663,7 @@ function repairName(fileName, names, season, episode, { anime = false, alEpisode
         // nebo částice "wo" jako "o" ("Koi o Suru" = "Koi wo Suru"), dlouhé názvy
         const lv = t => t.replace(/ou/g, 'o').replace(/uu/g, 'u').replace(/oo/g, 'o');
         const romaji = !same && !near && !swap && anime && nc.length >= 15 &&
-            (lv(compact) === lv(nc) || lv(woJoin(head)) === lv(woJoin(tokens(name))));
+            (lv(compact) === lv(nc) || lv(woJoin(head)) === lv(woJoin(nt)));
         if (!same && !near && !swap && !romaji) continue;
         const text = [name, ...years, ...ft.slice(mk)].join(' ');
         return { name, text, how: same ? 'spojený' : romaji ? 'přepis' : 'překlep' };

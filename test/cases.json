@@ -26291,17 +26291,26 @@
  },
  {
   "plan": {
+   "sameName": null,
+   "coll": null,
    "type": "series",
    "id": "tt1877514:1:1",
    "isAnime": false,
    "names": [
     {
      "text": "Válka ve Vietnamu",
-     "kind": "franchise"
+     "kind": "franchise",
+     "short": false
     },
     {
      "text": "The Vietnam War",
-     "kind": "franchise"
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Vietnam War: A Film By Ken Burns & Lynn Novick",
+     "kind": "franchise",
+     "short": false
     }
    ],
    "allow": [
@@ -26309,44 +26318,993 @@
     "ve",
     "vietnamu",
     "vietnam",
-    "war"
+    "war",
+    "film",
+    "by",
+    "ken",
+    "burns",
+    "lynn",
+    "novick"
    ],
+   "year": 2017,
    "season": 1,
    "episode": 1,
-   "year": 2017,
    "alEpisode": null,
-   "alSeason": null
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 84
   },
   "files": [
    {
-    "n": "Válka ve Vietnamu 01 Déja vu (1858-1961).mkv",
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E01 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4373,
+    "ok": false
+   },
+   {
+    "n": "Vietnam the war that changed America - S01E01 - Boots on the ground.mkv",
+    "len": 2479,
+    "ok": false
+   },
+   {
+    "n": "Vietnamská válka_S01E01_Deja.Vu_The Vietnam War_2017_titulky.CZ_1080p.mkv",
+    "len": 4938,
     "ok": true
+   },
+   {
+    "n": "Vietnamska valka The Vietnam War 2017 S01E01 CZ titulky (Dokument) (OK kvalitka).avi",
+    "len": 4939,
+    "ok": true
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E01.America.Goes.To.War.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 4373,
+    "ok": false
+   },
+   {
+    "n": "Vietnamská válka_S01E01_Deja.Vu_The Vietnam War_2017_HC.titulky.CZ_720p.avi",
+    "len": 4918,
+    "ok": true
+   },
+   {
+    "n": "Války a zbraně - 20. Letecká válka ve Vietnamu (TVRip-Cz SS23 - horší kvalta obrazu).avi",
+    "ok": false
+   },
+   {
+    "n": "Války a zbraně - 21. Pozemní válka ve Vietnamu (TVRip-Cz SS23 - horší kvalta obrazu).avi",
+    "ok": false
+   },
+   {
+    "n": "07. Na pokraji zkazy (1961 Invaze v Zátoce sviní, 1964-73 Válka ve Vietnamu, 1967 Šestidenní válka).avi",
+    "ok": false
+   },
+   {
+    "n": "vaz20.letecka.valka.ve.vietnamu.DVDRip.XviD.Cz.monnat.avi",
+    "ok": false
+   },
+   {
+    "n": "vaz42.ricni.valka.ve.vietnamu.DVDRip.XviD.Cz.monnat.avi",
+    "ok": false
+   },
+   {
+    "n": "vaz46.pozemni.valka.ve.vietnamu.DVDRip.XviD.Cz.monnat.avi",
+    "ok": false
+   },
+   {
+    "n": "Válečné stroje 7 Válka ve Vietnamu.mkv",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř války ve Vietnamu 3.avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitr valky ve Vietnamu 2 2008 cz (zero).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitr valky ve Vietnamu 1 2008 cz (zero).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř války ve Vietnamu 2.avi",
+    "ok": false
+   },
+   {
+    "n": "MírCast #2 Robin Ferro-Nemůžeš zaměňovat hádku o cenu na vietnamské tržnici s válkou ve Vietnamu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky Válka ve Vietnamu S01E02 (2025) CZdabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky Válka ve Vietnamu S01E04 (2025) CZdabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 01 Déja vu (dokument USA 2017)_.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Válka ve Vietnamu 02 Na hřbetu tygra (dokument USA 2017)_.mkv",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 03 Na zemi přichází peklo (dokument USA 2017)_.mkv",
+    "len": 3398,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 05 Tohle je naše práce (dokument USA 2017)_.mkv",
+    "len": 3242,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 07 Honba za přízraky (dokument USA 2017)_.mkv",
+    "len": 3262,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 08 Moře v plamenech (dokument USA 2017)_ (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-10-Tíha vzpomínek_2017_hev©_®.mp4",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-6-Situace se hroutí_2017_hev©_®.mp4",
+    "ok": false
+   },
+   {
+    "n": "Detektivové bitevního pole, S2E02 Krvavé tajemství války ve Vietnamu.avi",
+    "ok": false
+   },
+   {
+    "n": "odtajneno-operace-teet-valka-ve-vietnamu_clip0.avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř-války-ve-Vietnamu-1-(-2502-).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř-války-ve-Vietnamu-2-(-2503-).avi",
+    "ok": false
+   },
+   {
+    "n": "Uvnitř-války-ve-Vietnamu-3-(-2504-).avi",
+    "ok": false
+   },
+   {
+    "n": "Letečtí stíhači v boji - 2x13. Kanonové sestřely ve Vietnamu (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Letečtí stíhači v boji-s02e04-Kanonové sestřely ve Vietnamu-(valečný seriál 2008) CZ dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "2x13-Letečtí-stíhači-v-boji---Kanonové-sestřely-ve-Vietnamu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Letečtí-stíhači-v-boji---Kanonové-sestřely-ve-Vietnamu.CZ-Dabing-SUPER-DOKUMENT!!!.avi",
+    "ok": false
+   },
+   {
+    "n": "Kojak - 2x12. Válka ve městě (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Vězněm v cizině - John McCain a Ernie Brace (Valecni zajatci ve Vietnamu) [CZ EN].mkv",
+    "ok": false
+   },
+   {
+    "n": "Travel Journal (136) - S Davidem Uličníkem ve Vietnamu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Léto ve Vietnamu - 1.část 2018 DVB-T cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Léto ve Vietnamu - 2.část 2018 DVB-T cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf-Zpátky ve hře.S01E01.Scooter Buskie-Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Transformers - Války o Cybertron.S01E01.2020.CZ titulky vložené do obrazu.Animovaný,  Akční..mkv",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf - Zpátky ve hře S01E01-edwaldr.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Valla.La.Barriera S01E01 (ESP.1080p.WEBMux.H264)-(cz sub).mkv",
+    "ok": false
+   },
+   {
+    "n": "Mimi šéf-Zpátky ve hře.S01E01.Scooter Buskie-Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - válka světů 2019 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point-The.Vietnam.War.2025.S01E01.2160p.NF.WEB-DL.Hybrid.HDR.DV.HEVC.DDP5.1.CZ",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "The Vietnam War S01E01 CZ Dabing",
+    "len": 4937,
+    "ok": true
+   },
+   {
+    "n": "The Vietnam War S01E01 CZtit V OBRAZE",
+    "len": 4937,
+    "ok": true
+   },
+   {
+    "n": "P.F. TV Dok-The Vietnam War S01E01 CZtit V OBRAZE",
+    "len": 4937,
+    "ok": false
+   },
+   {
+    "n": "The Vietnam War S01E01",
+    "len": 4937,
+    "ok": true
+   },
+   {
+    "n": "The Vietnam War S01E01 CZ Dabing by_(UgarE)",
+    "len": 4937,
+    "ok": true
+   },
+   {
+    "n": "Turning Point: The Vietnam War S01E01 America Goes to War 1080p CZ Dabing",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E01.America.Goes.To.War.1080p.NF.WEB-DL.DD+5.1.H.264 CZ tit",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu - S1E1 EN",
+    "len": 4937,
+    "ok": true
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E01 - Amerika jde do války (2025) dokumentární historický válečný czdab.mp4",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky: Válka ve Vietnamu - S1E1 EN",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu S01E01 - Déja vu (1858 - 1961) CZ Dabing",
+    "len": 4372,
+    "ok": true
+   },
+   {
+    "n": "Zlomové okamžiky: Válka ve Vietnamu S01E01 - Amerika jde do války CZ Dabing",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky: Válka ve Vietnamu S01E01 - Amerika jde do války 1080p CZ Dabing.mp4",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu - S1E1 Déjà Vu (1858-1961) EN",
+    "len": 4961,
+    "ok": true
+   },
+   {
+    "n": "Válka ve Vietnamu S01E01 1080p EN",
+    "len": 4937,
+    "ok": true
+   },
+   {
+    "n": "Zlomové okamžiky Válka ve Vietnamu S01E01 2025 DOCU CZ dabing 1080p",
+    "len": 4372,
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E01.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "len": 4373,
+    "ok": true
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E01.America.Goes.To.War.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E01 America Goes To War 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E01.Boots.on.the.Ground.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E01 (Boots on the Ground).mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E02.Civil.War.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E02 Civil War 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E05.The.End.of.the.Road.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E05 The End of the Road 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E03.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "len": 4362,
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E04.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E02.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Vietnam.War.S01E05.1080p.NF.WEB-DL[Ben The Men].mp4",
+    "len": 5063,
+    "ok": false
+   },
+   {
+    "n": "Inside the Vietnam War 2 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Inside the Vietnam War 3 cz.avi",
+    "ok": false
    },
    {
     "n": "Inside the Vietnam War 1 cz.avi",
     "ok": false
    },
    {
-    "n": "Turning.Point.The.Vietnam.War.S01E01.1080p.NF.WEB-DL.mkv",
+    "n": "The.Vietnam.War.S01E06.1080p.WEB.x264-iNSPiRiT.mkv",
     "ok": false
    },
    {
-    "n": "The.Vietnam.War.S01E01.1080p.WEB.mkv",
+    "n": "the.vietnam.war.2017.part06.1080p.bluray.x264-brmp.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Vietnam War.mp4",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E03.Life.Is.Cheap.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Vietnam.War.S01E04.Why.Are.We.Even.Here.1080p.NF.WEB-DL.DD 5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part02..cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part04-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part05-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part06-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part07-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part08-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part09-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part10-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "The.vietnam.war.2017.part3-cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E04 Why Are We Even Here 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Vietnam War S01E03 Life Is Cheap 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Guns Up!_ A Firsthand Account of the Vietnam War [B002V1M432].m4b",
+    "ok": false
+   },
+   {
+    "n": "The Boondocks S04E09 Stinkmeaner Begun the Clone War Has 1080p AMZN WEB-DL DDP5 1 H 264-ViETNAM.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E03.Not.My.War.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E03 (Not My War).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E06.The.Endgame.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E06 (The Endgame).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E02.Uprising.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam.The.War.That.Changed.America.S01E05.Homecoming.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E02 (Uprising).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E04 (Mutiny).mkv",
+    "ok": false
+   },
+   {
+    "n": "Vietnam- The War That Changed America S01E05 (Homecoming).mkv",
+    "ok": false
+   },
+   {
+    "n": "Paragon.The.Shadow.Wars.S01E01.720p.WEBRip.x264-GalaxyTV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning.Point.The.Bomb.and.the.Cold.War.S01E01.The.Sun.Came.Up.Tremendous.1080p.NF.WEB-DL.DDP5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Turning Point The Bomb and the Cold War - S01E01 - The Sun Came Up Tremendous - CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Operation Safed Sagar - The Untold Story of the Kargil War S01E01 Peace and War.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e03.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e01.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e02.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e04.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e05.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e06.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e08.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e07.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e09.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e11.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baseball.A.Film.By.Ken.Burns.S01e10.1080P.PBS.HEVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "HOMECOMING.A.film.by.Beyonce.2019.Cz.sub.1080p.NF.WEB-DL.DDP5.1.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "HOMECOMING.A.film.by.Beyonce.2019.1080p.NF.WEB-DL.DDP5.1.x264-NTG.mkv",
+    "ok": false
+   },
+   {
+    "n": "HOME - a film by Yann Arthus-Bertrand (2009) [English] [HD MP4].mp4",
+    "ok": false
+   },
+   {
+    "n": "Renaissance_ A Film by Beyoncé (BOOTLEG).mov",
+    "ok": false
+   },
+   {
+    "n": "The Fox and the Bird - CGI short film by Fred and Sam Guillaume.mkv",
+    "ok": false
+   },
+   {
+    "n": "My Mom Jayne A Film by Mariska Hargitay, (2025-06-27).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Yearling 1946 a film directed by Clarence Brown wi.mp4",
+    "ok": false
+   },
+   {
+    "n": "ASA ??? Plucking the Daisy (1956) a film directed by Marc Allégret with Brigitte Bardot, Daniel Gélin, Robert Hirsch, Jacques Dumesnil, Yves-Marie Maurin.mp4",
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 1x01.Déja vu.XviD.DVB-HyKR.CZ.avi",
+    "len": 3347,
     "ok": true
    },
    {
-    "n": "Vietnam.The.War.That.Changed.America.S01E01.1080p.mkv",
+    "n": "06. Valka ve Vietnamu.avi",
+    "len": 3440,
     "ok": false
    },
    {
-    "n": "Vietnam- The War That Changed America 01.avi",
+    "n": "Válka ve Vietnamu-7-Honba za přízraky_2017_h264_®.mp4",
+    "len": 3262,
     "ok": false
    },
    {
-    "n": "Válka ve Vietnamu - The Vietnam War S01E01.mkv",
-    "ok": true
+    "n": "Nejdůležitější bitvy_S01E03_Válka ve Vietnamu sk 1080p.mkv",
+    "len": 2632,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-10-Tíha vzpomínek_2017_h264_®.mp4",
+    "len": 3352,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 1x09.Bratrovražda.XviD.DVB-HyKR.CZ.avi",
+    "len": 3330,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-8-Moře v plamenech_2017_h264_®.mp4",
+    "len": 3312,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu-6-Situace se hroutí_2017_h264_®.mp4",
+    "len": 3105,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E03 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4362,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E05 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 5063,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E02 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4393,
+    "ok": false
+   },
+   {
+    "n": "Zlomové okamžiky - Válka ve Vietnamu S01E04 (2025)_dokument_CZdabing_1080p.mp4",
+    "len": 4847,
+    "ok": false
+   },
+   {
+    "n": "Válka ve Vietnamu 1x03.Na zemi přichází peklo.XviD.DVB-HyKR.CZ.avi",
+    "len": 3396,
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S01E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 01. Plán Barabarosa (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 01. Bouřlivé setkání (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Války a zbraně - 01. Superstíhačky (TVRip-Cz SS23 - horší kvalta obrazu).avi",
+    "ok": false
+   },
+   {
+    "n": "Valky-a-zbrane---01.-Superstihacky-TVRip-Cz-SS23---horsi-kvalta-obrazu.avi",
+    "ok": false
+   },
+   {
+    "n": "M.A.S.H.EP138.Kamaradi ve zbrani 01.avi",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Val x Love - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá-světová-válka-v-barvě_01.AVI",
+    "ok": false
+   },
+   {
+    "n": "Planeta Země z vesmíru 01 - Nová perspektiva.mkv",
+    "ok": false
+   },
+   {
+    "n": "1973 - Svět ve válce - 01 - Nové Německo 1933 -1939.mp4",
+    "len": 3112,
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "11. Ostrovní válka (The island war).mkv",
+    "ok": false
+   },
+   {
+    "n": "UFO, lzi a studena valka (UFO's and the Cold War) 2005.avi",
+    "ok": false
+   },
+   {
+    "n": "Full Metal Alchemist Brotherhood.E30.The Ishbalan War of Extermination.flv",
+    "ok": false
+   },
+   {
+    "n": "05x04 The Soft War.avi",
+    "ok": false
+   },
+   {
+    "n": "the_casual_vacancy.1x01.720p_hdtv_x264-fov.mkv",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E11 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "ČT3 – Kojak II (12) Válka ve městě FULLHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "ČT3 – Kojak II (12) Válka ve městě HD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E13 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2015 S02E14 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E11 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E13 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E14 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E15 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E16 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E17 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2016 S03E18 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2017 S04E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E04 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Války ve znamení drog 2018 S05E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Brandon Sanderson - The Strata Wars 01 - Songs of the Dead.m4b",
+    "ok": false
+   },
+   {
+    "n": "[gleam] Saint Seiya The Lost Canvas - 01 [720p][1fd9c05f].mkv",
+    "ok": false
+   },
+   {
+    "n": "X Files S03E12- War of the Coprophages (05-01-1996).avi",
+    "ok": false
+   },
+   {
+    "n": "[joseole99] The Twelve Kingdoms - 01 (1440x1080 h264 AC3 AAC) [5ED2AC93].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Guild 5.01 - Road Trip!.avi",
+    "ok": false
+   },
+   {
+    "n": "Men in Black - 04x12 - The Endgame - Part 01.avi",
+    "ok": false
+   },
+   {
+    "n": "[Shogen] Black Lagoon - The Second Barrage 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Magnificent World - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Alternative World - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Atelier Escha & Logy - Alchemists of the Dusk Sky 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "HNS_Garo_The_Crimson_Moon_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ghost_in_the_shell_II_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Farscape-The-Peacekeeper-Wars-cast-1-2004-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Seraph of the End S2 - 01 [720p].mkv",
+    "ok": false
    }
-  ]
+  ],
+  "at": "2026-12-04T21:29:28.562Z"
  },
  {
   "plan": {
@@ -55309,7 +56267,7 @@
    },
    {
     "n": "Muž z oceli cz avi OD Roman1992.avi",
-    "ok": false
+    "ok": true
    },
    {
     "n": "Muž z oceli - (HD) - CZ DABING - Gigollo.avi",
@@ -55603,7 +56561,7 @@
    },
    {
     "n": "Men of Steel- Muž z Ocele(2013, CZ dabing).avi",
-    "ok": false
+    "ok": true
    },
    {
     "n": "legion-of-superheroes-1x01-man-of-tomorrow.avi",
@@ -82259,7 +83217,7 @@
    },
    {
     "n": "LOUIS  DE  FUNÈS-Křidýlko nebo stehýnko (1976)-1920x1080-cz.avi",
-    "ok": false
+    "ok": true
    },
    {
     "n": "Funes-Křidýlko-nebo-stehýnko-CZ-1976-BUDUL-komedie...avi",
@@ -99223,7 +100181,7 @@
    {
     "n": "Vietnamská válka_S01E05_This Is What We Do_The Vietnam War_2017_HC.titulky.CZ.avi",
     "len": 5094,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Zlomové okamžiky - Válka ve Vietnamu S01E05 (2025)_dokument_CZdabing_1080p.mp4",
@@ -100177,5 +101135,1246 @@
    }
   ],
   "at": "2026-12-02T20:37:48.718Z"
+ },
+ {
+  "plan": {
+   "sameName": [
+    {
+     "y": 2026,
+     "v": 50,
+     "c": "us"
+    },
+    {
+     "ours": true,
+     "v": 300,
+     "c": "us"
+    }
+   ],
+   "coll": null,
+   "type": "series",
+   "id": "tt0101081:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Dinosaurové",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Dinosaurs",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "dinosaurove",
+    "dinosaurs"
+   ],
+   "year": 1991,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 23
+  },
+  "files": [
+   {
+    "n": "Dinosauři - The Dinosaurs S01E01 Vzestup (2026) 2160p CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurs - S01E01.mkv",
+    "len": 1433,
+    "ok": false
+   },
+   {
+    "n": "Dinosauři S01E01 CZ dabing - novinka 2026.mkv",
+    "len": 2906,
+    "ok": false
+   },
+   {
+    "n": "Dinosauří-S01E01.Vzestup.mkv",
+    "len": 2906,
+    "ok": false
+   },
+   {
+    "n": "Dinosauři S01E01 Vzestup.mkv",
+    "len": 2906,
+    "ok": false
+   },
+   {
+    "n": "Dinosauři S01E01.mkv",
+    "len": 2906,
+    "ok": false
+   },
+   {
+    "n": "Valley of the Dinosaurs - S01E01 - Forbidden Fruit.mp4",
+    "ok": false
+   },
+   {
+    "n": "NETFLIX - Dinosauři S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Dinosaurs S01E01 Rise 2160p NF WEB-DL DDP5 1 Atmos H 265-XEBEC.mkv",
+    "len": 2906,
+    "ok": true
+   },
+   {
+    "n": "The Dinosaurs S01E01 1080p NF WEB-DL DDPA5 1 H 264-Kitsune.mkv",
+    "len": 2906,
+    "ok": true
+   },
+   {
+    "n": "Valley of the Dinosaurs S01E01 (Forbidden Fruit).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Dinosaurs - S01E01 - Rise.mkv",
+    "len": 2906,
+    "ok": true
+   },
+   {
+    "n": "The Dinosaurs S01E01 2026 1080p NF WEB-DL x264 DDP5 1 Atmos-ADWeb.mkv",
+    "len": 2906,
+    "ok": false
+   },
+   {
+    "n": "The Dinosaurs S01E01 2026 1080p NF WEB-DL x264 DDP5 1 Atmos-ADWeb[EZTVx.to].mkv",
+    "len": 2906,
+    "ok": false
+   },
+   {
+    "n": "Marvel's Moon Girl and Devil Dinosaur S01E01 Moon Girl Landing 1080p DSNP WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Dinosaurs.S01E01.720p.NF.WEB-DL.H264_New-Team_il68k.mkv",
+    "len": 2906,
+    "ok": true
+   },
+   {
+    "n": "Dinosaurs - The final day with David Attenborough (NOVA S49E06 - Dinosaur apocalypse The New Evidence) - Dinosauří apokalypsa 2022 S01E01 (H264-CZ) - Spektrum.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosauří apokalypsa 2022 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaur 2024 S01E01 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Walking with Dinosaurs(2025) - S01E01 - The Orphan cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry a jeho dinosauri pratele - 1x01 - Aaah! (cz).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_Dinosaurs_1991_01x01_Straslivy_Megalosaurus.avi",
+    "len": 1435,
+    "ok": true
+   },
+   {
+    "n": "Dinosaurs - The final day with David Attenborough (NOVA S49E06 - Dinosaur apocalypse The New Evidence) - Dinosauří apokalypsa 2022 S01E02 (H264-CZ) - Spektrum.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurs - The final day with David Attenborough (NOVA S49E07 - Dinosaur apocalypse The Last Day) - Dinosauří apokalypsa-2-Poslední den_2022_25fps - Prima.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jak se to dělá S24E13 - Wood Garage Doors, Salt Spreaders, Animatronic Dinosaurs (Part 1), Animatronic Dinosaurs (Part 2).mkv",
+    "ok": false
+   },
+   {
+    "n": "Extreme Dinosaurs Episode 12- Dialing for Dinosaurs.mp4",
+    "ok": false
+   },
+   {
+    "n": "Extreme Dinosaurs Episode 17- Incredible Shrinking Dinosaurs.mp4",
+    "ok": false
+   },
+   {
+    "n": "Extreme Dinosaurs Episode 25- The Dinosaur Prophesy.mp4",
+    "ok": false
+   },
+   {
+    "n": "Extreme Dinosaurs Episode 31- A Few Good Dinosaurs.mp4",
+    "ok": false
+   },
+   {
+    "n": "Extreme Dinosaurs Episode 34- Enter the Dinosaur.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pán času VII (2) - Dinosauři na vesmírné lodi.Pan casu S07E02 - Dinosauri na vesmirne lodi.Lovok.DVB-T HD.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry a jeho dinosauri pratele - 1x20 - Kdo tvrdi, ze moji dinosauri nejsou bezva (cz).mp4",
+    "ok": false
+   },
+   {
+    "n": "Pán času VII (2) - Dinosauři na vesmírné lodi.Pan casu S07E02 - Dinosauri na vesmirne lodi.Lovok.DVB-T HD.x264 by_UgarE.mp4",
+    "ok": false
+   },
+   {
+    "n": "1x40.Dinosauří stezka (Dinosaur Trail).avi",
+    "ok": false
+   },
+   {
+    "n": "Jak se to dělá S24E13   Wood Garage Doors  Salt Spreaders  Animatronic Dinosaurs (Part 1)  Animatronic Dinosaurs (Part 2).mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán času VII (2)   Dinosauři na vesmírné lodi Pan casu S07E02   Dinosauri na vesmirne lodi Lovok DVB T HD x264 by UgarE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Doctor Who Pán času 7 02 Dinosauři na vesmírné lodi - Dinosaurs on a Spaceship FHD 1080p cz_x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři-Clash-of-the-Dinosaurs-2009-1.díl.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři-Clash-of-the-Dinosaurs-2009-2.díl.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Doctor Who Pán času S07E02 Dinosauři na vesmírné lodi - Dinosaurs on a Spaceship FFHD 1080p CZ dab_x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "2. Dinosauři na vesmírné lodi (Dinosaurs on a Spaceship).avi",
+    "ok": false
+   },
+   {
+    "n": "Kovbojove a dinosauri - Cowboys vs Dinosaurs (2015)(CZ) - CSFD 21- - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tajemstvi oceanu S06E03 Dinosauri [Secrets of the Dinosaurs] (cz en hu 1080p IPTVRip).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři, The Dinosaurs S01E02 (2026) Dokumentární seriál CZ-EN-DDP5.1, HDR10, H265, 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři, The Dinosaurs S01E03 (2026) Dokumentární seriál CZ-EN-DDP5.1, HDR10, H265, 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři, The Dinosaurs S01E04 (2026) Dokumentární seriál CZ-EN-DDP5.1, HDR10, H265, 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři The Dinosaurs E01 2160p HDR CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauři The Dinosaurs E03 2160p HDR CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurus.1x01.Straslivy.megalosaurus.wmv",
+    "len": 1318,
+    "ok": false
+   },
+   {
+    "n": "Planeta Dinosauru S01E01 CZdabing 2011 Dokument.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tajemství dinosaurů z období jury 2023 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové CZ (1991) - 01x05 - Vytí dinosaurů.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_Dinosaurs_1991_01x05_Vyti_dinosauru.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_Dinosaurs_1991_03x22_Klipy_ze_zivota_dinosauru_dve.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove-5---Viti-dinosauru.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove-45---Klipy-ze-zivota-dinosauru-II.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurus.1x05.Vyti.dinosauru.wmv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové CZ (1991) - 03x22 - Klipy ze života dinosaurů dvě.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové.s01x05 - Viti dinosauru.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové.3x22.Klipy ze zivota dinosauru II.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové CZ (1991)   01x05   Vytí dinosaurů.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové 05 - Viti dinosauru.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové 45 - Klipy ze zivota dinosauru II.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurus 05 - Viti dinosauru.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové - 05 - Viti dinosauru.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurové - 3x22.Klipy ze zivota dinosauru II.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kral Dinosauru 49 Válka dinosaurů.mp4",
+    "ok": false
+   },
+   {
+    "n": "Desivé.dinosaury.09.Desivejšie.ako.dinosaury.2018.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Desivé.dinosaury.10.Dokonalý.dinosaurus.2018.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Scooby Doo- Trojrozměrný dinosaurus (20min.).avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_(Dinosaurs_1991)_02x06_Zaměstnamec_měsíce.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_(Dinosaurs_1991)_02x09_Svobodná_se_třmi_dětmi.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_(Dinosaurs_1991)_02x10_Jak_sbalit_holky.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurus (anim.USA- 2010) (78min.).avi",
+    "ok": false
+   },
+   {
+    "n": "doba-ledova-3-usvit-dinosauru-2009-dvdrip-xvid-cz-animovaná komedie.avi",
+    "ok": false
+   },
+   {
+    "n": "Kouzelný školní autobus-Dinosaurus (anim.)-24min..avi",
+    "ok": false
+   },
+   {
+    "n": "doba-ledova-3-usvit-dinosauru-2009-dvdrip-xvid-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurus.avi",
+    "ok": false
+   },
+   {
+    "n": "Putování dinosaurů.avi",
+    "ok": false
+   },
+   {
+    "n": "Putování s dinosaury-Balada o Alosaurovi   01.avi",
+    "ok": false
+   },
+   {
+    "n": "Putování s dinosaury-Balada o Alosaurovi   02.avi",
+    "ok": false
+   },
+   {
+    "n": "Valka Dinosauru 01-01 Boj mladat o preziti 2009.avi",
+    "ok": false
+   },
+   {
+    "n": "Tarbosaurus - Nejmocnější z dinosaurů 2008.avi",
+    "ok": false
+   },
+   {
+    "n": "Planeta.dinosauru.E01.Novi.obri.2011.TVRip.x264.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Planeta.dinosauru.E02.Elitni.zabijaci.2011.TVRip.x264.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "jak-se-to-dela-7-03-081-zapalovace-modely-dinosauru-ho.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_(Dinosaurs_1991)_03x02_Silna_slova.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_(Dinosaurs_1991)_03x05_Chlapecek_boo.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurove_CZ_(Dinosaurs_1991)_03x11_Hlava_rodiny.avi",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurus-animovaný-cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Lovec-Dinosauru---CZ-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "vek dinosaurov novinka skutocny dabing akcni thriller.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zemne dinosauru 1.avi",
+    "ok": false
+   },
+   {
+    "n": "Zemne dinosauru 2.avi",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-05T11:00:30.011Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt13918776:2:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Noční agent",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Nočný agent",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Night Agent",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Night Agent 2",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "nocni",
+    "agent",
+    "nocny",
+    "night",
+    "2"
+   ],
+   "year": 2023,
+   "season": 2,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 51
+  },
+  "files": [
+   {
+    "n": "Noční agent S02E01 Sledování telefonu.mkv",
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01.mp4",
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 - Sledování telefonu.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 1080p CZ Sledování telefonu.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "Noční agent - S02E01 - Sledování telefonu cz.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "Noční agent_S02E01_Sledování telefonu.mp4",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E01-CZ.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E03.mp4",
+    "len": 3371,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E05.mp4",
+    "len": 3138,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E02.mp4",
+    "len": 2896,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E04.mp4",
+    "len": 2890,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E06.mp4",
+    "len": 2976,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E07.mp4",
+    "len": 2754,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E08.mp4",
+    "len": 2736,
+    "ok": false
+   },
+   {
+    "n": "Noční agent The Night Agent 2023 HD CZ Dabing S01E09.mp4",
+    "len": 2710,
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E02-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E03-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E04-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E05-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E06-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E07-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E09-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E08-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-The Night Agent.2025-S02E10-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent S02E06 Dobrý agent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent S02E06 - Dobrý agent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent S02E06 1080p CZ Dobrý agent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent - S02E06 - Dobrý agent cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent_S02E06_Dobrý agent.mp4",
+    "ok": false
+   },
+   {
+    "n": "Noční agent  S01E01 1080p CZ dab.mkv",
+    "len": 3303,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E09 Menší zlo (2023) 1080p CZ Dabing.mkv",
+    "len": 2710,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E08 Návrat (2023) 1080p CZ Dabing.mkv",
+    "len": 2736,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E07 Podávat za studena (2023) 1080p CZ Dabing.mkv",
+    "len": 2754,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E04 Tajemství (2023) 1080p CZ Dabing.mkv",
+    "len": 2890,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E02 Nové volání (2023) 1080p CZ Dabing.mkv",
+    "len": 2896,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E02 1080p CZ Dab.mkv",
+    "len": 2896,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E03 1080p CZ Dab.mkv",
+    "len": 3371,
+    "ok": false
+   },
+   {
+    "n": "Noční agent S01E01 Volání (2023) 1080p CZ Dabing.mkv",
+    "len": 3303,
+    "ok": false
+   },
+   {
+    "n": "Noční agent_S01E04_Tajemství.mp4",
+    "len": 2890,
+    "ok": false
+   },
+   {
+    "n": "Noční agent_S01E05_Loutka.mp4",
+    "len": 3138,
+    "ok": false
+   },
+   {
+    "n": "Noční agent_S01E06_Pochopení.mp4",
+    "len": 2976,
+    "ok": false
+   },
+   {
+    "n": "Noční agent_S01E08_Návrat.mp4",
+    "len": 2736,
+    "ok": false
+   },
+   {
+    "n": "Noční agent_S01E09_Menší zlo.mp4",
+    "len": 2710,
+    "ok": false
+   },
+   {
+    "n": "Noční agent-S01E01-Volání-2023-CZdab-ASBE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent-S01E05-Loutka-2023-CZdab-ASBE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nocni agent-S01E01-cz.mp4",
+    "len": 3303,
+    "ok": false
+   },
+   {
+    "n": "Sue Thomas Agentka FBI-s01e08-Tichá noc (akční krimi) czdab.avi",
+    "ok": false
+   },
+   {
+    "n": "Sue Thomas Agentka FBI s01e08 Tichá noc (akční krimi) czdab.avi",
+    "ok": false
+   },
+   {
+    "n": "Dix Pour Cent (Call My Agent) S02E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dix.pour.cent_Call.My.Agent.S02E01.1080p.WEB-DL.DD_5.1.x264-SbR_VO_MultiSub cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dix pour cent Call My Agent S02E01 1080p WEB DL DD 5 1 x264 SbR VO MultiSub cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S02E01.Call.Tracking.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264 CZ tit.mkv",
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.Call.Tracking.1080p.NF.WEB-DL.H.264-EniaHD.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent S02E01.mkv",
+    "ok": true
+   },
+   {
+    "n": "The Night Agent - S02E01 - Call Tracking cz.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.mkv",
+    "ok": true
+   },
+   {
+    "n": "the.night.agent.s02e01.Call Tracking.480p.mkv",
+    "ok": true
+   },
+   {
+    "n": "Night Agent s02e01 Sledovaní Telefonu 2025 cz dabing.mp4",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.720p.WEB-DL.H.264-[Feranki1980].mp4",
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 3004,
+    "ok": true
+   },
+   {
+    "n": "Suits.S02E01.HDTV.XviD.KWS.avi",
+    "ok": false
+   },
+   {
+    "n": "Agent.Cleanskin.2012.PLSUBBED.DVDRip.XviD-BiDA.avi",
+    "ok": false
+   },
+   {
+    "n": "noc-je-jeste-mlada-2011-cz-zolo.avi",
+    "ok": false
+   },
+   {
+    "n": "Dexter-02x07-Noc,kdy se mi rozsv",
+    "ok": false
+   },
+   {
+    "n": "VP.E10.S02E01.Crimerienska.spojka.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Anger.Management.S02E01.HDTV.XviD-3LT0N.avi",
+    "ok": false
+   },
+   {
+    "n": "Jericho.s02e01.DVDRip.XviD.CZ.MnB.avi",
+    "ok": false
+   },
+   {
+    "n": "Spartacus.S02E01.HDTV.XviD-SYS.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Borgias.S02E01.PROPER.720p.HDTV.x264-ORENJI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suits.S02E01.HDTV.x264-AVS.mp4",
+    "ok": false
+   },
+   {
+    "n": "Falling.Skies.S02E01.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S02E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Falling.Skies.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Suits.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Teen.Wolf.S02E01.HDTV.XviD-3LT0N.avi",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Alphas.S02E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alphas.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S02E01.HDTV.x264-EVOLVE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Flashpoint.S02E01.DVDRip.XviD-NODLABS.avi",
+    "ok": false
+   },
+   {
+    "n": "New.Girl.S02E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S02E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S02E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gossip.Girl.S02E01.720p.WEB-DL.DD5.1.AVC-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Anger.Management.S02E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent - S02E01 CZdab",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent - The Night Agent S02E01 - Sledování telefonu (2025) akční thriller czdab",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.1080p.10bit.WEBRip.6CH.x265",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.Call.Tracking",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent - The Night Agent S02E01 2025 CZ dabing HD.mp4",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent S02E01 CZ Dabing 1080p",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent S02E01 CZ Dabing Full HD",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.1080p.NF.WEBRip.x265-PGW.mkv",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent (S02E01) CZ dabing",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent -Noční agent s02e01 CZdub- A Family Matter",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent S02E01 CZtitulky",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent S02E01 CzTit",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The Night Agent S02E01 Call Tracking 1080p CZ Dabing",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.Call.Tracking.1080p CZ+tit",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.Call.Tracking.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264 CZ tit",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E01.2023.2160p.NF.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-HHWEB",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "The.Night.Agent.S02E06.A.Good.Agent.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent - S02E06 - A Good Agent cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "the.night.agent.s02e06.a.good.agent.720p.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S02E06.A.Good.Agent.720p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX-[Feranki1980].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S01E09.The.Devil.We.Know.720p.NF.WEB-DL.DDP5.1.Atmos.H.264-WDYM.mkv",
+    "len": 2710,
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S03E05 The Isolation Play 1080p NF WEB-DL DD 5 1 Atmos H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S03E05 The Isolation Play 1080p NF WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S03E05 The Isolation Play 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S03E05 The Isolation Play 720p NF WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S03E05 The Isolation Play 1080p NF WEB-DL DDP5 1 Atmos H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.1080p.NF.WEB-DL.H.264-EniaHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.1080p.NF.WEB-DL.DDP5.1.ENG.ITA.Atmos.H264-TheBlackKing.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.720p.NF.WEB-DL.DDP5.1.Atmos.H.264-FLUX-[Feranki1980].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.1080p.NF.WEB-DL.DD.5.1.Atmos.H.264-playWEB-[Feranki1980].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S01E01.The.Call.2160p.10bit.NF.WEB-DL.DDP5.1.HEVC-Vyndros.mkv",
+    "len": 3302,
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S01E05.The.Marionette.2160p.10bit.NF.WEB-DL.DDP5.1.HEVC-Vyndros.mkv",
+    "len": 3138,
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S01E09.The.Devil.We.Know.2160p.10bit.NF.WEB-DL.DDP5.1.HEVC-Vyndros.mkv",
+    "len": 2710,
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.S03E05.The.Isolation.Play.2160p.10bit.NF.WEB-DL.DDP5.1.HEVC-Vyndros.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S01E05 the Marionette 1080p NF WEB-DL DDP5 1 Atmos x264-CMRG.mkv",
+    "len": 3138,
+    "ok": false
+   },
+   {
+    "n": "The Night Agent S01E01 the Call 1080p NF WEB-DL DDP5 1 Atmos x264-CMRG.mkv",
+    "len": 3302,
+    "ok": false
+   },
+   {
+    "n": "The Night Agent - S03E05 - The Isolation Play.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noční agent S02E01 1080p CZ",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01.CZ.WebRip.1080p.10b.HEVC",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. 4K,HD,CZ,SK,ENG,XD",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 CZ DABING 1080p",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 Sledování telefonu byDejv",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 - Sledování telefonu CZ Dabing",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 - Sledování telefonu  .mkv",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. (SubS)",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. beBeHe",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční_agent_S02E01_(2025)_1080p_CZ_Dabing.",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 CZ Dabing 1080p",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01-2025-CZ Dabing",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. Top2026",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent s02e01 CZdab- Night Agent- A Family Matter.(DD).mp4",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 Sledování telefonu",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. Like",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. Be2026",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. - (T.o.P)",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing (B.H.)",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. (Sub)",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. TopKvalita",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01-1080p-2025-CZ Dabing",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01.CZ.WebRip.1080p.10b.HEVC.C4U_Sledování telefonu",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. DvD",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01-10 2025 CZ dab 1080p - Sledování telefonu",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 - Sledování telefonu 1080p CZ Dabing",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. BeKubino",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční Agent S02E01 - Sledování telefonu (by Nexsus)",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02e01 CZdub -Night Agent- A Family Matter",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01.CZ.WebRip.1080p.10b.HEVC.C4U_Sledování telefonu.mkv",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing.",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. (Be)",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. BeBehe",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. CHill",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. BeHe",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing. BeDev2026",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 (2025) 1080p CZ Dabing Top Quality",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent s02e01 CZdab- Night Agent- A Family Matter",
+    "len": 3003,
+    "ok": true
+   },
+   {
+    "n": "Noční agent S02E01 CZ DABING",
+    "len": 3003,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-04T21:29:09.707Z"
  }
 ]

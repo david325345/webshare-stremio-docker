@@ -174,4 +174,45 @@ const mosquito = named('movie', [['Komáří pohár'], ['The Mosquito Bowl']], {
 ok(mosquito, 'Miska_komárov_(The_Mosquito_Bowl)_2026_cz.dab_H264.mkv');
 no(mosquito, 'Miska_komárov_(The_Mosquito_Bowl)_2019_cz.dab_H264.mkv');
 
+// ── report 2026-12-06 ──
+// 1) Dinosaurové (1991, díl 23 min) × The Dinosaurs (2026, 48 min): medián tvoří cizí seriál → délka z TMDB
+const dino = named('series', [['Dinosaurové'], ['Dinosaurs']],
+    { year: 1991, season: 1, episode: 1, epRuntime: 23, sameName: [{ y: 2026, v: 50, c: 'us' }, { ours: true, v: 300, c: 'us' }] });
+const dItems = [
+    ['The Dinosaurs S01E01 Rise 2160p NF WEB-DL DDP5 1 Atmos H 265-XEBEC.mkv', 48],
+    ['The Dinosaurs S01E01 1080p NF WEB-DL DDPA5 1 H 264-Kitsune.mkv', 48],
+    ['The Dinosaurs - S01E01 - Rise.mkv', 48],
+    ['The.Dinosaurs.S01E01.720p.NF.WEB-DL.H264_New-Team_il68k.mkv', 48],
+    ['Dinosauři S01E01 Vzestup.mkv', 48],
+    ['Dinosaurs - S01E01.mkv', 24],
+    ['Dinosaurove_CZ_Dinosaurs_1991_01x01_Straslivy_Megalosaurus.avi', 24],
+    ['Dinosaurus.1x01.Straslivy.megalosaurus.wmv', 22]
+].map(([name, min], i) => ({ f: { ident: `d${i}`, name }, info: { len: min * 60 } }));
+const dBad = S.durationFilter(dino, dItems.filter(it => S.judgeFile(it.f, dino).ok));
+for (const it of dItems) {
+    const okNow = S.judgeFile(it.f, dino).ok && !dBad.has(it.f.ident);
+    assert.strictEqual(okNow, it.info.len < 30 * 60, `${it.f.name}: ${dBad.get(it.f.ident) || S.judgeFile(it.f, dino).reason}`);
+}
+
+// 2) rok v podpisu uploadera na konci názvu není rok vydání
+assert.deepStrictEqual(M.fileYears('The.Night.Agent.S02E01.1080p.WEB.H.264-FLUX-[Feranki1980].mp4'), []);
+assert.deepStrictEqual(M.fileYears('Dobrý voják Švejk. Top2026'), []);
+assert.deepStrictEqual(M.fileYears('Ospalá díra CZ Dabing 1080p. BeDev2026.mkv'), []);
+assert.deepStrictEqual(M.fileYears('Film CZdabing1985.avi'), [1985]);
+assert.deepStrictEqual(M.fileYears('Film DABING2015.avi'), [2015]);
+assert.deepStrictEqual(M.fileYears('Most-spionu2015CZ.avi'), [2015]);
+ok(named('series', [['Noční agent'], ['The Night Agent']], { year: 2023, season: 2, episode: 1 }),
+    'The.Night.Agent.S02E01.1080p.WEB.H.264-FLUX-[Feranki1980].mp4');
+
+// 3) náš víceslovný název hned před naším rokem (jiný rok soubor nenese), ne předložka na začátku
+ok(vietnam, 'Vietnamská válka_S01E05_This Is What We Do_The Vietnam War_2017_HC.titulky.CZ.avi');
+no(vietnam, 'Turning Point The Vietnam War S01E05.mkv');
+no(named('movie', [['V hlavě'], ['Inside Out']], { year: 2015 }), 'Hřebík v hlavě - 2015.avi');
+
+// 4) zkomolený anime název končící "Ii" (normalize × tokens)
+const archdemon = named('series', [["An Archdemon's Dilemma: How to Love Your Elf Bride"],
+    ['Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?', 'anime']],
+    { isAnime: true, year: 2024, season: 1, episode: 3, alEpisode: 3, alSeason: 1 });
+ok(archdemon, 'Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii? - S1E3 CZ JA.mkv');
+
 console.log('opravy: ✓');

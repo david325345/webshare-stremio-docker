@@ -215,4 +215,52 @@ const archdemon = named('series', [["An Archdemon's Dilemma: How to Love Your El
     { isAnime: true, year: 2024, season: 1, episode: 3, alEpisode: 3, alSeason: 1 });
 ok(archdemon, 'Maou no Ore ga Dorei Elf o Yome ni Shitanda ga, Dou Medereba Ii? - S1E3 CZ JA.mkv');
 
+// ── report 2026-12-08 ──
+// 1) starší stejnojmenný seriál je „známější“, dokud náš nemá aspoň 1,5× víc hodnocení (Gone 2026: 36 × 35)
+const gone = v => named('series', [['Gone']], { year: 2026, season: 1, episode: 1, epRuntime: 49,
+    sameName: [{ y: 2018, v: 35, c: 'us' }, { y: 2023, v: 20, c: 'us' }, { ours: true, v, c: 'us' }] });
+no(gone(36), 'Gone S01E01 - 1. epizoda 1080p CZ Dabing.mkv', 'bez roku (starší seriál 2018)');
+no(gone(36), 'The Gone S01E01 1080p AMZN WEB-DL DDP5 1 H 264-FLUX.mkv', 'bez roku (starší seriál 2018)');
+ok(gone(36), 'Gone 2026 S01E01 1080p WEB-DL.mkv');
+ok(gone(60), 'Gone S01E01 - 1. epizoda 1080p CZ Dabing.mkv');   // náš má ≥ 1,5× víc → soubor bez roku je náš
+
+// 2) číslo za názvem + slovo + značka dílu = jiný díl série, ne číslo dílu
+const denD = named('series', [['Apokalypsa: Den D'], ['Apokalypsa', 'franchise', { short: true, full: 'Apokalypsa: Den D' }]],
+    { year: 2024, season: 1, episode: 1 });
+no(denD, 'APOKALYPSA 2. světová válka s01e01.mkv');
+no(denD, 'Apokalypsa: 1. světová válka S01E01 - Vztek 1080p CZ Dabing.mp4');
+no(denD, 'Apokalypsa 1 světová válka  S01E01.mp4');
+ok(denD, 'Apokalypsa Den D S01E01 CZ.mkv');
+const apo2 = named('series', [['Apokalypsa: 2. světová válka'], ['Apokalypsa', 'franchise', { short: true, full: 'Apokalypsa: 2. světová válka' }]],
+    { year: 2009, season: 1, episode: 3 });
+no(apo2, 'Apokalypsa - 1.světová válka 2013 S01E03 (H264-CZ).mp4');
+ok(apo2, 'Apokalypsa: 2. světová válka S01E03 - Šok 1080p CZ Dabing');   // číslo je v našem názvu
+// zůstává: bez značky dílu, slovo řady, závorka za číslem
+const gantz = named('series', [['Gantz']], { year: 2004, season: 1, episode: 9 });
+ok(gantz, 'Gantz - 09 - Kill It.mkv');
+assert.strictEqual(M.subtitleNoise('Simpsonovi 6 řada S06E07.avi', 'Simpsonovi', new Set(['simpsonovi']), 'series'), false);
+const saint = named('series', [['A Tale of the Secret Saint']], { year: 2026, season: 1, episode: 2 });
+ok(saint, '[SubsMix] A Tale of the Secret Saint - 02 (S01E02) - (WEB 1080p AVC x264 AAC 2.0).mkv');
+const kenDeshita = named('series', [['Tensei Shitara Ken Deshita']], { year: 2022, season: 2, episode: 2 });
+ok(kenDeshita, 'Tensei Shitara Ken Deshita 14 (S02E02) SK.mkv');
+
+// 3) pravidlo „délka nesedí na náš seriál“ ukotvené 2 soubory s naším rokem už od 3 souborů s délkou (Payback)
+const payback = named('series', [['Payback']], { year: 2023, season: 1, episode: 1, epRuntime: 57,
+    sameName: [{ y: 2026, v: 5, c: 'th' }, { ours: true, v: 40, c: 'kr' }] });
+const pItems = [
+    ['Payback 2023 S01E01 1080p WEB-DL.mkv', 3409],
+    ['Payback.2023.S01E01.720p.mkv', 3415],
+    ['Payback S01E01 - 1. epizoda CZ Titulky', 2640],
+    ['[Doomdos] - PAYBACK (UNCUT) - 1 [2160p IQ WEB-DL].mkv', 2650]
+].map(([name, len], i) => ({ f: { ident: `p${i}`, name }, info: { len } }));
+const pBad = S.durationFilter(payback, pItems.filter(it => S.judgeFile(it.f, payback).ok));
+assert.deepStrictEqual([...pBad.keys()].sort(), ['p2', 'p3']);
+
+// 5) jednoslovný název za značkou dílu a dalším slovem, před značkou cizí název = díl jiného seriálu
+const cas = named('series', [['Čas'], ['Time']], { year: 2021, season: 1, episode: 1 });
+no(cas, 'Neporazitelný - Invincible S01E01 - Je čas (2021) animovaný akční dobrodružný Sci-Fi thriller czdab.mkv');
+ok(cas, 'Čas S01E01 2021 CZ.mkv');
+assert.strictEqual(M.titleMatches('Strašák.S01E01.The Scarecrow.2026.mkv', 'The Scarecrow', ['Strašák', 'The Scarecrow'], 2026), true);
+assert.strictEqual(M.titleMatches('Čmuchalové S01E01, Bloodhounds (2023).mkv', 'Bloodhounds', ['Čmuchalové', 'Bloodhounds'], 2023), true);
+
 console.log('opravy: ✓');

@@ -76470,6 +76470,587 @@
  },
  {
   "plan": {
+   "sameName": [
+    {
+     "y": 2018,
+     "v": 35,
+     "c": "de",
+     "n": [
+      "gone",
+      "zmizeli"
+     ]
+    },
+    {
+     "y": 2023,
+     "v": 20,
+     "c": "ie",
+     "n": [
+      "the gone"
+     ]
+    },
+    {
+     "ours": true,
+     "v": 36,
+     "c": "uk"
+    }
+   ],
+   "coll": null,
+   "type": "series",
+   "id": "tt39019156:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Gone",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "gone"
+   ],
+   "year": 2026,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 49
+  },
+  "files": [
+   {
+    "n": "Gone 2026 S01E01 720p WEB-DL HEVC x265 BONE.mkv",
+    "len": 2946,
+    "ok": true
+   },
+   {
+    "n": "Gone 2026 S01E01 1080p WEB-DL HEVC x265 BONE.mkv",
+    "len": 2951,
+    "ok": true
+   },
+   {
+    "n": "Gone (2026) - S01E01 - Episode 1 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "len": 2942,
+    "ok": true
+   },
+   {
+    "n": "Gone 2026 S01E02 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E03 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E04 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E06 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.2026.S01E05.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.2026.S01E02.FASTSUB.VOSTFR.WEBRip.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E05 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E04 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E02 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E06 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E03 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "I Am Gone 2026 1080p WEB-DL AAC H 264-HDSWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.2026.S01E04.FASTSUB.VOSTFR.WEBRip.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone.2026.S01E03.FASTSUB.VOSTFR.WEBRip.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone.2026.S01E06.FASTSUB.VOSTFR.WEBRip.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) - S01E02 - Episode 2 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) - S01E03 - Episode 3 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) - S01E04 - Episode 4 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) - S01E05 - Episode 5 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) - S01E06 - Episode 6 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) [HDTV 1080p][Cap.102].mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone (2026) [HDTV 1080p][Cap.103].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tommy Robinson Wheres The Money Gone 2026 1080p HDTV HEVC x265 RMTeam.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nico_Santos_-_One_Day_(I'm_Gonna_Break_Your_Heart)_(Official_Video)_2026.avi",
+    "ok": false
+   },
+   {
+    "n": "People we meet on vacation Un'amore in vacanza (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Rip Soldi sporchi (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Il Falsario (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Internship (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Yoh! Bestie (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "F'Valentines Day (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Brotherhood Stato di paura (2026) iTA-ENG.POR.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "In Viaggio Con Joe (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Swedish Connection (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cortafuego (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Les Orphelins (2026) iTA-ENG.FRE.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "28 Anni Dopo Il Tempio Delle Ossa (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "The End 2026 S01E02 Youre Not Gonna Believe This 1080p WEB-DL AAC H 264-NTb[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Jumpers Un Salto Tra Gli Animali (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Creature luminose (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le Cose Non Dette (2026) iTA-Bluray.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Popularity Game (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Volo notturno per Los Angeles (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Agata Christian Delitto sulle nevi (2026) iTA.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "La desconocida (2026) iTA-SPA.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Office Romance (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Il Mago Del Cremlino Le Origini Di.Putin (2026) iTA-ENG.BluRay.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Il Filo Del Ricatto Dead Man s Wire (2026) iTA-ENG.BluRay.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.01x01.HDTV.CZ.avi",
+    "len": 2584,
+    "ok": false
+   },
+   {
+    "n": "Fairy gone S01E01 Ash-Covered Girl 1080p CR WEB-DL DUAL DDP2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Fairy Gone - S01E01 [x265 1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Gone S01E01 1080p AMZN WEB-DL DDP5 1 H 264-FLUX.mkv",
+    "len": 3081,
+    "ok": false
+   },
+   {
+    "n": "Love.is.Never.Gone.S01E01.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.Girls.The.Long.Island.Serial.Killer.S01E01.Part.One.1080p.NF.WEB-DL.DDP5.1.H.264 CZ tit.mkv",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "Gone Girls The Long Island s01e01 RBB.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone for Good S01E01 Guillaume 720p NF WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2017 S01E01 Pilot 1080p AMZN WEB-DL DDP5 1 H 264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.2017.S01E01.720p.x265-ZMNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "01x01 Staré dobré časy-Days gone bye.mkv",
+    "ok": false
+   },
+   {
+    "n": "01x01 Staré dobré časy-Days gone bye.mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Katrina.Come.Hell.and.High.Water.S01E01.WE.GONNA.RIDE.IT.OUT.LIKE.WE.ALWAYS.DO.1080p.WEB-DL.DDP5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Super Giant Robot Brothers (2022) S01E01 - Gone and Back Again.1080p.H265.EAC3.6CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Walking Dead S01E01 Days Gone Bye 1080p DSNP WEB-DL DDP 5 1 H 264-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Walking Dead S01E01 - Days Gone Bye 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "NCIS Sydney S01E01 Gone Fission REPACK 720p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lets Marry Harry S01E01 Im Gonna Marry Harry 1080p NF WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lets Marry Harry S01E01 Im Gonna Marry Harry 2160p NF WEB-DL DDP5 1 DV HDR H 265-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Baddies Gone Wild Cancun S01E01 720p WEB h264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now That I Can Control Reality With A Mouse Cursor Im Gonna Click Away On The Girls S01E01 SUBFRENCH 720p ADN WEB-DL AAC2.0 x264-Tsundere-Raws.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now That I Can Control Reality With A Mouse Cursor Im Gonna Click Away On The Girls S01E01 SUBFRENCH 1080p ADN WEB-DL AAC2.0 x264-Tsundere-Raws.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.That.I.Can.Control.Reality.With.A.Mouse.Cursor.Im.Gonna.Click.Away.On.The.Girls.S01E01.1080p.UNCENSORED.ADN.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Way Out UK S01E01 Gone Fishing 1080p ALL4 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Way Out UK S01E01 Gone Fishing 1080p ALL4 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Way.Out.UK.S01E01.Gone.Fishing.1080p.ALL4.WEB-DL.AAC2.0.H.264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.That.I.Can.Control.Reality.With.A.Mouse.Cursor.Im.Gonna.Click.Away.On.The.Girls.S01E01.REPACK.1080p.UNCENSORED.ADN.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "ST The Original Series TOS S1E01 Kam se dosud člověk nevydal Cz En (Where No Man Has Gone Before -Cz En tit).mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone,-Baby,-Gone-_-Sbohem,-baby-_-Gone-Baby-Gone-2007,-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Johnny Mathis - Gone, Gone, Gone (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "Everly Brothers - Gone, Gone, Gone (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "True.Blood.S05E10.Gone.Gone.Gone.1080p.WEB-DL.DD5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "David Guetta, Teddy Swims, Tones and I - Gone Gone Gone [Official Music Video].mp4",
+    "ok": false
+   },
+   {
+    "n": "David Guetta, Teddy Swims, Tones and I - Gone Gone Gone [Official Music Video] (2160p_24fps_AV1-128kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone Baby Gone- by pablos32.avi",
+    "ok": false
+   },
+   {
+    "n": "Gone.Baby.Gone.2007.1080p.BrRip.x264.BOKUTOX.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rizzoli.and.Isles.S04E16.Youre.Gonna.Miss.Me.When.Im.Gone.1080p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone.Baby.Gone.2007.720p.BluRay.x264-SiNNERS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone,Baby,Gone 2007 CZdab. - osipka66.avi",
+    "ok": false
+   },
+   {
+    "n": "13 Gone Maggie Gone.avi",
+    "ok": false
+   },
+   {
+    "n": "Gone, Baby, Gone CZ - K, D, M - 84- 2007 Freeman by Stifler.avi",
+    "ok": false
+   },
+   {
+    "n": "Gone baby gone - Cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Dragons.S03E06.Gone.Gustav.Gone.1080p.NF.WEBRip.DD5.1.x264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "4x16.Budu ti scházet, až budu pryč (You're Gonna Miss Me When I'm Gone).avi",
+    "ok": false
+   },
+   {
+    "n": "20x13 Gone Maggie Gone.avi",
+    "ok": false
+   },
+   {
+    "n": "Gone Baby Gone (2007 CZdab)..avi",
+    "ok": false
+   },
+   {
+    "n": "20x13 Gone Maggie Gone.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gone 2026 S01E01",
+    "len": 2945,
+    "ok": true
+   },
+   {
+    "n": "Gone.for.Good.S01E01.FRENCH.WEBRip.x264-ION10",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "Gone S01E01 - 1. epizoda CZ Dabing",
+    "len": 2583,
+    "ok": false
+   },
+   {
+    "n": "Gone for Good S01E01 CZtitulky",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "The Gone S01E01 - 1. epizoda CZ Titulky",
+    "len": 3080,
+    "ok": false
+   },
+   {
+    "n": "Gone.Girls.The.Long.Island.Serial.Killer.S01E01.Part.One.1080p.NF.WEB-DL.DDP5.1.H.264 CZ tit",
+    "len": 2980,
+    "ok": false
+   },
+   {
+    "n": "Gone.for.Good.S01E01.cz.sub.Guillaume.1080p.NF.WEB-DL.DDP5.1.x264-AGLET",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "Gone S01E01 EN.mkv",
+    "len": 2950,
+    "ok": true
+   },
+   {
+    "n": "Cops Gone Bad with Will Mellor S01E01",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "I'll Be Gone in the Dark S01E01 CZtitulky",
+    "len": 3465,
+    "ok": false
+   },
+   {
+    "n": "After_You've_Gone_S1_E1",
+    "len": 1720,
+    "ok": false
+   },
+   {
+    "n": "Gone S01E01 CZdab",
+    "len": 2583,
+    "ok": false
+   },
+   {
+    "n": "The Gone - S1E1 EN",
+    "len": 3033,
+    "ok": false
+   },
+   {
+    "n": "Gone.for.Good.S01E01.cz.sub.Guillaume.1080p.NF.WEB-DL.DUAL.DDP5.1.HDR.HEVC-TEPES",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "Gone S01E01 - 1. epizoda 1080p CZ Dabing.mkv",
+    "len": 2583,
+    "ok": false
+   },
+   {
+    "n": "Gone.Girls.The.Long.Island.Serial.Killer.S01E01.1080p.WEB.h264-EDITH",
+    "len": 2980,
+    "ok": false
+   },
+   {
+    "n": "Gone for Good S01E01 CZ titulky",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "I'll Be Gone in the Dark S01E01 (2020) CZtitulky",
+    "len": 3519,
+    "ok": false
+   },
+   {
+    "n": "The Gone S01E01 CZtitulky",
+    "len": 3037,
+    "ok": false
+   },
+   {
+    "n": "Gone.for.Good.S01E01.cz.sub.Guillaume.720p.NF.WEB-DL.DDP5.1.x264-AGLET",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "Girls Gone Wild: The Untold Story - S1E1 EN",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Gone S1E1 Pilot",
+    "len": 2583,
+    "ok": false
+   },
+   {
+    "n": "Love is Never Gone S01E01",
+    "len": 3616,
+    "ok": false
+   },
+   {
+    "n": "Gone Girls The Long Island Serial Killer S01E01",
+    "len": 2980,
+    "ok": false
+   },
+   {
+    "n": "Fairy gone - S1E1 Ash-Covered Girl JA",
+    "len": 1382,
+    "ok": false
+   },
+   {
+    "n": "Gone.for.Good.S01E01.DUBBED.WEBRip.x264-ION10",
+    "len": 2668,
+    "ok": false
+   },
+   {
+    "n": "The Gone - S1E1 Episode 1 EN",
+    "len": 3080,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-07T21:47:30.513Z"
+ },
+ {
+  "plan": {
    "sameName": null,
    "coll": null,
    "type": "series",
@@ -102376,5 +102957,5067 @@
    }
   ],
   "at": "2026-12-04T21:29:09.707Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt32611496:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Apokalypsa: Den D",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apocalypse: D-Day",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apocalypse, Les débarquements",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apokalypsa",
+     "kind": "franchise",
+     "short": true,
+     "full": "Apokalypsa: Den D"
+    },
+    {
+     "text": "Apocalypse",
+     "kind": "franchise",
+     "short": true,
+     "full": "Apocalypse: D-Day"
+    }
+   ],
+   "allow": [
+    "apokalypsa",
+    "den",
+    "d",
+    "apocalypse",
+    "day",
+    "debarquements"
+   ],
+   "year": 2024,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 53
+  },
+  "files": [
+   {
+    "n": "Les.Revenants.S01E01.FRENCH.PDTV.x264-DEAL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Les Revenants.S01E01.Camille.HDTV.720p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Les-Revenants.S01E01.Camille.HDTV.720p.REPACK.mkv",
+    "ok": false
+   },
+   {
+    "n": "Les Miserables S01E01 720p HDTV x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Spiritpact - S01E01 SK tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Les.Combattantes.S01E01.FRENCH.WEBRip.mp4",
+    "ok": false
+   },
+   {
+    "n": "Les Combattantes S01E01 FRENCH WEBRip.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bidnici-Les.Miserables.S01E01.1080p.WEB-DL.H264.CZ-dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bidnici-Les.Miserables.S01E01.1080p.WEB-DL.H264.CZ-dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Peur Sur Le Lac S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Záhady kouzelných lesů 2023 S01E01 Tropy (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Traitors.BE-FR.Les.Traitres.S01E01.1080p.WEB.h264.ENsubs.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Traitors.CA-FR.Les.Traitres.S01E01.1080p.WEB.h264.ENsubs.mkv",
+    "ok": false
+   },
+   {
+    "n": "Les Randonneuses S01E01 (2023)(SK).mp4",
+    "ok": false
+   },
+   {
+    "n": "le.cheile.s01e01.1080p.web.h264-cbfm[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Spiritpact S01E01 CZ tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Peur.sur.le.lac.S01E01.FRENCH.1080p.WEB.H264-BTT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gomorra.Le.Origini.S01E01.iTA.1080p.WEB-DL.DDP5.1.H264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gomorra.Le.Origini.S01E01.iTALiAN.1080p.WEB.h264-BTM.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gomorra.Le.origini.S01E01.1080p.WEB-DL.ITA.DDP5.1.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gomorra Le origini - S01E01 - Episode 1 cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Les Sentinelles.S01E01 [10Bit] [1080p.WEB-DL.H265.EAC3-AS76-FT] [FR-Lektor PL] [Alusia].mkv",
+    "ok": false
+   },
+   {
+    "n": "Léto 1936 S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le.Code.S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le.Daron.S01E01.FRENCH.1080p.WEB.H264-BOUBA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le.Daron.S01e01.French.Web.H264-Bouba.mp4",
+    "ok": false
+   },
+   {
+    "n": "Les.Evapores.S01e01.French.Web.H264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Le.Scandale.S01e01.Vff.Web.Eac3.5.1.X264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Le.Scandale.S01E01.MULTi.VFF.1080p.WEB.EAC3.5.1.x264-MTLQC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le.Charles.S01e01.French.Ad.Web.H264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Le.Signal.S01e01.French.Web.H264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E01.New.Kid.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Surface.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E01.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Cult-S01E01-WEBRip-[You're-Next].mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Apocalypse 2004.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Bates.Motel.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E01.WebRip.XviD.EngSub-Bruzsy.avi",
+    "ok": false
+   },
+   {
+    "n": "House.of.Lies.S01E12.The.Mayan.Apocalypse.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Deň.D.1.Veľká.výzva.2023.1080p.WEB-DL.SK.mp4",
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa-Deň.D.2.Veľký.útok.2024.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Den D E01 Velká výzva (2024) SK.mp4",
+    "len": 3117,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Den D E02 Velký útok (2024) SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa den D - 01. díl - Velká výzva.mkv",
+    "len": 3121,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa den D - 02. díl - Velký útok.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Den D - 01. díl - Velká výzva.mkv",
+    "len": 3121,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Den D - 02. díl - Velký útok.mkv",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E01.2009.03.31.asf",
+    "ok": false
+   },
+   {
+    "n": "Den D cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "Den-D---CZ-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombies den D přichází cz.webm",
+    "ok": false
+   },
+   {
+    "n": "Zombies.den.D.prichadza.DVDRip cz.avi",
+    "ok": false
+   },
+   {
+    "n": "08.Den D v Pacifiku.avi",
+    "ok": false
+   },
+   {
+    "n": "Válečný - Den D (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E11.2009.06.16.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E12.2009.06.23.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E13.2009.06.30.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E06.2009.05.05.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E08.2009.05.27.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E07.2009.05.19.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E10.2009.06.09.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E09.2009.06.02.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E02.2009.04.07.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E03.2009.04.14.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E05.2009.04.28.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E01.2010.01.05.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E02.2010.01.12.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E04.2010.01.26.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E05.2010.02.02.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E06.2010.02.09.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E07.2010.02.16.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E10.2010.03.09.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S02E13.2010.03.30.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E01.2011.01.13.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E02.2011.01.20.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E03.2011.01.27.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E04.2011.02.03.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E05.2011.02.10.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E06.2011.02.17.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E07.2011.02.24.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E08.2011.03.03.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E09.2011.03.10.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E10.2011.03.17.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E11.2011.03.24.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E12.2011.03.31.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E13.2011.04.07.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S03E14.2012.05.02.Rok.pote.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E04.2012.05.30.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E05.2012.06.06.mp4",
+    "ok": false
+   },
+   {
+    "n": "New Girl - 05x12 - D-Day CZ tit.avi",
+    "ok": false
+   },
+   {
+    "n": "91 Days s01e01.mp4",
+    "ok": false
+   },
+   {
+    "n": "D33P S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "D-Day Dog Company (2019) CZT válečný.mkv",
+    "ok": false
+   },
+   {
+    "n": "d.day.normandy.2014.720p.bluray.hevc.x265.documentary.mkv",
+    "ok": false
+   },
+   {
+    "n": "b.a.l.a.d.b.s01e01.1080p.web.h264-ggez cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Another.Life.2019.S02E10.D-Day.1080p.WEB.H264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Combat Dealers AKA Váleční kšeftaři, S1E04 The D-Day Parachute Jump.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Apocalypse_3D_cz.dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cesta kolem světa za 80 dní - Around the World in 80 Days S01E01(2021) 1080p CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nová holka.s05.e12 - D-Day.avi",
+    "ok": false
+   },
+   {
+    "n": "B-Ď.h S01E01 (L.m.j.d.s) 2022_WEBRip_HEVC_Audio.Cz,Eng_Tit.Cz,Eng,Ro_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "M.d.S S01E01 (D.n.m-P.1) 2023_WEBRip_HEVC_Audio.Eng_Tit.Cz,Eng,Ro_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "D-Day (2013) CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "D.P.S01E01.2021.Netflix.WEB-DL.1080p.HEVC.HDR.DDP-AREY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jeden den S01E01 - One Day S01E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ď.lest S01E01 (Noc hadů) 2009_WEBRip_HEVC_Audio.Cz_Tit.Cz_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "One.Day s01e01 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "R,d.l S01E01 (Zrak k obloze) 2024_WEBRip_HEVC_Audio.Cz_Tit.Cz,Eng,Ro_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "D.day.The.Soldiers.story.s01e02.480p.web.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Den D 6.června 1944_D-Day the Sixth of June (1956) CZ dabing válečný_A&V.mkv",
+    "ok": false
+   },
+   {
+    "n": "D-Day The Normandy Landings  - Bitvy o Evropu S01E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "D-Day.the.Sixth.of.June_Den-D.1956.eng.fra.cze.1080p.bdrip.x264.aac-rht.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zero Day S01E01 Episode 1 1080p NF WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dezertér D.P. S01E01 CZtitulky FullHD 1080p KOR audio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tess z D’Urbervillu S01E01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "D-Day (2019) [BluRay] [720p] [YTS.LT-sk tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suspicious.Minds.S01E06.D-Day.1080p.WEB-DL.DDP5.1.H264-G66.mkv",
+    "ok": false
+   },
+   {
+    "n": "24 Hours To D-Day 2024 1080p BluRay x264-GeneMige.mkv",
+    "ok": false
+   },
+   {
+    "n": "Il cono d'ombra S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "24.Hours.To.D-Day.2024.720p.BluRay.x264.AAC-[YTS.MX].mkv",
+    "ok": false
+   },
+   {
+    "n": "D Day - Bitvy o Evropu S01E01 (720p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Richard Hammonds Workshop S04E06 Deadline for D-Day 1080p DSCP WEB-DL AAC2 0 H 264-playWEB[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Richard.Hammonds.Workshop.S04E08.D-Day.1080p.AMZN.WEB-DL.DDP2.0.H.264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Babymetal -  Live ~Legend I, D, Z Apocalypse~D1 2013.mkv",
+    "ok": false
+   },
+   {
+    "n": "Babymetal -  Live ~Legend I, D, Z Apocalypse~D2 2013.mkv",
+    "ok": false
+   },
+   {
+    "n": "Babymetal -  Live ~Legend I, D, Z Apocalypse~D3 2013.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dug Days S01E01 Squirrel 1080p DSNP WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Kidnapping.Day.S01E01.The.Kidnapping.720p.AMZN.WEB-DL.DDP2.0.H.265-MARK.mkv",
+    "ok": false
+   },
+   {
+    "n": "d-day.lost.films.s01e02.1080p.web.h264-cbfm[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "d-day.lost.films.s01e01.1080p.web.h264-cbfm[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "d-day.lost.films.s01e01.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "d-day.lost.films.s01e02.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nyanko.Days.S01E01.REPACK.1080p.BluRay.Opus2.0.x265-Headpatter.mkv",
+    "ok": false
+   },
+   {
+    "n": "Greatest.Events.of.WWII.in.Colour.S01E06.D-Day.720p.NF.WEB-DL.DDP2.0.H.264-SPiRiT-[Feranki1980].mp4",
+    "ok": false
+   },
+   {
+    "n": "Greatest.Events.of.WWII.in.Colour.S01E06.D-Day.1080p.NF.WEB-DL.DD.2.0.H.264-playWEB-[Feranki1980].mp4",
+    "ok": false
+   },
+   {
+    "n": "Shrinking.S03E03.D-Day.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking.S03E03.D-Day.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "Chuck-1x01-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Emma-1x01-WS-PDTV-(Xvid).avi",
+    "ok": false
+   },
+   {
+    "n": "Incredible Hulk - 1x01 - Return of the Beast (part 1) [vpc].avi",
+    "ok": false
+   },
+   {
+    "n": "Lost-in-Austen-1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Jericho.1x01.Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "Cuckoo.1x01.The.Homecoming.720p.HDTV.x264-FoV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cuckoo.1x01.The.Homecoming.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "Joey 1x01 Joey.avi",
+    "ok": false
+   },
+   {
+    "n": "Terminator - TSCC 1x01 Pilot.MnB.avi",
+    "ok": false
+   },
+   {
+    "n": "Utopia.1x01.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "1x01 The Hills - New City, New Drama.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape [1x01] - Premiere.avi",
+    "ok": false
+   },
+   {
+    "n": "sedme-nebe-1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Posledni-dum-na-levo-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "my-vsichni-skolou-povinni-1x01-prvni-zvoneni.avi",
+    "ok": false
+   },
+   {
+    "n": "Fawlty Towers-1x01-A Touch of Class.avi",
+    "ok": false
+   },
+   {
+    "n": "Krajní-meze-1x01---Králové-písku-1.avi",
+    "ok": false
+   },
+   {
+    "n": "Cestovatel 1x01 sci-fi serial.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Skladiste 13 1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Renegade.CZ.DAB. 1x01.Pilot.(Renegade).dvd-rip.xvid.multidub.sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "Lokal TV 1x01 - Návrat Mravca Mravca.mp4",
+    "ok": false
+   },
+   {
+    "n": "Arch Enemy - My Apocalypse.avi",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.1x01.debut.dvb.xvid-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "1x01 Cartman dostává anální sondu.avi",
+    "ok": false
+   },
+   {
+    "n": "Červený trpaslík - 06x03 Pistolníci z Apokalypsy (Gunmen of the Apocalypse) .avi",
+    "ok": false
+   },
+   {
+    "n": "X-Files 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "Borgiove 1x01 Otrávený kalich.avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy.1x01.Welcome_to_the_Hellmouth.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hranice nemožného 1x01 - Útržky minulosti.avi",
+    "ok": false
+   },
+   {
+    "n": "Atlantis.2013.1x01.The.Earth.Bull.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "atlantis_2013.1x01.the_earth_bull.720p_hdtv_x264-fov.mkv",
+    "ok": false
+   },
+   {
+    "n": "Glee - 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství loňského léta 2-Rok poté-1998-Horor-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Emma-1x01-WS-PDTV-Xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Bukowsky 1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Xena.1x01.Sins.Of.The.Past.dvd-rip.xvid.multidub.sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "Dva_a_pul_chlapa_1x01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_A_žije_důchod_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_A_žijí_Raspiové_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Achillovo_podivné_chování_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Achillův_talent_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Ametystová_horečka_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Bratr_a_sestra_na_celý_život_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Dádo_lže_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Dádo_v_lese_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Den_otců_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Malý_bráška_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "Zero Day 1x01 1080p cz,en,cz tit mkv Episode 1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking.S03E03.D-Day.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking S03E03 D-Day 720p ATVP WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking S03E03 D-Day 720p ATVP WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking.S03E03.D-Day.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking S03E03 D-Day 2160p ATVP WEB-DL DDP5 1 Atmos H 265-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking S03E03 D-Day 720p ATVP WEB-DL DD 5 1 Atmos H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking S03E03 D-Day 2160p ATVP WEB-DL DD 5 1 Atmos H 265-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Inside.D-Day.The.Battle.Of.Normandy.1080p.HDTV.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "D-Day 2013 1080p WEBRip DDP 5 1 10bit H 265-iVy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rent-a-Girlfriend S03E04 D-Day and Girlfriend 1080p CR WEB-DL DUAL DDP2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking.S03E03.D-Day.1080p.ATVP.WEB-DL.ITA.ENG.DDP5.1.Atmos.H.264-G66.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shrinking.S03E03.D-Day.1080p.ATVP.WEB-DL.ITA.ENG.DDP5.1.Atmos.H.265-G66.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mysteries of the Abandoned S13E05 D-Day Castle 1080p DISC WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Mysteries of the Abandoned S13E05 D-Day Castle 1080p DISC WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "This.Farming.Life.S08E12.D.Day.for.Dairy.Farmers.1080p.WEBRip.x264-CBFM.mkv",
+    "ok": false
+   },
+   {
+    "n": "This.Farming.Life.S08E12.D.Day.for.Dairy.Farmers.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "This.Farming.Life.S08E12.D.Day.for.Dairy.Farmers.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Eyewitness D-Day 2019 1080p DSNP WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa den D - 01. díl - Velká výzva.mp4",
+    "len": 3121,
+    "ok": true
+   },
+   {
+    "n": "Dennou_Coil_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy_S01E01_Jednou přišla povodeň.mkv",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy S01E01 Jednou přišla povodeň (2022) CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Doggerland, most mezi Británií a Evropou - Starodávné apokalypsy S1E01 (audio CZ EN,1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy 1x01 Sodoma.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mistri apokalypsy 01x01 - Stara technologie - Vis co prijde.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - válka světů 2019 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Vzestup Hitlera 2011 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitlerův výpad na západ 2020 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler míří na východ 2021 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2.světová válka 2009 S01E01 Agrese v Polsku (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa   2 světová válka 2009 S01E01 Agrese v Polsku (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 1.světová válka 2013 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA 2. světová válka s01e01.mkv",
+    "len": 3124,
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Vzestup Hitlera s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Nikdy nekončící válka s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Stalin s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Hitler míří na východ s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Hitlerův výpad na západ_Apocalypse  Hitler attaque a lOuest (1940) S01E01 (2021) FULL HD CZ SK dabing_R.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Pád Hitlera 2022 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa- H.m.n.v S01E01 (Dobývání životního prostoru) 2021_WEBRip_HEVC_Audio.Cz_Tit.Cz_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa doby bronzové 2023 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy (2021) S01E01(Doggerland) fullHDTV 1080i cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy 2021 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Neandrtálská apokalypsa 2014 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Nejvetsi.apokalypsy.dejin.S01E01.Sodoma.2021.HDTV.1080i.H264.CZ-HDSDI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauří apokalypsa 2022 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Hmyz, který vládne světu 2025 S01E01 Hmyzí apokalypsa (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurs - The final day with David Attenborough (NOVA S49E06 - Dinosaur apocalypse The New Evidence) - Dinosauří apokalypsa 2022 S01E01 (H264-CZ) - Spektrum.mp4",
+    "ok": false
+   },
+   {
+    "n": "X-Men  Apokalypsa - X-Men  Apokalypsa online film 2016.mp4",
+    "ok": false
+   },
+   {
+    "n": "X Men Apokalypsa   X Men Apokalypsa online film (2016)  bombuj.mp4",
+    "ok": false
+   },
+   {
+    "n": "Cerveny.trpaslik.06x03_-_Pistolnici.z.apokalypsy.DVDRip.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.2.Apokalypsa.2004.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "21. Ne apokalypsu.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - apokalypsa cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "10 - Ctvrty jezdec Apokalypsy, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "Android---Apokalypsa-CZ-dabing-Sci-Fi-DobrodruĹľnĂ˝-Drama.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip.by.Nuke.mkv",
+    "ok": false
+   },
+   {
+    "n": "Android-2047-Apokalypsa-2006-Scifi-CZ-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "06x03 Pistolníci z Apokalypsy.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zombie Apokalypsa(La Horde) CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa---CZ-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombie Apokalypsa CZ dabing 2009.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Masakr ve Waco_Waco.American.Apocalypse.S01E01.CZ.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-WDYM.mkv",
+    "ok": false
+   },
+   {
+    "n": "You__Me_and_the_Apocalypse_S01E01_1080p_WEB-DL_DD__5.1_x264-TrollHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.720p.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Techmod] The Seven Deadly Sins - Four Knights of the Apocalypse - S01E01 [AB65281D].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Seven Deadly Sins Four Knights of the Apocalypse S01E01 MULTi 1080p WEB x264 AAC -Tsundere-Raws (NF).mkv",
+    "ok": false
+   },
+   {
+    "n": "You.Me.And.The.Apocalypse.S01E01.720p.x265-ZMNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.WEBRip.x264-ION10.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.La.Guerre.Des.Mondes.1945-1991.S01E01.720p.DSNP.WEB-DL.DDP5.1.H264-SPRITE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Hotel.S01E01.1080p.BluRay.Opus2.0.AV1-Tasokare.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Hotel.S01E01.1080p.BluRay.Opus.2.0.x265-YURASUKA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.World.War.I.S01E01.1080p.WEB.h264-TRB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 1080p ALL4 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "apocalypse.2026.s01e01.1080p.web.h264-sylix.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.HDTV.H264-DARKFLiX.mkv",
+    "len": 3358,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "len": 3358,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.XviD-AFG[EZTVx.to].avi",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 720p HDTV H264-JFF.mkv",
+    "len": 3358,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 720p HDTV H264-JFF[EZTVx.to].mkv",
+    "len": 3358,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "apocalypse.2026.s01e01.1080p.web.h264-TRB.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 720p ALL4 WEB-DL AAC2 0 H 264-JFF.mkv",
+    "len": 3357,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse Bringer Mynoghra World Conquest Starts with the Civilization of Ruin - S01E01 - New Game.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Bringer Mynoghra World Conquest Starts with the Civilization of Ruin S01E01 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Daybreak.2019.S01E01.Josh.vs.the.Apocalypse.Part.1.1080p.NF.WEB-DL.DDP5.1.x264-NTG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.2022.S01E01.1080p.NF.WEB-DL.DDP5.1.x264-NPMS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Waco American Apocalypse 2023 S01E01 2160p NF WEB DL Hybrid HDR DV HEVC DDPA5 1 English HONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse_BREAKER_2_Book_2_of_a_LitRPG_Apocalypse_Apocalypse_BREAKER,_Book_2.m4b",
+    "ok": false
+   },
+   {
+    "n": "The Four Horsemen of the Apocalypse (The Four Horsemen of the Apocalypse) 1962 -cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse BREAKER 3 Book 3 of a LitRPG Apocalypse.m4b",
+    "ok": false
+   },
+   {
+    "n": "The.Seven.Deadly.Sins.Four.Knights.of.the.Apocalypse.S01E03.THE.FOUR.KNIGHTS.OF.THE.APOCALYPSE.1080p.NF.WEB-DL.AAC2.0.H.264.MULTi-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Online_ The Complete Series_ An Apocalypse LitRPG Adventure [B0FB5QDQZN].m4b",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse_BREAKER_3__Book_3_of_a_LitRPG_Apocalypse_[B0GPDLVGX7].m4b",
+    "ok": false
+   },
+   {
+    "n": "Hulk.and.the.Agents.of.S.M.A.S.H.S01E10.Wendigo.Apocalypse.WEB-DL.x264.AAC.mp4",
+    "ok": false
+   },
+   {
+    "n": "aqos-apocalypse.pompeii.2014.webrip.xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Pompeii.2014.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Pompeii.2014.720p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Meteor Apocalypse.avi",
+    "ok": false
+   },
+   {
+    "n": "Android Apocalypsa - ANDROID APOCALYPSE scifi drama dobrodružný cz dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler S01E01.mp4",
+    "len": 3253,
+    "ok": false
+   },
+   {
+    "n": "Starodavne apokalypsy Ancient Apocalypse S01E01 HD 5.1 CZ dabing.mkv",
+    "len": 1963,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E01.mp4",
+    "len": 2640,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa 2. světová válka  S01E01.mp4",
+    "len": 3123,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa 1 světová válka  S01E01.mp4",
+    "len": 3120,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 CZtit V OBRAZE.mkv",
+    "len": 1779,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 CZtit V OBRAZE 720p.mkv",
+    "len": 1779,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E01 CzTit.mp4",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Válka světů S01E01-06 2019 CZ dab 1080p - Propast.mkv",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.2022.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 1963,
+    "ok": false
+   },
+   {
+    "n": "Naked.and.Afraid.Apocalypse.S01E01.480p.x264-mSD.mkv",
+    "len": 5252,
+    "ok": false
+   },
+   {
+    "n": "Nad.ranem-Daybreak_S01E01_Josh.proti.apokalypse-1.cast.1080p.CZdab.mkv",
+    "len": 2744,
+    "ok": false
+   },
+   {
+    "n": "Nad ránem S01E01 Josh proti apokalypse 1.část (2019) 1080p CZ dabing.mkv",
+    "len": 2743,
+    "ok": false
+   },
+   {
+    "n": "Nad ránem S01E01-10 2019 CZ dab 1080p - Josh proti apokalypse 1. část.mkv",
+    "len": 2744,
+    "ok": false
+   },
+   {
+    "n": "The.Seven.Deadly.Sins.Four.Knights.of.the.Apocalypse.S01E01.1080p.WEB.h264-QUiNTESSENCE CZ Titulky.mkv",
+    "len": 1479,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.This.Is.The.Beginning.Of.The.End.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "len": 1813,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.This.Is.The.Beginning.Of.The.End.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "len": 1813,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.This.Is.The.Beginning.Of.The.End.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb[eztv]-cz tit.mkv",
+    "len": 1813,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa den D - 02. díl - Velký útok.mp4",
+    "len": 3148,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Den D - 2 Velký útok (2024) CS EN (1080p).mp4",
+    "len": 3147,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Deň D 01 SKdab",
+    "len": 3117,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa den D - 01 díl - Velká výzva",
+    "len": 3121,
+    "ok": true
+   },
+   {
+    "n": "HNS D-Frag 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "La-Corda-d'Oro-01-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "[OKanime] 91 Days 01 - HD  (Cro-Sub).mp4",
+    "ok": false
+   },
+   {
+    "n": "The King of Fighters Another Day - 01 All Out.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kuroo] DAYS - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Re Stage! Dream Days - 01 [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] 91 Days - 01 [720p] CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Agenti S.H.I.E.L.D. --I--01_Pilot CZ (Cajda).mp4",
+    "ok": false
+   },
+   {
+    "n": "Agenti S.H.I.E.L.D. --II--01 Stíny CZ (Cajda).avi",
+    "ok": false
+   },
+   {
+    "n": "Agenti S.H.I.E.L.D. --III--01 Přírodní zákony CZ (Cajda).avi",
+    "ok": false
+   },
+   {
+    "n": "HNS_91_Days_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] 91 Days - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] 91 Days - 01 [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "91 Days 01 CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "HNS-D-Frag-01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Queen for seven days 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "StarAgile.Trainings.PMP.Certification.Training.Course.E01.Day.01.720p.WEB.x264.AAC2.0-NoGroup.mp4",
+    "ok": false
+   },
+   {
+    "n": "[CatSub] Institut d’espaterrants - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Grand Sumo Highlights 2026 Hatsu Basho Day 01 720p HDTV H 264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa - S1E1 Episode One EN",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa S01E01 CZtitulky",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 1.světová válka 2013 S01E01 (H264-CZ)",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese 1080p CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 1. světová válka S01E01 - Vztek CZ Dabing",
+    "len": 3086,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - CZ",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů - S1E1 La Grande Rupture (1945-1946) CS",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler S01E01 CZdab",
+    "len": 3252,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Hitlerův výpad na západ S01E01 CZdab",
+    "len": 3149,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa doby bronzové S01E01 CZdab",
+    "len": 2764,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E1 Zrození Démona CS",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Druhá svetová vojna S01E01 - CZ",
+    "len": 3120,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - EN",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa S01E01 - 34 dní do konce CZ Titulky",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Top gear apokalypsa - 01x01",
+    "len": 4387,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - Propast 1080p CZ Dabing",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa - S1E1 Who Are These People? EN",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E01",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese 1080p CZ Dabing.mp4",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin S01E01 - CZ",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 1. světová válka S01E01 - Vztek 1080p CZ Dabing.mp4",
+    "len": 3119,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E01 CZ",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Válka světů S01E01-06 2019 CZ dab 1080p - Propast",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E06.2012.06.13.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E07.2012.06.20.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E08.2012.06.27.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E09.2012.07.04.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E10.2012.07.11.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E11.2012.07.18.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E12.2012.07.25.mp4",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E13.2012.08.01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zablesk budoucnosti (FlashForward)-21-Den D (sci-fi 2009) CZ pep.avi",
+    "ok": false
+   },
+   {
+    "n": "den-d-prichazi.avi",
+    "ok": false
+   },
+   {
+    "n": "Everest-Za-hranice-možností.2x03.Den.D.XviD.DVB-HyKR.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "DEN_D.avi",
+    "ok": false
+   },
+   {
+    "n": "07-Den D-Nejvetsi bitvy II. svetove valky cz pep.avi",
+    "ok": false
+   },
+   {
+    "n": "Největší bitvy II.světové války - 07. Den D (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Plny Dum 01x22 Volný den D.J. Tannerové.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombies - Den D přichází - Day of the Dead - CZ dabing - 2008 - 49-.avi",
+    "ok": false
+   },
+   {
+    "n": "Den D-Paříž 2.avi",
+    "ok": false
+   },
+   {
+    "n": "8Letadlová-lod-Enterprise-08---Den-D-v-Pacifiku.avi",
+    "ok": false
+   },
+   {
+    "n": "08 Letadlová loď Enterprise - Den D v Pacifiku.avi",
+    "ok": false
+   },
+   {
+    "n": "Letadlová Loď Enterprise 08 den D V Pacifiku.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombies - Den-D přichází CZ 2008 Horror (PG).avi",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S01E04.2009.04.21.asf",
+    "ok": false
+   },
+   {
+    "n": "Den.D.S04E03.2012.05.23.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bojový plán Speciální operace Operace Irácká svoboda 2003 Příprava na Den D 1943 - dokument.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zombies Den-D přichází (2008) 1080p cz dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bojiská.04.1944-Deň.D-Kiefferov.oddiel.2019.1080p.WEBRip.x264.SK(by.Marecek).mkv",
+    "ok": false
+   },
+   {
+    "n": "Den.D.CZ.Uploaded.By.Bakrabata_B7u3A.avi",
+    "ok": false
+   },
+   {
+    "n": "Den D v detailech (2014) CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Letadlová loď Enterprise - část 8(10) - Den D v Pacifiku.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ošklivka Katka (Den D) (7) I.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nacistické megastavby 2019 S06E06 Americká válka - Den D (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Bitvy o Evropu 2019 S01E01 Den D (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Bitva o bagaz HEVC 037 - Den D.mkv",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E06 Zlomové události - Den D (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Den D (6. červen 1944).mkv",
+    "ok": false
+   },
+   {
+    "n": "Tajemství oceánů 2019 S02E01 Den D (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "N.M S06E03 (Den D) 2019_WEBRip_HEVC_Audio.Cz,Eng_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lovci tanků S01E04 Den D speciál.mkv",
+    "ok": false
+   },
+   {
+    "n": "Záblesk budoucnosti 21_22 - Den D_Setkání s budoucností.avi",
+    "ok": false
+   },
+   {
+    "n": "06x01 Den D.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombies_Den-D_prichazi_(2008)_cz_480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "01x22 Volný den D.J. Tannerové.avi",
+    "ok": false
+   },
+   {
+    "n": "05x12 Den D.avi",
+    "ok": false
+   },
+   {
+    "n": "Den D - Příběh vojáka 2024 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Den D - Příběh vojáka 2024 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "02x18 Den D 1část.avi",
+    "ok": false
+   },
+   {
+    "n": "02x19 Den D 2část.avi",
+    "ok": false
+   },
+   {
+    "n": "WW2 Závod o vítězství 5z6 - 6. června 1944 - Den D (CZ EN,1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Normandie roku 1944 S1E01z3 - Den D a bitva o Francii (audio CZ EN, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse S1E1 Episode One",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.S01E01.1080p.HDTV.H264-CBFM",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel s01e01 CZ- A True Hotel Is Always Storied.TS",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel S01E01 - A True Hotel Is Always Storied - JA",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Starodavne apokalypsy Ancient Apocalypse S01E01 HD 5.1 CZ dabing",
+    "len": 1962,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 - 1. epizoda CZ Titulky",
+    "len": 1776,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E01 CZtit V OBRAZE",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Waco_ American Apocalypse_S01E01_In the Beginning…",
+    "len": 3063,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse - S1E1 This Is The Beginning Of The End EN",
+    "len": 1778,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E01 CzTit",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse - S01E01 - Episode One",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Waco-American.Apocalypse.2023.S01E01.2160p.NF.WEB-DL.Hybrid.HDR.DV.HEVC.DDPA5.1.English-HONE",
+    "len": 3067,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel s01e01- A True Hotel Is Always Storied.TS",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse la 1ère Guerre mondiale S01E01 - CZ",
+    "len": 3119,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse : La 2ème Guerre mondiale S01E01 L’Agression 1080p CZ Dabing.mp4",
+    "len": 3122,
+    "ok": true
+   },
+   {
+    "n": "Now Apocalypse - S1E1 This is the Beginning of the End EN",
+    "len": 1812,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse 1x1",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse S01E01 CZtitulky",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Ancient Apocalypse S01E01 CZtitulky",
+    "len": 1962,
+    "ok": false
+   },
+   {
+    "n": "Waco American Apocalypse S01E01 CZtitulky",
+    "len": 3063,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse : La 2ème Guerre mondiale S01E01 L’Agression 1080p CZ Dabing",
+    "len": 3122,
+    "ok": true
+   },
+   {
+    "n": "Apocalypse.War.of.Worlds.S01E01.720p.HDTV.x264-CBFM",
+    "len": 2637,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.War.of.Worlds.S01E01.2160p.UHDTV.H265-CBFM",
+    "len": 2636,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 CZtit V OBRAZE",
+    "len": 1778,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel S01E01 - JA",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Den D E01 Velká výzva (2024)(Dokumentární - Historický) SK DABING (by FileDropper)",
+    "len": 3116,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Den D E02 Velký útok (2024)(Dokumentární - Historický) SK DABING (by FileDropper)",
+    "len": 3146,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Deň D 02 SKdab",
+    "len": 3147,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Deň D S01 2024 pt2 byDejv",
+    "len": 3146,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Deň D S01 2024 SK pt1 byDejv",
+    "len": 3116,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-07T20:58:22.211Z"
+ },
+ {
+  "plan": {
+   "sameName": [
+    {
+     "y": 2026,
+     "v": 30,
+     "c": "th",
+     "n": [
+      "payback"
+     ]
+    },
+    {
+     "ours": true,
+     "v": 33,
+     "c": "uk"
+    }
+   ],
+   "coll": null,
+   "type": "series",
+   "id": "tt21955290:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Payback",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "payback"
+   ],
+   "year": 2023,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 57
+  },
+  "files": [
+   {
+    "n": "Payback S01E01 (Thajsko, 2026, boys love) CZ Titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 2023 S01E01 1080p WEB-DL HEVC x265 BONE.mkv",
+    "len": 3415,
+    "ok": true
+   },
+   {
+    "n": "Law and Order Special Victims Unit S01E01 Payback 1080p AMZN WEB-DL DD 2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Law.and.Order.Special.Victims.Unit.S01E01.Payback.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Law.and.Order.Special.Victims.Unit.S01E01.Payback.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Renegade.CZ.DAB. 1x08 Payback.avi",
+    "ok": false
+   },
+   {
+    "n": "Batman-Beyond-2-24-Payback.avi",
+    "ok": false
+   },
+   {
+    "n": "[Anime-Ancestors]_Baki_The_Grappler_24_The_Devils_Payback_[x264-AAC][71d65cab].mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback Straight Up - The Director's Cut.mkv",
+    "ok": false
+   },
+   {
+    "n": "WWE.Payback.2015.PPV.WEB-DL.x264-WD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Brooklyn.Nine-Nine.S02E13.Payback.1080p.WEB-DL.DD5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ep-13.Payback.mp4",
+    "ok": false
+   },
+   {
+    "n": "S.W.A.T.-01x16-payback-cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.1080p.WEB.h264-RUMOUR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.1080p.WEB-DL.DD5.1.H.264-FGT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback.Straight.Up.2006.1080p.BluRay.DL.DTS.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "13. Payback.mkv",
+    "ok": false
+   },
+   {
+    "n": "Batman Beyond S02E24 Payback 720p.BluRay.x264-Pahe.in.mkv",
+    "ok": false
+   },
+   {
+    "n": "Miami.Vice.S02E20.Payback.BluRay.1080p.DD5.1.H265-d3g.mkv",
+    "ok": false
+   },
+   {
+    "n": "Flaw - Payback.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback Money and Power S01E04 1080p AMZN WEB DL DDP2 0 H 264 XEBEC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback Money and Power S01E07 1080p AMZN WEB DL DDP2 0 H 264 XEBEC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback Money and Power S01E02 1080p AMZN WEB DL DDP2 0 H 264 XEBEC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback.1999.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": false
+   },
+   {
+    "n": "LUTINEN 4 ✠  KRÁČEJÍCÍ SKÁLA 2 - ODPLATA  2007  (Walking Tall-The Payback  90 min.  Kevin Sorbo, Yvette Nipar).AVI",
+    "ok": false
+   },
+   {
+    "n": "Policejní odznak - s05e06 - Rap Payback.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999.mp4",
+    "ok": false
+   },
+   {
+    "n": "08x12 Pomsta se nevyplácí-Payback´s a witch.avi",
+    "ok": false
+   },
+   {
+    "n": "FBI-02x13-Payback-web-rip-cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback.Straight.Up.2006.DC.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback Straight Up CZ titulky srt.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback Straight Up CZ titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Payback Straight Up CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "1999 Payback TheatrCut.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback-La.Rivincita.di.Porter.1999.1080p.H265.ITA.ENG.AC3.5.1.SUB.ITA.ENG-MIRCrew.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 1080p AUBC WEB-DL AAC 2 0 H 264-PiRaTeS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Batman Beyond - 37 - Payback   [DarkDream].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Widows.Payback.2025.720p.WEBRip.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Widows.Payback.2025.1080p.WEBRip.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Widows.Payback.2025.1080p.WEBRip.x264.AAC-LAMA.mp4",
+    "ok": false
+   },
+   {
+    "n": "Black Lagoon S01E23 Snow White's Payback.mkv",
+    "ok": false
+   },
+   {
+    "n": "Married to Medicine S12E10 Med Gala Payback 1080p AMZN WEB-DL DDP2 0 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Charmed S08E12 Paybacks a Witch 720p BluRay DD2 0 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Neighborhood S01E16 - Welcome to the Big Payback.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chicago PD S05E19 Payback 1080p Web-DL x264-OFT.mkv",
+    "ok": false
+   },
+   {
+    "n": "FX The Series - S1E04 - Payback.m4v",
+    "ok": false
+   },
+   {
+    "n": "Charmed - S8E12 (E168) - Payback's A Witch.avi",
+    "ok": false
+   },
+   {
+    "n": "Earth - Final Conflict - S2E14 - Payback.avi",
+    "ok": false
+   },
+   {
+    "n": "Payback: Money and Power - S1E1 EN",
+    "len": 4049,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E01 (2026, boys love) CZ Titulky",
+    "len": 2618,
+    "ok": false
+   },
+   {
+    "n": "Payback.Money.and.Power.S01E01.1080p.AMZN.WEB-DL.DDP2.0.H.264-XEBEC",
+    "len": 4049,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E01 - 1. epizoda CZ Titulky",
+    "len": 2618,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E01.1080p.STV.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 3409,
+    "ok": true
+   },
+   {
+    "n": "Payback 2023 S01E04 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 2023 S01E05 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 2023 S01E06 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 2023 S01E02 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 2023 S01E03 1080p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 m1080p BluRay x264-GeneMige.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 720p BluRay x264-GeneMige.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback S01E02 (Thajsko, 2026, boys love) CZ Titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback S01E03 (Thajsko, 2026, boys love) CZ Titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback S01E04 (Thajsko, 2026, boys love) CZ Titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback S01E05 (Thajsko, 2026, boys love) CZ Titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback S01E06 (Thajsko, 2026, boys love) CZ Titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 Directors Cut 1080p BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 Theatrical Cut 1080p BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 Theatrical Cut 1080p BluRay HEVC x265 5 1-BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "56. CAC and payback period.mp4",
+    "ok": false
+   },
+   {
+    "n": "Valeries.Home.Cooking.S06E06.Its.Payback.Time.1080p.AMZN.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tune.In.to.the.Midnight.Heart.S01E08.Feelings.Are.Impulsive-Feelings.Can.Escalate-Payback.Achieved.1080p.CR.WEB-DL.DUAL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hunter x Hunter (2011) - S02E59 - Insult x And x Payback [Bluray-1080p][Opus 2.0][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Wars Visions S03E01 The Duel Payback 1080p DSNP WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Wentworth S07E02 Payback 1080p AMZN WEB-DL DDP2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Magnum P I S03E09 The Big Payback 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Wars Visions S03E01 The Duel Payback 2160p DSNP WEB-DL DUAL DDP5 1 DV HDR H 265-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Wicked Attraction S02E05 Payback 1080p AMZN WEB-DL DDP2 0 H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "CSI Miami S04E11 Payback 1080p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Paranormal Payback.m4b",
+    "ok": false
+   },
+   {
+    "n": "Georgie.and.Mandys.First.Marriage.S02E09.Payback.and.a.Partial.Shebang.1080p.HMAX.WEB-DL.ENG.ITA.DDP5.1.H264-TheBlackKing.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Real Housewives of Beverly Hills S01E10 Paybacks A Bitch   Just Ask Your Husband 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Georgie.And.Mandys.First.Marriage.S02E09.Payback.and.a.Partial.Shebang.1080p.WEBRip.DS4K.AV1.Opus.5.1-heTOrico.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chicago P D S05E19 Payback 1080p AMZN WEB-DL DDP5 1 H 264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Rookie Feds S01E17 Payback 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bel-Air S01E07 Paybacks A Bitch 2160p REAL REPACK STAN WEB-DL DDP5 1 H 265-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 2 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 4 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 1 [2160p IQ WEB-DL].mkv",
+    "len": 2619,
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 3 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 5 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 9 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 6 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 8 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 10 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - PAYBACK (UNCUT) - 7 [2160p IQ WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "Physical.100.Italy.S01E05.Hungry.for.Payback.1080p.NF.WEB-DL.DDP5.1.ENG.ITA.H265-TBK.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam SEED S01E18 Payback 1080p FLAC 2 0 AVC REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Brooklyn.Nine.Nine.S02E13.Payback.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Brooklyn.Nine.Nine.S02E13.Payback.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "S.W.A.T. 2017 S01E16 1080p CZ Payback.mkv",
+    "ok": false
+   },
+   {
+    "n": "Major Crimes Unit S01E05 Payback 1080p MY5 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Major Crimes Unit S01E05 Payback 1080p MY5 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Titanic (2012) 01 DVB-TRip CZ - SvE.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.Continental.Drift.2012.PLDUB.MD.TS.XviD-BiDA-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm-s1-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-01.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "01. Zloduch Mollache.rm",
+    "ok": false
+   },
+   {
+    "n": "01.Prorok ktery zmenil Svet (A Propeth changes the World).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 01.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-01- Rozšiřující se spirála.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-01- Potmě.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Hodlate se s tim smirit.avi",
+    "ok": false
+   },
+   {
+    "n": "Zaklinac 01 - Detstvi.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_01_[0B164A9D].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.1).avi",
+    "ok": false
+   },
+   {
+    "n": "Cestománie 01 - Indonesie-sumatra.neni kam spechat.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Experiment Kolonie I.avi",
+    "ok": false
+   },
+   {
+    "n": "01. Po líbánkách.avi",
+    "ok": false
+   },
+   {
+    "n": "6_01-Valkyry_z_Vallhaly_1.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "01 - V hadim hnizde .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Pod palbou .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Navrat ztraceneho syna .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Avalon, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Z masa a kosti .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 01. díl - BUŠENÍ SRDCE.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 01 Hasičák Burák (Rescue Squad Mater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Zla krev_1986_01_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Trestny-prapor_Shtrafbat_2004_cz_dil_01.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.01] Do-Over.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_01_(6F68CC7E).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_01_[720p][F64F0332].mkv",
+    "ok": false
+   },
+   {
+    "n": "[joseole99][Frostii] K-On! - 01 (1280x720 h264 AC3 AAC) [72C908C7].mkv",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_01[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Okna do sveta (Windows on the World).avi",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-01.Vandrovník.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-01-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_01_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "P90X+ 01 - Interval X Plus.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hannibal-01---04-CZ-dabing---axn.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x01 - Hrichy otcu 01. doktor Divny.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x09 - Tajne valky 01. prichod.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x12 - Spider valky 01. klony vazne  nemam v lasce.mp4",
+    "ok": false
+   },
+   {
+    "n": "Policajti z centra (01) - Než řekneš švec.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bokura ga Ita 01 CZ-titulky (by vahrner).avi",
+    "ok": false
+   },
+   {
+    "n": "Neon Genesis Evangelion 01 CZ-titulky (by vahrner).avi",
+    "ok": false
+   },
+   {
+    "n": "Odplata-Payback 1999-(1080p.h264.AC3.6ch)-CZtit.CZ.mkv",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E03.720p.WEBRip.x264-GalaxyTV",
+    "len": 2782,
+    "ok": false
+   },
+   {
+    "n": "Payback 1999 1080p CZ EN MPEG4 x264 DTS AC3 BluRay MKVmerge",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback S01e010 CZ titulky BL.mp4",
+    "len": 4357,
+    "ok": false
+   },
+   {
+    "n": "Payback - Straight Up 2006 CZ tit 480p",
+    "len": 5418,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E02.1080p.STV.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 2788,
+    "ok": false
+   },
+   {
+    "n": "Payback S01e09 CZ tiutlky BL.mp4",
+    "len": 4102,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E02 - 2. epizoda CZ Titulky",
+    "len": 2788,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E06 (2026, boys love) CZ Titulky",
+    "len": 3143,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.720p.WEBRip.800MB.x264-GalaxyRG",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Odplata-Payback 1999-(1080p.h264.AC3.6ch)-CZsrt.CZ.mkv",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E02.720p.WEBRip.x264-GalaxyTV",
+    "len": 2788,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.1080p.WEB.h264-RUMOUR",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E04.720p.WEBRip.x264-GalaxyTV",
+    "len": 2774,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E05.720p.WEBRip.x264-GalaxyTV",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E04 - 4. epizoda CZ Titulky",
+    "len": 3563,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E06.1080p.STV.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 2776,
+    "ok": false
+   },
+   {
+    "n": "Payback - Straight Up 2006 CZ tit",
+    "len": 5418,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.HDRip.XviD.AC3-EVO",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback",
+    "len": 5412,
+    "ok": false
+   },
+   {
+    "n": "Odplata / Payback 1999, CZ.mkv",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback 4K CZ Dabing",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E06 - 6. epizoda CZ Titulky",
+    "len": 3143,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E09 (Thajsko, 2026) CZ Titulky",
+    "len": 4102,
+    "ok": false
+   },
+   {
+    "n": "Odplata-Payback 1999-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback - S1E5 EN",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E04.1080p.STV.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 2774,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.1080p.WEB-DL.DD5.1.H.264-EVO",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback - S1E2 EN",
+    "len": 2788,
+    "ok": false
+   },
+   {
+    "n": "Payback: Money and Power - S1E3 EN",
+    "len": 3854,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E04 (2026, boys love) CZ Titulky",
+    "len": 3563,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E06.720p.WEBRip.x264-GalaxyTV",
+    "len": 2776,
+    "ok": false
+   },
+   {
+    "n": "Payback - Straight Up 2006 CZ titulky 480p SD",
+    "len": 5418,
+    "ok": false
+   },
+   {
+    "n": "Payback.Money.and.Power.S01E02.1080p.AMZN.WEB-DL.DDP2.0.H.264-XEBEC",
+    "len": 3729,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E05 - 5. epizoda CZ Titulky",
+    "len": 3754,
+    "ok": false
+   },
+   {
+    "n": "Payback.Money.and.Power.S01E04.1080p.AMZN.WEB-DL.DDP2.0.H.264-XEBEC",
+    "len": 3793,
+    "ok": false
+   },
+   {
+    "n": "Payback - Odplata",
+    "len": 5824,
+    "ok": false
+   },
+   {
+    "n": "Payback - S1E6 EN",
+    "len": 2776,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E03.1080p.STV.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 2782,
+    "ok": false
+   },
+   {
+    "n": "Payback: Money and Power - S1E4 EN",
+    "len": 3781,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E10 (Thajsko, 2026) CZ Titulky",
+    "len": 4357,
+    "ok": false
+   },
+   {
+    "n": "Payback.Money.and.Power.S01E03.1080p.AMZN.WEB-DL.DDP2.0.H.264-XEBEC",
+    "len": 3854,
+    "ok": false
+   },
+   {
+    "n": "Payback - S1E4 EN",
+    "len": 2774,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E03 (2026, boys love) CZ Titulky",
+    "len": 3148,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E05 (2026, boys love) CZ Titulky",
+    "len": 3754,
+    "ok": false
+   },
+   {
+    "n": "Payback: Straight Up - 2006 EN",
+    "len": 5411,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E03 - 3. epizoda CZ Titulky",
+    "len": 3148,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.WEBRip.XviD.MP3-XVID",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback: Money and Power - S1E9 EN",
+    "len": 3899,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.WEBRip.x264-ION10",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.720p.WEB.h264-RUMOUR",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback.2023.S01E05.1080p.STV.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Odplata-Payback-1999-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "len": 6080,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E08 (Thajsko, 2026) CZ Titulky",
+    "len": 5266,
+    "ok": false
+   },
+   {
+    "n": "Payback.Money.and.Power.S01E07.1080p.AMZN.WEB-DL.DDP2.0.H.264-XEBEC",
+    "len": 3754,
+    "ok": false
+   },
+   {
+    "n": "Payback S01E07 (Thajsko, 2026) CZ Titulky",
+    "len": 4534,
+    "ok": false
+   },
+   {
+    "n": "Payback 2021 1080p.WEBRip.x264.AAC5.1-eng",
+    "len": 5478,
+    "ok": false
+   },
+   {
+    "n": "Payback.2021.1080p.WEBRip.x264-RARBG",
+    "len": 5478,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-07T21:38:19.925Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt13138834:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Čas",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Time",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "cas",
+    "time"
+   ],
+   "year": 2021,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 56
+  },
+  "files": [
+   {
+    "n": "Čas - Time S01E01 2021 CZ dabing.avi",
+    "len": 3039,
+    "ok": true
+   },
+   {
+    "n": "Čas S01E01 (Time)-2021 TVRip CZdab.mkv",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Čas S01E01-03 2021 CZ dab 720p - Epizoda 1.mp4",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Za čárou 2021 CZ Dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čarou 2021 CZ (3GB).mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021 CZ Dabing Novinky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Za čárou(2021)cz-dabing SH.avi",
+    "ok": false
+   },
+   {
+    "n": "Určování času (2021).mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas (2021, CZ dab.).mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou (2021 Akční-Sci-Fi) Cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Za čárou (2021 Akční-Sci-Fi) Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou (2021 Akční-Sci-Fi) Cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021 CZ Dabing (Film by Eduard Eddy).mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jedna.šálka-tisíc.príbehov.1.Z.lásky.k.čaju.2021.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jedna.šálka-tisíc.príbehov.2.Umenie.čaju.2021.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Za carou 2021.mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou (2021) CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021.avi",
+    "ok": false
+   },
+   {
+    "n": "Za čárou (2021) cz 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Za Čárou 2021 CZ DABING HD .mp4",
+    "ok": false
+   },
+   {
+    "n": "Čas (2021 Mysteriozní-thriller-1800p.) cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021 CZ Dabing 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas 2021 FHD 1080p CZ [1312].mkv",
+    "ok": false
+   },
+   {
+    "n": "Cas (2021) 1080p CZ .....1116.....mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou 2021 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas 2021 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jehla v kupce času 2021 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas (2021) 1080p, cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "CALU.2021.1080p.BluRay.MULTi.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas (2021) 1080p, cz dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Čas (2021) 1080p, en, cz dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas 2021 CZ dabing 1080p FHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jehla v kupce času 2021 CZ dabing 1080p FHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Za čárou - Outside the Wire 2021 CZ.dab.avi",
+    "ok": false
+   },
+   {
+    "n": "Za čárou (akční) 2021 HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Cas carodejnic II. (1)(2021) romantické fantasy drama VB .fullHDTV 1080i cz .mkv",
+    "ok": false
+   },
+   {
+    "n": "Cas carodejnic II. (2)(2021) romantické fantasy drama VB .fullHDTV 1080i cz .mkv",
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01 (2021) CZ dab - Loučení.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Kolo času (2021) S01E01 fantasy CZdab 2160p -  Loučení.mkv",
+    "len": 3342,
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01-08 2021 CZ dab 1080p - Loučení.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Neporazitelný - Invincible S01E01 - Je čas (2021) animovaný akční dobrodružný Sci-Fi thriller czdab.mkv",
+    "len": 3043,
+    "ok": false
+   },
+   {
+    "n": "Čas - Time.2021.S01E01.1080p.WEB-DL.DDP5.1.H.264-EniaHD (CZ Audio).mkv",
+    "len": 3044,
+    "ok": true
+   },
+   {
+    "n": "Dalgliesh S01E01-06 2021 CZ dab 720p - Rubáš pro slavíka 1. část.mp4",
+    "len": 2714,
+    "ok": false
+   },
+   {
+    "n": "time.s01e01.480p.hdtv.x264.mkv",
+    "ok": true
+   },
+   {
+    "n": "Time.S01E01.1080p.HDTV.H264-ORGANiC.mkv",
+    "len": 3340,
+    "ok": true
+   },
+   {
+    "n": "Time - S01E01 - Episode 1.mkv",
+    "len": 3337,
+    "ok": true
+   },
+   {
+    "n": "Brian.Coxs.Adventures.in.Space.and.Time.S01E01.Space How Far Can We Go.1080p.HDTV.H264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.101.Scariest.Horror.Movie.Moments.of.All.Time.S01E01.WEBRip.x264-ION10.mp4",
+    "ok": false
+   },
+   {
+    "n": "Peach of Time S01E01 1080p WEB-DL AAC2.0 H.264-FRE3LOV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tsunami Race Against Time S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "A-tím S01E01-Akcia Mexiko 1.časť 1080p.SK dab_GreAndr.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hurricane.Katrina.Race.Against.Time.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tsunami Race Against Time S01E01 The Wave (1080p WEB h264-EDITH).mkv",
+    "ok": false
+   },
+   {
+    "n": "great.hotels.through.time.s01e01.the.savoy.1080p.web.h264-cbfm[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "great.hotels.through.time.s01e01.the.savoy.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "I.May.Be.a.Guild.Receptionist.but.I'll.Solo.Any.Boss.to.Clock.Out.on.Time.S01E01.1080p.BluRay.Dual-Audio.Opus.2.0.x265-YURASUKA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alice.Roberts.Our.Hospital.Through.Time.S01E01.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Alice.Roberts.Our.Hospital.Through.Time.S01E01.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alice Roberts Our Hospital Through Time S01E01 720p HDTV H264-JFF[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Alice Roberts Our Hospital Through Time S01E01 720p HDTV H264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Great.Sage.Ryddel.and.the.Hands.of.Time.S01E01.1080p.AMZN.WEB-DL.JPN.DDP2.0.H.264.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Gecko] The Great Sage Ryddel and the Hands of Time - S01E01 [YTB.WEB-DL 1080P AVC, Opus, M-SUB][3D4BF964].mkv",
+    "ok": false
+   },
+   {
+    "n": "Kamarad Timmy s01e01.Timmyho skladacka Locháč.avi",
+    "ok": false
+   },
+   {
+    "n": "Kamarád Timmy S01E01 CZdab Locháč.mp4",
+    "ok": false
+   },
+   {
+    "n": "Peter.Grill.and.the.Philosophers.Time.S01E01.1080p.WEB.H264-URANiME.mkv",
+    "ok": false
+   },
+   {
+    "n": "Alice Roberts Our Hospital Through Time S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "I May Be a Guild Receptionist, but I'll Solo Any Boss to Clock Out on Time - S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Great Hotels Through Time S01E01 The Savoy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kutil Tim_S01E01_CZ_Chmeli.avi",
+    "ok": false
+   },
+   {
+    "n": "One Day at a Time S01E01 (Ann's Decision).mp4",
+    "ok": false
+   },
+   {
+    "n": "Love Upon a Time S01E01 (Thajsko, 2026, BL) CZ Titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "I May Be a Guild Receptionist, but I'll Solo Any Boss to Clock Out on Time S01E01 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.1x01.debut.dvb.xvid-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "Kutil Tim   1x01   Debut.webm",
+    "ok": false
+   },
+   {
+    "n": "Kutil.Tim.01x01.Debut.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Adventure Time- Side Quests (2026) Season 2 Episode 1- Death Fiction - PrimeWire.mp4",
+    "ok": false
+   },
+   {
+    "n": "Time.After.Time.US.S01E01E02.HDTV.x264-LOL.mkv",
+    "ok": false
+   },
+   {
+    "n": "Time.After.Time.US.S01E01E02.1080p.HDTV.X264-DIMENSION.mkv",
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.1080p.iP.WEB-DL.AAC2.0.H.264-CZ.sub.mkv",
+    "len": 3337,
+    "ok": true
+   },
+   {
+    "n": "Time.2021.S01E01.1080p.iP.WEB-DL.AAC2.0.H.264 CZ tit.mkv",
+    "ok": true
+   },
+   {
+    "n": "Time.2021.S01E01.XviD-AFG.avi",
+    "ok": true
+   },
+   {
+    "n": "Time 2021 S01E01 720p CZ TITULKY - WEB-DL.mkv",
+    "ok": true
+   },
+   {
+    "n": "Time.2021.S01E01.1080p. CZ titulky iP.WEB-DL.AAC2.0.H.264-NTb.mkv",
+    "len": 3337,
+    "ok": true
+   },
+   {
+    "n": "Time.Bandits.S01E01.720p.ATVP.WEBRip.x264-GalaxyTV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas s01e01 top kvalita CZ dabing.mkv",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Čas S01E01 CZdab.mp4",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Čas S01E01 CZ.mkv",
+    "len": 3041,
+    "ok": true
+   },
+   {
+    "n": "Čas.01x01.1080i.HDTV.CZ.mkv",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Čas.01x01.HDTV.CZ.avi",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Čas.01x01.1080i.HEVC.HDTV.CZ.mkv",
+    "len": 3042,
+    "ok": true
+   },
+   {
+    "n": "Pán času S01E01 Rose cz  480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Doctor Who Pán času S01E01 Rose FHD 1080p CZ dab_x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "Todd and the Book of Pure Evil (2010)(CA) S01E01 720p hevc x265 [WD-13].mkv",
+    "ok": false
+   },
+   {
+    "n": "Killer Cases S01E01 The Doctor is Dead 720p AMZN WEB-DL DD 2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Law & Order Toronto Criminal Intent (2024)(CA) S01E01 720p hevc x265 [WD-13].mkv",
+    "ok": false
+   },
+   {
+    "n": "Erica.Una.Detective.Per.Caso.1x01.Prima.Puntata.iTALiAN.720p.WEBRip.AAC.x265-Pir8.mkv",
+    "ok": false
+   },
+   {
+    "n": "Boj-o-čas-01x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Cas.carodejnic-A.Discovery.of.Witches.S01E01.1080p.10bit.BluRay.AC3.x265.HEVC-Silence-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas zločinu S01E01 2017 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Čas zločinu S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cas.carodejnic-A.Discovery.of.Witches.S01E01.1080p.10bit.BluRay.AC3.x265.HEVC-Vyndros-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cas carodejnic-S01E01-cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic_A.Discovery.of.Witches.S01E01.2018.1080p.HDTVRip.H264-CzC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas nádejí S01E01 historický Slovensko 2024.mp4",
+    "ok": false
+   },
+   {
+    "n": "cas.na.zab.s01e01.avi",
+    "ok": false
+   },
+   {
+    "n": "Čas Čarodějnic S01e01 (Fhd,2018 A Discovery Of Witches) Cz -Dg--1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas.nádejí.S1E1.2024.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství S01E01E02 Panika na pyžamové party - Trable v Boulosféře 1080p CZ-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "S01E01 - Je čas.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství - Daleké kraje _ Adventure Time_ Distant Lands S01E01 BMO 1080p.WEB-DL.CZ-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Capo.Rise.To.Power.S01E01.720p.WEB.H264-RVKD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Capo.Rise.To.Power.S01E01.1080p.WEB.H264-RVKD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "S01E01 Kirio Fan Club Caro Kirio (2025) WEBRip 1080p x264 EAC3 JPN SUB ITA - Lullozzo.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cas carodejnic 1x01.mp4",
+    "ok": false
+   },
+   {
+    "n": "01x01-Svědek času - Setba.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic 01x01 CZ DABING.mkv",
+    "ok": false
+   },
+   {
+    "n": "01x01 01x02.Stare dobre casy -  Pach krve.avi",
+    "ok": false
+   },
+   {
+    "n": "01x01 Staré dobré časy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.HDTV.CZ by_UgarE.avi",
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01  CZtit V OBRAZE.mkv",
+    "len": 3337,
+    "ok": true
+   },
+   {
+    "n": "Cas Time S01E01 HD 5.1 CZ dabing.mkv",
+    "len": 3043,
+    "ok": true
+   },
+   {
+    "n": "The Wheel of Time S01E01 CzTit.mp4",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "Time S01E01 CZ TITULKY.mkv",
+    "len": 3327,
+    "ok": true
+   },
+   {
+    "n": "Once Upon a Time (2011) - S01E01 - Pilot (1080p BluRay x265 ImE).mkv",
+    "len": 2616,
+    "ok": false
+   },
+   {
+    "n": "The.Wheel.of.Time.S01E01.mkv",
+    "len": 3245,
+    "ok": false
+   },
+   {
+    "n": "The Wheel of Time_S01E01_Leavetaking.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Time Bandits S01E01 1080p x265-ELiTE.mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Once Upon a Time.S01E01 Pilot.mkv",
+    "len": 2616,
+    "ok": false
+   },
+   {
+    "n": "Nemesis_S01E01_A Long Time Coming.mp4",
+    "len": 3394,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S01E01 HD CZ dabing.mp4",
+    "len": 1444,
+    "ok": false
+   },
+   {
+    "n": "Time.Bandits.S01E01.1080p.x265-ELiTE-CZtit.mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Time Bandits S01E01 (2024) 1080p_cz.tit.mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "The.Time.Travelers.Wife.S01E01 CZtit V OBRAZE.mkv",
+    "len": 3031,
+    "ok": false
+   },
+   {
+    "n": "The.Wheel.of.Time.S01E01 CZtit V OBRAZE.mkv",
+    "len": 3245,
+    "ok": false
+   },
+   {
+    "n": "Once.Upon.a.Time.in.Iraq-S01E01-War.mp4",
+    "len": 3570,
+    "ok": false
+   },
+   {
+    "n": "HeliCops - Tím AK 1 S01E01.mp4",
+    "len": 5448,
+    "ok": false
+   },
+   {
+    "n": "Kutil Tim S01E01 CZ Dabing.avi",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Kutil Tim S01E01 (001) (1991 SD) Debut (SƊ).mp4",
+    "len": 1438,
+    "ok": false
+   },
+   {
+    "n": "The Wheel of Time - Kolo času S01E01 Loučení CZdab H265.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Kutil Tim S01E01 CZ Dabing-BeDobi.avi",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Zaklety v case - The Time Travelers Wife S01E01 CZ dabing  1080p.mp4",
+    "len": 2905,
+    "ok": false
+   },
+   {
+    "n": "Once Upon a Time in Wonderland S01E01, CZ titulky - by LED.avi",
+    "len": 2593,
+    "ok": false
+   },
+   {
+    "n": "Bylo, nebylo - Once Upon a Time S01E01 Pilot (2011) CZdab H265.mkv",
+    "len": 2616,
+    "ok": false
+   },
+   {
+    "n": "Zakletý.v.čase.The.Time.Travelers.Wife.S01E01.1080p.CZdab.ANTHIK.mkv",
+    "len": 2905,
+    "ok": false
+   },
+   {
+    "n": "Zakletý v čase ( The Time Traveler&#39;s Wife) - s01e01 - CZ DABING 2022.mp4",
+    "len": 2905,
+    "ok": false
+   },
+   {
+    "n": "Kolo casu The Wheel of Time S01E01 HD 5.1 CZ dabing.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Once.Upon.a.Time.Happily.Never.After.S01E01.SPANISH.WEBRip.x264-ION10.mp4",
+    "len": 1748,
+    "ok": false
+   },
+   {
+    "n": "Time.Bandits.S01E01.1080p.10bit.WEBRip.AAC.6CH.x265.HEVC-PSA (CzTitulky).mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Adventure.Time.Side.Quests.S01E01.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 678,
+    "ok": false
+   },
+   {
+    "n": "Cas na dobrodruzstvi Daleke kraje Adventure Time Distant Lands S01E01 HD CZ dab.mkv",
+    "len": 2592,
+    "ok": false
+   },
+   {
+    "n": "Winning.Time.The.Rise.of.the.Lakers.Dynasty.S01E01.720p.WEB.x265-MiNX.mkv",
+    "len": 3548,
+    "ok": false
+   },
+   {
+    "n": "Adventure.Time.Fionna.and.Cake.S01E01.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 1508,
+    "ok": false
+   },
+   {
+    "n": "Winning.Time.The.Rise.of.the.Lakers.Dynasty.S01E01 CZtit V OBRAZE 1080p.mkv",
+    "len": 3548,
+    "ok": false
+   },
+   {
+    "n": "Adventure Time with Finn and Jake (Čas na dobrodružství) S01E01 CzDab.avi",
+    "len": 685,
+    "ok": false
+   },
+   {
+    "n": "The.Time.Traveler&#39;s.Wife.S01E01.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 3031,
+    "ok": false
+   },
+   {
+    "n": "The.Time.Traveler&#39;s.Wife.S01E01.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.mkv",
+    "len": 3031,
+    "ok": false
+   },
+   {
+    "n": "Rukojmí ve tmě S01E01 thriller Dánsko 2017 CZ DABING.mkv",
+    "len": 2541,
+    "ok": false
+   },
+   {
+    "n": "Angry.Birds.Toons.S01E01.Chuck.Time.720p.Web-DL.AAC2.0.H.264-HERO.mkv",
+    "len": 167,
+    "ok": false
+   },
+   {
+    "n": "Na místě činu Zabiják z Times Square - Crime Scene The Times Square Killer S01E01 CZ 1080p - kst.mkv",
+    "len": 2860,
+    "ok": false
+   },
+   {
+    "n": "Turn.of.the.Tide.S01E01.720p.WEB.h264-EDITH CZ Titulky.mkv",
+    "len": 2843,
+    "ok": false
+   },
+   {
+    "n": "Invincible.2021.S01E01.Its.About.Time.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "len": 2851,
+    "ok": false
+   },
+   {
+    "n": "Adventure.Time.Distant.Lands.S01E01.BMO.720p.HMAX.WEB-DL.DD5.1.H.264-CtrlHD.mkv",
+    "len": 2700,
+    "ok": false
+   },
+   {
+    "n": "The.Wheel.of.Time.S01E01.Leavetaking.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mp4",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "Rukojmí ve tmě - Gidseltagningen S01E01 - Episoda 1 (2017) thriller czdab.mkv",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Zmizím ve tmě S01E01 - Murder Habit (2020) dokumentární krimi cztit.mkv",
+    "len": 3466,
+    "ok": false
+   },
+   {
+    "n": "Láska bez tíže S01E01 1080p WEB KOR 2CH x264-MUJ CZ titulky.mkv",
+    "len": 4472,
+    "ok": false
+   },
+   {
+    "n": "Scarpetta S01E01 Bridge of Time Part One 2160p AMZN WEB-DL DDP5 1 Atmos H 265-RAWR.mkv",
+    "len": 3282,
+    "ok": false
+   },
+   {
+    "n": "Láska bez tíže S01E01 1080p 10bit WEBRip KOR 2CH x265-MUJ CZ titulky.mkv",
+    "len": 4472,
+    "ok": false
+   },
+   {
+    "n": "Láska bez tíže S01E01 720p 10bit WEBRip KOR 2CH x265-MUJ CZ titulky.mkv",
+    "len": 4472,
+    "ok": false
+   },
+   {
+    "n": "Sons.of.Anarchy.S01E01.1080p.10bit.BluRay.AAC.x265.HEVC-ImE (CzTitulky).mkv",
+    "len": 3432,
+    "ok": false
+   },
+   {
+    "n": "Vzteklí motoristé S01E01-08 2023 CZ dab 1080p - Uhni s tim autem.mkv",
+    "len": 1333,
+    "ok": false
+   },
+   {
+    "n": "Dark.(2017).S01E01.1080p.10bit.NF.WEBRip.DDP5.1.x265.HEVC-ImE (CzTitulky).mkv",
+    "len": 3091,
+    "ok": false
+   },
+   {
+    "n": "The.West.Wing.S01E01.1080p.10bit.AMZN.WEB-DL.E-AC3.x265.HEVC-ImE (CzTitulky).mkv",
+    "len": 2567,
+    "ok": false
+   },
+   {
+    "n": "Once.Upon.a.Time.Happily.Never.After.S01E01.If.You.Dont.Come.Back.1080p.NF.WEB-DL.DDP5.1.Atmos.x264-TEPES CZ Titulky.mkv",
+    "len": 1748,
+    "ok": false
+   },
+   {
+    "n": "Čas S01E01-03 2021 CZ dab 720p - Epizoda 1",
+    "len": 3041,
+    "ok": true
+   },
+   {
+    "n": "Čas čarodějnic S01E01 - 1. epizoda CZ Dabing",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas zabíjet - S1E1 Episode 1 CS",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic - S1E1 Episode 1 CS",
+    "len": 2691,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01 CZ-dabing,Drama,Fantasy,Romantický,2018",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 - Epizoda 1 (2018) fantasy romantický czdab",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas - S1E1 CS",
+    "len": 3041,
+    "ok": true
+   },
+   {
+    "n": "Čas čarodějnic fantasy V.B.2018.s01e01.1080p.hdtv.HEVC.2.0.CZ.77 STEN.ok",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství: Fionna a Cake S01E01 - 1. epizoda CZ Dabing",
+    "len": 1445,
+    "ok": false
+   },
+   {
+    "n": "Čas volá tvé jméno - S1E1 KO",
+    "len": 2774,
+    "ok": false
+   },
+   {
+    "n": "Čas Čarodějnic S01E01 - CZ DABING",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Cas.nadeji.S01E01",
+    "len": 3357,
+    "ok": false
+   },
+   {
+    "n": "Čas zabíjet S01E01 (CZ Dabing) 1080P",
+    "len": 2645,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01-08 2018 CZ dabing 1080p FHD - Epizoda 1",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 - CZ TITULKY",
+    "len": 2691,
+    "ok": false
+   },
+   {
+    "n": "Čas zabíjet - S01E01 - Episode 1",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružstvá: Fionna a Cake - S1E1 Fionna Campbell CS",
+    "len": 1445,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství: Daleké kraje - S1E1 BMO CS",
+    "len": 2552,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 - CZ DABING",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 1080p CZ",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství - S1E1 Panika Na Pyžamové Party CS",
+    "len": 684,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01 CZ Dabing 1080p FULL HD",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.HDTV.CZ",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01 CZ DABING",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic - S1E1 Episode 1 EN",
+    "len": 2691,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01-08 2018 CZ dab - Epizoda 1",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.HDTV.CZ by_UgarE",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství - S1E1 Panika na pyžamové party CS",
+    "len": 1304,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 CZ DABING",
+    "len": 2691,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství - S1E1 Panika Na Pyžamové Party SK",
+    "len": 651,
+    "ok": false
+   },
+   {
+    "n": "Čas zločinu - S1E1 Episode 1 CS",
+    "len": 2581,
+    "ok": false
+   },
+   {
+    "n": "Cas_carodejnic.S01E01.TVRip.XviD.CZ",
+    "len": 2691,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství Daleké kraje S01E01 1080p CZ",
+    "len": 2587,
+    "ok": false
+   },
+   {
+    "n": "Čas - S1E1 EN",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Čas nádejí S01E01 1080p SK",
+    "len": 3357,
+    "ok": false
+   },
+   {
+    "n": "Storyboti: Čas na odpovědi - S1E1 CS",
+    "len": 1367,
+    "ok": false
+   },
+   {
+    "n": "Čas - S1E1 Episode 1 EN",
+    "len": 3326,
+    "ok": true
+   },
+   {
+    "n": "Čas+čarodejnic+S01E01 CZ-dabing,Drama,Fantasy,Romantický,2018 (JV)",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01.CZ.WebRip.1080p.HEVC",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas+čarodejnic+S01E01 - CZ dabing Drama Fantasy Romantický 2018",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01 byDejv",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 - 1. epizoda 1080p CZ Dabing.mkv",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01.CZ.WebRip.1080p.HEVC.C4U",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodejnic S01E01.CZ.",
+    "len": 2687,
+    "ok": false
+   },
+   {
+    "n": "Čas.čarodějnic.01x01.1080i.HDTV.CZ",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas zločinu - S1E1 The Bank Robbery CS",
+    "len": 2581,
+    "ok": false
+   },
+   {
+    "n": "Time After Time - S01E01 - Pilot",
+    "len": 5018,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S01E01 - Big Time konkurz CZ Dabing",
+    "len": 2765,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.WEBRip.x264-ION10",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Once Upon a Time in Iraq S01E01 War 1080p CZ Dabing",
+    "len": 3545,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S01E01 a 02 CZdab HD",
+    "len": 2765,
+    "ok": false
+   },
+   {
+    "n": "Time (2021) - S01E01 - Episode 1 (1080p AMZN WEB-DL x265 Ghost).mkv",
+    "len": 3340,
+    "ok": true
+   },
+   {
+    "n": "Once Upon a Time - S01E01 Pilot",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Time Mun Wela Tai S01E01",
+    "len": 2909,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush_S01E01_Big Time konkurz, 1_ část",
+    "len": 1443,
+    "ok": false
+   },
+   {
+    "n": "Time Hustler S01E01 CZtitulky",
+    "len": 1968,
+    "ok": false
+   },
+   {
+    "n": "Once Upon a Time in Iraq S01E01 1080p CZ",
+    "len": 3545,
+    "ok": false
+   },
+   {
+    "n": "Time - S1E1 Episode 1 EN",
+    "len": 3326,
+    "ok": true
+   },
+   {
+    "n": "The Wheel of Time S01E01 CZtitulky",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "Týme Zenko, do toho! S01E01 CZtitulky",
+    "len": 1458,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush - S1E1 Big Time Audition (Part 1) CS",
+    "len": 2765,
+    "ok": false
+   },
+   {
+    "n": "Time Flies S01E01 (2026) CZtitulky",
+    "len": 1975,
+    "ok": false
+   },
+   {
+    "n": "Time S01E01 CZtitulky",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Once Upon a Time  S01E01 Pilot",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.720p.cz.sub.WEB-DL.AAC2.0.H.264",
+    "len": 3336,
+    "ok": false
+   },
+   {
+    "n": "Time After Time - S1E1 Pilot EN",
+    "len": 5017,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.720p.iP.WEB-DL.AAC2.0.H.264-BTN",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Time S01E01 (2021) CZ titulky",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Time After Time - S1E1 Pilot + I Will Catch You EN",
+    "len": 5018,
+    "ok": false
+   },
+   {
+    "n": "Týme Zenko, do toho! - S1E1 Vítejte v Přístavu Harmonie, 1. a 2",
+    "len": 1458,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.XviD-AFG",
+    "len": 3326,
+    "ok": true
+   },
+   {
+    "n": "The.Wheel.of.Time.S01E01.cz.sub.Leavetaking.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "The.Wheel.Of.Time.S01E01.cz.sub.2160p.AMZN.WEB-DL.DDPA5.1.HDR.HEVC-MZABI",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "Time After Time - s01e01-02",
+    "len": 5018,
+    "ok": false
+   },
+   {
+    "n": "Time.S01E01.1080p.HDTV.H264-ORGANiC",
+    "len": 3339,
+    "ok": true
+   },
+   {
+    "n": "The.Time.It.Takes.S01E01.cz.sub.One.Minute.in.the.Present.and.Ten.Minutes.in.the.Past.1080p.NF.WEB-DL.DDP5.1.Atmos.x264-AGLET",
+    "len": 800,
+    "ok": false
+   },
+   {
+    "n": "Crime Time S01E01 The Bank Robbery 1080p CZ Dabing",
+    "len": 2582,
+    "ok": false
+   },
+   {
+    "n": "Time of Essence - S1E1 Chapter One: The 1970s EN",
+    "len": 2500,
+    "ok": false
+   },
+   {
+    "n": "Týme Zenko, do toho! - S1E1 CS",
+    "len": 1458,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.CZ titl",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Time.2021.S01E01.1080p.iP.WEB-DL.AAC2.0.H.264 CZ tit",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "The Wheel of Time_S01E01_Leavetaking byDejv",
+    "len": 3342,
+    "ok": false
+   },
+   {
+    "n": "Once Upon a Time.S01E01 Pilot",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.1080p.iP.WEB-DL.AAC2.0.H.264-CZ.sub",
+    "len": 3336,
+    "ok": false
+   },
+   {
+    "n": "Time.S01E01.720p.HDTV.x264-ORGANiC",
+    "len": 3326,
+    "ok": true
+   },
+   {
+    "n": "The Time Travelers Wife S01E01 CZdab",
+    "len": 2904,
+    "ok": false
+   },
+   {
+    "n": "Zaklety v case - The Time Travelers Wife S01E01 CZ dabing  1080p",
+    "len": 2904,
+    "ok": false
+   },
+   {
+    "n": "Time After Time S01E01 - 1. epizoda CZ Titulky",
+    "len": 5017,
+    "ok": false
+   },
+   {
+    "n": "Time After Time 1x1",
+    "len": 5018,
+    "ok": false
+   },
+   {
+    "n": "The Wheel of Time_S01E01_Leavetaking",
+    "len": 3342,
+    "ok": false
+   },
+   {
+    "n": "Time.2021.S01E01.1080p.iP.WEB-DL.AAC2.0.H.264-NTb",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Time switch S01E01 CZtitulky",
+    "len": 2270,
+    "ok": false
+   },
+   {
+    "n": "Time 2021 S01E01 720p CZ TITULKY - WEB-DL",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Time - S1E1 Episode 1 CZ",
+    "len": 3041,
+    "ok": true
+   },
+   {
+    "n": "Time S01E01 (2021) CZtitulky",
+    "len": 3336,
+    "ok": true
+   },
+   {
+    "n": "Čas čarodějnic - S01E01.mkv",
+    "len": 2693,
+    "ok": false
+   },
+   {
+    "n": "Cas.nadeji.S01E01.mkv",
+    "len": 3357,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01.mp4",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Kolo času  S01E01 - Loučení.mp4",
+    "len": 3342,
+    "ok": false
+   },
+   {
+    "n": "Cas carodejnic S01E01 cz.mp4",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Cas.carodejnic.s01e01.1080p.mkv",
+    "len": 2688,
+    "ok": false
+   },
+   {
+    "n": "NEPORAZITELNÝ_S01E01_JE ČAS.mkv",
+    "len": 3043,
+    "ok": false
+   },
+   {
+    "n": "Mentalista_S01E01_Časť 1.mp4",
+    "len": 2593,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 CZ DABING.mkv",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas nádejí S01E01  SK 2024 . ,.mkv",
+    "len": 3357,
+    "ok": false
+   },
+   {
+    "n": "Čas nádejí S01E01   SK  2024 ,.mkv",
+    "len": 3357,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic-S01E01-CZ-dabing.avi",
+    "len": 2693,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 1080p CZ.mkv",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic_S01E01_Díl 1.mkv",
+    "len": 2693,
+    "ok": false
+   },
+   {
+    "n": "Cas_carodejnic.S01E01.TVRip.XviD.CZ.avi",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas nádejí S01E01 historický  Slovensko 2024.mp4",
+    "len": 3357,
+    "ok": false
+   },
+   {
+    "n": "Najvyssi cas S01E01 - 2024.HD.SK.mp4",
+    "len": 2461,
+    "ok": false
+   },
+   {
+    "n": "Cas carodejnic S01E01 (2018) 1080p CZ.mkv",
+    "len": 2695,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01 1080p CZdab 2018.mkv",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Neporazitelný S01E01 CZdab 1080p - Je čas.mkv",
+    "len": 3043,
+    "ok": false
+   },
+   {
+    "n": "Baymax!_S01E01_Cass.mkv",
+    "len": 513,
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01.mp4",
+    "len": 3245,
+    "ok": false
+   },
+   {
+    "n": "Čas na dobrodružství S01E01 CZ dab 720p.mp4",
+    "len": 1365,
+    "ok": false
+   },
+   {
+    "n": "NEPORAZITELNÝ S01E01 - JE ČAS 1080p CZ Dabing.mkv",
+    "len": 3043,
+    "ok": false
+   },
+   {
+    "n": "Ahsoka_S01E01_Část 1.mkv",
+    "len": 3284,
+    "ok": false
+   },
+   {
+    "n": "Neortodoxní_S01E01_1. část.mp4",
+    "len": 3157,
+    "ok": false
+   },
+   {
+    "n": "Zaklety v case - S01E01.mkv",
+    "len": 2905,
+    "ok": false
+   },
+   {
+    "n": "Rím_S01E01_Časť 1.mkv",
+    "len": 3007,
+    "ok": false
+   },
+   {
+    "n": "Zmizení_S01E01_Časť 1.mkv",
+    "len": 2560,
+    "ok": false
+   },
+   {
+    "n": "Sherlock_S01E01_Časť 1.mkv",
+    "len": 5285,
+    "ok": false
+   },
+   {
+    "n": "Tráva_S01E01_Časť 1.mkv",
+    "len": 1821,
+    "ok": false
+   },
+   {
+    "n": "Blackout_S01E01_Časť 1.mkv",
+    "len": 2818,
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01 Loučení.mkv",
+    "len": 3342,
+    "ok": false
+   },
+   {
+    "n": "Dáma_S01E01_Časť 1.mkv",
+    "len": 2978,
+    "ok": false
+   },
+   {
+    "n": "Kolo času_S01E01_Loučení.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Fargo_S01E01_Časť 1.mkv",
+    "len": 4016,
+    "ok": false
+   },
+   {
+    "n": "Hráči_S01E01_Časť 1.mkv",
+    "len": 1729,
+    "ok": false
+   },
+   {
+    "n": "Peacemaker_S01E01_Časť 1.mkv",
+    "len": 2807,
+    "ok": false
+   },
+   {
+    "n": "Sektor_S01E01_Časť 1.mkv",
+    "len": 3022,
+    "ok": false
+   },
+   {
+    "n": "Pán Času s01e01 - Rose.mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "A Discovery of Witches (Čas čarodějnic) S01E01 CzTit.avi",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "La casa de papel S01E01.avi",
+    "len": 2849,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E01 Pilot, část první.mp4",
+    "len": 2541,
+    "ok": false
+   },
+   {
+    "n": "Mestečko Fortitude_S01E01_Časť 1.mkv",
+    "len": 2870,
+    "ok": false
+   },
+   {
+    "n": "Arnold_S01E01_1. část_ Sportovec.mkv",
+    "len": 3791,
+    "ok": false
+   },
+   {
+    "n": "Hilda_cast-s01e01-cz dab.mp4",
+    "len": 404,
+    "ok": false
+   },
+   {
+    "n": "Uzavretý kruh_S01E01_Časť 1.mkv",
+    "len": 3407,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E01 - Pilot, část první.mp4",
+    "len": 2432,
+    "ok": false
+   },
+   {
+    "n": "Red Eye_S01E01_Časť 1.mkv",
+    "len": 2735,
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01 CZ titulky ⭐.mkv",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "Slušný človek_S01E01_Časť 1.mkv",
+    "len": 2452,
+    "ok": false
+   },
+   {
+    "n": "Východní křídlo_S01E01_Časť 1.mkv",
+    "len": 2838,
+    "ok": false
+   },
+   {
+    "n": "This Town_S01E01_Časť 1.mkv",
+    "len": 3476,
+    "ok": false
+   },
+   {
+    "n": "Dva hroby-S01E01_1 část.mkv",
+    "len": 3178,
+    "ok": false
+   },
+   {
+    "n": "Pán-Času-(Doctor-Who) S01E01.mp4",
+    "len": 2656,
+    "ok": false
+   },
+   {
+    "n": "Pak utíkej_S01E01_Časť 1.mkv",
+    "len": 2700,
+    "ok": false
+   },
+   {
+    "n": "Anjel smrti_S01E01_Časť 1.mkv",
+    "len": 2469,
+    "ok": false
+   },
+   {
+    "n": "Bronzová záhrada_S01E01_Časť 1.mkv",
+    "len": 3421,
+    "ok": false
+   },
+   {
+    "n": "Twisted Metal_S01E01_Časť 1.mkv",
+    "len": 1705,
+    "ok": false
+   },
+   {
+    "n": "The Madison_S01E01_Pilotná časť.mkv",
+    "len": 4120,
+    "ok": false
+   },
+   {
+    "n": "Cestovatelia v case S01E01-skdab.mp4",
+    "len": 2437,
+    "ok": false
+   },
+   {
+    "n": "Milá Anglie_S01E01_Časť 1.mkv",
+    "len": 3631,
+    "ok": false
+   },
+   {
+    "n": "A Discovery of Witches, Cas carodejnic S01E01 CZ dabing.mp4",
+    "len": 2692,
+    "ok": false
+   },
+   {
+    "n": "Čas čarodějnic S01E01-08 2018 CZ dab - Epizoda 1.mkv",
+    "len": 2694,
+    "ok": false
+   },
+   {
+    "n": "Boj o čas  S01E01 - 1. epizoda 1080p CZ Dabing.mp4",
+    "len": 2467,
+    "ok": false
+   },
+   {
+    "n": "Škandál po anglicky_S01E01_Časť 1.mkv",
+    "len": 3352,
+    "ok": false
+   },
+   {
+    "n": "La Casa de Papel S01E01 CZtit.mkv",
+    "len": 4855,
+    "ok": false
+   },
+   {
+    "n": "Case Histories S01E01 CZtit V OBRAZE.avi",
+    "len": 3550,
+    "ok": false
+   },
+   {
+    "n": "Živí mrtví_S01E01_Staré dobré časy.mkv",
+    "len": 2716,
+    "ok": false
+   },
+   {
+    "n": "Cestovatelia v case S01E01 1080i SK.avi",
+    "len": 2437,
+    "ok": false
+   },
+   {
+    "n": "Živí mrtví S01E01 - Staré dobré časy.avi",
+    "len": 2670,
+    "ok": false
+   },
+   {
+    "n": "Odložené případy (Cold Case) S01E01 CzDab.mp4",
+    "len": 2586,
+    "ok": false
+   },
+   {
+    "n": "alias Charlie Sheen_S01E01_1_ část.mp4",
+    "len": 5616,
+    "ok": false
+   },
+   {
+    "n": "Sexuálny život vysokoškoláčok_S01E01_Časť 1.mp4",
+    "len": 2976,
+    "ok": false
+   },
+   {
+    "n": "Nudes S01E01  CZ -  Viktor, 1. část.mkv",
+    "len": 1598,
+    "ok": false
+   },
+   {
+    "n": "Městečko Three Pines_S01E01_Časť 1.mkv",
+    "len": 3195,
+    "ok": false
+   },
+   {
+    "n": "Špion mezi přáteli_S01E01_Časť 1.mkv",
+    "len": 3301,
+    "ok": false
+   },
+   {
+    "n": "Terra Nova_S01E01_Genéza, 1_ časť.mp4",
+    "len": 2723,
+    "ok": false
+   },
+   {
+    "n": "Per Elisa Il caso Claps S01E01.mkv",
+    "len": 3289,
+    "ok": false
+   },
+   {
+    "n": "Ricky Gervais Alley Cats S01E01 Lost..mkv",
+    "len": 1049,
+    "ok": false
+   },
+   {
+    "n": "Čas tulipánů-Láska v Instambule(Lale Devri)cz.dab S01E01.avi",
+    "len": 2583,
+    "ok": false
+   },
+   {
+    "n": "Pán času - Doctor Who S01E01 (001) (2005 HD) Rose (SƊ).mp4",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Kolo Času S01E01 HDR 2160p CZ titulky.mkv",
+    "len": 3245,
+    "ok": false
+   },
+   {
+    "n": "Zaklínač - The Witcher S01E01 CZ čast 1.mkv",
+    "len": 3665,
+    "ok": false
+   },
+   {
+    "n": "Magnum S01E01 Na Havaji nešňupejte, druhá část.mp4",
+    "len": 2765,
+    "ok": false
+   },
+   {
+    "n": "Magnum S01E01 Na Havaji nešňupejte, první část.mp4",
+    "len": 2771,
+    "ok": false
+   },
+   {
+    "n": "Únos mimozemšťany na Manahattanu_S01E01_1_ část.mkv",
+    "len": 2265,
+    "ok": false
+   },
+   {
+    "n": "Kolo.času.S01E01.WebRip.1080p.HEVC.CZdab.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Mesto bohů_Boj pokračuje_S01E01_Časť 1.mkv",
+    "len": 2779,
+    "ok": false
+   },
+   {
+    "n": "Svatyně.S01E01.Svatyně-pro-všechny-[1.-část].avi",
+    "len": 2903,
+    "ok": false
+   },
+   {
+    "n": "Dva a pol chlapa_S01E01_Časť 1.mp4",
+    "len": 1318,
+    "ok": false
+   },
+   {
+    "n": "La.casa.de.papel.S01E01.WEB.CZE.mkv",
+    "len": 2919,
+    "ok": false
+   },
+   {
+    "n": "Ahsoka S01E01 Část 1 Mistři a učedníci.mkv",
+    "len": 3284,
+    "ok": false
+   },
+   {
+    "n": "Hříšnice S01e01 1080p CZ En Část I.mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni - Lost - Pilot, část první (S01E01) CZ.mkv",
+    "len": 2541,
+    "ok": false
+   },
+   {
+    "n": "Snabba.Cash.S01E01.1080p.WEB.h264-TRIPEL.mkv",
+    "len": 3093,
+    "ok": false
+   },
+   {
+    "n": "Město stínů_S01E01_Casa Milà – La Pedrera.mkv",
+    "len": 2548,
+    "ok": false
+   },
+   {
+    "n": "Ted_S01E01_Proste povedz áno, 1_ časť.mkv",
+    "len": 1367,
+    "ok": false
+   },
+   {
+    "n": "Ahsoka S01E01 - Část 1 Mistři a učedníci.mkv",
+    "len": 3284,
+    "ok": false
+   },
+   {
+    "n": "Ted S01E01 Řekni prostě ano Část 1.mkv",
+    "len": 1367,
+    "ok": false
+   },
+   {
+    "n": "S01E01 - Ozbrojení a velmi nebezpeční -I.část.avi",
+    "len": 2675,
+    "ok": false
+   },
+   {
+    "n": "Car Masters_ Rust to Riches_S01E01_Outsmarted.mp4",
+    "len": 2260,
+    "ok": false
+   },
+   {
+    "n": "Ricky Gervais - Alley Cats -2026 S01E01 [ENG1080p].mp4",
+    "len": 1049,
+    "ok": false
+   },
+   {
+    "n": "C. B. Strike S01E01 Volání kukačky 1. část.mkv",
+    "len": 3404,
+    "ok": false
+   },
+   {
+    "n": "C. B. Strike S01E01 Volání kukačky 1. část (2017) CZ dab Leg.mkv",
+    "len": 3403,
+    "ok": false
+   },
+   {
+    "n": "Protiúder S01E01-02 Irak 1. a 2. část.mkv",
+    "len": 5321,
+    "ok": false
+   },
+   {
+    "n": "TED 2024 - S01E01 Řekni prostě ano Část 1.mp4",
+    "len": 1367,
+    "ok": false
+   },
+   {
+    "n": "LEGO Star Wars_ Přestavba galaxie_S01E01_Část první.mkv",
+    "len": 1347,
+    "ok": false
+   },
+   {
+    "n": "Zlý americký sen S01E01 1 cast Pritel 1080p.mp4",
+    "len": 2786,
+    "ok": false
+   },
+   {
+    "n": "La Casa de Papel (Money Heist) S01E01 CzTit.mp4",
+    "len": 2848,
+    "ok": false
+   },
+   {
+    "n": "Papirovy dum - La.casa.de.papel-S01E01.CZ.avi",
+    "len": 2919,
+    "ok": false
+   },
+   {
+    "n": "SKT_Legendy kriminalistiky - Stodolovi 1. část (S01E01)_720p.mp4",
+    "len": 1819,
+    "ok": false
+   },
+   {
+    "n": "Forensics.Murder.Case.S01E01.1080p.HDTV.H264-DARKFLiX.mkv",
+    "len": 3487,
+    "ok": false
+   },
+   {
+    "n": "Meda S01E01 - Jen rekni ano 1. 2. cast.avi",
+    "len": 3136,
+    "ok": false
+   },
+   {
+    "n": "City of Shadows_S01E01_Casa Milà - La Pedrera.mp4",
+    "len": 2548,
+    "ok": false
+   },
+   {
+    "n": "Antikvář (Bookish) S01E01 Mírně nažloutlé část 1. CZdab.mkv",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Vrazdy v Are s01e01   Skryté ve sněhu 1  část 2025 cz dabing.mp4",
+    "len": 2109,
+    "ok": false
+   },
+   {
+    "n": "Papírový dům - La casa de papel S01E01 CZ Titulky .mp4",
+    "len": 2853,
+    "ok": false
+   },
+   {
+    "n": "Lost in the West_S01E01_Ep 1 Časť 1.mkv",
+    "len": 2635,
+    "ok": false
+   },
+   {
+    "n": "Dívka z Vatikánu_ Zmizení Emanuely Orlandi_S01E01_1. část.mkv",
+    "len": 3789,
+    "ok": false
+   },
+   {
+    "n": "Živí mrtví (S01E01) Staré dobré časy CZ dabing (2010).avi",
+    "len": 2674,
+    "ok": false
+   },
+   {
+    "n": "Star Trek Hluboký vesmír 9 S01E01 Poslání (část 1).avi",
+    "len": 2708,
+    "ok": false
+   },
+   {
+    "n": "ŽIVÍ MRTVÍ - The Walking Death s01e01 Staré dobré časy.mkv",
+    "len": 4025,
+    "ok": false
+   },
+   {
+    "n": "Svatyně-Sanctuary-S01E01.Svatyně pro všechny, 1. část.CZdab.mp4",
+    "len": 2785,
+    "ok": false
+   },
+   {
+    "n": "Stargate Atlantis - S01E01,02 - Vynoření, část 1 2 CZ.avi",
+    "len": 5071,
+    "ok": false
+   },
+   {
+    "n": "Vraždy v Are_S01E01_Skryté ve sněhu_ 1_ část.mkv",
+    "len": 2109,
+    "ok": false
+   },
+   {
+    "n": "Can.This.Love.Be.Translated.S01E01.NF.x264.1080p.mkv",
+    "len": 3600,
+    "ok": false
+   },
+   {
+    "n": "Vyšetřuje Imma Tataranni S01E01-Léto s prstem-2.část.mkv",
+    "len": 3564,
+    "ok": false
+   },
+   {
+    "n": "cats.eye.2025.s01e01.1080p.web.hevc.x265.rmteam.mkv",
+    "len": 1423,
+    "ok": false
+   },
+   {
+    "n": "Město stínů S01E01 - Casa Milà - La Pedrera CZ  2025.mkv",
+    "len": 2548,
+    "ok": false
+   },
+   {
+    "n": "Dead Boy Detectives_S01E01_The Case of Crystal Palace.mp4",
+    "len": 3385,
+    "ok": false
+   },
+   {
+    "n": "Městečko Twin Peaks S01E01 - 1. část 1080p CZ Dabing.mkv",
+    "len": 5644,
+    "ok": false
+   },
+   {
+    "n": "Husí kůže_ Zmizení_S01E01_Nechoďte do sklepa, část I.mkv",
+    "len": 2696,
+    "ok": false
+   },
+   {
+    "n": "Lovci trolů_ Příběhy z Arkádie_S01E01_Zrození_ 1_ část.mp4",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "Antikvář S01E01-06 2025 CZ dab 720p - Mírně zkreslený 1. část.mp4",
+    "len": 2994,
+    "ok": false
+   },
+   {
+    "n": "Batman The Animated Series - S01E01 - Kočka a dráp 1.část.mkv",
+    "len": 1302,
+    "ok": false
+   },
+   {
+    "n": "Hvězdná brána - Hluboký vesmír 720p CZ S01E01 - Vzduch 1. část.mkv",
+    "len": 2628,
+    "ok": false
+   },
+   {
+    "n": "Kolo času  The Wheel of Time S01E01 CZ Dabing 1080p.mkv",
+    "len": 3343,
+    "ok": false
+   },
+   {
+    "n": "Robin-of-Sherwood-CZ-s01e01-Robin-a-čaroděj-část-2.mkv",
+    "len": 3154,
+    "ok": false
+   },
+   {
+    "n": "Gryf - Der Greif S01E01 Lék na špatné časy Německo 2023.mkv",
+    "len": 3570,
+    "ok": false
+   },
+   {
+    "n": "Robin-of-Sherwood-CZ-s01e01-Robin-a-čaroděj-část-1.mkv",
+    "len": 3126,
+    "ok": false
+   },
+   {
+    "n": "Robin-of-Sherwood-CZ-s01e01-Robin-a-čaroděj-část-2.avi",
+    "len": 3154,
+    "ok": false
+   },
+   {
+    "n": "TED 2024 CZ Dabing   S01E01 Řekni prostě ano Část 1.mp4",
+    "len": 1366,
+    "ok": false
+   },
+   {
+    "n": "Živí mrtví  - (2010) S01E01 CZ dab 1080p - Staré dobré časy.mkv",
+    "len": 2716,
+    "ok": false
+   },
+   {
+    "n": "Ahsoka.S01E01. Část 1 Mistři a učedníci CZ dab (2023).mkv",
+    "len": 3284,
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01 1080p 10bit WEBRip 6CH x265 CZ dabing.mkv",
+    "len": 3244,
+    "ok": false
+   },
+   {
+    "n": "Dva hroby S01E01-03 2025 CZ dab 1080p - 1. část.mkv",
+    "len": 3179,
+    "ok": false
+   },
+   {
+    "n": "Obi-Wan Kenobi  S01E01-06 2022 CZ dab - Část I.mkv",
+    "len": 3149,
+    "ok": false
+   },
+   {
+    "n": "Kolo času S01E01 720p 10bit WEBRip 6CH x265 CZ dabing.mkv",
+    "len": 3245,
+    "ok": false
+   },
+   {
+    "n": "Cold Case  Who Killed JonBenét Ramsey.S01.2024.titl.Macexx.mp4",
+    "len": 10831,
+    "ok": false
+   },
+   {
+    "n": "Hříšnice S01E01-08 2017 CZ dab 1080p - Cora - Část I..mkv",
+    "len": 2781,
+    "ok": false
+   },
+   {
+    "n": "Nudes S01E01-10 2024 CZ dab 1080p - Viktor, 1. část.mp4",
+    "len": 1598,
+    "ok": false
+   },
+   {
+    "n": "SpongeBob S01E01 - HLEDA SE KUCHAR, ODKLIZENI PISKU, CAJ S VEVERKOU.mp4",
+    "len": 1361,
+    "ok": false
+   },
+   {
+    "n": "Strážci zákona: Bass Reeves S01E01 - ČÁST I 1080p CZ Dabing.mkv",
+    "len": 3424,
+    "ok": false
+   },
+   {
+    "n": "Purpurové řeky (2018) S01E01 CZdab.1080p - Poslední hon - 1. část.mkv",
+    "len": 2917,
+    "ok": false
+   },
+   {
+    "n": "Legenda jménem Vox machina_S01E01_Postrach Tal&#39;Dorei - 1_ část.mkv",
+    "len": 1634,
+    "ok": false
+   },
+   {
+    "n": "Živí mrtví S01E01 (001) (2010 FHD) Staré dobré časy (SƊ).mp4",
+    "len": 2716,
+    "ok": false
+   },
+   {
+    "n": "Tut S01E01-03 2015 CZ dab 1080p - První část - Moc.mkv",
+    "len": 5082,
+    "ok": false
+   },
+   {
+    "n": "Obi-Wan Kenobi S01E01 (2022 Full HD) 1. část (SD).mp4",
+    "len": 3149,
+    "ok": false
+   },
+   {
+    "n": "Hunyady - Vzestup Havrana S01E01 (001) (2025 FHD) 1. část (SƊ).mp4",
+    "len": 3318,
+    "ok": false
+   },
+   {
+    "n": "3 mimo_ Příběhy z Arkádie_S01E01_Terra Incognita – 1_ část.mp4",
+    "len": 1399,
+    "ok": false
+   },
+   {
+    "n": "Patience S01E01-06 2025 CZ dabing 1080p FHD - Dívka z Papírové hory 1. část.mp4",
+    "len": 2773,
+    "ok": false
+   },
+   {
+    "n": "Živí-mrtví-I-(1)---Staré-dobré-časy.Zivi-mrtvi-S01E01---Stare-dobre-casy.Lovok.IPTV.AVC.mp4",
+    "len": 2714,
+    "ok": false
+   },
+   {
+    "n": "La.Casa.de.Papel.S01E01.720p.NF.WEB-DL.x265-HETeam.mkv",
+    "len": 2849,
+    "ok": false
+   },
+   {
+    "n": "La Casa De Papel - Papirovy dum S01E01 CZ Titulky 1080p HD.mkv",
+    "len": 2849,
+    "ok": false
+   },
+   {
+    "n": "X-Men (1992) S01E01 - Noc strazcu 1. cast (DVDRip) (CZ dabing).avi",
+    "len": 1275,
+    "ok": false
+   },
+   {
+    "n": "Nad.ranem-Daybreak_S01E01_Josh.proti.apokalypse-1.cast.1080p.CZdab.mkv",
+    "len": 2744,
+    "ok": false
+   },
+   {
+    "n": "Opravdový strach S01E01 Děsivá chodba  1. část (2025) 1080p CZdab H264 .mkv",
+    "len": 2048,
+    "ok": false
+   },
+   {
+    "n": "Živí mrtví S01E01-06 2010 CZ dab 1080p - Staré dobré časy.mkv",
+    "len": 2716,
+    "ok": false
+   },
+   {
+    "n": "Ahsoka S01E01-08 2023 CZ dab - Část 1 Mistři a učedníci.mkv",
+    "len": 3284,
+    "ok": false
+   },
+   {
+    "n": "Ted S01E01 Řekni prostě ano 1.část CZ dabing H264 2024.mkv",
+    "len": 1366,
+    "ok": false
+   },
+   {
+    "n": "JAG (1995) S01E01-Nový život 1. časť 1080p.SK dab [GreAn].mkv",
+    "len": 2827,
+    "ok": false
+   },
+   {
+    "n": "Antikvář S01E01-06 2025 CZ dab 1080p - Lehce omšelý 1. část.mkv",
+    "len": 3045,
+    "ok": false
+   },
+   {
+    "n": "Městečko Three Pines S01E01 - Bílá tma, část 1. 1080p CZ Dabing.mkv",
+    "len": 3196,
+    "ok": false
+   },
+   {
+    "n": "Filmová studia snů S01E01 - Část 1: Tým snů 720p CZ Dabing.mkv",
+    "len": 1309,
+    "ok": false
+   },
+   {
+    "n": "Pán času S01E01 Rose--SciFi,Fantasy,Dobrodružný,Drama,CZ dabing,(Angel).avi",
+    "len": 2655,
+    "ok": false
+   },
+   {
+    "n": "Fantastická výchova S01E01 - ČÁST 101: Jak vychovávat superhrdinu? 1080p CZ Dabing.mkv",
+    "len": 2549,
+    "ok": false
+   },
+   {
+    "n": "Papírový dům (La casa de papel) s01e01 Cz Dabing 1080p (IV@N).mkv",
+    "len": 2919,
+    "ok": false
+   },
+   {
+    "n": "Spider-Man bez hranic S01E01 - Rozdelene svety 1. cast (DVDRip) (CZ dabing).avi",
+    "len": 1232,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-07T19:10:50.864Z"
  }
 ]

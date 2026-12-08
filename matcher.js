@@ -129,7 +129,21 @@ function titleMatches(fileName, name, others, year, maxYear = year ? year + 1 : 
         if (idx > 0 && sig.slice(0, idx).every(t => PREFIX_OK.test(t)) && looksLikeEpisode(fileName)) return true;
         // před názvem přesně náš rok ("2007 Ratatouille", "1995 Se7en", "2020_Šarlatán") – jen rok, ne jiné číslo
         if (idx === 1 && year && sig[0] === String(year)) return true;
-        return !!next && /^(19|20)\d{2}$/.test(next);
+        if (!next || !/^(19|20)\d{2}$/.test(next)) return false;
+        // náš název až za značkou dílu a dalším slovem, před značkou cizí název = název dílu jiného seriálu
+        // ("Neporazitelný - Invincible S01E01 - Je čas (2021)" × Čas); "Strašák.S01E01.The Scarecrow.2026"
+        // a "Čmuchalové S01E01, Bloodhounds (2023)" (název hned za značkou) zůstávají
+        const mi = sig.findIndex(t => /^(s\d{1,2}e\d{1,4}|\d{1,2}x\d{1,4})$/.test(t));
+        if (mi > 0 && mi < idx - 1 && sig.slice(0, mi).some(t => /^[a-z]{2,}$/.test(t))) {
+            const pre = sig.slice(0, mi).join(' ');
+            const own = (others || []).some(o => {
+                if (!o || o === name) return false;
+                const h = afterName(pre, o);
+                return !!h && h.start === 0;
+            });
+            if (!own) return false;
+        }
+        return true;
     }
     // víceslovný název: slova musí jít za sebou ve stejném pořadí (mezery do 3 slov),
     // jinak by "… World 2" sedělo na "… World … Opus 2.0"
@@ -455,7 +469,7 @@ function sequelSeason(rest) {
 // Jedno slovo před ním projde jen jako číslo / značka dílu, poznámka uploadera nebo slovo z plného názvu
 // (i slepené: "Sum1" z "S.U.M.1"; "Terminátor Den zúčtování") – jinak je to cizí titul, který náš zkrácený
 // název jen končí ("Celebrity Crime Scene", "Apokalypsa 2. světová válka", "Otrava - Příběh lásky")
-function shortNameIsNoise(fileName, shortName, fullName) {
+function shortNameIsNoise(fileName, shortName, fullName, allow) {
     const hit = afterName(fileName, shortName);
     if (!hit || hit.start > 1) return true;
     const full = new Set(nameTokens(fullName));
@@ -463,11 +477,35 @@ function shortNameIsNoise(fileName, shortName, fullName) {
         const prev = fileTokens(fileName).filter(t => !STOPWORDS.has(t))[0];
         if (!prevWordOk(prev, full, tokens(fullName || ''))) return true;
     }
+    const hq = afterName(stopAtParen(fileName), shortName);
+    if (hq && numberThenTitle(hq.rest, allow || full)) return true;
     const next = hit.rest.find(t => !(t.length < 2 && /^[a-z]$/.test(t)));
     if (!next) return false;
     if (!/^[a-z]+$/.test(next)) return false;          // číslo, S02E05, 1080p, 2nd …
     if (full.has(next) || TECH_WORDS.has(next) || ROMAN[next]) return false;
     return true;
+}
+
+// Otevírací závorka → značka 'qqstopqq' (konec názvu pro kontroly za názvem)
+function stopAtParen(fileName) {
+    return stripLeadingGroups(fileName).replace(/[([{]/g, ' qqstopqq ');
+}
+
+// Číslo (1–2 číslice) hned za názvem, za ním slovo a do 4 slov za číslem značka dílu = číslo patří k názvu
+// jiného dílu série, ne číslo dílu ("Apokalypsa 2. světová válka S01E01" × Apokalypsa: Den D) – ne když je číslo
+// v našich názvech (allow). Zůstává "Gantz - 09 - Kill It" (bez značky), "Simpsonovi 6 řada S06E07" (slovo řady),
+// "… - 01 (S01E01)" (závorka). rest = tokeny za názvem (závorka = 'qqstopqq')
+const SEASON_WORD = /^(seria|serii|sezony|serie|rady|dilu|dily|chapter|kapitola|vol|staffel|temporada|stagione|seizoen|saison|disk|disc|cd)$/;
+function numberThenTitle(rest, allow) {
+    const num = rest[0];
+    if (!/^\d{1,2}$/.test(num || '') || (allow && (allow.has(num) || allow.has(String(+num))))) return false;
+    const w = rest[1];
+    if (!/^[a-z]{2,}$/.test(w || '') || w === 'qqstopqq' || TECH_WORDS.has(w) || DESC_WORDS.has(w) || SEASON_WORD.test(w) || ROMAN[w]) return false;
+    for (let i = 2; i <= 4 && i < rest.length; i++) {
+        if (rest[i] === 'qqstopqq') return false;
+        if (/^(s\d{1,2}e\d{1,4}|\d{1,2}x\d{1,4})$/.test(rest[i])) return true;
+    }
+    return false;
 }
 
 function prevWordOk(w, full, fullAll) {
@@ -526,7 +564,8 @@ function subtitleNoise(fileName, name, allow, mode) {
         if (TECH_WORDS.has(t) || DESC_WORDS.has(t) || /^\d{3,4}[pi]$/.test(t) || /^[xh]26[45]$/.test(t)) return false;
         if (/^(cz|cze|sk|en|eng)+(dab|dabing|tit|titulky|sub|subs|audio)?$/.test(t)) return false;  // "CZdab", "CZEN", "CZSKEN"
         if (/^s\d{1,2}(e\d{1,4})?$/.test(t) || /^e\d{1,4}$/.test(t) || /^\d{1,2}x\d{1,4}$/.test(t) || /^ep\d*$/.test(t)) return false;
-        if (/^\d+$/.test(t)) { if (series) return false; continue; }                  // film: "Pán prstenů 1 …"
+        // seriál: číslo = díl, kontrola končí – kromě čísla jiného dílu série ("Apokalypsa 2. světová válka S01E01")
+        if (/^\d+$/.test(t)) { if (series) return numberThenTitle(hit.rest.slice(i), allow); continue; }   // film: "Pán prstenů 1 …"
         if (t === 'aka') continue;                                                     // "Crá AKA Boglands S02E01"
         // "Vykoupení z věznice Shawshank - The Shawshank Redemption více (1994)" – odkaz "více" ze stránky uploadera
         if (t === 'vice' && (rest6[i + 1] === 'qqstopqq' || /^(19|20)\d{2}$/.test(rest6[i + 1] || ''))) continue;

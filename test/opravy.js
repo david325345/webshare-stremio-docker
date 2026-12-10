@@ -263,4 +263,29 @@ ok(cas, 'Čas S01E01 2021 CZ.mkv');
 assert.strictEqual(M.titleMatches('Strašák.S01E01.The Scarecrow.2026.mkv', 'The Scarecrow', ['Strašák', 'The Scarecrow'], 2026), true);
 assert.strictEqual(M.titleMatches('Čmuchalové S01E01, Bloodhounds (2023).mkv', 'Bloodhounds', ['Čmuchalové', 'Bloodhounds'], 2023), true);
 
+// ── report 2026-12-10 ──
+// a) rok i za značkou pokračování; b) číslo 2–9 + značka jiné sezóny = název pokračování
+const whiteAlbum = named('series', [['White Album'], ['White Album I', 'anime']], { year: 2009, season: 1, episode: 1, alEpisode: 1, isAnime: true });
+no(whiteAlbum, 'White Album 2 2013 S01E01-[1080p][BDRIP][x265.OPUS].mkv', 'rok nesedí (2013)');
+no(whiteAlbum, 'White Album 2 - S1E1 White Album JA', 'jiný díl série');
+ok(whiteAlbum, 'White Album - S1E1 White Album JA');
+const blackadder = named('series', [['Černá zmije'], ['The Black Adder']], { year: 1983, season: 1, episode: 1 });
+no(blackadder, 'Černá zmije III - S01E01 - Vůl a volby', 'jiný díl série');
+ok(blackadder, 'Černá zmije S01E01 - Věštba.avi');
+// zůstává: číslo = sezóna, číslo v našich názvech, číslo = hledaná sezóna
+ok(named('series', [['Simpsonovi']], { year: 1989, season: 6, episode: 7 }), 'Simpsonovi 6 S06E07.avi');
+const wa2 = named('series', [['White Album 2'], ['White Album', 'franchise', { short: true, full: 'White Album 2' }]], { year: 2013, season: 1, episode: 1 });
+ok(wa2, 'White Album 2 - S1E1 White Album JA');
+no(named('series', [['Mushoku Tensei']], { year: 2021, season: 2, episode: 1 }), 'Mushoku Tensei 2 S01E01 1080p.mkv', 'jiná sezóna (S1)');   // jako dřív, ne „jiný díl série“
+// posun AniListu v 1. sezóně (prolog „00“): franšíza bez absolutního čísla, S01Exx podle TMDB, holé číslo pod anime názvem podle AniListu
+const dragonRaja = named('series', [['Dragon Raja'], ['Dragon Raja -The Blazing Dawn-', 'anime']],
+    { year: 2024, season: 1, episode: 1, alEpisode: 2, isAnime: true });
+no(dragonRaja, '[SubsPlease] Dragon Raja - 02 (1080p) [9C00EFC9].mkv');
+no(dragonRaja, 'dragon.raja.the.blazing.dawn.s01e02.1080p.web.h264-kawaii[EZTVx.to].mkv');
+ok(dragonRaja, '[SubsPlease] Dragon Raja - 01 (1080p) [ACB040BF].mkv');
+ok(dragonRaja, 'dragon.raja.the.blazing.dawn.s01e01.1080p.web.h264-kawaii.mkv');
+ok(dragonRaja, 'Dragon Raja -The Blazing Dawn- 02 [1080p].mkv');
+// beze změny: absolutní číslo v pozdější sezóně (One Piece) a rozdělená sezóna
+ok(named('series', [['One Piece']], { year: 1999, season: 22, episode: 10, alEpisode: 1094, isAnime: true }), '[SubsPlease] One Piece - 1094 (1080p).mkv');
+
 console.log('opravy: ✓');

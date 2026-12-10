@@ -108019,5 +108019,5091 @@
    }
   ],
   "at": "2026-12-07T19:10:50.864Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt1356884:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "White Album",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "WHITE ALBUM: Discografía de Recuerdos",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "White Album I",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "white",
+    "album",
+    "discografia",
+    "de",
+    "recuerdos",
+    "i"
+   ],
+   "year": 2009,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "White Album 2 2013 S01E01-[1080p][BDRIP][AV1.OPUS].mkv",
+    "len": 1423,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E01-[1080p][BDRIP][x265.OPUS].mkv",
+    "len": 1423,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 S01E09 Two Hearts Passing 1080p CR WEB-DL AAC2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E02-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E03-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E04-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E05-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E06-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E07-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E08-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E09-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E10-[1080p][BDRIP][AV1.OPUS].mkv",
+    "len": 1428,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E11-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E12-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E13-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E03-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E02-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E04-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E05-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E06-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E07-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E08-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E09-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E10-[1080p][BDRIP][x265.OPUS].mkv",
+    "len": 1428,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E11-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E12-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E13-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "[WZF]White_Album_-_Capitulo_01[HD][X264-AAC][848x480][Sub_Esp][10061CF4].mp4",
+    "len": 1475,
+    "ok": true
+   },
+   {
+    "n": "Odhalení-Mimozemské spisy-I-01.avi",
+    "ok": false
+   },
+   {
+    "n": "01.Heuréka - město divů I (01) - Nový šerif.Heureka - mesto divu S01E01 - Novy serif.mp4",
+    "ok": false
+   },
+   {
+    "n": "Markiza-Komisár-Rex-I.-(01).2015-09-04.04-15.mkv",
+    "ok": false
+   },
+   {
+    "n": "Atlantída-I.---01_13---fantazijný,-VB;-sk-dabing-[720×404]-(sombras).avi",
+    "ok": false
+   },
+   {
+    "n": "GSG-9--Speciální-jednotka-I-(01 02).mp4",
+    "ok": false
+   },
+   {
+    "n": "Bill Cosby I. - 01 EN.avi",
+    "ok": false
+   },
+   {
+    "n": "Dekódováno I - 01 - Bílý dům - dokument (Hist. 2010) cz.avi",
+    "ok": false
+   },
+   {
+    "n": "General and I 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ch.I-01.Slepice.versus.Slepicka.2000.576p.DVD.x264.CZ(by.Marecek).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrodružství Kocoura v botách I - 01 - Skrytý svět.avi",
+    "ok": false
+   },
+   {
+    "n": "AC-I-01",
+    "ok": false
+   },
+   {
+    "n": "AGT-I-01",
+    "ok": false
+   },
+   {
+    "n": "KNSBA-I-01",
+    "ok": false
+   },
+   {
+    "n": "BSD-I-01",
+    "ok": false
+   },
+   {
+    "n": "CDGES-I-01",
+    "ok": false
+   },
+   {
+    "n": "Kuchyna-I.-01-SK---HD-27.7.-2020.avi",
+    "ok": false
+   },
+   {
+    "n": "Garfield-I-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč U zelené sedmy I 01   Jak jsme se stali rančery.avi",
+    "ok": false
+   },
+   {
+    "n": "VINAŘI I. 01-Narozeniny.avi",
+    "ok": false
+   },
+   {
+    "n": "Bill Cosby I. - 01 Pilot (cz).avi",
+    "ok": false
+   },
+   {
+    "n": "Cosby I. - 01 Pilot (cz) (1996).avi",
+    "ok": false
+   },
+   {
+    "n": "Ateşböceği 01_Firefly - Episode 1 (English Subtitle)  Atesbocegi.mp4",
+    "ok": false
+   },
+   {
+    "n": "Agenti S.H.I.E.L.D. --I--01_Pilot CZ (Cajda).mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá Zmije I - 01 Věštba.avi",
+    "ok": false
+   },
+   {
+    "n": "adam.sucht.eva.deutsch.S06F02.1080i_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "adam.sucht.eva.deutsch.S06F03.1080i_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "adam.sucht.eva.deutsch.S06F04.1080i_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "adam.sucht.eva.deutsch.S06F05.1080i_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "adam.sucht.eva.deutsch.S06F06.1080i_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Vteriny pred katastrofou I - 01 Concord.avi",
+    "ok": false
+   },
+   {
+    "n": "Elisa z Rivombrosy I _ 01. diel - sk dabing [960×540] (sombras).avi",
+    "ok": false
+   },
+   {
+    "n": "Kabala I - 01 - Pad kabaly CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Bride Wore Constant White - Mysterious Devices 01.m4b",
+    "ok": false
+   },
+   {
+    "n": "Saikou no Kataomoi - White Love Story - 01.avi",
+    "ok": false
+   },
+   {
+    "n": "Mikakunin de Shinkoukei  01.avi",
+    "ok": false
+   },
+   {
+    "n": "HNS_Sakamoto_desu_ga_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[T-S]Sakamoto desu ga - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jamie dela minutky - 01. Piri Piri kure.avi",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Sounan desu ka - 01 [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Sounan desu ka - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "La Dame de Monsoreau Grafinja de Monsoro 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mondaiji-tachi ga Isekai kara Kuru Sou Desu yo 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le Coup de Foudre - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "La dame de Monsoreau Grafinja de Monsoro 01 v2.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Runway de Waratte - 01 [360p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Grafinja de Monsoro - La dame de Monsoreau 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Deca-Dence - 01 [360p].mkv",
+    "ok": false
+   },
+   {
+    "n": "HNS Deca-Dence - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Deca-Dence - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Maoujou de Oyasumi - 01 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Maou-jou de Oyasumi 01 1080p SK.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Deatte 5-byou de Battle - 01 (720p) [5EA8952D].mkv",
+    "ok": false
+   },
+   {
+    "n": "Teta  Frankensteins Tante  La Tante de Frankenstein 01 07 TV seriál 1987, SK.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jak se to dela [9-01] - Pevne_pneumatiky__Tvarohovy_kolac__Padla_ke_kanoim__Globusy.avi",
+    "ok": false
+   },
+   {
+    "n": "Potion-danomi de Ikinobimasu! - 01 Znovu jsem se Reinkarnovala.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Seijo no Maryoku wa Bannou Desu S2 - 01 (480p) [1EC45ABA].mkv",
+    "ok": false
+   },
+   {
+    "n": "Maoujou de Oyasumi - 01 [1080p] cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Aishang Ta de Liyou 01 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Tensei Kizoku, Kantei Skill de Nariagaru - 01 (720p) [2127E577].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Tensei Kizoku, Kantei Skill de Nariagaru - 01 (1080p) [8E39EB04].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Tensei Kizoku, Kantei Skill de Nariagaru - 01 (480p) [ABBF0E56].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SSA] Deatte 5-byou de Battle - 01 [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Maou-jou de Oyasumi - 01 (360p) [422A123A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Koi wa Futago de Warikirenai - 01 (1080p) [0EE2EFF0].mkv",
+    "ok": false
+   },
+   {
+    "n": "Koi wa Futago de Warikirenai - 01 CZ + SK.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tensei Kizoku - Kantei Skill de Nariagaru - 01 SK.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Kekkon suru tte, Hontou desu ka - 01 (720p) [FF827B9A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Kekkon suru tte, Hontou desu ka - 01 (1080p) [29AE676E].mkv",
+    "ok": false
+   },
+   {
+    "n": "Kekkon suru tte, Hontou desu ka - 01 en tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kekkon suru tte Hontou desu ka - 01 CZ - Proč se nevezmeme.mkv",
+    "ok": false
+   },
+   {
+    "n": "Komi-san wa, Comyushou desu. 2nd - 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ballpark de Tsukamaete! - 01 (720p) [31A90DCF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Ballpark de Tsukamaete! - 01 (1080p) [0D28C7D7].mkv",
+    "ok": false
+   },
+   {
+    "n": "Gorilla no Kami kara Kago sareta Reijou wa Ouritsu Kishidan de Kawaigarareru - 01 CZ - Život gorilí samice a dary přírody.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mousou Deka! Episode 01 (ENG SUB).mp4",
+    "ok": false
+   },
+   {
+    "n": "Devátý muž 01.m4a",
+    "ok": false
+   },
+   {
+    "n": "Potion-danomi de Ikinobimasu! - 01 CZ - Znovu jsem se Reinkarnovala.mkv",
+    "ok": false
+   },
+   {
+    "n": "[NanakoRaws] Hime-sama Goumon no Jikan desu S2 - 01 (AT-X 1920x1080 x265 AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[AniArchive] Cang Yuan Tu Qianzhuan - Dongning Fu de Xiatian - 01 [www][1920x888][976A9C86].mkv",
+    "ok": false
+   },
+   {
+    "n": "[AniArchive] Cang Yuan Tu Qianzhuan - Dongning Fu de Xiatian - 01 [www][3840x1776][1D460BFF].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E1 White Album JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E1 White Album JA",
+    "len": 1475,
+    "ok": true
+   },
+   {
+    "n": "Smack One - Ashley White (Produced by Chlup) - Chimera Part 1 Album",
+    "len": 240,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E8 And Winter Finally Begins JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E1 White Album JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E6 Before The Fair JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E3 The Light Music Club, Together Again JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E13 A Love That Cannot Be JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E4 Sound Of Destiny JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E6 Before The Fair JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E11 Until The Snow Melts And Then Falls Again",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E13 A Love That Cannot Be JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E8 And Winter Finally Begins JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E5 Touching Hearts JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E7 The Last And Greatest Day JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E5 Touching Hearts JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E7 The Last And Greatest Day JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E10 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E12 Graduation JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E10 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E9 Two Hearts Passing JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E2 Piano And Guitar, Side By Side JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E12 Graduation JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E3 The Light Music Club, Together Again JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E9 Two Hearts Passing JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E4 Sound Of Destiny JA",
+    "len": 1476,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E4 Sound Of Destiny JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E5 Touching Hearts JA",
+    "len": 1476,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E13 A Love That Cannot Be JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E3 The Light Music Club, Together Again JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E6 Before The Fair JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E2 Piano And Guitar, Side By Side JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E12 Graduation JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E11 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E10 Until The Snow Melts And Then Falls Again",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E7 The Last And Greatest Day JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E8 And Winter Finally Begins JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E2 Piano And Guitar, Side By Side JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E9 Two Hearts Passing JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E11 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-08T20:16:32.308Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt27442011:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Long Zu",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Dragon Raja",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Dragon Raja II -The Mourner’s Eyes-",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Dragon Raja -The Blazing Dawn-",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "long",
+    "zu",
+    "dragon",
+    "raja",
+    "2",
+    "mourners",
+    "eyes",
+    "blazing",
+    "dawn"
+   ],
+   "year": 2022,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 2,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 23
+  },
+  "files": [
+   {
+    "n": "Dragon Raja S02E12 Dragon Emperor of Earth and Mountain 1080p CR WEB-DL DDP2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon.Raja-The.Blazing.Dawn-S01E08.The.Dragon.Emperor.of.Bronze.and.Flames.REPACK.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon.Raja-The.Blazing.Dawn-S01E12.Dragons.Lair.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 00 (1080p) [D4712BD5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 01 (1080p) [ACB040BF].mkv",
+    "ok": true
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 02 (1080p) [9C00EFC9].mkv",
+    "len": 1287,
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 03 (1080p) [3C8566CA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 04 (1080p) [BB79285D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 03 (720p) [80ACD024].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 04 (720p) [613594DC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Long Zu-Dragon Raja - 01 [1080p HEVC][DC0B9088].mkv",
+    "len": 1315,
+    "ok": true
+   },
+   {
+    "n": "[ASW]Long Zu -  Dragon Raja - 02 [1080p HEVC][3DE7AD48].mkv",
+    "len": 1287,
+    "ok": false
+   },
+   {
+    "n": "[ASW] Long Zu -Dragon Raja - 03 [1080p HEVC][4B3AF05C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 05 (1080p) [16B29AEB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 05 (720p) [06A02F15].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 06 (1080p) [FF66983C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 06 (720p) [08A4A616].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 07 (1080p) [9E34C349].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 07 (720p) [8F841AED].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 08 (1080p) [DB14D41F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 09 (720p) [B38CDD55].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 09 (1080p) [E9479885].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 10 (720p) [A19D5270].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 10 (1080p) [05AAAE76].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 11 (1080p) [3C2F5684].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 11 (720p) [38777013].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 12 (1080p) [5B9ECBBA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 12 (720p) [22DFABDA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 13 (1080p) [6A1658EE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 14 (480p) [B50C9870].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 14 (1080p) [AAE80B30].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 04 [1080p HEVC][F68BD39C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 08 [1080p HEVC][C14C0195].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 14 [1080p HEVC][524DDF40].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 05 [1080p HEVC][C06B5159].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 07 [1080p HEVC][0B7F64DF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 06 [1080p HEVC][BFEED2B5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 09 [1080p HEVC][5BDABDF6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 13 [1080p HEVC][5B66B9F8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 10 [1080p HEVC][B18F0107].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 12 [1080p HEVC][C1D3EBA0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 11 [1080p HEVC][E2D1D975].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 15 (480p) [E9824DC7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 15 (1080p) [91C29762].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Dragon Raja - 16 (1080p) [7B811848].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 00 [1080p HEVC][A182BAA2].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 15 [1080p HEVC][CC0A9F9B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASW] Dragon Raja - 16 [1080p HEVC][9D98D89C].mkv",
+    "ok": false
+   },
+   {
+    "n": "Americký drak - Jake Long S01E05 Legenda o dračím zubu (The Legend of Dragon Tooth).avi",
+    "ok": false
+   },
+   {
+    "n": "Americký Drak_ Jake Long (4) Legenda o dračím zubu (576p_25fps_H264-128kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Long.Call.S01E01.WEBRip.x264-ION10.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Long.Firm.S01E01.Teddys.Story.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Long.Call.S01E01.WEBRip.x264-ION10_CZTIT.avi",
+    "ok": false
+   },
+   {
+    "n": "Ai Long Nhai S01E01 1080p WEB-DL AAC H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Long.Shadow.S01E01.1080p.SKST.WEB-DL.AAC2.0.H.264.HuN-Mafi10.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Long Shadow S01E01 CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Long Shadow.S01E01.czdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Gone Girls The Long Island s01e01 RBB.mp4",
+    "ok": false
+   },
+   {
+    "n": "Shaka Zulu S01E01 Part 1 1080p BluRay TrueHD5 1 AVC-d3g.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Long Shadow S01E01 1080p SKST WEB-DL DD 2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Terror On Long Island S01E01 720p NOW WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Terror on Long Island - S01E01 - Episode 1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E01.New.Kid.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Surface.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "A Very Long Engagement_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E01.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Cult-S01E01-WEBRip-[You're-Next].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Bates.Motel.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E01.WebRip.XviD.EngSub-Bruzsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S01E01.iNTERNAL.BDRip.XviD-INQUISITION.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.XviD-PTpOWeR.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja - S01E01",
+    "len": 1364,
+    "ok": true
+   },
+   {
+    "n": "Dragon Raja - S01E00",
+    "len": 2955,
+    "ok": false
+   },
+   {
+    "n": "dragon.raja.the.blazing.dawn.s02e07.720p.web.h264-skyanime[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "dragon.raja.the.blazing.dawn.s02e08.1080p.web.h264-kawaii[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E13 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E13 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E14 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E14 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E15 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E15 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E16 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E16 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E17 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E17 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E18 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E18 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E19 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E19 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E20 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E20 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "dragon.raja.the.blazing.dawn.s01e02.1080p.web.h264-kawaii[EZTVx.to].mkv",
+    "len": 1287,
+    "ok": false
+   },
+   {
+    "n": "Dragon.Raja-The.Blazing.Dawn-S01E14.Our.Full.Strength.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja -The Blazing Dawn- (Japanese ver.) S02E08 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon.Raja-The.Blazing.Dawn-S01E11.Dangerous.Mission.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Farma R.A.K. S02E06 Ze života raků (the ANTagonist).avi",
+    "ok": false
+   },
+   {
+    "n": "legend.of.the.seeker.101.02.hdtv-lol.avi",
+    "ok": false
+   },
+   {
+    "n": "[gleam] Saint Seiya The Lost Canvas - 02 [720p][3c72fefe].mkv",
+    "ok": false
+   },
+   {
+    "n": "The-Crow---01---02---The-Soul-Can't-Rest---Souled-Out.avi",
+    "ok": false
+   },
+   {
+    "n": "[joseole99] The Twelve Kingdoms - 02 (1440x1080 h264 AC3 AAC) [64E90839].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Guild 5.02 - Crash Pad.avi",
+    "ok": false
+   },
+   {
+    "n": "Men in Black - 04x13 - The Endgame - Part 02.avi",
+    "ok": false
+   },
+   {
+    "n": "Krutá rasa - THE BREED (2006) 480p horor cz dub.avi",
+    "ok": false
+   },
+   {
+    "n": "[Shogen] Black Lagoon - The Second Barrage 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Magnificent World - 02.mkv",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Alternative World - 02.mkv",
+    "ok": false
+   },
+   {
+    "n": "Atelier Escha & Logy - Alchemists of the Dusk Sky 02.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Twilight Saga 02 Novy mesic BDRip 720p x264 AC3-5.1 CZ-EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Seraph of the End S2 - 02 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Kruta-rasa---THE-BREED-2006-480p-horor-cz-dub.avi",
+    "ok": false
+   },
+   {
+    "n": "[ACX]Street_Fighter_II_V_-_22_-_Rising_Dragon_into_the_Sky_[[Saiyan]BrollY]_[5B0B767F].mkv",
+    "ok": false
+   },
+   {
+    "n": "Granblue_Fantasy_The Animation_01_02.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Shirσ]_From_the_New_World_02_[Blu-Ray][720p][Hi10][BB979069].mkv",
+    "ok": false
+   },
+   {
+    "n": "Dawn Of The Croods 2 - 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dawn of the Croods 3 - 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ghost-in-the-Shell-Arise-02.mp4",
+    "ok": false
+   },
+   {
+    "n": "marvels.the.defenders.01.02.720.webrip-strife.mkv",
+    "ok": false
+   },
+   {
+    "n": "The 7th Dawn (Lewis Gilbert, 1964).mkv",
+    "ok": false
+   },
+   {
+    "n": "[ACX]Guyver_The_Bioboosted_Armor_-_02_-_Secret_Organization_Cronos_[[Saiyan]BrollY]_[7727DB04].mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragons.Race.to.the.Edge.S03E02.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragons.Race.to.the.Edge.S03E04.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragons.Race.to.the.Edge.S03E05.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragons Race to the Edge S05E11.WEBRip(cg).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragons Race to the Edge S05E12.WEBRip(cg).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dragons Race to the Edge S05E08.WEBRip(cg).mp4",
+    "ok": false
+   },
+   {
+    "n": "Beyond the Mind's Eye (1992).mkv",
+    "ok": false
+   },
+   {
+    "n": "Odyssey Into The Mind's Eye (1996).mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Mind's.Eye.2015.1080p.BluRay.x264-[YTS.AG].mp4",
+    "ok": false
+   },
+   {
+    "n": "02. The Mourner's Kaddish.mkv",
+    "ok": false
+   },
+   {
+    "n": "306 - The Heart's Eye.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star.Trek.TNG.S04E24 - The Mind's Eye.mkv",
+    "ok": false
+   },
+   {
+    "n": "S04E24 The Mind's Eye.mkv",
+    "ok": false
+   },
+   {
+    "n": "s4e24 - The Mind's Eye.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Indiana Jones - 18 - Honba za Pavím okem (Treasure of the Peacock's Eye - LondonEgypt, 1918 & South Pacific, 1919).avi",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 07 (CA) [1080p CR WEBRip HEVC AAC][MultiSub][585FD9F2].mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Trek TNG s04e24 - The Mind's Eye.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 13 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][3FC7C179].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 13 (JA) [480p CR WEB-DL AVC AAC][MultiSub][D6B825FE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 13 (JA) [720p CR WEB-DL AVC AAC][MultiSub][9E3E499C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 13 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][60B78B2A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 14 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][38615774].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 14 (JA) [480p CR WEB-DL AVC AAC][MultiSub][F57BA972].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 14 (JA) [720p CR WEB-DL AVC AAC][MultiSub][86402DBF].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 14 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][41880F02].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 15 (JA) [720p CR WEB-DL AVC AAC][MultiSub][97D95BF6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 15 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][12D4EE87].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 15 (JA) [480p CR WEB-DL AVC AAC][MultiSub][17445C37].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 15 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][E82C263D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 16 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][AC6B2211].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 16 (JA) [480p CR WEB-DL AVC AAC][MultiSub][2A1BB6DA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 16 (JA) [720p CR WEB-DL AVC AAC][MultiSub][5689F7F9].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 16 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][AC7CFEEC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 17 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][DAE4EA12].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 17 (JA) [720p CR WEB-DL AVC AAC][MultiSub][BE70719F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 17 (JA) [480p CR WEB-DL AVC AAC][MultiSub][FCE58B86].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 17 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][76D78C18].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 18 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][72F177A6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 18 (JA) [720p CR WEB-DL AVC AAC][MultiSub][C8840B37].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 18 (JA) [480p CR WEB-DL AVC AAC][MultiSub][C847A3FB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 18 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][BFB99DD7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 19 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][682F2230].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 19 (JA) [720p CR WEB-DL AVC AAC][MultiSub][712D88C1].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 19 (JA) [480p CR WEB-DL AVC AAC][MultiSub][0A17F3FB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 19 (JA) [1080p CR WEBRip HEVC AAC][MultiSub][989F1F7E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 20 (JA) [720p CR WEB-DL AVC AAC][MultiSub][F650FA04].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 20 (JA) [480p CR WEB-DL AVC AAC][MultiSub][C70B2785].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja II - 20 (JA) [1080p CR WEB-DL AVC AAC][MultiSub][0C987ACF].mkv",
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E0 ZH",
+    "len": 2830,
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja S2 - 01 CZ - Zero.mkv",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "67. New Kung Fu Cult Master II. (Yi tian tu long ji zhi sheng huo xiong feng)",
+    "len": 6771,
+    "ok": false
+   },
+   {
+    "n": "Donnie Yen Chi-tan 67. New Kung Fu Cult Master II. (Yi tian tu long ji zhi sheng huo xiong feng)",
+    "len": 6771,
+    "ok": false
+   },
+   {
+    "n": "Píseň+za+chudého+chlapce+Song.for.a.Raggy.Boy.2003 mkv",
+    "len": 5600,
+    "ok": false
+   },
+   {
+    "n": "Gong.Zhu.Mi.An.2020.720p.WEBRip.x264.AAC-[YTS.BZ]",
+    "len": 5645,
+    "ok": false
+   },
+   {
+    "n": "Yong Wu Zhi Di (2025)",
+    "len": 7876,
+    "ok": false
+   },
+   {
+    "n": "The_Legend2_Fong_Shi_Yu_II_Wan_fu_mo_di_CzTit",
+    "len": 5777,
+    "ok": false
+   },
+   {
+    "n": "Rychla rota 10 Traja muži a vtáčaBy DRAGOUN",
+    "len": 1368,
+    "ok": false
+   },
+   {
+    "n": "Dragon Raja II - 15",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (CA) - 11 [1080p][Multiple Subtitle][11C10045]",
+    "len": 1332,
+    "ok": false
+   },
+   {
+    "n": "Buggyra rally závody - 05. díl - Baja Aragón zrušena! Tým Buggyra ZM Racing vymění prestižní soutěž za testy",
+    "len": 198,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (CA) - 02 [1080p][Multiple Subtitle][8C7E3578]",
+    "len": 1286,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (JA) - 01 [1080p][Multiple Subtitle][4C975466]",
+    "len": 1314,
+    "ok": true
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (JA) - 10 [1080p][Multiple Subtitle][4990274D]",
+    "len": 1226,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (JA) - 05 [1080p][Multiple Subtitle][6C8D5831]",
+    "len": 1282,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (CA) - 10 [1080p][Multiple Subtitle][643C56CE]",
+    "len": 1226,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (CA) - 04 [1080p][Multiple Subtitle][E158168B]",
+    "len": 1273,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (CA) - 01v2 [1080p][Multiple Subtitle][088D3382]",
+    "len": 1314,
+    "ok": true
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (JA) - 11 [1080p][Multiple Subtitle][55E549DB]",
+    "len": 1330,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (CA) - 05 [1080p][Multiple Subtitle][9B83E0E9]",
+    "len": 1282,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (JA) - 04 [1080p][Multiple Subtitle][8F6CE1E6]",
+    "len": 1273,
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Dragon Raja (JA) - 02 [1080p][Multiple Subtitle][CA21E876]",
+    "len": 1286,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E10 HK",
+    "len": 1226,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E5 ZH",
+    "len": 1282,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E13 HK",
+    "len": 1288,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E7 ZH",
+    "len": 289,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E2 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E1 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E8 JA",
+    "len": 1409,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E3 HK",
+    "len": 1512,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E14 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E14 ZH",
+    "len": 1138,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E10 ZH",
+    "len": 1226,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E12 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E3 ZH",
+    "len": 1512,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E5 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E9 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E13 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E14 HK",
+    "len": 1138,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E11 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E4 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E3 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E8 ZH",
+    "len": 1306,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E4 ZH",
+    "len": 1273,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E6 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E4 HK",
+    "len": 1273,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E10 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S2E7 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Long Zu - S1E15 ZH",
+    "len": 1264,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-09T19:24:49.395Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt0084988:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Černá zmije",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Blackadder",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Blackadder II",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "cerna",
+    "zmije",
+    "blackadder",
+    "2"
+   ],
+   "year": 1983,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 34
+  },
+  "files": [
+   {
+    "n": "Černá zmije S01E01 (1983 SD) Věštba (SD).mp4",
+    "len": 2006,
+    "ok": true
+   },
+   {
+    "n": "Černá Zmije S01E01 vestba CZ dabing.avi",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije -  S01E01 - Věštba.mkv",
+    "len": 2013,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije (1) - Věštba.Cerna zmije S01E01 - Vestba.Lovok.DVB-T.x264.mp4",
+    "len": 2006,
+    "ok": true
+   },
+   {
+    "n": "černá zmije S01e01.Věštba.mkv",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Cerna Zmije - CZ (A) - S01E01 - Vestba.avi",
+    "len": 2008,
+    "ok": true
+   },
+   {
+    "n": "Blackadder - S01E01 - The Foretelling.avi",
+    "len": 2011,
+    "ok": true
+   },
+   {
+    "n": "Cerna.zmije - 01x01 - Vestba.DVDrip.CZ-EN.avi",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Cerna zmije - 01x01 - Vestba DVDrip MultiDub - CZ.avi",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Černa zmije.Blackadder - Věštba (1983) S01E01 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E01 Věštba (1983)Cz.mkv",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E01 Věštba (1983)Cz.VOB",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Černá Zmije [The Black Adder] S01E01 Věštba [The foretelling] CZ dabing & titulky EN originál.mkv",
+    "len": 2010,
+    "ok": true
+   },
+   {
+    "n": "Černá Zmije - CZ (A) - S01E01 - Věštba.mp4",
+    "ok": true
+   },
+   {
+    "n": "Černá zmije (6) - Černá pečeť.Cerna zmije S01E06 - Cerna pecet.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá-zmije-IV-(5)---Vojenský-lazaret.Cerna-zmije-S04E05---Vojensky-lazaret.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije (2) - Vous královny španělské.Cerna zmije S01E02 - Vous kralovny spanelske.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije (5) - Čáryčichač a lovec čarodějnic.Cerna zmije S01E05 - Carycichac a lovec carodejnic.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije II (2) - Hlava.Cerna zmije S02E02 - Hlava.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije II (3) - Brambora.Cerna zmije S02E03 - Brambora.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije II (4) - Peníze.Cerna zmije S02E04 - Penize.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije II (5) - Pivo.Cerna zmije S02E05 - Pivo.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije II (6) - Okovy.Cerna zmije S02E06 - Okovy.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (1) - Vůl a volby.Cerna zmije S03E01 - Vul a volby.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (2) - Spis a spisovatelé.Cerna zmije S03E02 - Spis a spisovatele.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (3) - Arest a aristokracie.Cerna zmije S03E03 - Arest a aristokracie.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (4) - Sen a senilita.Cerna zmije S03E04 - Sen a senilita.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (5) - Žně a ženich.Cerna zmije S03E05 - Zne a zenich.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (6) - Duel a dualita.Cerna zmije S03E06 - Duel a dualita.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije IV (1) - Frontový malíř.Cerna zmije S04E01 - Frontovy malir.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije IV (2) - Polní soud.Cerna zmije S04E02 - Polni soud.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije IV (3) - První dáma.Cerna zmije S04E03 - Prvni dama.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije IV (4) - Letecká esa.Cerna zmije S04E04 - Letecka esa.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije IV (5) - Vojenský lazaret.Cerna zmije S04E05 - Vojensky lazaret.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije IV (6) - Sboheeem.Cerna zmije S04E06 - Sboheeem.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije (3) - Arcibiskup.Cerna zmije S01E03 - Arcibiskup.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije (4) - Zrozen pro trůn královský.Cerna zmije S01E04 - Zrozen pro trun kralovsky.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije II (1) - Zvony.Cerna zmije S02E01 - Zvony.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder.Goes.Forth.S01E01.720p.WEB.DL-DDB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blackadder Special 01  Blackadder’s Christmas Carol.flv",
+    "ok": false
+   },
+   {
+    "n": "Blackadder Special 01 - Blackadder’s Christmas Carol.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Blackadder's Christmas Carol.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bestián Kupředu, zpátky jen krok! - Blackadder.S00E03.Blackadder.Back.and.Forth.1080p.BluRay.EAC3.2.0.1080p.x265-iVy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vánoční koleda u Černé zmije - Blackadder.S00E02.Blackadders.Christmas.Carol.1080p.BluRay.EAC3.2.0.1080p.x265-iVy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blackadder - S02E03 - Potato.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder - S02E04 - Money.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder Special 04  The Cavalier Years.flv",
+    "ok": false
+   },
+   {
+    "n": "Blackadders_Christmas_Carol_DVDRip_XviD-PULSAR.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Back-and-Forth-1999-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Clown-Court-1988-VHSrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Children-in-Need-1988-VHSrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-No-Mercy-for-the-Anarchists-TVrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Rides-Again-2008-TVrip-EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Shakespeare-Rare-TVrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadders-Christmas-Carol-1988-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-The-Cavalier-Years-1988-DVDrip-EN.avi",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-The-Kings-Birthday-1998-TVrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-The-Royal-Gardener-The-Jubilee-Girl-2002-TVrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-vs-the-French-Revolution-TVrip-EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Back And Forth.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blackadder-Baldrick's Diary.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vánoční koleda u Černé zmije.Blackadder's Christmas Carol.1988.Cz.En.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Arcibiskup (1983) S01E03 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Vous královny španělské (1983) S01E04 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Zrozen pro trůn královský (1983) S01E02 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Čáryčichač a lovec čarodějnic (1983) S01E05 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Černá pečeť (1983) S01E06 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Okovy (1986) S02E06 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Zvony (1986) S02E01 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Hlava (1986) S02E02 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Peníze (1986) S02E04 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder - Pivo (1986) S02E05 Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E06 Černá pečeť (1983)Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E05 Čáryčichač a lovec čarodějnic (1983)Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E04 Vous královny španělské (1983)Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E03 Arcibiskup (1983)Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E02 Zrozen pro trůn královský (1983)Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E03 Arcibiskup (1983)Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E04 Vous královny španělské (1983)Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E02 Zrozen pro trůn královský (1983)Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E05 Čáryčichač a lovec čarodějnic (1983)Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "Černa zmije.Blackadder S01E06 Černá pečeť (1983)Cz.VOB",
+    "ok": false
+   },
+   {
+    "n": "History.of.the.World.Part.II.S01E01.1080p.WEBRip.x265-RARBG-CZtit.mkv",
+    "ok": false
+   },
+   {
+    "n": "secret.weapons.of.world.war.ii.s01e01.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "Secret.Weapons.Of.World.War.II.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tekkaman.Blade.II.S01E01.Virgin.Flush.1080p.BluRay.REMUX.AVC.FLAC.2.0-NAN0.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ark II - S01E01 (The Flies).mp4",
+    "ok": false
+   },
+   {
+    "n": "Planet_Earth_II_S01E01_2160p_x265_CZ_EN (68595).mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue.Planet.II.S01E01.One.Ocean.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue Planet II S01E01 One Ocean 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Blue.Planet.II.S01E01.One.Ocean.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Iceblade.Sorcerer.Shall.Rule.the.World.II.S01E01.1080p.BILI.WEB-DL.JPN.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Moi.Drug.II.s01e01.2026.WEB-DL-AVC.KPK.GF.mp4",
+    "ok": false
+   },
+   {
+    "n": "History.of.the.World.Part.II.S01E01.720p.DSNP.WEBRip.x264-GalaxyTV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E01.New.Kid.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Surface.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E01.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Cult-S01E01-WEBRip-[You're-Next].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam Movie II.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bates.Motel.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E01.WebRip.XviD.EngSub-Bruzsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S01E01.iNTERNAL.BDRip.XviD-INQUISITION.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.XviD-PTpOWeR.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Raising.Hope.S01E01.Unaired.Network.Pilot.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Made.in.Jersey.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Animal.Practice.S01E01.1080p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Beauty.and.the.Beast.2012.S01E01.PROPER.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Černá Zmije S01E01 vestba CZ dabing",
+    "len": 2009,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije II - S1E1 Zvony CS",
+    "len": 1814,
+    "ok": true
+   },
+   {
+    "n": "Cerna zmije - Blackadder S01E01 The Foretelling.EN+CS",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije III - S01E01 - Vůl a volby",
+    "len": 1767,
+    "ok": false
+   },
+   {
+    "n": "Černá zmije - S1E1 Věštba CS",
+    "len": 2009,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije The Black Adder S01E01 CZ",
+    "len": 2012,
+    "ok": false
+   },
+   {
+    "n": "Černá zmije S01E01 1080p CZ",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije -  S01E01 - Věštba byDejv",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije S01E01 - Věštba 1080p CZ Dabing.mkv",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije s01e01-Věštba-původní dabing!",
+    "len": 2007,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije - S01E01 - Věštba",
+    "len": 2009,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije IV - S1E1 Frontový malíř CS",
+    "len": 1755,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije - S01E01 - Věštba.mkv",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije S01E01 - Věštba CZ Dabing",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije II - S01E01 - Zvony",
+    "len": 1814,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije III - S1E1 Vůl a volby CS",
+    "len": 1767,
+    "ok": false
+   },
+   {
+    "n": "Černá zmije - S01E01 - Věštba byDejv ",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Černá zmije IV - S01E01 - Frontový malíř",
+    "len": 1755,
+    "ok": true
+   },
+   {
+    "n": "blackadder.s01e01.1080p.bluray.x264-stories (1)",
+    "len": 2013,
+    "ok": true
+   },
+   {
+    "n": "Blackadder S01E01 The Foretelling 1080p CZ Dabing",
+    "len": 2012,
+    "ok": true
+   },
+   {
+    "n": "Blackadder - S01E01 - The Foretelling",
+    "len": 2011,
+    "ok": true
+   },
+   {
+    "n": "Blackadder S01E01 The Foretelling.EN+CS",
+    "len": 2012,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-06T20:33:32.596Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt2800436:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "The Laughing Salesman",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Warau Salesman",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Smiling Salesman",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "laughing",
+    "salesman",
+    "warau",
+    "smiling"
+   ],
+   "year": 1989,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 2,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 10
+  },
+  "files": [
+   {
+    "n": "Firma-01x01-02-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Video 02.avi",
+    "ok": false
+   },
+   {
+    "n": "02.Tygri (Tigers).avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-02.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "Superman-L&C-01x01,02-Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-02-17 22-31-28-29.AVI",
+    "ok": false
+   },
+   {
+    "n": "02.Valka a moudrost (War and Wisdom).avi",
+    "ok": false
+   },
+   {
+    "n": "02.Zaplavy a vlny (Sturmflut und Monsterwellen).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 02.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-02- Strategie úniku.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-02- Plamen přesvědčení.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-02.avi",
+    "ok": false
+   },
+   {
+    "n": "cetnicke-humoresky-02-volavka.avi",
+    "ok": false
+   },
+   {
+    "n": "legend.of.the.seeker.101.02.hdtv-lol.avi",
+    "ok": false
+   },
+   {
+    "n": "02 Serif te pripravil o jazyk.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_02_[AF2A47CF].mkv",
+    "ok": false
+   },
+   {
+    "n": "02.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.2).avi",
+    "ok": false
+   },
+   {
+    "n": "Hogfather.Ep.02.2006.BDRip.XviD.Hun-lencse.avi",
+    "ok": false
+   },
+   {
+    "n": "02. Blesková válka (Lightning war).mkv",
+    "ok": false
+   },
+   {
+    "n": "02. Hodina kouzel.avi",
+    "ok": false
+   },
+   {
+    "n": "6_02-Valkyry_z_Vallhaly_2.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "02 - Druha strana .avi",
+    "ok": false
+   },
+   {
+    "n": "02 - Morpheus .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 02. díl - TA VĚC S VIDĚNÍM.avi",
+    "ok": false
+   },
+   {
+    "n": "Vlak dětství a naděje-02-Malý muž a velká žena-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 02 Kaskadér Burák (Mater The Greater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Zla krev_1986_02_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.02] Believe in the Stars.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_02_(2FCA1857).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_02_[720p][A60018D6].mkv",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_02[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "V srdci divoké přírody-02.Divoka Aljaska - park Denali.avi",
+    "ok": false
+   },
+   {
+    "n": "02.Ve znameni doby (Spirit of the Age).avi",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-02.Huťmistr.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-02-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "National_Geographic_Kolekce_-_02._NG_Bitva_o_Midway_DOKUMENT_DVDRip_HQ.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_02_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "02 Goro Bily Pes.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x02 - Hiíchy otcu 02. neco si prej.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x10 - Tajne valky 02. vykoristovani Rude Lebky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x13 - Spider valky 02. sbohem Spidermane.mp4",
+    "ok": false
+   },
+   {
+    "n": "[joseole99][Frostii] K-On! - 02 (1280x720 h264 AC3 AAC) [233D8AC0].mkv",
+    "ok": false
+   },
+   {
+    "n": "Bokura ga Ita 02 CZ-titulky (by vahrner).avi",
+    "ok": false
+   },
+   {
+    "n": "Kaichou wa Maid-sama 02 CZ-titulky (by vahrner).mkv",
+    "ok": false
+   },
+   {
+    "n": "Joey S02E01 - 02.avi",
+    "ok": false
+   },
+   {
+    "n": "Takova normalni rodinka  - 02 - Pred svatbou.avi",
+    "ok": false
+   },
+   {
+    "n": "02.Afrika (Africa).avi",
+    "ok": false
+   },
+   {
+    "n": "02 Topologie váčkovitého poklopce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Takegami War God 02.mkv",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Record_of_Lodoss_War_TV_-_02_(CCEE4B52).mkv",
+    "ok": false
+   },
+   {
+    "n": "[MTBB] Kaguya-sama ~Love is War~ S2 - 02 (BD 1080p) [55EA14E8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[MTBB] Kaguya-sama ~Love is War~ S3 - 02 (BD 1080p) [41DE1DAD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[MiniMTBB] Kaguya-sama ~Love is War~ S3 - 02 (BD 1080p) [9641BF06].mkv",
+    "ok": false
+   },
+   {
+    "n": "[MiniMTBB] Kaguya-sama ~Love is War~ S2 - 02 (BD 1080p) [1CA0681A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Brazh & Foxthug] Kaguya-sama Love Is War Henshū 02 - Festival international - 1080p.MULTI.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "[matheousse] Kaguya-sama Love is War S1 - 02 VOSTFR v2 [BD 1080p Opus] [082782D8].mkv",
+    "ok": false
+   },
+   {
+    "n": "WWF - Raw is War 08-02-93. Commericlas .avi",
+    "ok": false
+   },
+   {
+    "n": "[无声工房][黑色推销员][Warau Salesman][39][WEB-DL][1080P][AVC][AAC][无字幕][MKV][TVer].mkv",
+    "ok": false
+   },
+   {
+    "n": "[GM-Team][Eclipse of Illusion SP-The Miasma War][2026][02][4K HEVC 10Bit].mp4",
+    "ok": false
+   },
+   {
+    "n": "[DBD-Raws][Agito Psychic War][PV][02][1080P][BDRip][HEVC-10bit][FLAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[DBD-Raws][Agito Psychic War][Tokuten][02][1080P][BDRip][HEVC-10bit][FLAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "This.Means.War.2012.UNRATED.BRRip.XviD.CZ-LEADERs.avi",
+    "ok": false
+   },
+   {
+    "n": "War.Horse.2011.HDRip.XViD.CZ-LEADERs.avi",
+    "ok": false
+   },
+   {
+    "n": "Květy války  Jinling Shisan Chai  The Flowers of War (CZ) (2011).avi",
+    "ok": false
+   },
+   {
+    "n": "Flowers of War (2011).avi",
+    "ok": false
+   },
+   {
+    "n": "Korejská válka v barvě - Korean War in colour.avi",
+    "ok": false
+   },
+   {
+    "n": "Charlie.Wilson-'s.War[2007]_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Tomorrow When The War Began[2010]_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "mwt-5.days.of.war.avi",
+    "ok": false
+   },
+   {
+    "n": "Doctor.Who.2005.7x08.Cold.War.720p.HDTV.x264.FoV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Doctor.Who.2005.S07E08.Cold.War.HDTV.x264-TLA.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jessie S01E09 Hvězdné války (Star Wars).AVI",
+    "ok": false
+   },
+   {
+    "n": "11. Ostrovní válka (The island war).mkv",
+    "ok": false
+   },
+   {
+    "n": "War.Horse.2011.HDRip.XViD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda 306 Slipfighter The Dogs of War.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Beauty.and.the.Beast.2012.S01E01.PROPER.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Lying.Game.S01E01.Pilot.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Bridge.US.S01E01.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "The White Queen S01E01 XviD [JKS].avi",
+    "ok": false
+   },
+   {
+    "n": "The Vampire Diaries S01E01 Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Good.Wife.S01E01.Pilot.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Wolverine-and-the-X-Men---S01E01---Hindsight-(Part-1).avi",
+    "ok": false
+   },
+   {
+    "n": "Orange.Is.The.New.Black.S01E01.720p.WEBRip.AAC2.0.H.264-Abjex.mkv",
+    "ok": false
+   },
+   {
+    "n": "Green.Lantern.The.Animated.Series.S01E01-E02.Beware.My.Power.720p.WEB-DL.x264.AAC.mp4",
+    "ok": false
+   },
+   {
+    "n": "Orange Is The New Black S01E01-I Wasn't Ready.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Vampire.Diaries.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "birdman.and.the.galaxy.trio.s01e01.dvdrip.xvid-ffndvd.avi",
+    "ok": false
+   },
+   {
+    "n": "The.X-Files.S01E01.1080i.HDTV.H.264.DD.2.0.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sample The.X-Files.S01E01.1080i.HDTV.H.264.DD.2.0.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Librarians.US.S01E01-E02.HDTV.x264-KILLERS.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Man.In.The.High.Castle.S01E01.Pilot.720p.AI.WEBRip.DD5.1.x264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Man.In.The.High.Castle.S01E01.Pilot.720p.WEBRiP.x264-FaiLED.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Man.In.The.High.Castle.S01E01.Pilot.WEBRiP.x264-FaiLED.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Slap.US.S01E01.720p.HDTV.X264-DIMENSION.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Slap.US.S01E01.HDTV.XviD-FUM.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Returned.US.S01E01.HDTV.XviD-FUM.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Pickup.Artist.S01E01.DSR.XviD-SYS.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Vampire.Diaries.S01E01.Začátek.WEB-DLRip.Cz.en.avi",
+    "ok": false
+   },
+   {
+    "n": "A.D. The Bible Continues S01E01 HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Honourable.Woman.S01E01.The.Empty.Chair.720p.HDTV.x264-FoV.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Comedians.US.S01E01.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Comedians.US.S01E01.720p.HDTV.x264-KILLERS.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Returned.US.S01E01.HDTV.x264-KILLERS.mp4",
+    "ok": false
+   },
+   {
+    "n": "Timon-&-Pumbaa.S02E07.Don't-Break-The-China-&-The-Laughing-Hyenas-Can't-Take-A-Yolk.576p.TVrip.SK.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Player.2015.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Kingdom.S01E01.HDTV.x264-KILLERS.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Kingdom.S01E01.720p.HDTV.x264-KILLERS[EtHD].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Kingdom.S01E01.  - CZ titulky by HanzeST.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Kingdom.S01E01. HD 720p. - CZ titulky by HanzeST.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Kingdom.S01E01.HDTV.XviD-FUM.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Man.in.the.High.Castle.S01E01.720p.WEBRip.x264-BATV.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Ship.S01E01  -CZ titulky by HanzeST.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Frankenstein.Chronicles.S01E01.HDTV.XviD-FUMettv.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Man.In.The.High.Castle.S01E01.Revised.Pilot.720p.WEBRip.x264-SERIOUSLY.mkv",
+    "ok": false
+   },
+   {
+    "n": "VP.E02.S01E02.Zasnubni.tanec.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Hannibal.S01.E02.TVrip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01.E02.-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "UFO, lzi a studena valka (UFO's and the Cold War) 2005.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock S04 E02 - Into the Crevasse.avi",
+    "ok": false
+   },
+   {
+    "n": "Příběhy Alfreda Hitchcocka E02 - Hráč z jihu.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Cape.S01.E02.DVDrip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "War.Horse.2011.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Uneseni.e02.jacob.and.jesse.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "TeorieVelkehoTresku S1.E02 Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "2009-Válka-nevěst-(-Bride-Wars-)-[-komedie-romantický-]-DVDRip-XviD-CZ-xXx-7736-PDM-by-WoodoX-of-UCU.avi",
+    "ok": false
+   },
+   {
+    "n": "Alias.s01.e02-Tak to zacina.avi",
+    "ok": false
+   },
+   {
+    "n": "Planeta.dinosauru.E02.Elitni.zabijaci.2011.TVRip.x264.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Drug.War.2013.SUBBED.PL.720p.BRRiP.X264.AAC-PBWT.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nasze.matki.nasi.ojcowie.E02.2013.PL.BDRip.XviD-BiDA.avi",
+    "ok": false
+   },
+   {
+    "n": "War.Witch.[Rebelle].2012.DVDRip.AC3.HORiZON-ArtSubccs_arc.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Killing.S02E01-E02.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "0102Sestej_smysl_S01_E02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Full Metal Alchemist Brotherhood.E02.The First Day.avi",
+    "ok": false
+   },
+   {
+    "n": "Full Metal Alchemist Brotherhood.E30.The Ishbalan War of Extermination.flv",
+    "ok": false
+   },
+   {
+    "n": "War_Horse_CZ_2011 dabing novinka.avi",
+    "ok": false
+   },
+   {
+    "n": "07x10 Smrt prodavace bot (Death of shoe salesman) amercom-hgr.mp4",
+    "ok": false
+   },
+   {
+    "n": "01 - Record of Lodoss War TV.avi",
+    "ok": false
+   },
+   {
+    "n": "Everwood S02 E02 Extra Ordinary.avi",
+    "ok": false
+   },
+   {
+    "n": "Everwood S03 E02 ....There is a Reaction.avi",
+    "ok": false
+   },
+   {
+    "n": "3x06 Spoils of War (Valecna korist).avi",
+    "ok": false
+   },
+   {
+    "n": "X Files S03E12- War of the Coprophages (05-01-1996).avi",
+    "ok": false
+   },
+   {
+    "n": "Anonymous - Syria & The Drums of War - 10Youtube.com.mp4",
+    "ok": false
+   },
+   {
+    "n": "xena-2x01-orphan-of-war-dvd-rip-divx-multidub-sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "Velkolepe.stoleti.E02..CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "War of the Damned Trailer.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S03E01-E02.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Farscape [5x02] - The Peacekeeper Wars Part 2.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape -The Peacekeeper Wars Part 2 CZ,EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Wars  6.2 Ewok - Bitva o planetu Endor (1985) UHD cz en.mkv",
+    "ok": false
+   },
+   {
+    "n": "South.Park.S10E04.Cartoon.Wars.Pt.2.WEB-DL.XviD.ENG.mkv",
+    "ok": false
+   },
+   {
+    "n": "-Star.Wars-1 2 3,CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "GCW vs JCW 2 Day War Night 2 720p WEBRip H264-Star.mp4",
+    "ok": false
+   },
+   {
+    "n": "Star Wars 6.2 Ewok - The Battle for Endor (1985) UHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Iron-Man---22---The-Armor-Wars,-Part-2.avi",
+    "ok": false
+   },
+   {
+    "n": "Iron-Man---22---The-Armor-Wars,-Part-2.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ben 10 Omniverse S02E07 The Frogs of War Pt 2 1080p WEB-DL AAC2 0 H 264-iT00NZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Marvels Avengers Assemble S03E24 Civil War Part 2 The Mighty Avengers 1080p DSNP WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Wynonna Earp S04E06 Holy War Part 2 1080p AMZN WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Terminator 3  - Future War  - Trailer 2 - Edward Furlong Linda Hamilton Arnold Schwarzenegger.mp4",
+    "ok": false
+   },
+   {
+    "n": "Robot Wars Typhoon 2 - Top 3 Most Destructive Battles.mp4",
+    "ok": false
+   },
+   {
+    "n": "Farscape S05E02 The Peacekeeper Wars Part 2 1080p AMZN WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ben 10 - Omniverse (2012) - S03E10 - The Frogs of War Part 2 [WEBDL-1080p][AAC 2.0][x265]-iT00NZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Cars.2.2011.PLDUB.DVDRip.XviD-AdBlock-18.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Rytmus - Obraz doby pt. 2_720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rallye smrti 2 (Death Race 2 - 2010).Picaso11.avi",
+    "ok": false
+   },
+   {
+    "n": "96-hodin-Odplata--Taken-2-2012.mkv",
+    "ok": false
+   },
+   {
+    "n": "Prci, prci, prcicky 2 (American Pie 2 - 2001).Picaso11.avi",
+    "ok": false
+   },
+   {
+    "n": "Bleach movie - 2 .mp4",
+    "ok": false
+   },
+   {
+    "n": "Stmivani-rozbresk-2.cast-horor-scifi-novinky-2012-titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "2-blbouni-v-parizi-super-cz-dabing-2009-novinky-super-komedie.avi",
+    "ok": false
+   },
+   {
+    "n": "Elite.Squad.2.2011_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Taken.2.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Taking.of.Pelham.1.2.3.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Critters.2_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Grave.Encounters.2.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "96 hodin_Odplata_Taken 2 (2012).avi",
+    "ok": false
+   },
+   {
+    "n": "Velkovlak-(2).Velkovlak-S01E02.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "AFro samurai BRip 720p -Episode 2.  Okiku.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mad.Max.2-The.Road.Warrior[1981]AabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "H.P.2-Chamber.Of.Secrets[2002]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Blade 2 (2002).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemstvi.pohlavi.2_Pritazlivost.tvrip.2006.cz.AVI",
+    "ok": false
+   },
+   {
+    "n": "Cube 2-Hypercube[2002]_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Blade 2[2002]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Cars.2.2011_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.2-The.Meltdown[2006]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Madagascar-Escape.2.Africa[2008]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Home Alone 2_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "A.jeg.fogsagaban.2.avi",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "the_casual_vacancy.1x01.720p_hdtv_x264-fov.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ghost_in_the_Shell_S.A.C_The_Laughing_Man_[720p,BluRay,x264]_-_THORA.mkv",
+    "ok": false
+   },
+   {
+    "n": "the_pembrokeshire_murders.1x01.1080p_hdtv_h264-fov.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Long.Call.1x01.WEBRip.x264-ION10.mp4",
+    "ok": false
+   },
+   {
+    "n": "The IT Crowd 1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "mladi-v-parte-the-young-ones-1x01-demolice-AI.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hercules The Legendary Journeys - 1x01 - The Wrong Path.avi",
+    "ok": false
+   },
+   {
+    "n": "The Sixth Commandment.1x01.cztit.avi",
+    "ok": false
+   },
+   {
+    "n": "S1948E30 - The Stupor Salesman (Uncensored) (1080p HBOMax x265 iNDG).mkv",
+    "ok": false
+   },
+   {
+    "n": "The Laughing Mask  2014.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Laughing Woman (1969) Eng Sub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Agent.1x01.La.Telefonata.ITA.ENG.1080p.NFRip.AAC.x265-Pir8.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Last.Kingdom.1x01.Episodio.01.ITA.ENG.NFMux.XviD-Pir8.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Umbrella.Academy.1x01.Ci.Vediamo.Solo.A.Matrimoni.E.Funerali.ITA.ENG.1080p.NFRip.AAC.x265-Pir8.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Night.Manager.1x01.Prima.Parte.ITA.ENG.1080p.BDMux.AAC.x265-Pir8.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Life & Times of Tim (2008) S03E06 - The Sausage Salesman.1080p.H265.EAC3.6CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_02A_v2_[720p][79DD64FD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_02B_[720p][9FCCE9F7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_01_[720p][CCE7C10E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_06v2_[720p][B312F8F8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_05_[720p][053E2A52].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_07_[720p][0972E43F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_08a_[720p][78521A0A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_08b_[720p][578A3DF3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_10_[720p][DEEA6D53].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_09v2_[720p][1F6A7BE4].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_11_[720p][39E3E907].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_12_[720p][ADEB8A82].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_13_[720p][CC4335A7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_14_[720p][96309DD3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_15_[720p][78123564].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_16_[720p][C01AE601].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_17_[720p][3A4D9D72].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_18_[720p][306E4CC1].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_19_[720p][512A537A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_20_[720p][AA379C89].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_21v2_[720p][92EDE8AA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_22_[720p][D254DC81].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_-_Special_23_[720p][E1EC868C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_000_[720p][AA2B9692].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_001_[720p][C4B5E222].mkv",
+    "len": 601,
+    "ok": true
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_002_[720p][FE57D544].mkv",
+    "len": 601,
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_003_[720p][5A190B88].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_004_[720p][F700DCA3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_005_[720p][BCFB818E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_006_[720p][009848AE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_007_[720p][BB672D62].mkv",
+    "ok": false
+   },
+   {
+    "n": "[无声工房] 黑色推销员Laughing Salesman[01][Tver][WEB-DL][H264 AAC 1080p].mkv",
+    "len": 1203,
+    "ok": true
+   },
+   {
+    "n": "[gleam] Saint Seiya The Lost Canvas - 01 [720p][1fd9c05f].mkv",
+    "ok": false
+   },
+   {
+    "n": "[joseole99] The Twelve Kingdoms - 01 (1440x1080 h264 AC3 AAC) [5ED2AC93].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Guild 5.01 - Road Trip!.avi",
+    "ok": false
+   },
+   {
+    "n": "Men in Black - 04x12 - The Endgame - Part 01.avi",
+    "ok": false
+   },
+   {
+    "n": "[Shogen] Black Lagoon - The Second Barrage 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Magnificent World - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "El-Hazard - The Alternative World - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Atelier Escha & Logy - Alchemists of the Dusk Sky 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "HNS_Garo_The_Crimson_Moon_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ghost_in_the_shell_II_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Seraph of the End S2 - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[OZC] Ghost in the Shell Ep 01 'Section 9' [Blu-Ray 720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Shirσ]_From_the_New_World_01_[Blu-Ray][720p][Hi10][4F8449FE].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Bold Type - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dawn Of The Croods 2 - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dawn of the Croods 3 - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[ACX]Guyver_The_Bioboosted_Armor_-_01_-_The_Amazing_Bioboosted_Armor_[[Saiyan]BrollY]_[CB20115D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[AnimeRG] Food Wars - The Third Plate - 01 [1080p] [Multi-Sub] [x265] [pseudo].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Hitori no Shita - The Outcast S2 - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Sword Art Online Fatal Bullet᎓ The Third Episode - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nanatsu no Taizai The Seven Deadly 01 CZ [720p] Bav se.mkv",
+    "ok": false
+   },
+   {
+    "n": "As Flowers Fade and Fly Across The Sky - Episode 01 ( eng).mp4",
+    "ok": false
+   },
+   {
+    "n": "Fighter of the Destiny - Episode 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Legends - Episode 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Mystic Nine 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Advisors Alliance 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Taoism Grandmaster 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Granblue Fantasy The Animation S2 - 01 [480p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Granblue Fantasy The Animation S2 - 01 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "HNS Granblue Fantasy The Animation S2 - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Hitori no Shita - The Outcast S2 - 01 [1080p] CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "nsh-sCAR023-Salma_Hayek-After_The_Sunset-2004-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Mangaka-san to Assistant-san to The Animation -CZsubs- 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Mushin] Strike the Blood IV - 01 (BD 1280x720 x264 AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "BSG S00E02 - The Resistance - Webisode - 01.avi",
+    "ok": false
+   },
+   {
+    "n": "[SanKyuu] The Grand Lord - 01 [WEB 1080p] [6D474E5A].mkv",
+    "ok": false
+   },
+   {
+    "n": "Shingeki no Kyojin - The Final Season - 01 .mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Deep Insanity - The Lost Child - 01 (720p) [C88DB606].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] The Last Summoner - 01 (720p) [FF33F60C].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Corner - Ep. 01 - Gary's Blues (480p - DVDRip).mkv",
+    "ok": false
+   },
+   {
+    "n": "The Eternal Love 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "PHILIZZ - Back To The 80s Episode 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "PHILIZZ - I Love the 90s Part 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "DJ POL465 - Enjoy The Classics part 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Umeni_prezit_S01_E02_CZ by Kaliber.avi",
+    "ok": false
+   },
+   {
+    "n": "Umeni_prezit_S02_E02_CZ by kaliber.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Killing.S01E01-E02.REPACK.HDTV.XviD-FQM.[VTV].Pilot-The.Cage.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju.se.Earl.S03E01-E02.Jmenuju.se.vezen.DVDRip.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "Naves.2005.e02.Druha.liga.avi",
+    "ok": false
+   },
+   {
+    "n": "Nova_holka_S02_E02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Kamaradi.1969.e02.DVDRip.XviD.CZ-SAGiTTARiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Ha.e02.Kuchar.544p.TV.Xvid.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "jmenuju-se-earl-s03e01-e02-dvdrip-xvid-cz-ing.avi",
+    "ok": false
+   },
+   {
+    "n": "helix.s01e01-e02.hdtv.x264-2hd.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jak proste S02 E02 CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "helix.s01e01-e02.CZ.tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Trava---Weeds---S4-E02.avi",
+    "ok": false
+   },
+   {
+    "n": "Trava---Weeds---S05-E02.avi.crdownload",
+    "ok": false
+   },
+   {
+    "n": "Trava---Weeds---S6-E02.avi.crdownload",
+    "ok": false
+   },
+   {
+    "n": "Ceske_stoleti_E02_720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Plny_dum_S02_E02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Plny_dum_S03_E02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Bluestone 42 - S01 - E02.avi",
+    "ok": false
+   },
+   {
+    "n": "Falling.Skies.e02e06-Homecoming.mp4",
+    "ok": false
+   },
+   {
+    "n": "Doktorka_podsveti_S01_E02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Wentworth_S01_E02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Sherlock (2010) S01 E02 (The Blind Banker) 720p MKV x264  AC3 BRrip [Pioneer].mkv",
+    "ok": false
+   },
+   {
+    "n": "PRsGM_E02.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hatfields.&.McCoys.2012.E02.480p.BDrip.SK.avi",
+    "ok": false
+   },
+   {
+    "n": "The Heirs E02.avi",
+    "ok": false
+   },
+   {
+    "n": "Charlieho andílci E02.avi",
+    "ok": false
+   },
+   {
+    "n": "Keith.Barry.Brain.Hacker.S01.E02.WEBRip.XviD.spinzes.avi",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_008_[720p][E12B506C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_009_[720p][41DBF236].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_011_[720p][E4F89BB3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_010_[720p][B76B400F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_012_[720p][40C588E3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_013_[720p][9AFD003E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_014_[720p][09C818D2].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_015_[720p][370219E5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_016_[720p][B26D83BB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_017_[720p][E30C566D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_018_[720p][ADDA9fA7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_019_[720p][0E45F94C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_020_[720p][C4A3FB11].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_021_[720p][8CB9F2CD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_022_[720p][1EADDE97].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_023_[720p][F2583054].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_024_[720p][DB91F753].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_025_[720p][C739C08B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_026_[720p][FB45FDA8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_027_[720p][F79B4ADC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_028_[720p][15171F83].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_029_[720p][EC25454C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_030_[720p][6C5CA2B9].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_031_[720p][D450BE9A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_032_[720p][C008C9E0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_033_[720p][E26925A4].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_034_[720p][9CE72068].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_035_[720p][71EE0CE7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_036_[720p][F311FBE1].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_037v2_[720p][946ACA6F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_038_[720p][2E3F581A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_039_[720p][624A9490].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_040_[720p][C563B4B9].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_041_[720p][15D29B23].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_042_[720p][33E7D3D4].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_043_[720p][B1823D76].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_044_[720p][03C7BA23].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_045_[720p][2249B6B1].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_046_[720p][E6FB3096].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_047v2_[720p][220CBEC0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_048_[720p][FC7C92F3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_049_[720p][D74D3FEB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_050_[720p][F1FAEF5C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_051_[720p][BC9B8FC2].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_052_[720p][FEDFFD7B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_053_[720p][05318152].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_054v2_[720p][C53817BD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_055_[720p][1FE3EFAA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_056_[720p][F2FC0F43].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_057_[720p][FE7CBC9E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_058_[720p][30686B2D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_059_[720p][03F6F8CC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_060v2_[720p][478E3772].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_061_[720p][9808EB83].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_062_[720p][AB00495D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_063_[720p][250EBC0F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_064_[720p][29769DB1].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_065_[720p][B1C45703].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_066_[720p][8DC65294].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_067_[720p][34427F8D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_068_[720p][439BE1F0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_069_[720p][AADD3802].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Evil-Saizen]_Laughing_Salesman_070_[720p][4B156709].mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-10-27T18:16:34.120Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt2942224:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "White Album 2",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "White Album 2: The Other Side of Happiness",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "WHITE ALBUM2",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "White Album 2: Shiawase no Mukougawa",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "White Album Season 3",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "White Album",
+     "kind": "anime",
+     "short": false,
+     "seasonOnly": 3
+    }
+   ],
+   "allow": [
+    "white",
+    "album",
+    "2",
+    "other",
+    "side",
+    "happiness",
+    "album2",
+    "shiawase",
+    "no",
+    "mukougawa",
+    "season",
+    "3"
+   ],
+   "year": 2013,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 25
+  },
+  "files": [
+   {
+    "n": "White Album 2 2013 S01E01-[1080p][BDRIP][AV1.OPUS].mkv",
+    "len": 1423,
+    "ok": true
+   },
+   {
+    "n": "White Album 2 2013 S01E01-[1080p][BDRIP][x265.OPUS].mkv",
+    "len": 1423,
+    "ok": true
+   },
+   {
+    "n": "White Album 2 S01E09 Two Hearts Passing 1080p CR WEB-DL AAC2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E02-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E03-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E04-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E05-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E06-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E07-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E08-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E09-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E10-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E11-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E12-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E13-[1080p][BDRIP][AV1.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E03-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E02-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E04-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E05-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E06-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E07-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E08-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E09-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E10-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E11-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E12-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 2013 S01E13-[1080p][BDRIP][x265.OPUS].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Destiny of White Snake 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Within A Distant Time 2-Priestess Of The White Dragon  01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Titanic (2012) 01 DVB-TRip CZ - SvE.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.Continental.Drift.2012.PLDUB.MD.TS.XviD-BiDA-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm-s1-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-01.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "Snow.White.and.the.Huntsman.EXTENDED.2012.1080p.BrRip.x264.YIFY.avi",
+    "ok": false
+   },
+   {
+    "n": "01. Zloduch Mollache.rm",
+    "ok": false
+   },
+   {
+    "n": "01.Prorok ktery zmenil Svet (A Propeth changes the World).avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E01.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E02.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E03.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E04.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E05.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E07.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E08.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E09.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E10.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E11.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E12.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E13.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E14.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S03E16.DVDRip.XviD-DEMAND.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E01.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E01.HDTV.XviD-TVSR.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E05.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E05.PROPER.HDTV.x264-EVOLVE.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E06.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E06.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E07.HDTV.XviD-P2P.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E09.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E09.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E10.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E10.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E11.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E11.Family.Business.720p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E11.PROPER.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E12.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E12.PROPER.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E12.Brass.Tacks.720p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E13.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E13.Empire.City.720p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Mirror.2x02.White.Bear.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E14.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Full Metal Alchemist Brotherhood.E63.The Other Side of the Gateway.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AHQ] Fullmetal Alchemist - 49 - The Other Side of The Gate.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.the.Door.2016.1080p.WEB-DL.H264.AC3-EVO.mkv",
+    "ok": false
+   },
+   {
+    "n": "The_Other_Side_of_the_Door_Cz_od zilvar13.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.the.Door.2016.1080p.BluRay.x264.DTS-JYK.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Other Side of the Door-(horor)-CZ dab.2016(csfd 52-).avi",
+    "ok": false
+   },
+   {
+    "n": "The-Other-Side-of-the-Door-2016-CZ-Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "The Other Side of the Door-horor-2016-Cz dab.avi",
+    "ok": false
+   },
+   {
+    "n": "The-Other-Side-of-the-Door-horor-2016-Cz-dab.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá strana naděje The Other Side of Hope 2017 CZ tit.v obraze-Super-720p.KR.BRRip.Komedie-Novinka.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Mirror.2016.1080p.BluRay.x264-[YTS.AG].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Door.2016.1080p.BluRay.x264-[YTS.AG].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Wind.2018.1080p.WEBRip.x264-[YTS.AM].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Wind.2018.cz.sub.1080p.WEBRip.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.the.Wind.2018.Cz.sub.1080p.NF.WEB-DL.DDP2.0.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Julie.and.the.Phantoms.S01E05.the.Other.Side.of.Hollywood.1080p.NF.WEB-DL.DDP5.1.Atmos.x264-Telly.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Other Side of the Underneath (Jane Arden, 1972)BDRip (SD) PdB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Shingeki no Kyojin (Attack on Titan) S04E01 (60) - The Other Side of the Sea [Hecky 1080p.cz.subs].mkv",
+    "ok": false
+   },
+   {
+    "n": "Shingeki no Kyojin (Attack on Titan) S03E22 (59) - The Other Side of the Wall [1080p.cz.subs]_Hecky.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Hope.2017.1080p.BluRay.DL.AC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Fate Kaleid Liner Prisma Illya 2wei! 06 - On the Other Side of Lies and Facade.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.the.Door.2016.1080p.BluRay.MULTi.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "06. The Other Side of the Mall.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.Sleep.2011.1080p.WEBRip.x264.AAC-[YTS.MX].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Hope.2017.LiMiTED.1080p.BLURAY.x264-USURY.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Moody Blues - The Other Side Of Life (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "03x22 Odvrácená strana života 1část-The other side of this life part1.avi",
+    "ok": false
+   },
+   {
+    "n": "03x23 Odvrácená strana života 2část-The other side of this life part2.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Tracks.2008.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Tracks.2008.1080p.WEBRip.x264.AAC5.1-LAMA.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.Of.The.Tracks.2008.720p.WEBRip.x264.AAC-LAMA.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dark Matter S02E03 I've Seen the Other Side of You.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E01.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E02.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E03.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E04.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E05.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E06.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "[GetItTwisted] Psycho-Pass Sinners of the System - Case.3 On the Other Side of Love and Hate (2019) [BD Remux 1080p AVC FLAC DTS-HD AAC Dual-Audio] [9E04E7A7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[GetItTwisted] Psycho-Pass Sinners of the System - Case.3 On the Other Side of Love and Hate (2019) v2 [BD Remux 1080p AVC FLAC DTS-HD AAC Dual-Audio] [6ABF7FF9].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E07.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E08.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Medium S01E10 The Other Side of the Tracks 720p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E09.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E13.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E14.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E15.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E16.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Other.Side.of.Deep.Space.S01E17.1080p.BILI.WEB-DL.ZHO.AAC2.0.H.265.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E1 White Album JA",
+    "len": 1419,
+    "ok": true
+   },
+   {
+    "n": "Smack One - Ashley White (Produced by Chlup) - Chimera Part 1 Album",
+    "len": 240,
+    "ok": false
+   },
+   {
+    "n": "Power Rangers - S02E17 - White Light (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Power Rangers - S12E11 - White Thunder (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Utek z MS-1-CZ-Titulky.BRRip.XviD-(2011)-Akcni.Thriller.Sci-Fi.avi",
+    "ok": false
+   },
+   {
+    "n": "Malery_pana_ucetniho_1.mkv",
+    "ok": false
+   },
+   {
+    "n": "MD-2012-CZ-5.1.avi",
+    "ok": false
+   },
+   {
+    "n": "20130108 0129 - Prima COOL - Řeka (1).mpa",
+    "ok": false
+   },
+   {
+    "n": "Giganti Patagonie 3D SBS(CZ-EN 2007) (1)-002.mkv",
+    "ok": false
+   },
+   {
+    "n": "Stesti-na-dosah-DVDRip-CZ--(DD-5,1)-Petr3007.avi",
+    "ok": false
+   },
+   {
+    "n": "201-pripad-havran-cast-1.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Taking.of.Pelham.1.2.3.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "AFro samurai BRip 720p - Episode 1. Number Two.mp4",
+    "ok": false
+   },
+   {
+    "n": "policejni-akademie-1-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Rudolf-(1)-sob-s-cervenym-nosem-(1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Titanic - Metal Celebration Live 2011.DVDRip(1).avi",
+    "ok": false
+   },
+   {
+    "n": "Incredible Hulk - 1x01 - Return of the Beast (part 1) [vpc].avi",
+    "ok": false
+   },
+   {
+    "n": "Ace Ventura 1.avi",
+    "ok": false
+   },
+   {
+    "n": "Saw 1.avi",
+    "ok": false
+   },
+   {
+    "n": "stan.grof-1.mp4",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.2. Opatské sídlo.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.3. Musgraveský rituál.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.5. Ohyzdný žebrák.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.6. Škola v Priory.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 1.7. Šest Napoleonů.avi",
+    "ok": false
+   },
+   {
+    "n": "Návrat Sherlocka Holmese - 2.1. Ďáblovo kopyto.avi",
+    "ok": false
+   },
+   {
+    "n": "Zmeškaný-hovor-1-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E02.1.1.3.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E07.Rickys.Tacos.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pretty.Little.Liars.S02E03.My.Name.Is.Trouble.720p.WEB-DL.DD5.1.H.264-KiNGS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pretty.Little.Liars.S02E16.Let.The.Water.Hold.Me.Down.720p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hooligans - Zákon tribuny E01 TVrip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E14.HDTV.XviD-TVSR.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E14.Shoot.the.Moon.720p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E15.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E15.The.Original.720p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E16.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E16.READ.NFO.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E16.PROPER.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "White.Collar.S04E16.In.the.Wind.720p.WEB-DL.DD5.1.h.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Robocop.E01.Budoucnost.a.zakon.DVDRip.Xvid.cz-iNG_1.avi",
+    "ok": false
+   },
+   {
+    "n": "Hannibal.S01.E01.TVrip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 3 - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Shingeki no Kyojin Season 3 - 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Shingeki no Kyojin Season 3 - 01 [1080p][AVC-YUV444P10][Multiple Subtitle].mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Yuru Camp Season 3_-_01_(Dual Audio_10bit_BD1080p_x265).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Grand Blue Season 3 - 01 (CR 1920x1080 AVC AAC MKV) [0ACDFF1D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Grand Blue Season 3 - 01 [720p CR WEB-DL AVC AAC][MultiSub][F7DC9D96].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Grand Blue Season 3 - 01 [480p CR WEB-DL AVC AAC][MultiSub][05417FAA].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Grand Blue Season 3 - 01 [1080p CR WEB-DL AVC AAC][MultiSub][5FC5E59C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Grand Blue Season 3 - 01 (B-Global 1920x1080 HEVC AAC MKV) [E281A24C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Grand Blue Season 3 - 01 [1080p CR WEBRip HEVC AAC][MultiSub][BBD4FA26].mkv",
+    "ok": false
+   },
+   {
+    "n": "Grand_Blue_Season_3_[01].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HuangSubs] The Demon Hunter Season 3 - 01 (1080p HEVC AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "[KitaujiSub] Mushoku Tensei Season 3 [01][WebRip][HEVC_AAC][CHS].mp4",
+    "ok": false
+   },
+   {
+    "n": "[KitaujiSub] Mushoku Tensei Season 3 [01][WebRip][HEVC_AAC][CHT].mp4",
+    "ok": false
+   },
+   {
+    "n": "[KitaujiSub] Mushoku Tensei Season 3 [01][WebRip][HEVC_AAC][CHS&CHT].mkv",
+    "ok": false
+   },
+   {
+    "n": "Grand_Blue_Season_3_[01]_[HEVC].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Link Click Season 3 - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV) [C08ED9E5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Shiguang Dailiren Season 3 - 01 (CA) [720p CR WEB-DL AVC AAC][MultiSub][B8E36B42].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Shiguang Dailiren Season 3 - 01 (CA) [480p CR WEB-DL AVC AAC][MultiSub][A992179A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Shiguang Dailiren Season 3 - 01 (CA) [1080p CR WEB-DL AVC AAC][MultiSub][62F38A61].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Link Click Season 3 - 01 (CR 1920x1080 AVC AAC MKV) [D5ACB980].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Shiguang Dailiren Season 3 - 01 (CA) [1080p CR WEBRip HEVC AAC][MultiSub][8FB131A8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Doomdos] - Mushoku Tensei Jobless Reincarnation Season 3 - 第01话 - [1080p BILIBILI COM WEB-DL].mkv",
+    "ok": false
+   },
+   {
+    "n": "Grand Blue Season 3 - 01 CZ - Nedokončené záležitosti.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 01 (ABEMA 1920x1080 AVC AAC MKV) [B98604C4].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 02 (ABEMA 1920x1080 AVC AAC MKV) [C5BF2CDD].mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Grand Blue Season 3_-_01_(10bit_1080p_x265).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 03 (ABEMA 1920x1080 AVC AAC MKV) [1405DA7D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 04 (ABEMA 1920x1080 AVC AAC MKV) [4F3A4C30].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 05 (ABEMA 1920x1080 AVC AAC MKV) [00795017].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 06 (ABEMA 1920x1080 AVC AAC MKV) [F39BF142].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 07 (ABEMA 1920x1080 AVC AAC MKV) [AF63BA5D].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Erai-raws] Fumetsu no Anata e Season 3 - 01 [1080p CR WEB-DL AVC AAC][MultiSub][5769DAB7].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Dynamis One] Fairies Album Season 3 (Japanese Dub) - 08 (ABEMA 1920x1080 AVC AAC MKV) [901A9D41].mkv",
+    "ok": false
+   },
+   {
+    "n": "Attack on Titan Season 3 - 01 [1080p Hi10 FLAC].mp4",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.01] Do-Over.avi",
+    "ok": false
+   },
+   {
+    "n": "Spawn Season 3 - Side A.avi",
+    "ok": false
+   },
+   {
+    "n": "Spawn Season 3 - Side B.avi",
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E7 The Last And Greatest Day JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E5 Touching Hearts JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E8 And Winter Finally Begins JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E13 A Love That Cannot Be JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E2 Piano And Guitar, Side By Side JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E10 Until The Snow Melts And Then Falls Again",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E9 Two Hearts Passing JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E12 Graduation JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E4 Sound Of Destiny JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E11 Until The Snow Melts And Then Falls Again",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E6 Before The Fair JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album 2 - S1E3 The Light Music Club, Together Again JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E1 White Album JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E12 Graduation JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E13 A Love That Cannot Be JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E4 Sound Of Destiny JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E4 Sound Of Destiny JA",
+    "len": 1476,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E11 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E12 Graduation JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E5 Touching Hearts JA",
+    "len": 1476,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E7 The Last And Greatest Day JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E13 A Love That Cannot Be JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E3 The Light Music Club, Together Again JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E11 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E1 White Album JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E7 The Last And Greatest Day JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E9 Two Hearts Passing JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E10 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E6 Before The Fair JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E8 And Winter Finally Begins JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E10 Until The Snow Melts And Then Falls Again",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E2 Piano And Guitar, Side By Side JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E5 Touching Hearts JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E2 Piano And Guitar, Side By Side JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S1E6 Before The Fair JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E8 And Winter Finally Begins JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E9 Two Hearts Passing JA",
+    "len": 1475,
+    "ok": false
+   },
+   {
+    "n": "White Album - S2E3 The Light Music Club, Together Again JA",
+    "len": 1475,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-08T20:14:58.966Z"
  }
 ]

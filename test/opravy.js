@@ -288,4 +288,57 @@ ok(dragonRaja, 'Dragon Raja -The Blazing Dawn- 02 [1080p].mkv');
 // beze změny: absolutní číslo v pozdější sezóně (One Piece) a rozdělená sezóna
 ok(named('series', [['One Piece']], { year: 1999, season: 22, episode: 10, alEpisode: 1094, isAnime: true }), '[SubsPlease] One Piece - 1094 (1080p).mkv');
 
+// ── report 2026-12-12 ──
+// 1) řada Apokalypsa: francouzské řadové číslovky, zkratka podtitulu, číslo + dvě cizí slova bez značky dílu
+const stalin = named('series', [['Apokalypsa: Stalin'], ['Apokalypsa', 'franchise', { short: true, full: 'Apokalypsa: Stalin' }],
+    ['Apocalypse: Staline'], ['Apocalypse', 'franchise', { short: true, full: 'Apocalypse: Staline' }]], { year: 2015, season: 1, episode: 2 });
+assert.deepStrictEqual(M.tokens('La 2ème Guerre, 1ère, 1er, 2e'), ['la', '2', 'guerre', '1', '1', '2']);
+no(stalin, 'Apocalypse : La 2ème Guerre mondiale S01E02 L’Écrasement 1080p CZ Dabing.mp4');
+no(stalin, 'Apocalypse la 1ère Guerre mondiale S01E02 - CZ');
+no(stalin, 'Apokalypsa- H.m.n.v S01E02 (Rozhodující boj) 2021_WEBRip_HEVC_Audio.Cz_Tit.Cz_by.serzent.mkv');
+no(stalin, 'Apokalypsa - 2. světová válka (3-6) Nečekaná rána.DVB-T.rip..mkv');
+no(stalin, 'Apokalypsa_2.svetova_valka_cz_6_Konec_hruzy.avi');
+ok(stalin, 'Apokalypsa: Stalin S01E02 - Rudý car 1080p CZ.mkv');
+const hmnv = named('series', [['Apokalypsa: Hitler míří na východ'],
+    ['Apokalypsa', 'franchise', { short: true, full: 'Apokalypsa: Hitler míří na východ' }]], { year: 2021, season: 1, episode: 2 });
+ok(hmnv, 'Apokalypsa- H.m.n.v S01E02 (Rozhodující boj) 2021_WEBRip_HEVC_Audio.Cz_Tit.Cz_by.serzent.mkv');   // naše zkratka
+// zůstává: číslo s nulou a pomlčkou ("Cena Říše 07 - Bod zvratu"), číslo z našeho názvu
+const cenaRise = named('series', [['Druhá světová válka: Cena říše'], ['Cena říše', 'franchise', { short: true, full: 'Druhá světová válka: Cena říše' }]],
+    { year: 2022, season: 1, episode: 7 });
+ok(cenaRise, 'Cena Říše 07 - Bod zvratu.mkv');
+assert.strictEqual(M.shortNameIsNoise('Apokalypsa - 2. světová válka (3-6) Nečekaná rána', 'Apokalypsa', 'Apokalypsa: 2. světová válka',
+    new Set(['apokalypsa', '2', 'svetova', 'valka'])), false);
+
+// 2) Hellspy: %XX v názvu jako UTF-8
+assert.deepStrictEqual(M.tokens('Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E8 JA'),
+    M.tokens('Fugú-šoku "kanteiši" ga džicu wa saikjó datta - S1E8 JA'));
+assert.strictEqual(M.unescapePct('Mlad%C3%A9_pu%C5%A1ky'), 'Mladé_pušky');
+assert.strictEqual(M.unescapePct('100%ZZ C++'), '100%ZZ C++');           // bez %XX beze změny, i "+"
+assert.strictEqual(M.unescapePct('Show %E2%28 x'), 'Show %E2%28 x');      // neplatná sekvence zůstane
+const fugu = named('series', [['Fugú-šoku "kanteiši" ga džicu wa saikjó datta']], { year: 2025, season: 1, episode: 8 });
+ok(fugu, 'Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E8 JA');
+
+// 3b) slovo před „of (the) <náš název>“ z názvu jiného dílu kolekce
+const hulkColl = { i: 1, n: 6, w: ['return', 'incredible', 'hulk', 'neuveritelny', 'smrt', 'v', 'rodine', 'bride', 'nevesta',
+    'neuveritelneho', 'hulka', 'returns', 'navrat', 'trial', 'proces', 's', 'neuveritelnym', 'hulkem', 'death'] };
+const hulk = named('movie', [['Neuveriteľný Hulk'], ['The Incredible Hulk']], { year: 1977, runtime: 95, coll: hulkColl });
+no(hulk, 'The Trial of the Incredible Hulk 1080p CZ Dabing', 'jiný díl série (trial)');
+no(hulk, 'The.Incredible.Hulk.Movie.02.The Return.of.the.Incredible.Hulk.[A Death in the Family].1977.1080p.mkv', 'jiný díl série (return)');
+ok(hulk, 'The.Incredible.Hulk.Movie.01.The.Incredible.Hulk.1977.1080p.10bit.BRRip.2CH.x265.HEVC-Tomo.mkv');
+assert.ok(!/jiný díl série \(rise\)/.test(S.judgeFile({ name: 'Rise of the Incredible Hulk 1977.mkv' }, hulk).reason));   // slovo mimo kolekci
+
+// 3a) novější stejnojmenný film převažuje → soubor bez roku se známou délkou jen ±3 % / PAL
+const hItems = [
+    ['The.Incredible.Hulk.Movie.01.The.Incredible.Hulk.1977.1080p.mkv', 5685],
+    ['Neuvěřitelný Hulk CZ', 6460],          // film 2008
+    ['Neuvěřitelný Hulk 1080p.mkv', 5690],   // sedí na TMDB 95 min
+    ['Neuvěřitelný Hulk PAL.avi', 5470],     // PAL
+    ['Neuvěřitelný Hulk.avi', null]           // bez délky zůstává
+].map(([name, len], i) => ({ f: { ident: `h${i}`, name }, info: len ? { len } : null }));
+const hOk = hItems.filter(it => S.judgeFile(it.f, hulk).ok);
+assert.deepStrictEqual([...S.durationFilter({ ...hulk, newerSame: 121 }, hOk).keys()], ['h1']);
+assert.deepStrictEqual([...S.durationFilter({ ...hulk, newerSame: 1 }, hOk).keys()], [], 'bez novějšího jmenovce nic');
+const twoOurs = hOk.concat({ f: { ident: 'h5', name: 'Neuvěřitelný Hulk (1977) CZ.mkv' }, info: { len: 5700 } });
+assert.deepStrictEqual([...S.durationFilter({ ...hulk, newerSame: 3 }, twoOurs).keys()], [], 'novějších méně než 2× našich s rokem');
+
 console.log('opravy: ✓');

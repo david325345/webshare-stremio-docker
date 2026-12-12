@@ -104795,12 +104795,12 @@
    {
     "n": "Apocalypse la 1ère Guerre mondiale S01E01 - CZ",
     "len": 3119,
-    "ok": true
+    "ok": false
    },
    {
     "n": "Apocalypse : La 2ème Guerre mondiale S01E01 L’Agression 1080p CZ Dabing.mp4",
     "len": 3122,
-    "ok": true
+    "ok": false
    },
    {
     "n": "Now Apocalypse - S1E1 This is the Beginning of the End EN",
@@ -104830,7 +104830,7 @@
    {
     "n": "Apocalypse : La 2ème Guerre mondiale S01E01 L’Agression 1080p CZ Dabing",
     "len": 3122,
-    "ok": true
+    "ok": false
    },
    {
     "n": "Apocalypse.War.of.Worlds.S01E01.720p.HDTV.x264-CBFM",
@@ -113105,5 +113105,6976 @@
    }
   ],
   "at": "2026-12-08T20:14:58.966Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt5287808:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Apokalypsa: Stalin",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apocalypse: Stalin",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apocalypse, Staline",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apokalypsa",
+     "kind": "franchise",
+     "short": true,
+     "full": "Apokalypsa: Stalin"
+    },
+    {
+     "text": "Apocalypse",
+     "kind": "franchise",
+     "short": true,
+     "full": "Apocalypse: Stalin"
+    }
+   ],
+   "allow": [
+    "apokalypsa",
+    "stalin",
+    "apocalypse",
+    "staline"
+   ],
+   "year": 2015,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 53
+  },
+  "files": [
+   {
+    "n": "APOKALYPSA Stalin s01e01.mkv",
+    "len": 3115,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin (1).avi",
+    "len": 3115,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin 1z3 - Zrození démona.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2z3 - Rudý (audio CZ EN, tit. CZ, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3z3 - Pán světa (audio CZ EN, tit. CZ, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy (2021) S01E01(Doggerland) fullHDTV 1080i cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy 2021 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Neandrtálská apokalypsa 2014 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Nejvetsi.apokalypsy.dejin.S01E01.Sodoma.2021.HDTV.1080i.H264.CZ-HDSDI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauří apokalypsa 2022 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurs - The final day with David Attenborough (NOVA S49E06 - Dinosaur apocalypse The New Evidence) - Dinosauří apokalypsa 2022 S01E01 (H264-CZ) - Spektrum.mp4",
+    "ok": false
+   },
+   {
+    "n": "Stalin.S01E01.WEB-DL.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Stalin.S01E01.AVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E01.New.Kid.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Surface.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E01.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Cult-S01E01-WEBRip-[You're-Next].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Bates.Motel.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E01.WebRip.XviD.EngSub-Bruzsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S01E01.iNTERNAL.BDRip.XviD-INQUISITION.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.XviD-PTpOWeR.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Raising.Hope.S01E01.Unaired.Network.Pilot.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Made.in.Jersey.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Animal.Practice.S01E01.1080p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.2022.S01E01.1080p.NF.WEB-DL.DDP5.1.x264-NPMS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Waco American Apocalypse 2023 S01E01 2160p NF WEB DL Hybrid HDR DV HEVC DDPA5 1 English HONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Hotel.S01E01.1080p.BluRay.Opus2.0.AV1-Tasokare.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Hotel.S01E01.1080p.BluRay.Opus.2.0.x265-YURASUKA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 1080p ALL4 WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "apocalypse.2026.s01e01.1080p.web.h264-sylix.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 720p HDTV H264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 720p HDTV H264-JFF[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "apocalypse.2026.s01e01.1080p.web.h264-TRB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E01 720p ALL4 WEB-DL AAC2 0 H 264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Apocalypse 2004.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "House.of.Lies.S01E12.The.Mayan.Apocalypse.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin S01E01 - CZ",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E1 Zrození Démona CS",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Chuck-1x01-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Emma-1x01-WS-PDTV-(Xvid).avi",
+    "ok": false
+   },
+   {
+    "n": "Incredible Hulk - 1x01 - Return of the Beast (part 1) [vpc].avi",
+    "ok": false
+   },
+   {
+    "n": "Lost-in-Austen-1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Jericho.1x01.Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "Cuckoo.1x01.The.Homecoming.720p.HDTV.x264-FoV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cuckoo.1x01.The.Homecoming.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "Joey 1x01 Joey.avi",
+    "ok": false
+   },
+   {
+    "n": "Terminator - TSCC 1x01 Pilot.MnB.avi",
+    "ok": false
+   },
+   {
+    "n": "Utopia.1x01.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "1x01 The Hills - New City, New Drama.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape [1x01] - Premiere.avi",
+    "ok": false
+   },
+   {
+    "n": "sedme-nebe-1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "my-vsichni-skolou-povinni-1x01-prvni-zvoneni.avi",
+    "ok": false
+   },
+   {
+    "n": "Fawlty Towers-1x01-A Touch of Class.avi",
+    "ok": false
+   },
+   {
+    "n": "Krajní-meze-1x01---Králové-písku-1.avi",
+    "ok": false
+   },
+   {
+    "n": "Cestovatel 1x01 sci-fi serial.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Skladiste 13 1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Frasier 08 - 18 - Zabudnuté, no stále prítomné.avi",
+    "ok": false
+   },
+   {
+    "n": "Renegade.CZ.DAB. 1x01.Pilot.(Renegade).dvd-rip.xvid.multidub.sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "Lokal TV 1x01 - Návrat Mravca Mravca.mp4",
+    "ok": false
+   },
+   {
+    "n": "Arch Enemy - My Apocalypse.avi",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.1x01.debut.dvb.xvid-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "1x01 Cartman dostává anální sondu.avi",
+    "ok": false
+   },
+   {
+    "n": "Červený trpaslík - 06x03 Pistolníci z Apokalypsy (Gunmen of the Apocalypse) .avi",
+    "ok": false
+   },
+   {
+    "n": "X-Files 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "Borgiove 1x01 Otrávený kalich.avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy.1x01.Welcome_to_the_Hellmouth.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hranice nemožného 1x01 - Útržky minulosti.avi",
+    "ok": false
+   },
+   {
+    "n": "Atlantis.2013.1x01.The.Earth.Bull.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "atlantis_2013.1x01.the_earth_bull.720p_hdtv_x264-fov.mkv",
+    "ok": false
+   },
+   {
+    "n": "Glee - 1x01 - Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "Emma-1x01-WS-PDTV-Xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "O chlapečkovi,_který_se_stal_kredencí_TVrip_(KiDMAN).avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Bukowsky 1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Xena.1x01.Sins.Of.The.Past.dvd-rip.xvid.multidub.sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "Dva_a_pul_chlapa_1x01_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "batman_beyond_-_1x01_-_rebirth_-_part_1_[vpc].avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč-u-zelené-sedmy---01-Jak-jsme-se-stali-rančery---mus.avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč-u-Zelené-sedmy---07-Jak-jsme-se-stali-chovateli-koní.avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč-u-Zelené-sedmy---34-Jak-jsme-se-stali-závisláky.avi",
+    "ok": false
+   },
+   {
+    "n": "Hulk.and.the.Agents.of.S.M.A.S.H.S01E10.Wendigo.Apocalypse.WEB-DL.x264.AAC.mp4",
+    "ok": false
+   },
+   {
+    "n": "Top Gear 1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Roswell.1x01.Pilot.dvd.xvid.multidub.cz-sparhawk.avi",
+    "ok": false
+   },
+   {
+    "n": "verte-neverte-1x01.avi",
+    "ok": false
+   },
+   {
+    "n": "Zlatá sedmdesátá - 1x01 HD 1080p  HB1000-6ch384 (2pass encoding).mkv",
+    "ok": false
+   },
+   {
+    "n": "Zlatá sedmdesátá - 1x01 HD 1080p  HB2300-6ch384cz (2pass encoding).mkv",
+    "ok": false
+   },
+   {
+    "n": "Cerveny.trpaslik.06x03_-_Pistolnici.z.apokalypsy.DVDRip.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.2.Apokalypsa.2004.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "21. Ne apokalypsu.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - apokalypsa cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "10 - Ctvrty jezdec Apokalypsy, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "Android---Apokalypsa-CZ-dabing-Sci-Fi-DobrodruĹľnĂ˝-Drama.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip.by.Nuke.mkv",
+    "ok": false
+   },
+   {
+    "n": "Android-2047-Apokalypsa-2006-Scifi-CZ-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "06x03 Pistolníci z Apokalypsy.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zombie Apokalypsa(La Horde) CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa---CZ-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombie Apokalypsa CZ dabing 2009.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler - 01.Hrozba (2011).mp4",
+    "ok": false
+   },
+   {
+    "n": "Titanic (2012) 01 DVB-TRip CZ - SvE.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.Continental.Drift.2012.PLDUB.MD.TS.XviD-BiDA-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm-s1-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-01.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "01. Zloduch Mollache.rm",
+    "ok": false
+   },
+   {
+    "n": "01.Prorok ktery zmenil Svet (A Propeth changes the World).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 01.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-01- Rozšiřující se spirála.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-01- Potmě.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Hodlate se s tim smirit.avi",
+    "ok": false
+   },
+   {
+    "n": "Zaklinac 01 - Detstvi.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_01_[0B164A9D].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.1).avi",
+    "ok": false
+   },
+   {
+    "n": "Cestománie 01 - Indonesie-sumatra.neni kam spechat.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Experiment Kolonie I.avi",
+    "ok": false
+   },
+   {
+    "n": "01. Po líbánkách.avi",
+    "ok": false
+   },
+   {
+    "n": "6_01-Valkyry_z_Vallhaly_1.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "01 - V hadim hnizde .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Pod palbou .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Navrat ztraceneho syna .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Avalon, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Z masa a kosti .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 01. díl - BUŠENÍ SRDCE.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 01 Hasičák Burák (Rescue Squad Mater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Zla krev_1986_01_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Trestny-prapor_Shtrafbat_2004_cz_dil_01.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.01] Do-Over.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_01_(6F68CC7E).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_01_[720p][F64F0332].mkv",
+    "ok": false
+   },
+   {
+    "n": "[joseole99][Frostii] K-On! - 01 (1280x720 h264 AC3 AAC) [72C908C7].mkv",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_01[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Okna do sveta (Windows on the World).avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler S01E01.mp4",
+    "len": 3253,
+    "ok": false
+   },
+   {
+    "n": "Starodavne apokalypsy Ancient Apocalypse S01E01 HD 5.1 CZ dabing.mkv",
+    "len": 1963,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E01.mp4",
+    "len": 2640,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa 2. světová válka  S01E01.mp4",
+    "len": 3123,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa 1 světová válka  S01E01.mp4",
+    "len": 3120,
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy_S01E01_Jednou přišla povodeň.mkv",
+    "len": 1962,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 CZtit V OBRAZE.mkv",
+    "len": 1779,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.WEBRip.x264-ION10.mp4",
+    "len": 1779,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 CZtit V OBRAZE 720p.mkv",
+    "len": 1779,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E01 CzTit.mp4",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Válka světů S01E01-06 2019 CZ dab 1080p - Propast.mkv",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.2022.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 1963,
+    "ok": false
+   },
+   {
+    "n": "Naked.and.Afraid.Apocalypse.S01E01.480p.x264-mSD.mkv",
+    "len": 5252,
+    "ok": false
+   },
+   {
+    "n": "Nad.ranem-Daybreak_S01E01_Josh.proti.apokalypse-1.cast.1080p.CZdab.mkv",
+    "len": 2744,
+    "ok": false
+   },
+   {
+    "n": "Nad ránem S01E01 Josh proti apokalypse 1.část (2019) 1080p CZ dabing.mkv",
+    "len": 2743,
+    "ok": false
+   },
+   {
+    "n": "Nad ránem S01E01-10 2019 CZ dab 1080p - Josh proti apokalypse 1. část.mkv",
+    "len": 2744,
+    "ok": false
+   },
+   {
+    "n": "The.Seven.Deadly.Sins.Four.Knights.of.the.Apocalypse.S01E01.1080p.WEB.h264-QUiNTESSENCE CZ Titulky.mkv",
+    "len": 1479,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.This.Is.The.Beginning.Of.The.End.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "len": 1813,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.This.Is.The.Beginning.Of.The.End.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "len": 1813,
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.This.Is.The.Beginning.Of.The.End.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb[eztv]-cz tit.mkv",
+    "len": 1813,
+    "ok": false
+   },
+   {
+    "n": "Masakr ve Waco_Waco.American.Apocalypse.S01E01.CZ.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-WDYM.mkv",
+    "ok": false
+   },
+   {
+    "n": "You__Me_and_the_Apocalypse_S01E01_1080p_WEB-DL_DD__5.1_x264-TrollHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E01.720p.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Techmod] The Seven Deadly Sins - Four Knights of the Apocalypse - S01E01 [AB65281D].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Seven Deadly Sins Four Knights of the Apocalypse S01E01 MULTi 1080p WEB x264 AAC -Tsundere-Raws (NF).mkv",
+    "ok": false
+   },
+   {
+    "n": "You.Me.And.The.Apocalypse.S01E01.720p.x265-ZMNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.La.Guerre.Des.Mondes.1945-1991.S01E01.720p.DSNP.WEB-DL.DDP5.1.H264-SPRITE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.World.War.I.S01E01.1080p.WEB.h264-TRB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Bringer Mynoghra World Conquest Starts with the Civilization of Ruin - S01E01 - New Game.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Bringer Mynoghra World Conquest Starts with the Civilization of Ruin S01E01 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Daybreak.2019.S01E01.Josh.vs.the.Apocalypse.Part.1.1080p.NF.WEB-DL.DDP5.1.x264-NTG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Hitlerův výpad na západ_Apocalypse  Hitler attaque a lOuest (1940) S01E01 (2021) FULL HD CZ SK dabing_R.mkv",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse_BREAKER_2_Book_2_of_a_LitRPG_Apocalypse_Apocalypse_BREAKER,_Book_2.m4b",
+    "ok": false
+   },
+   {
+    "n": "The Four Horsemen of the Apocalypse (The Four Horsemen of the Apocalypse) 1962 -cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse BREAKER 3 Book 3 of a LitRPG Apocalypse.m4b",
+    "ok": false
+   },
+   {
+    "n": "The.Seven.Deadly.Sins.Four.Knights.of.the.Apocalypse.S01E03.THE.FOUR.KNIGHTS.OF.THE.APOCALYPSE.1080p.NF.WEB-DL.AAC2.0.H.264.MULTi-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Online_ The Complete Series_ An Apocalypse LitRPG Adventure [B0FB5QDQZN].m4b",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse_BREAKER_3__Book_3_of_a_LitRPG_Apocalypse_[B0GPDLVGX7].m4b",
+    "ok": false
+   },
+   {
+    "n": "aqos-apocalypse.pompeii.2014.webrip.xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Pompeii.2014.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Pompeii.2014.720p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Meteor Apocalypse.avi",
+    "ok": false
+   },
+   {
+    "n": "Android Apocalypsa - ANDROID APOCALYPSE scifi drama dobrodružný cz dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 01 Zrození-démona-DOKUMENT-CZ.avi",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa-Stalin 01 Zrození-démona-DOKUMENT-CZ",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Starodávné apokalypsy S01E01 Jednou přišla povodeň (2022) CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Doggerland, most mezi Británií a Evropou - Starodávné apokalypsy S1E01 (audio CZ EN,1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy 1x01 Sodoma.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mistri apokalypsy 01x01 - Stara technologie - Vis co prijde.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - válka světů 2019 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Vzestup Hitlera 2011 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitlerův výpad na západ 2020 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler míří na východ 2021 S01E01 (H264-CZ).mp4",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2.světová válka 2009 S01E01 Agrese v Polsku (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa   2 světová válka 2009 S01E01 Agrese v Polsku (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 1.světová válka 2013 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA 2. světová válka s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Vzestup Hitlera s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Nikdy nekončící válka s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Hitler míří na východ s01e01.mkv",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Pád Hitlera 2022 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa- H.m.n.v S01E01 (Dobývání životního prostoru) 2021_WEBRip_HEVC_Audio.Cz_Tit.Cz_by.serzent.mkv",
+    "len": 3133,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa doby bronzové 2023 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Hmyz, který vládne světu 2025 S01E01 Hmyzí apokalypsa (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "X-Men  Apokalypsa - X-Men  Apokalypsa online film 2016.mp4",
+    "ok": false
+   },
+   {
+    "n": "X Men Apokalypsa   X Men Apokalypsa online film (2016)  bombuj.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel - 01 CZ - Opravdový hotel je vždy plný příběhů.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Shiniori-Raws] Apocalypse Hotel - 01 (BD 1280x720 x264 10bit AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "[Nekomoe kissaten][Apocalypse Hotel][01][1080p][JPSC].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Nekomoe kissaten][Apocalypse Hotel][01][1080p][JPTC].mp4",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-01.Vandrovník.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-01-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_01_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "P90X+ 01 - Interval X Plus.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hannibal-01---04-CZ-dabing---axn.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x01 - Hrichy otcu 01. doktor Divny.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x09 - Tajne valky 01. prichod.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1. Zrození démona_720p.mp4",
+    "len": 3106,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - 3. Pán světa_720p.mp4",
+    "len": 3145,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin (Apocalypse Staline) 2015.mp4",
+    "len": 3115,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2. Rudý_720p.mp4",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin (2).avi",
+    "len": 3154,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin-03 Pán světa (2015) Cz.avi",
+    "len": 3145,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2. Rudý .avi",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin-02 Rudý (2015) Cz.avi",
+    "len": 3154,
+    "ok": false
+   },
+   {
+    "n": "RESIDENT EVIL APOKALYPSA.avi",
+    "ok": false
+   },
+   {
+    "n": "cerveny.trpaslik.s06e03.pistolnici.z.apokalypsy-kinobox.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-(2006)-Novinky-Cz-Avi-Super-DablinG-Siv.avi",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA  HOLLYWOODU  CZ  2013  RADIOSUBA.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu - CZ DABING - Gigollo.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu HD CZ komedie 65-.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu (české titulky) by JP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Top Gear Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Jezdci.Apokalypsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Ledová apokalypsa.Slovak.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-HD-CZ 1000- funkční expres kvalita zvuku i obrazu .avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu This.Is.the.End.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu CZ .avi",
+    "ok": false
+   },
+   {
+    "n": "Harrison Ford-Apokalypsa-CZ-1979-Válečný-Drama...avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2  Apokalypsa by Dyk.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu cz 2013.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip..mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (3-6) Nečekaná rána.DVB-T.rip..mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (5-6) Vylodění pro vítězství.DVB-T.rip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-2013---CZ-DABING---sparrky.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-HD-CZ-1000-funkcni-expres-kvalita-zvuku-i-obrazu-.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-2013-Novinka-CZ-titulky-vyborna-kvalita-Komedie-Fantasy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa_v_Hollywoodu_2013_Novinka_CZ_dabing_Komedie_Fantasy.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-HD-CZ-komedie-65.avi",
+    "ok": false
+   },
+   {
+    "n": "Jezdci Apokalypsy - THE HORSEMEN krimi thriller mysteriozní akční drama cz dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-I-napadeni.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-iv-pozar.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-vklestich.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu CZ Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu Cz dab..avi",
+    "ok": false
+   },
+   {
+    "n": "Android-Apokalypsa-CZ-DABING!!-2013.avi",
+    "ok": false
+   },
+   {
+    "n": "Stalin a zrada Leningradu.avi",
+    "ok": false
+   },
+   {
+    "n": "1---Napadení-Apokalypsa,-2.světová-válka-1933-40---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "2 Podrobení-Apokalypsa,-2.světová-válka-1940---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "3---Úder-Apokalypsa,-2.světová-válka-1941---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "4---Požár-Apokalypsa,-2.světová-válka,-1942-43---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu HD (Munk) - This Is the End (2013) online film ke shlédnutí - BeFun.cz_1.flv",
+    "ok": false
+   },
+   {
+    "n": "Ve službách FBI - 03x01. Stále ve střehu (DVDRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-2006-Novinky-Cz-Avi-Super-DablinG-Siv.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-cz-by-Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Holywoodu.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rezident Evil Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa_2.svetova_valka_cz_6_Konec_hruzy.avi",
+    "ok": false
+   },
+   {
+    "n": "This-Is-the-End-2013-DVDRip-cz-tit-Apokalypsa-v-Hollywoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "StAl_sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jaromír Jágr - stále na vrcholu (2011).avi",
+    "ok": false
+   },
+   {
+    "n": "Filmy-od-LM------Apokalypto---2006-Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - Apokalypsa (2004).avi",
+    "ok": false
+   },
+   {
+    "n": "Hitler a Stalin Kořeny zla.avi",
+    "ok": false
+   },
+   {
+    "n": "Stalin - dokument.mp4",
+    "ok": false
+   },
+   {
+    "n": "50-krat-a-stale-po-prvykrat.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E06.Stale.pozitivni.WEB-DL.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E06.Stale.pozitivni.WEB-DL.x264.1280x720.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Médium - 3x11. Apokalypsa (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Médium - 5x06. Apokalypsa (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Resident_Evil_2_Apokalypsa_CZ_XviD_ii.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evi Apokalypsa.2004.avi",
+    "ok": false
+   },
+   {
+    "n": "Jaromír Jágr - Stále na vrcholu.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemny-vesmir-Kosmicka-apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-This-Is-the-End-2013-720p-Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "21. Kraľ sa stal sluhom.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 1(6).mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 2(6).mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 3(6).mkv",
+    "ok": false
+   },
+   {
+    "n": "apokalypsa v hollywoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 6(6).mkv",
+    "ok": false
+   },
+   {
+    "n": "Katie-Fforde-Stále-při-tobě-(německý-romantický-2014)KT.avi",
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa - S1E1 Episode One EN",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler S01E01 CZdab",
+    "len": 3252,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 1.světová válka 2013 S01E01 (H264-CZ)",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese 1080p CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 1. světová válka S01E01 - Vztek CZ Dabing",
+    "len": 3086,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E01",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - CZ",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Válka světů S01E01-06 2019 CZ dab 1080p - Propast",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Hitlerův výpad na západ S01E01 CZdab",
+    "len": 3149,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E01 CZ",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa doby bronzové S01E01 CZdab",
+    "len": 2764,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Druhá svetová vojna S01E01 - CZ",
+    "len": 3120,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa S01E01 CZtitulky",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa S01E01 - 34 dní do konce CZ Titulky",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - EN",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - Propast CZ Dabing",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa - S1E1 Who Are These People? EN",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Top gear apokalypsa - 01x01",
+    "len": 4387,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese 1080p CZ Dabing.mp4",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů - S1E1 La Grande Rupture (1945-1946) CS",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 1. světová válka S01E01 - Vztek 1080p CZ Dabing.mp4",
+    "len": 3119,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E01 - Propast 1080p CZ Dabing",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3 Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 02 - Rudý",
+    "len": 3151,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E3 Pán Světa CS",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Stalin - 1 Zrození démona",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - 2015 CS",
+    "len": 3113,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2 Rudý",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2.cast (2015)",
+    "len": 3152,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Stalin - 3 Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 3. Pán světa (TC)",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3.cast (2015)",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 03 - Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin (2015)",
+    "len": 3113,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 3. Pán světa .avi",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 02 Rudý-DOKUMENT-CZ",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 1 Zrození démona",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin 1 Zrození démona byDejv",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - 1. Zrození démona .avi",
+    "len": 3105,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin 3 Pán světa byDejv",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2",
+    "len": 3152,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin -dokument-1.část ze 3-cz dab 2015-jad",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin S01E02 - CZ",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1 Zrození démona",
+    "len": 3114,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin S01E03 - CZ",
+    "len": 415,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 02 Rudý-DOKUMENT-CZ.avi",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1. Zrození démona (TC)",
+    "len": 3105,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E2 CS",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin -dokument-3.část ze 3-cz dab 2015-jad",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa+Stalin dokument-2.část+ze+3-cz+dab 2015-jad",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 3 Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2 Rudý",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2. Rudý (TC)",
+    "len": 3152,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa+Stalin dokument-3.část+ze+3-cz+dab 2015-jad",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Stalin - 2 Rudý",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2 Rudý byDejv",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 03 Pán-světa-(2015)-DOKUMENT-CZ",
+    "len": 3140,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin -dokument-2.část ze 3-cz dab 2015-jad",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.S01E01.1080p.HDTV.H264-CBFM",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E01 CzTit",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.War.of.Worlds.S01E01.720p.HDTV.x264-CBFM",
+    "len": 2637,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse la 1ère Guerre mondiale S01E01 - CZ",
+    "len": 3119,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse, La Guerre des mondes (1945-1991) S01E01 La Grande Rupture (1945-1946) 1080p CZ Dabing.ts",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse S01E01 CZtitulky",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 - 1. epizoda CZ Titulky",
+    "len": 1776,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel s01e01- A True Hotel Is Always Storied.TS",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse - S1E1 This Is The Beginning Of The End EN",
+    "len": 1778,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E01 CZtit V OBRAZE",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse - S01E01 - Episode One",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Waco-American.Apocalypse.2023.S01E01.2160p.NF.WEB-DL.Hybrid.HDR.DV.HEVC.DDPA5.1.English-HONE",
+    "len": 3067,
+    "ok": false
+   },
+   {
+    "n": "Waco American Apocalypse S01E01 CZtitulky",
+    "len": 3063,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.War.of.Worlds.S01E01.2160p.UHDTV.H265-CBFM",
+    "len": 2636,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse, La Guerre des mondes (1945-1991) S01E01 La Grande Rupture (1945-1946) 1080p CZ Dabing",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse : La 2ème Guerre mondiale S01E01 L’Agression 1080p CZ Dabing.mp4",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse 1x1",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E01 CZtit V OBRAZE",
+    "len": 1778,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel S01E01 - JA",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Ancient Apocalypse S01E01 CZtitulky",
+    "len": 1962,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse : La 2ème Guerre mondiale S01E01 L’Agression 1080p CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "Starodavne apokalypsy Ancient Apocalypse S01E01 HD 5.1 CZ dabing",
+    "len": 1962,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse - S1E1 This is the Beginning of the End EN",
+    "len": 1812,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel S01E01 - A True Hotel Is Always Storied - JA",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse S1E1 Episode One",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Waco_ American Apocalypse_S01E01_In the Beginning…",
+    "len": 3063,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel s01e01 CZ- A True Hotel Is Always Storied.TS",
+    "len": 1379,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-11T21:07:54.241Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt5287808:1:2",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Apokalypsa: Stalin",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apocalypse: Stalin",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apocalypse, Staline",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Apokalypsa",
+     "kind": "franchise",
+     "short": true,
+     "full": "Apokalypsa: Stalin"
+    },
+    {
+     "text": "Apocalypse",
+     "kind": "franchise",
+     "short": true,
+     "full": "Apocalypse: Stalin"
+    }
+   ],
+   "allow": [
+    "apokalypsa",
+    "stalin",
+    "apocalypse",
+    "staline"
+   ],
+   "year": 2015,
+   "season": 1,
+   "episode": 2,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 53
+  },
+  "files": [
+   {
+    "n": "Apokalypsa Stalin (1).avi",
+    "len": 3115,
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Stalin s01e01.mkv",
+    "len": 3115,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 1z3 - Zrození démona.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2z3 - Rudý (audio CZ EN, tit. CZ, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3z3 - Pán světa (audio CZ EN, tit. CZ, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy 2021 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Neandrtálská apokalypsa 2014 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Nejvetsi.apokalypsy.dejin.S01E02.Doggerland.2021.HDTV.1080i.H264.CZ-HDSDI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dinosauří apokalypsa 2022 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dinosaurs - The final day with David Attenborough (NOVA S49E06 - Dinosaur apocalypse The New Evidence) - Dinosauří apokalypsa 2022 S01E02 (H264-CZ) - Spektrum.mp4",
+    "ok": false
+   },
+   {
+    "n": "Stalin.S01E02.WEB-DL.1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Stalin.S01E02.AVC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E02.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Major.Crimes.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Nashville.2012.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E02.Monitored.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Velkovlak-(2).Velkovlak-S01E02.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "VP.E02.S01E02.Zasnubni.tanec.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E02.avi",
+    "ok": false
+   },
+   {
+    "n": "Mistresses.S01E02.pl-T0Bi.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E02.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "men_in_trees_cz_s01e02.avi",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E02.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E02.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E02.1.1.3.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E02.REPACK.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E02.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E02.REPACK.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alphas.S01E02.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E02.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E02.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E02.HDTV.x264-ASAP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E02.HDTV.XviD-TVSR.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E02.HDTV.XviD-TVSR.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E02.720p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E02.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Tron.Uprising.S01E02.The.Renegade.Part.I.1080p.WEB-DL.DD5.1.H264-iT00NZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Gossip.Girl.S01E02.720p.WEB-DL.DD5.1.AVC-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Transporter.The.Series.S01E02.BDRip.XViD-PSiG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E02.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Waco American Apocalypse 2023 S01E02 2160p NF WEB DL Hybrid HDR DV HEVC DDPA5 1 English HONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Hotel.S01E02.1080p.BluRay.Opus2.0.AV1-Tasokare.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Hotel.S01E02.1080p.BluRay.Opus.2.0.x265-YURASUKA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E02 1080p ALL4 WEB-DL AAC2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E02 720p WEB H264-JFF[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.2026.S01E02.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 2026 S01E02 1080p ALL4 WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Apocalypse 2004.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "House.of.Lies.S01E12.The.Mayan.Apocalypse.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin S01E02 - CZ",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E2 CS",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Emma-1x02-WS-PDTV-(Xvid).avi",
+    "ok": false
+   },
+   {
+    "n": "Lost-in-Austen-1x02.avi",
+    "ok": false
+   },
+   {
+    "n": "Tess-z-rodu-D'Urbervillů-1x02-2008.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x02 - Bond, Jimmy Bond.avi",
+    "ok": false
+   },
+   {
+    "n": "Cuckoo.1x02.Family.Meeting.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "Terminator - TSCC 1x02 Gnothi Seauton CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Utopia.1x02.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "Farscape [1x02] - I, E.T.avi",
+    "ok": false
+   },
+   {
+    "n": "my-vsichni-skolou-povinni-1x02-rovnyma-nohama.avi",
+    "ok": false
+   },
+   {
+    "n": "Fawlty Towers-1x02-The Builders .avi",
+    "ok": false
+   },
+   {
+    "n": "Krajní-meze-1x02---Králové-písku-2.avi",
+    "ok": false
+   },
+   {
+    "n": "Frasier 08 - 18 - Zabudnuté, no stále prítomné.avi",
+    "ok": false
+   },
+   {
+    "n": "Lokal TV 1x02 - SROTV letí domov.mp4",
+    "ok": false
+   },
+   {
+    "n": "Arch Enemy - My Apocalypse.avi",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.1x02.rodinna.vecere.aneb.zaklady.stolovani.dvb.xvid-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "Červený trpaslík - 06x03 Pistolníci z Apokalypsy (Gunmen of the Apocalypse) .avi",
+    "ok": false
+   },
+   {
+    "n": "X-Files 1x02 - Deep Throat.avi",
+    "ok": false
+   },
+   {
+    "n": "Friends - 1x02 - The Sonogram At The End.avi",
+    "ok": false
+   },
+   {
+    "n": "Borgiove 1x02 Zabiják.avi",
+    "ok": false
+   },
+   {
+    "n": "Hranice nemožného 1x02 - stara-historie.avi",
+    "ok": false
+   },
+   {
+    "n": "Glee - 1x02 - Showmance.avi",
+    "ok": false
+   },
+   {
+    "n": "Atlantis.2013.1x02.A.Girl.By.Any.Other.Name.HDTV.x264-FoV.mp4",
+    "ok": false
+   },
+   {
+    "n": "atlantis_2013.1x02.a_girl_by_any_other_name.720p_hdtv_x264-fov.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kutyil 1x02 - Věšák  H.264 HB1500 (2-pass encoding!).mkv",
+    "ok": false
+   },
+   {
+    "n": "O chlapečkovi,_který_se_stal_kredencí_TVrip_(KiDMAN).avi",
+    "ok": false
+   },
+   {
+    "n": "České století 1x02.avi",
+    "ok": false
+   },
+   {
+    "n": "Xena.1x02.Chariots.Of.War.dvd-rip.xvid.multidub.sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "1x02 Ale co je pod povrchem.avi",
+    "ok": false
+   },
+   {
+    "n": "Dva_a_pul_chlapa_1x02_CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč-u-zelené-sedmy---01-Jak-jsme-se-stali-rančery---mus.avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč-u-Zelené-sedmy---07-Jak-jsme-se-stali-chovateli-koní.avi",
+    "ok": false
+   },
+   {
+    "n": "Ranč-u-Zelené-sedmy---34-Jak-jsme-se-stali-závisláky.avi",
+    "ok": false
+   },
+   {
+    "n": "Hulk.and.the.Agents.of.S.M.A.S.H.S01E10.Wendigo.Apocalypse.WEB-DL.x264.AAC.mp4",
+    "ok": false
+   },
+   {
+    "n": "Top Gear 1x02.avi",
+    "ok": false
+   },
+   {
+    "n": "Roswell - 1x02 - Den pote.avi",
+    "ok": false
+   },
+   {
+    "n": "LAS VEGAS kasino 1x02.avi",
+    "ok": false
+   },
+   {
+    "n": "Lexx sci-fi BBC 1x02-1.avi",
+    "ok": false
+   },
+   {
+    "n": "Panství Downton 1x02 DVB-TRip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Zlatá sedmdesátá - 1x02 HD 1080p  HB1000-6ch384cz (2pass encoding).mkv",
+    "ok": false
+   },
+   {
+    "n": "Zlatá sedmdesátá - 1x02 HD 1080p  HB2300-6ch384cz (2pass encoding).mkv",
+    "ok": false
+   },
+   {
+    "n": "Weeds - Trava 1x02 Free Goat.avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl Chlapa 1x02.avi",
+    "ok": false
+   },
+   {
+    "n": "aqos-apocalypse.pompeii.2014.webrip.xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Komisař-Rex-1x02---Dokonalá-vražda.avi",
+    "ok": false
+   },
+   {
+    "n": "trava-1x02-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Pompeii.2014.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.Pompeii.2014.720p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ravenswood-1x02-CZ-titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Cerveny.trpaslik.06x03_-_Pistolnici.z.apokalypsy.DVDRip.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.2.Apokalypsa.2004.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "21. Ne apokalypsu.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - apokalypsa cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "10 - Ctvrty jezdec Apokalypsy, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "Android---Apokalypsa-CZ-dabing-Sci-Fi-DobrodruĹľnĂ˝-Drama.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip.by.Nuke.mkv",
+    "len": 3148,
+    "ok": false
+   },
+   {
+    "n": "Android-2047-Apokalypsa-2006-Scifi-CZ-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "06x03 Pistolníci z Apokalypsy.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zombie Apokalypsa(La Horde) CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa---CZ-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Zombie Apokalypsa CZ dabing 2009.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "RESIDENT EVIL APOKALYPSA.avi",
+    "ok": false
+   },
+   {
+    "n": "cerveny.trpaslik.s06e03.pistolnici.z.apokalypsy-kinobox.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-(2006)-Novinky-Cz-Avi-Super-DablinG-Siv.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler - 02.Vůdce (2011).mp4",
+    "ok": false
+   },
+   {
+    "n": "Firma-01x01-02-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Video 02.avi",
+    "ok": false
+   },
+   {
+    "n": "02.Tygri (Tigers).avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-02.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "Superman-L&C-01x01,02-Pilot.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-02-17 22-31-28-29.AVI",
+    "ok": false
+   },
+   {
+    "n": "02.Valka a moudrost (War and Wisdom).avi",
+    "ok": false
+   },
+   {
+    "n": "02.Zaplavy a vlny (Sturmflut und Monsterwellen).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 02.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-02- Strategie úniku.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-02- Plamen přesvědčení.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-02.avi",
+    "ok": false
+   },
+   {
+    "n": "cetnicke-humoresky-02-volavka.avi",
+    "ok": false
+   },
+   {
+    "n": "legend.of.the.seeker.101.02.hdtv-lol.avi",
+    "ok": false
+   },
+   {
+    "n": "02 Serif te pripravil o jazyk.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_02_[AF2A47CF].mkv",
+    "ok": false
+   },
+   {
+    "n": "02.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.2).avi",
+    "ok": false
+   },
+   {
+    "n": "Hogfather.Ep.02.2006.BDRip.XviD.Hun-lencse.avi",
+    "ok": false
+   },
+   {
+    "n": "02. Blesková válka (Lightning war).mkv",
+    "ok": false
+   },
+   {
+    "n": "02. Hodina kouzel.avi",
+    "ok": false
+   },
+   {
+    "n": "6_02-Valkyry_z_Vallhaly_2.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "02 - Druha strana .avi",
+    "ok": false
+   },
+   {
+    "n": "02 - Morpheus .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 02. díl - TA VĚC S VIDĚNÍM.avi",
+    "ok": false
+   },
+   {
+    "n": "Vlak dětství a naděje-02-Malý muž a velká žena-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 02 Kaskadér Burák (Mater The Greater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Zla krev_1986_02_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.02] Believe in the Stars.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_02_(2FCA1857).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_02_[720p][A60018D6].mkv",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_02[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "V srdci divoké přírody-02.Divoka Aljaska - park Denali.avi",
+    "ok": false
+   },
+   {
+    "n": "02.Ve znameni doby (Spirit of the Age).avi",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-02.Huťmistr.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-02-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "National_Geographic_Kolekce_-_02._NG_Bitva_o_Midway_DOKUMENT_DVDRip_HQ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin-02 Rudý (2015) Cz.avi",
+    "len": 3154,
+    "ok": true
+   },
+   {
+    "n": "Starodávné apokalypsy S01E02 Cizinec v čase chaosu (2022) CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sodoma a Gomora - Starodávné apokalypsy S1E02 (audio CZ EN, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy 1x02 Doggerland.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mistri apokalypsy 01x02 - Muze si myslet ze prodava odpad.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Vzestup Hitlera 2011 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler míří na východ 2021 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2.světová válka 2009 S01E02 Zdrcující porážka (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa   2 světová válka 2009 S01E02 Zdrcující porážka (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitlerův výpad na západ 2020 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 1.světová válka 2013 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA 2. světová válka s01e02.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Vzestup Hitlera s01e02.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Nikdy nekončící válka s01e02.mkv",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA Hitler míří na východ s01e02.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Hitlerův výpad na západ_Apocalypse  Hitler attaque a lOuest (1940) S01E02 (2021) FULL HD CZ SK dabing_R.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Pád Hitlera 2022 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa- H.m.n.v S01E02 (Rozhodující boj) 2021_WEBRip_HEVC_Audio.Cz_Tit.Cz_by.serzent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa doby bronzové 2023 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - válka světů 2019 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "X-Men  Apokalypsa - X-Men  Apokalypsa online film 2016.mp4",
+    "ok": false
+   },
+   {
+    "n": "X Men Apokalypsa   X Men Apokalypsa online film (2016)  bombuj.mp4",
+    "ok": false
+   },
+   {
+    "n": "APOKALYPSA  HOLLYWOODU  CZ  2013  RADIOSUBA.avi",
+    "ok": false
+   },
+   {
+    "n": "you.me.and.the.apocalypse.s01e02.720p.hdtv.x264-tla.mkv",
+    "ok": false
+   },
+   {
+    "n": "you.me.and.the.apocalypse.s01e02.hdtv.x264-tla.mp4",
+    "ok": false
+   },
+   {
+    "n": "Masakr ve Waco_Waco.American.Apocalypse.S01E02.CZ.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-WDYM.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E02.720p.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Techmod] The Seven Deadly Sins - Four Knights of the Apocalypse - S01E02 [CE2BA079].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Seven.Deadly.Sins.Four.Knights.of.the.Apocalypse.S01E02.THE.UNKNOWN.FORCE.1080p.NF.WEB-DL.AAC2.0.H.264.MULTi-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Seven Deadly Sins Four Knights of the Apocalypse S01E02 MULTi 1080p WEB x264 AAC -Tsundere-Raws (NF).mkv",
+    "ok": false
+   },
+   {
+    "n": "You.Me.And.The.Apocalypse.S01E02.720p.x265-ZMNT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Now.Apocalypse.S01E02.WEBRip.x264-ION10.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.La.Guerre.Des.Mondes.1945-1991.S01E02.720p.DSNP.WEB-DL.DDP5.1.H264-SPRITE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse.World.War.I.S01E02.1080p.WEB.h264-TRB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Bringer Mynoghra World Conquest Starts with the Civilization of Ruin - S01E02 - Let's Announce the Founding of Mynoghra.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.War.Between.the.Land.and.the.Sea.S01E02.Plastic.Apocalypse.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.War.Between.the.Land.and.the.Sea.S01E02.Plastic.Apocalypse.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.War.Between.The.Land.And.The.Sea.1x02.Plastic.Apocalypse.ENGLiSH.1080p.DLRip.AAC.x265-Pir8.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse_BREAKER_2_Book_2_of_a_LitRPG_Apocalypse_Apocalypse_BREAKER,_Book_2.m4b",
+    "ok": false
+   },
+   {
+    "n": "The Four Horsemen of the Apocalypse (The Four Horsemen of the Apocalypse) 1962 -cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse BREAKER 3 Book 3 of a LitRPG Apocalypse.m4b",
+    "ok": false
+   },
+   {
+    "n": "The.Seven.Deadly.Sins.Four.Knights.of.the.Apocalypse.S01E03.THE.FOUR.KNIGHTS.OF.THE.APOCALYPSE.1080p.NF.WEB-DL.AAC2.0.H.264.MULTi-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Online_ The Complete Series_ An Apocalypse LitRPG Adventure [B0FB5QDQZN].m4b",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse_BREAKER_3__Book_3_of_a_LitRPG_Apocalypse_[B0GPDLVGX7].m4b",
+    "ok": false
+   },
+   {
+    "n": "Meteor Apocalypse.avi",
+    "ok": false
+   },
+   {
+    "n": "Android Apocalypsa - ANDROID APOCALYPSE scifi drama dobrodružný cz dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Superman-a-Batman---Apocalypse-CZ-2010.avi",
+    "ok": false
+   },
+   {
+    "n": "Ninja_Apocalypse_2014.720p.Bluray.x264-EVO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident_Evil_Apocalypse.2004._720p.BDRip.x264.DD5.1-EN.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Superman.Batman.Apocalypse.2010.1080p.BluRay.X264-QCF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ninja-Apocalypse-sk-tit.v-obraze-akcni..2014.avi",
+    "ok": false
+   },
+   {
+    "n": "arch_enemy-my_apocalypse-MuD-HDP.mpg",
+    "ok": false
+   },
+   {
+    "n": "Top.Gear.Apocalypse.2010.720p.BluRay.x264-LEGENDARY.mkv",
+    "ok": false
+   },
+   {
+    "n": "REC 4 Apocalypse 2014 BRRip XviD AC3-iFT by jaro.avi",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Apocalypse Hotel - 02 (1080p) [8CC0007D].mkv",
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel - 02 CZ - Tradice se vyvíjí spolu s inovacemi a experimentováním.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Shiniori-Raws] Apocalypse Hotel - 02 (BD 1280x720 x264 10bit AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "[Nekomoe kissaten][Apocalypse Hotel][02][1080p][JPSC].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Nekomoe kissaten][Apocalypse Hotel][02][1080p][JPTC].mp4",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_02_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "02 Goro Bily Pes.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x02 - Hiíchy otcu 02. neco si prej.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x10 - Tajne valky 02. vykoristovani Rude Lebky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x13 - Spider valky 02. sbohem Spidermane.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1. Zrození démona_720p.mp4",
+    "len": 3106,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 3. Pán světa_720p.mp4",
+    "len": 3145,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin (Apocalypse Staline) 2015.mp4",
+    "len": 3115,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2. Rudý_720p.mp4",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin (2).avi",
+    "len": 3154,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa-Stalin-03 Pán světa (2015) Cz.avi",
+    "len": 3145,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2. Rudý .avi",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu - CZ DABING - Gigollo.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu HD CZ komedie 65-.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu (české titulky) by JP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Top Gear Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Jezdci.Apokalypsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Ledová apokalypsa.Slovak.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-HD-CZ 1000- funkční expres kvalita zvuku i obrazu .avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu This.Is.the.End.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu CZ .avi",
+    "ok": false
+   },
+   {
+    "n": "Harrison Ford-Apokalypsa-CZ-1979-Válečný-Drama...avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2  Apokalypsa by Dyk.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu cz 2013.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip..mkv",
+    "len": 3148,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (3-6) Nečekaná rána.DVB-T.rip..mkv",
+    "len": 3156,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (5-6) Vylodění pro vítězství.DVB-T.rip.mkv",
+    "len": 3112,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-2013---CZ-DABING---sparrky.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-HD-CZ-1000-funkcni-expres-kvalita-zvuku-i-obrazu-.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-2013-Novinka-CZ-titulky-vyborna-kvalita-Komedie-Fantasy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa_v_Hollywoodu_2013_Novinka_CZ_dabing_Komedie_Fantasy.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-HD-CZ-komedie-65.avi",
+    "ok": false
+   },
+   {
+    "n": "Jezdci Apokalypsy - THE HORSEMEN krimi thriller mysteriozní akční drama cz dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-I-napadeni.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-iv-pozar.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-vklestich.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu CZ Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu Cz dab..avi",
+    "ok": false
+   },
+   {
+    "n": "Android-Apokalypsa-CZ-DABING!!-2013.avi",
+    "ok": false
+   },
+   {
+    "n": "Stalin a zrada Leningradu.avi",
+    "ok": false
+   },
+   {
+    "n": "1---Napadení-Apokalypsa,-2.světová-válka-1933-40---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "2 Podrobení-Apokalypsa,-2.světová-válka-1940---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "3---Úder-Apokalypsa,-2.světová-válka-1941---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "4---Požár-Apokalypsa,-2.světová-válka,-1942-43---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa v Hollywoodu HD (Munk) - This Is the End (2013) online film ke shlédnutí - BeFun.cz_1.flv",
+    "ok": false
+   },
+   {
+    "n": "Ve službách FBI - 03x01. Stále ve střehu (DVDRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-2006-Novinky-Cz-Avi-Super-DablinG-Siv.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-cz-by-Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Holywoodu.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rezident Evil Apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa_2.svetova_valka_cz_6_Konec_hruzy.avi",
+    "len": 3516,
+    "ok": false
+   },
+   {
+    "n": "This-Is-the-End-2013-DVDRip-cz-tit-Apokalypsa-v-Hollywoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "StAl_sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jaromír Jágr - stále na vrcholu (2011).avi",
+    "ok": false
+   },
+   {
+    "n": "Filmy-od-LM------Apokalypto---2006-Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - Apokalypsa (2004).avi",
+    "ok": false
+   },
+   {
+    "n": "Hitler a Stalin Kořeny zla.avi",
+    "ok": false
+   },
+   {
+    "n": "Stalin - dokument.mp4",
+    "ok": false
+   },
+   {
+    "n": "50-krat-a-stale-po-prvykrat.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E06.Stale.pozitivni.WEB-DL.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E06.Stale.pozitivni.WEB-DL.x264.1280x720.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Médium - 3x11. Apokalypsa (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Médium - 5x06. Apokalypsa (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Resident_Evil_2_Apokalypsa_CZ_XviD_ii.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evi Apokalypsa.2004.avi",
+    "ok": false
+   },
+   {
+    "n": "Jaromír Jágr - Stále na vrcholu.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemny-vesmir-Kosmicka-apokalypsa.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-v-Hollywoodu-This-Is-the-End-2013-720p-Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "21. Kraľ sa stal sluhom.mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 1(6).mkv",
+    "len": 3124,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 2(6).mkv",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 3(6).mkv",
+    "len": 3162,
+    "ok": false
+   },
+   {
+    "n": "apokalypsa v hollywoodu.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 6(6).mkv",
+    "len": 3516,
+    "ok": false
+   },
+   {
+    "n": "Katie-Fforde-Stále-při-tobě-(německý-romantický-2014)KT.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler S01E02.mp4",
+    "len": 3249,
+    "ok": false
+   },
+   {
+    "n": "Starodavne apokalypsy Ancient Apocalypse S01E02 HD 5.1 CZ dabing.mkv",
+    "len": 1983,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E02.mp4",
+    "len": 2640,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa 2. světová válka  S01E02.mp4",
+    "len": 3151,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa 1 světová válka  S01E02.mp4",
+    "len": 3120,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse S01E02 CZtit V OBRAZE.mkv",
+    "len": 1711,
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy-S01E02-Přeživší v čase chaosu_2022_®.mkv",
+    "len": 1974,
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy_S01E02_Jak přežít v chaotických časech.mkv",
+    "len": 1982,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E02 CzTit.mp4",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "Starodávné apokalypsy (2021) S01E02(Sodoma a Gomora)fullHDTV 1080i cz .mkv",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "you.me.and.the.apocalypse.s01e02.hdtv.x264-tla-CZtit.mkv",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "The.War.Between.the.Land.and.the.Sea.S01E02.Plastic.Apocalypse.cz.titulky.mkv",
+    "len": 2843,
+    "ok": false
+   },
+   {
+    "n": "The.War.Between.the.Land.and.the.Sea.S01E02.Plastic.Apocalypse.480p.x264-mSD.mkv",
+    "len": 2843,
+    "ok": false
+   },
+   {
+    "n": "The War Between the Land and the Sea S01E02 Plastic Apocalypse 1080p ENGdab CZsub 2025.mkv",
+    "len": 2843,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 02 Rudý-DOKUMENT-CZ",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin 02 - Rudý",
+    "len": 3151,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa-Stalin 02 Rudý-DOKUMENT-CZ.avi",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Ty, já a apokalypsa S01E02 CZtitulky",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa doby bronzové S01E02 CZdab",
+    "len": 2760,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Druhá svetová vojna S01E02 - CZ",
+    "len": 3147,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E02 CZ",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 1.světová válka 2013 S01E02 (H264-CZ)",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E02 - CZ",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E02 - Drtivý úděr 1080p CZ Dabing",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E02 - Eskalace strachu CZ Dabing",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 1. světová válka S01E02 - Strach CZ Dabing",
+    "len": 3096,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa S01E02 - 33 dní do konce CZ Titulky",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa - S1E2 Episode Two EN",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E02 - EN",
+    "len": 2651,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů - S1E2 L'Escalade De La Peur (1947-1949) CS",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 1. světová válka S01E02 - Strach 1080p CZ Dabing.mp4",
+    "len": 3119,
+    "ok": false
+   },
+   {
+    "n": "Ty, já a apokalypsa - S1E2 An Erotic Odyssey EN",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: Válka světů S01E02 - Eskalace strachu 1080p CZ Dabing.ts",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa.Valka.svetu.S01E02.2019. CZdabing",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E02 - Drtivý úděr 1080p CZ Dabing.mp4",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Pád Hitlera S01E02",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E02 - Drtivý úděr CZ Dabing",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa.Valka.svetu.S01E02.2019.1080i.NGC.HDTV.H264.MPA2.0-GarGG",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Hitler S01E02 CZdab",
+    "len": 3249,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Válka světů S01E02-06 2019 CZ dab 1080p - Eskalace strachu",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E02 CZtit V OBRAZE",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel s01e02 CZ- Tradition Evolves With Innovation And Experimentation.TS",
+    "len": 1380,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel S01E02 - Tradition Evolves With Innovation and Experimentation - JA",
+    "len": 1380,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse - S1E2 Where is My Mind? EN",
+    "len": 1710,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse - S01E02 - Episode Two",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse, La Guerre des mondes (1945-1991) S01E02 L'Escalade de la peur (1947-1950) 1080p CZ Dabing.ts",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse, La Guerre des mondes (1945-1991) S01E02 L'Escalade de la peur (1947-1950) 1080p CZ Dabing",
+    "len": 2644,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse 1x2",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Now Apocalypse - S1E2 Where Is My Mind? EN",
+    "len": 1710,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel - S1E2 JA",
+    "len": 1380,
+    "ok": false
+   },
+   {
+    "n": "Waco-American.Apocalypse.2023.S01E02.2160p.NF.WEB-DL.Hybrid.HDR.DV.HEVC.DDPA5.1.English-HONE",
+    "len": 2703,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse la 1ère Guerre mondiale S01E02 - CZ",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse 101 S01E02 - EN",
+    "len": 2702,
+    "ok": true
+   },
+   {
+    "n": "Ancient Apocalypse S01E02 CZtitulky",
+    "len": 1982,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse : La 2ème Guerre mondiale S01E02 L’Écrasement 1080p CZ Dabing.mp4",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "Waco American Apocalypse S01E02 CZtitulky",
+    "len": 2699,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel s01e02- Tradition Evolves With Innovation And Experimentation(JP).TS",
+    "len": 1380,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse Hotel S01E02 - JA",
+    "len": 1380,
+    "ok": false
+   },
+   {
+    "n": "Apocalypse : La 2ème Guerre mondiale S01E02 L’Écrasement 1080p CZ Dabing",
+    "len": 3150,
+    "ok": false
+   },
+   {
+    "n": "you.me.and.the.apocalypse.s01e02.hdtv.x264-tla%5Bettv%5D",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "You, Me and the Apocalypse S01E02 CZtitulky",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "You Me and the Apocalypse S01E02 CzTit",
+    "len": 2590,
+    "ok": false
+   },
+   {
+    "n": "Ancient.Apocalypse.S01E02.1080p.HDTV.H264-CBFM",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3 Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E3 Pán Světa CS",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Stalin - 1 Zrození démona",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2015 CS",
+    "len": 3113,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2 Rudý",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin 2.cast (2015)",
+    "len": 3152,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa - Stalin - 3 Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 3. Pán světa (TC)",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3.cast (2015)",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 03 - Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin (2015)",
+    "len": 3113,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 3. Pán světa .avi",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - S1E1 Zrození Démona CS",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 1 Zrození démona",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin S01E01 - CZ",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 1 Zrození démona byDejv",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1. Zrození démona .avi",
+    "len": 3105,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3 Pán světa byDejv",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 2",
+    "len": 3152,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin -dokument-1.část ze 3-cz dab 2015-jad",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin 3",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1 Zrození démona",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin S01E03 - CZ",
+    "len": 415,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 1. Zrození démona (TC)",
+    "len": 3105,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin -dokument-3.část ze 3-cz dab 2015-jad",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa+Stalin dokument-2.část+ze+3-cz+dab 2015-jad",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - 3 Pán světa",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 01 Zrození-démona-DOKUMENT-CZ.avi",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa-Stalin 01 Zrození-démona-DOKUMENT-CZ",
+    "len": 3114,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin - 2 Rudý",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin - 2. Rudý (TC)",
+    "len": 3152,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa+Stalin dokument-3.část+ze+3-cz+dab 2015-jad",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - Stalin - 2 Rudý",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa Stalin 2 Rudý byDejv",
+    "len": 3153,
+    "ok": true
+   },
+   {
+    "n": "Apokalypsa-Stalin 03 Pán-světa-(2015)-DOKUMENT-CZ",
+    "len": 3140,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa Stalin -dokument-2.část ze 3-cz dab 2015-jad",
+    "len": 3153,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-11T21:55:09.729Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt34620612:1:8",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Fugú-šoku \"kanteiši\" ga džicu wa saikjó datta",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Fuguushoku \"Kanteishi\" ga Jitsu wa Saikyou Datta",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Fuguu-shoku \"Kanteishi\" ga Jitsu wa Saikyou Datta",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Fugūshoku [Kanteishi] ga Jitsu wa Saikyō Datta",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "fugu",
+    "soku",
+    "kanteisi",
+    "ga",
+    "dzicu",
+    "wa",
+    "saikjo",
+    "datta",
+    "even",
+    "given",
+    "worthless",
+    "appraiser",
+    "class",
+    "im",
+    "actually",
+    "strongest",
+    "fuguushoku",
+    "kanteishi",
+    "jitsu",
+    "saikyou",
+    "fuguu",
+    "shoku",
+    "fugushoku",
+    "saikyo"
+   ],
+   "year": 2025,
+   "season": 1,
+   "episode": 8,
+   "alEpisode": 8,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E8 JA",
+    "len": 1420,
+    "ok": true
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E6 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E1 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E4 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E10 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E3 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E9 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E5 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E11 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E12 JA",
+    "len": 1419,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E7 JA",
+    "len": 1420,
+    "ok": false
+   },
+   {
+    "n": "Fugú-šoku %22kanteiši%22 ga džicu wa saikjó datta - S1E2 JA",
+    "len": 1419,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-11T20:47:43.137Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 1,
+    "n": 6,
+    "w": [
+     "return",
+     "incredible",
+     "hulk",
+     "neuveritelny",
+     "smrt",
+     "v",
+     "rodine",
+     "bride",
+     "nevesta",
+     "neuveritelneho",
+     "hulka",
+     "returns",
+     "navrat",
+     "trial",
+     "proces",
+     "s",
+     "neuveritelnym",
+     "hulkem",
+     "death"
+    ]
+   },
+   "type": "movie",
+   "id": "tt0076190",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Neuveriteľný Hulk",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Incredible Hulk",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "neuveritelny",
+    "hulk",
+    "incredible"
+   ],
+   "year": 1977,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 95,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Neuvěřitelný-Hulk-(Hulk-2)-CZ-dabing---Sci-Fi--Akční,-USA,-2008-(nejlepsi-filmy.mypage.cz).avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk - The Incredible Hulk (2008) USA Akčni Sci-Fi Cy dab HD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný-Hulk-3-CZ-dab..avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk. 2008.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný-Hulk-cz-dabing-podhrazs.avi",
+    "len": 6461,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelny Hulk - akčni scifi 2008 CZ Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk - 720p.mkv",
+    "len": 6735,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk.mkv",
+    "len": 6735,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk.avi",
+    "len": 6459,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008)cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk.avi",
+    "ok": true
+   },
+   {
+    "n": "Neuvěřitelný Hulk.mp4",
+    "len": 6735,
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk 2008 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk CZ 2008.mp4",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008, FHD).mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk CZ (2008).avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008 Akční-Thriller-Sci-Fi-1080p.-HD-BRRip.) cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008 Akční-Thriller-Sci-Fi-1080p.-HD-BRRip.) cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008 Akční-Thriller-Sci-Fi-1080p.-HD-BRRip.) cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk 2.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008 Akční-Thriller-Sci-Fi-1080p.-HD-BRRip.) cz dabing-partner-23637728.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (Edward Norton, Liv Tyler, Tim Roth, William Hurt-2008 Akční-Thriller-Sci-Fi) Cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (Edward Norton, Liv Tyler, Tim Roth, William Hurt-2008 Akční-Thriller-Sci-Fi) Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (Edward Norton, Liv Tyler, Tim Roth, William Hurt-2008 Akční-Thriller-Sci-Fi) Cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk (2008) CZ dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008, CZ dab.).mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2 cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) cz 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny.Hulk.2008.1080p.BluRay.x264.DD5.1.CZ-FCKR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny Hulk CZ dab (2008)_ partner-5704894.avi",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008).mp4",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) 1080p CZ .....658.....mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný-Hulk-cz.avi",
+    "len": 6459,
+    "ok": false
+   },
+   {
+    "n": "Hulk 2 Neuvěřitelný Hulk (Incredible Hulk)(2008) Cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hulk 2 - Neuveritelny Hulk(cz).avi",
+    "len": 6459,
+    "ok": false
+   },
+   {
+    "n": "Hulk 2 Neuvěřitelný Hulk.avi",
+    "ok": true
+   },
+   {
+    "n": "2.Hulk 2 - Neuveritelny Hulk akční scifi CZ (2).avi",
+    "len": 6459,
+    "ok": false
+   },
+   {
+    "n": "02 - Neuveritelny Hulk (2008).mkv",
+    "ok": false
+   },
+   {
+    "n": "02. Neuvěřitelný Hulk 2008 CZ (5GB).mkv",
+    "ok": false
+   },
+   {
+    "n": "18. Neuvěřitelný Hulk.mkv",
+    "ok": false
+   },
+   {
+    "n": "03 - Neuveritelny-Hulk.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hulk 2 CZ (2008) Neuvěřitelný Hulk.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hulk 2 Neuveritelny Hulk cz.avi",
+    "len": 6459,
+    "ok": false
+   },
+   {
+    "n": "02 Neuvěřitelný Hulk - 2008.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hulk 2 Neuvěřitelný Hulk  _2008 Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.Movie.02.The Return.of.the.Incredible.Hulk.[A Death in the Family].1977.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "len": 5683,
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.Movie.04.The.Trial.of.the.Incredible.Hulk.1989.480p.10bit.DVD.DD.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.Movie.05.The.Death.of.the.Incredible.Hulk.1990.480p.10bit.DVD.DD.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.Movie.03.The.Incredible.Hulk.Returns.1988.480p.10bit.DVD.DD.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.Movie.01.The.Incredible.Hulk.1977.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "len": 5685,
+    "ok": true
+   },
+   {
+    "n": "The Incredible Hulk - Neuvěřitelný Hulk.avi",
+    "ok": true
+   },
+   {
+    "n": "The Incredible Hulk - The Continued Cut.mp4",
+    "ok": false
+   },
+   {
+    "n": "The-Incredible-Hulk-2-v1-2008-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "The-Incredible-Hulk-2-v2-2008-DVDrip-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.2008.REMASTERED.1080p.BluRay.x264.DD5.1-Pahe.in.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.2008.1080p.BluRay.10Bit.HEVC.DL.DTS.x265-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.2008.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk.mkv",
+    "len": 6733,
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E01.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E02.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E04.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E03.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E05.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E07.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E06.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E09.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E10.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S01E08.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E07.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E04.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E08.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E03.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E05.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E06.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E09.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E10.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E11.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E01E02.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E16.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E12.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E17.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E13.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E18.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E15.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E19.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E14.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E20.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E21.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E23.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S03E08.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S03E02.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S02E22.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S03E04.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.S03E01.1080p.10bit.BRRip.2CH.x265.HEVC-Tomoya.mkv",
+    "ok": false
+   },
+   {
+    "n": "04.The Incredible Hulk (2008) (2160p BluRay x265 10bit HDR Tigole).mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Trial.of.The.Incredible.Hulk.1989._EDITION-UNCUT.720p.BluRay.mp4",
+    "ok": false
+   },
+   {
+    "n": "2. The Incredible Hulk (1080p HD).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk - Neuvěřitelný Hulk",
+    "len": 6458,
+    "ok": false
+   },
+   {
+    "n": "5. The Incredible Hulk",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "02 The Incredible Hulk 2008 4K byDejv",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (The Incredible Hulk, 2008)",
+    "len": 6733,
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk 4K CZ Dabing",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk (2008) CZ Dabing 1080p.mkv",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk[2008]DvDrip-aXXo",
+    "len": 6458,
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk _ Full Playthrough _ No Commentary [PC,PS2,PS3,X360,Wii]",
+    "len": 18789,
+    "ok": false
+   },
+   {
+    "n": "The Death of the Incredible Hulk (1990)",
+    "len": 5689,
+    "ok": false
+   },
+   {
+    "n": "The.Incredible.Hulk.The.Death.Of.The.Incredible.Hulk.1990.DVDrip",
+    "len": 5688,
+    "ok": false
+   },
+   {
+    "n": "The-Incredible-Hulk-2-v2-2008-DVDrip-CZ",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk - The Incredible Hulk",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "The Trial of the Incredible Hulk 1080p CZ Dabing",
+    "len": 5729,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk - The Incredible Hulk (2008) CZ Dabing",
+    "len": 6458,
+    "ok": false
+   },
+   {
+    "n": "02.The Incredible Hulk.2008.1080p",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "02.The Incredible Hulk.2008.4K",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk (2008) CZ 1080p",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "Phase Collection 02.The Incredible Hulk.2008.4K",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "The Incredible Hulk Returns SD CZ Dabing",
+    "len": 5618,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing (Ghul)",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuveritelny.Hulk.2008.1080p.BluRay.x264.DD5.1.CZ-FCKR",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) [CZ Dabing] T.O.P-M-",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZ",
+    "len": 6295,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing -UP-",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "-Neuvěřitelný-Hulk-2008-CZdabing SAM.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) [CZ Dabing] T.O.P Movie",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný-Hulk-2008-CZdabing [OK]",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing ROY",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing jentam",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing teez",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing TopCZ",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný_Hulk_2008_CZdabing Dop.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing SiC",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing Ghost",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "_Neuvěřitelný_Hulk_2008_CZdabing",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) [CZ Dabing]",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing  MaUx",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing-To.p.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing BeHe",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  JAGGER",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) CZ DABING",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "+Neuvěřitelný Hulk 2008 CZdabing",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing heex",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing Vod",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing [CZ Dabing]",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing tex",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "~Neuvěřitelný Hulk 2008 CZdabing ",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing (bySubNaut)",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "-Neuvěřitelný-Hulk-2008-CZdabing- K.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing BeKubino",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing free",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný+Hulk+2008+CZ+dab",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing [CZ Dabing] T.O.P",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk CZ",
+    "len": 6460,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing-BeDobi",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": ".Neuvěřitelný.Hulk.2008.CZdabing. j.r.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZ dab",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008) 4K CZ Dabing",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing Aktální TOP (16.8.)",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "- Neuvěřitelný_Hulk_2008_CZdabing_[CZ_Dabing]",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk (2008)",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "_Neuvěřitelný_Hulk_2008_CZdabing_  MOV",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "- Neuvěřitelný_Hulk_2008_CZdabing",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing T.O.P-M-",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing (BOU)",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing  P.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing  Great",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  veex",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing LumiX",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing beBeHe",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  LumiX",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing NerD",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing  LOTR",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing ceez",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing -OK-",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing Top2026",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing byLorD",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing freez",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  Mixam",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing Be2026",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 4K CZ",
+    "len": 6732,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing G",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing CHill",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  tex",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing DvD",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing baby",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing MoU",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing BeDev2026",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  heex",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  rest",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "~Neuvěřitelný Hulk 2008 CZdabing  ~",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing PG",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing rest",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing Kent",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": " Neuvěřitelný Hulk 2008 CZdabing MoBo",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing Luky",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing treex",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Neuvěřitelný Hulk 2008 CZdabing  treex",
+    "len": 6734,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-10T11:54:57.076Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt0062755",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Bostonský případ",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Boston Strangler",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Bostonský škrtič",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "bostonsky",
+    "pripad",
+    "boston",
+    "strangler",
+    "skrtic"
+   ],
+   "year": 1968,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 116,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Bostonský případ (USA 1968, CZ+EN, 1080p) JackRIPper.mp4",
+    "len": 6685,
+    "ok": true
+   },
+   {
+    "n": "Bostonský případ (1968).mkv",
+    "len": 6685,
+    "ok": true
+   },
+   {
+    "n": "Bostonský případ HD.mkv",
+    "len": 6685,
+    "ok": true
+   },
+   {
+    "n": "Podivuhodny_pripad_Benjamina_Buttona_2008_CZ_.avi",
+    "ok": false
+   },
+   {
+    "n": "201-pripad-havran-cast-1.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "10x17 - Zarny pripad.avi",
+    "ok": false
+   },
+   {
+    "n": "Z archivu Sherlocka Holmese - 2.6. Poslední případ.avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S01E03 Podivný případ paní Dabneyové (The Curious Case of Mr. Dabney).avi",
+    "ok": false
+   },
+   {
+    "n": "Podivuhodny_pripad_Benjamina_Buttona_2008_drama_mysteriozni_fantasy_romanticky_CZ_dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Jeji.pripad.avi",
+    "ok": false
+   },
+   {
+    "n": "PODIVUHODNY PRIPAD BENJAMINA BUTTONA.avi",
+    "ok": false
+   },
+   {
+    "n": "Naléhavý případ(2010).mp4",
+    "ok": false
+   },
+   {
+    "n": "Případ číslo 39.avi",
+    "ok": false
+   },
+   {
+    "n": "2011 Uzavreny pripad.avi",
+    "ok": false
+   },
+   {
+    "n": "05x02 Pripad diplomaticke imunity (1975).mkv",
+    "ok": false
+   },
+   {
+    "n": "06x03 Pripad vysokeho IQ (1977).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bolt-pes pro každý případ-animovaný-cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju.se.Earl.S04E25.Pripad.zahadneho.zmizeni.ve.meste.Camden.1z2.DVDRip.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju.se.Earl.S04E26.Pripad.zahadneho.zmizeni.ve.meste.Camden.2z2.DVDRip.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "Uzavreny-pripad---CZ-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Kriminalka-Stare-Mesto-5-Pripad-tanciciho-fantoma.avi",
+    "ok": false
+   },
+   {
+    "n": "KRIMINALKA-STARÉ-MĚSTO-Případ-vysmátého-muže-2.díl.avi",
+    "ok": false
+   },
+   {
+    "n": "KRIMINÁLKA-STARÉ-MĚSTO-Případ-zlaté-smrti-3.díl.avi",
+    "ok": false
+   },
+   {
+    "n": "Kriminalka-Stare-mesto-S01E04-Pripad--červeného-hada.avi",
+    "ok": false
+   },
+   {
+    "n": "05x23 - Pripad vyresen.avi",
+    "ok": false
+   },
+   {
+    "n": "Případ číslo 39  (2009).avi",
+    "ok": false
+   },
+   {
+    "n": "Bolt - pes pre každý prípad ( 2008 , Animovaný , CZ Dabing , XVID ).avi",
+    "ok": false
+   },
+   {
+    "n": "Bolt - pes pro každý případ.avi",
+    "ok": false
+   },
+   {
+    "n": "55 - Profesionálové - Případ Ojuka (The Ojuka Situation).avi",
+    "ok": false
+   },
+   {
+    "n": "RR.22.limonádový.případ.avi",
+    "ok": false
+   },
+   {
+    "n": "Místo činu -Lastrumský případ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Friends Přátelé - 04x02 - Pripad zatoulane kocky.avi",
+    "ok": false
+   },
+   {
+    "n": "Kacerovo - Ducktales 087 - Zamotaný případ druhého já.avi",
+    "ok": false
+   },
+   {
+    "n": "Případ-Mahowny-by dicker.avi",
+    "ok": false
+   },
+   {
+    "n": "Komisař-Rex-2x15---Stockiho-poslední-případ.avi",
+    "ok": false
+   },
+   {
+    "n": "Bolt Pes Pro Kazdy Pripad Bolt.2008. CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Agentura Jasno S02E02 - Dinosauri pripad DVDrip_cz_eng.avi",
+    "ok": false
+   },
+   {
+    "n": "Washington - Quinnův-případ.avi",
+    "ok": false
+   },
+   {
+    "n": "My z kacerova 087 - Zamotany pripad druheho ja.avi",
+    "ok": false
+   },
+   {
+    "n": "Bolt-pes-pro-kazdy-pripad-2008-cz-Dabing-BY-Logan00.avi",
+    "ok": false
+   },
+   {
+    "n": "25 - Pripad Kaplna.avi",
+    "ok": false
+   },
+   {
+    "n": "Na lodi 02x10 Podivny pripad kachny Manolity.avi",
+    "ok": false
+   },
+   {
+    "n": "4x02 - Pripad zatoulane kocky.avi",
+    "ok": false
+   },
+   {
+    "n": "Kačeří příběhy - 087. Zamotaný případ druhého já (TVRip-CZ SS23 bt) .avi",
+    "ok": false
+   },
+   {
+    "n": "To je vražda napsala - 184. Případ ztracené dcery (TVRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Pratele.04x02.Pripad zatoulane kocky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Laurel a Hardy - 30. Případ vraždy (WEBRip-tit čb SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2008) DVDRip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 HD CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonsky Skrtic Boston Stangler 2023 1080p WEBRip DL EAC3 x264 WAYNE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič .2023.1080p.WEB.H264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 FHD CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (David Faustino,Andrew Divoff,Kostas Sommer-2023 Krimi-Drama-Mysteriózni-Thriller-Dvdrip.) en Cz titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (David Faustino,Andrew Divoff,Kostas Sommer-2023 Krimi-Drama-Mysteriózni-Thriller-Dvdrip.) en Cz titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (David Faustino,Andrew Divoff,Kostas Sommer-2023 Krimi-Drama-Mysteriózni-Thriller-Dvdrip.) en Cz titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič   český dabing   celý fil.mp4",
+    "ok": true
+   },
+   {
+    "n": "Bostonský škrtič.mkv",
+    "ok": true
+   },
+   {
+    "n": "Bostonský škrtič 2023.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonsky.skrtic,(Keira.Knightley),2022,Krimi-Drama,CZdab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZ dabing 1080p FHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "01x23 - Skrtic.avi",
+    "ok": false
+   },
+   {
+    "n": "Příběhy Alfreda Hitchcocka E21 - Škrtič.avi",
+    "ok": false
+   },
+   {
+    "n": "117.Pozor, škrtič!.avi",
+    "ok": false
+   },
+   {
+    "n": "02 - Skrtic zien.avi",
+    "ok": false
+   },
+   {
+    "n": "Chladnokrevné-zločiny-01x10-Škrtič.avi",
+    "ok": false
+   },
+   {
+    "n": "Kriminálka Las Vegas - 01x23. Škrtič (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "02.Skrtic.zien.avi",
+    "ok": false
+   },
+   {
+    "n": "Skrtic z Martfü  A martfüi rém 2016 cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Skrtic-z-Martfu-cz-dabing.csfd-68-thriller-2016.avi",
+    "ok": false
+   },
+   {
+    "n": "20. Ďábelský škrtič z Wisteria Lane.avi",
+    "ok": false
+   },
+   {
+    "n": "Skrtic-z-Martfu-2016-Cz-dab..avi",
+    "ok": false
+   },
+   {
+    "n": "Škrtič z Martfü  2016-Krimi-Thriller-CZ dabing-ČSFD 65-.avi",
+    "ok": false
+   },
+   {
+    "n": "MSLZLC - 04x18. Bostonský smrťák (WEBRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Oggy a švabi 117.Pozor, škrtič!.avi",
+    "ok": false
+   },
+   {
+    "n": "Alfréd Hitckok - Příběhy - 21. Škrtič (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Najvacsie.Kriminalne.Pripady.1x02.Skrtic.Zien.DVB.XviD.SK-PCTV.avi",
+    "ok": false
+   },
+   {
+    "n": "Skrtic-z-Martfü-(krimi)-(2016)--cz-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "02.Skrtic Zien.avi",
+    "ok": false
+   },
+   {
+    "n": "1x23.skrtic.fs.dvd.xvid.cz-mlb.avi",
+    "ok": false
+   },
+   {
+    "n": "Zoufalé manželky 06x20. Ďábelský škrtič z Wisteria Lane.avi",
+    "ok": false
+   },
+   {
+    "n": "02 - NAJVÄČŠIE KRIMINÁLNE PRÍPADY SLOVENSKA - ŠKRTIČ ŽIEN.avi",
+    "ok": false
+   },
+   {
+    "n": "Škrtič z Martfü (2016).mkv",
+    "ok": false
+   },
+   {
+    "n": "Příběhy Alfréda Hitchcocka 02x01 Skrtic cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kriminálka Las Vegas 01x23 Škrtič.avi",
+    "ok": false
+   },
+   {
+    "n": "CSI Kriminalka Las Vegas - 1x23 - Skrtic by_UgarE.avi",
+    "ok": false
+   },
+   {
+    "n": "Zoufalé manželky 6 20. Ďábelský škrtič z Wisteria Lane by_UgarE.avi",
+    "ok": false
+   },
+   {
+    "n": "Americká štvanice Útok na Bostonský maraton E01 Bílá kšiltovka, černá kšiltovka.mp4",
+    "ok": false
+   },
+   {
+    "n": "Americká štvanice Útok na Bostonský maraton E02 Americký sen.mp4",
+    "ok": false
+   },
+   {
+    "n": "Americká štvanice Útok na Bostonský maraton E03 Mrtvý vám nic neřekne.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bullittuv.pripad.1968.DVDRip.Xvid.MP3.CZ.GTK.avi",
+    "ok": false
+   },
+   {
+    "n": "Bullittův případ (1968).avi",
+    "ok": false
+   },
+   {
+    "n": "LUTINEN 5 ✠  BULLITTŮV PŘIPAD  1968  (Bullitt  109 min.  Steve McQueen, Robert Vaughn).avi",
+    "ok": false
+   },
+   {
+    "n": "Bullittův případ,(1968),CZdab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bullittův případ 1968 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bullittův případ (1968).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bullittův případ 1968 CZ dabing 1080p FHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Trumfové-eso-(1968).avi",
+    "ok": false
+   },
+   {
+    "n": "Sňatky z rozumu1_1968_DVDRip-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Sňatky z rozumu4_1968_DVDRip-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Sňatky z rozumu5_1968_DVDRip-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Bohous (1968).avi",
+    "ok": false
+   },
+   {
+    "n": "Romeo-a-Julie_Shakespeare-(1968).avi",
+    "ok": false
+   },
+   {
+    "n": "Angelika a sultán 1968 CZ dabing Romanticky Historicky Dobrodruzny.avi",
+    "ok": false
+   },
+   {
+    "n": "Bullitt.1968.1080p.Bluray.x264.anoXmous.mp4",
+    "ok": false
+   },
+   {
+    "n": "Večírek-komedie-P.Sellers(1968)CZ dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Tenkrat-Na-Zapade-Western-1968.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Boston.Strangler.1968.REMASTERED.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "len": 6974,
+    "ok": true
+   },
+   {
+    "n": "The Boston Strangler (Richard Fleischer, 1968).mkv",
+    "len": 6972,
+    "ok": true
+   },
+   {
+    "n": "The Boston Strangler 1968.mkv",
+    "len": 6974,
+    "ok": true
+   },
+   {
+    "n": "Historys Greatest Mysteries S07E08 Who Is the Boston Strangler 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Historys Greatest Mysteries S07E08 Who is the Boston Strangler.mkv",
+    "ok": false
+   },
+   {
+    "n": "History's Greatest Mysteries S07E08 Who Is the Boston Strangler REPACK 1080p AMZN WEB-DL DD 2 0 H 264-playWEB[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Historys Greatest Mysteries S07E08 Who Is the Boston Strangler REPACK 1080p AMZN WEB-DL DD 2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Brighton Strangler (Max Nosseck, 1945).avi",
+    "ok": false
+   },
+   {
+    "n": "American.Manhunt.the.Boston.Marathon.Bombing.S01E01.White.Hat.Black.Hat.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "American.Manhunt.the.Boston.Marathon.Bombing.S01E02.the.American.Dream.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "American.Manhunt.the.Boston.Marathon.Bombing.S01E03.You.Cant.Interview.a.Corpse.1080p.NF.WEB-DL.DDP5.1.x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Greasy Strangler 2016 1080p AMZN WEB-DL H264-GPRS.mkv",
+    "ok": false
+   },
+   {
+    "n": "2023 Boston Strangler.4K.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Hillside Strangler S01E01 City of Dreams City of Nightmares 720p AMZN WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Hillside Strangler S01E01 City of Dreams City of Nightmares 1080p AMZN WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E01.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E01.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "Big Wolf On Campus.1x06 - The Pleasantville Strangler.[CHIPPER].[180CD83A].avi",
+    "ok": false
+   },
+   {
+    "n": "The Hillside Strangler 2026 S01E02 The Many Faces of Ken Bianchi 720p AMZN WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Hillside Strangler 2026 S01E02 The Many Faces of Ken Bianchi 1080p AMZN WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E02.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "New York Homicide - S03E14 - The Brooklyn Strangler.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E03.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E04.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E04.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E04.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E04.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Hillside.Strangler.2026.S01E04.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Hillside Strangler 2026 S01E01 City of Dreams City of Nightmares 1080p AMZN WEB-DL DD 5 1 H 264-playWEB[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Ch5.The.Suffolk.Strangler.Murder.Trial.1080p.HDTV.x265.AAC.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "CSI Crime Scene Investigation S01E23 The Strip Strangler.mkv",
+    "ok": false
+   },
+   {
+    "n": "SVENGOOLIE - THE NIGHT STRANGLER (1973) Aired 10-28-2023  whodude33.mp4",
+    "ok": false
+   },
+   {
+    "n": "Liberty's Kids - E01 (The Boston Tea Party).mp4",
+    "ok": false
+   },
+   {
+    "n": "D.C. Follies - S02E12 (The Pope Walks on Water at the Boston Harbor).mp4",
+    "ok": false
+   },
+   {
+    "n": "MAN IN A SUITCASE -- The Boston Square.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Vampire.Diaries.S03E02.HDTV.XviD-ASAP.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Vampire.Diaries.S03E03.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Vampire.Diaries.S03E04.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Mentalist.S04E05.HDTV.XviD-ASAP.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Vampire.Diaries.S03E11.PROPER.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Artist.2011.PLSUBBED.BDRip.XviD-markus.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Green.Slime.1968.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": false
+   },
+   {
+    "n": "Night of the Living Dead (1968) Criterion (1080p x265 10bit Tigole).mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Devils.Brigade.1968.1080p.BluRay.HEVC.10Bit.DL.AC3.x265-RARBG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Wrecking Crew 1968 ENg PL .mkv",
+    "ok": false
+   },
+   {
+    "n": "The Wrecking Crew 1968 - LektorPL .mka",
+    "ok": false
+   },
+   {
+    "n": "Benny.and.the.Jests.1958-1968.XviD.DVDRip.[eng]_weconty.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Good.the.Bawd.and.the.Benny.1965-1968.XviD.DVDRip.[eng]_weconty.avi",
+    "ok": false
+   },
+   {
+    "n": "Benny.and.the.Jests.1958-1968.XviD.DVDRip. eng  .avi",
+    "ok": false
+   },
+   {
+    "n": "The.Green.Slime.1968.1080p.BluRay.H264.AAC-RARBG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Wrecking Crew 1968 -dMartin PL - aac - LektorPL  .mka",
+    "ok": false
+   },
+   {
+    "n": "The Stalking Moon 1968 - GPeck - Był Tu Salvaje - western .mkv",
+    "ok": false
+   },
+   {
+    "n": "Plíživý měsíc_The Stalking Moon.1968.CZE.eng.esp.1080p.BRRip.x265.ac3 5.1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zelene.barety.The.Green.Berets.1968.720p.BluRay.x264.CZ.EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ognuno per sé_The.Ruthless.Four.1968.eng.ita.DVDRip.x264.ac3.CZsub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Noc oživlých mrtvol (Night of the Living Dead)1968 CZ titulky.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hot Spur - The Naked Spur (1968).mkv",
+    "ok": false
+   },
+   {
+    "n": "The Pink Jungle.1968.mp4",
+    "ok": false
+   },
+   {
+    "n": "Plíživý měsíc_The Stalking Moon.1968.CZE.eng.esp.1080p.BRRip.x265.ac3 5.1-HEVComet.mkv",
+    "ok": false
+   },
+   {
+    "n": "Here.We.Go.Round.The.Mulberry.Bush.1968.1080p.BluRay.x264.AAC-[YTS.MX].mp4",
+    "ok": false
+   },
+   {
+    "n": "The Love Bug (1968) CZ EN 1080p (Artard).mkv",
+    "ok": false
+   },
+   {
+    "n": "1 The Love Bug  1968 - Kochany Charabąszcz - 10Bit SDR UPScaling -2160p PL .mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Bamboo.Saucer.1968.1080p.BluRay.x264-OFT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tarzan.and.the.jungle.boy.1968.1080p.CZsub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Silent.Stranger.1968.EN.1080p.TVrip.CZsub.x265.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Drifting Avenger (1968) DVDRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Odd.Couple.1968.1080p.BluRay.DL.AC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Flat (Byt) (1968).avi",
+    "ok": false
+   },
+   {
+    "n": "The Garden (Zahrada) (1968).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Helicopter Spies.1968.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Astro.Zombies.1968.1080p.WEB.H264.CLASSiCALHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hot Spur - The Naked Spur (1968)-cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Green.Berets.1968.1080p.BluRay.DL.EAC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Day of The Evil Gun  1968 - Rewolwer - Glen Ford - ac-3 - lektorPL .mka",
+    "ok": false
+   },
+   {
+    "n": "Day of The Evil Gun  1968 - Rewolwer - Glen Ford pl .mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Snow.Woman.1968.1080p.BluRay.x264.AAC-[YTS.MX].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Snow.Woman.1968.720p.BluRay.x264.AAC-WORLD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bostonský případ (1968) 720p CZ Dabing",
+    "len": 6971,
+    "ok": true
+   },
+   {
+    "n": "Bostonský případ (1968) 720p CZ Dabing.mkv",
+    "len": 6971,
+    "ok": true
+   },
+   {
+    "n": "Bostonský případ - 1968 CS",
+    "len": 6971,
+    "ok": true
+   },
+   {
+    "n": "Bostonský-případ-1961-tv-cz-avi.avi",
+    "len": 6678,
+    "ok": false
+   },
+   {
+    "n": "Bostonský případ (1968) CZ Dabing",
+    "len": 6678,
+    "ok": true
+   },
+   {
+    "n": "BiographyAlbert.DeSalvo.(The_Boston_Strangler).[1996].PDTV.Xvid-Zr",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "Bostonský_škrtič_2023_CZ_dab_1080p OGGY",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský_škrtič_2023_CZ_dab_1080p O.G.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 cz dabing",
+    "len": 6738,
+    "ok": false
+   },
+   {
+    "n": "Bostonský_škrtič_2023_CZ_dab_1080p",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský_škrtič_2023_CZ_dab_1080p Dop.",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2023) 1080p CZ Dabing",
+    "len": 6466,
+    "ok": false
+   },
+   {
+    "n": "Bostonsky skrtic (2023) CZ Dabing 1080p",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZ dabing 1080p FHD",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZ dab 1080p",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZ dabing HD 1080p",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský.škrtič.WEB-DL.CZ.EN.2023.1080p",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský.škrtič.WEB-DL.CZ.EN.2023",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2023) J.W.",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 1080p CZ",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (Keira Knightley, Carrie Coon, Chris Cooper-2022 Krimi-Drama-Historický-Thriller-Bdrip.1080p.) De dabing-Cz+Sk titulky",
+    "len": 6735,
+    "ok": false
+   },
+   {
+    "n": "Bostonsky.skrtic,(Keira.Knightley),2022,Krimi-Drama,CZdab",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič - Boston Strangler (2023) CZ DABING 1080p",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZdab",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2023) CZ Dabing",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 Krimi FHD MP4 CZ Dabing 2.0(Film by Eduard Eddy)",
+    "len": 5586,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023 CZ dabing HD 1080p.mp4",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2023) CZ Dabing 1080p",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2023) cz",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (Keira Knightley, Carrie Coon, Chris Cooper-2023 Krimi-Drama-Historický-Thriller-Bdrip.1080p.) Cz dabing",
+    "len": 6466,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič _ český dabing _ celý film",
+    "len": 5587,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič - český dabing - celý film [1080p].mp4",
+    "len": 5586,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič - český dabing - celý film [1080p]",
+    "len": 5586,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (Keira Knightley, Carrie Coon, Chris Cooper-2023 Krimi-Drama-Historický-Thriller-Bdrip 1080p.) Cz dabing",
+    "len": 6466,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič _ český dabing _ celý film-1",
+    "len": 5586,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič _ Boston Strangler (2023)(CZ)_720p",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič _ Boston Strangler (2023)(CZ)_720p.mp4",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič 2023",
+    "len": 6734,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2023) CZtitulky",
+    "len": 6738,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič - 2023 CS",
+    "len": 6465,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič - 2023 EN",
+    "len": 6738,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič - 2008 CS",
+    "len": 5348,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič",
+    "len": 5349,
+    "ok": false
+   },
+   {
+    "n": "Bostonský škrtič (2008)",
+    "len": 5349,
+    "ok": false
+   },
+   {
+    "n": "Utajená historie 01 - Bostonský škrtič",
+    "len": 2638,
+    "ok": false
+   },
+   {
+    "n": "Boston Strangler The Untold Story (2008) CZ Dabing",
+    "len": 5358,
+    "ok": false
+   }
+  ],
+  "at": "2026-10-29T20:19:21.834Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt23749346:1:7",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Druhá světová válka: Cena říše",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "World War II: The Price Of Empire",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Druhá světová válka",
+     "kind": "franchise",
+     "short": true,
+     "full": "Druhá světová válka: Cena říše"
+    },
+    {
+     "text": "Cena říše",
+     "kind": "franchise",
+     "short": true,
+     "full": "Druhá světová válka: Cena říše"
+    },
+    {
+     "text": "World War II",
+     "kind": "franchise",
+     "short": true,
+     "full": "World War II: The Price Of Empire"
+    },
+    {
+     "text": "The Price Of Empire",
+     "kind": "franchise",
+     "short": true,
+     "full": "World War II: The Price Of Empire"
+    }
+   ],
+   "allow": [
+    "2",
+    "svetova",
+    "valka",
+    "cena",
+    "rise",
+    "world",
+    "war",
+    "price",
+    "empire"
+   ],
+   "year": 2015,
+   "season": 1,
+   "episode": 7,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 50
+  },
+  "files": [
+   {
+    "n": "S01E07 Bod obratu - Druhá světová válka, Cena říše (zvuk CZ, EN, 720p) JackRIPper.mp4",
+    "len": 2872,
+    "ok": true
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (2) Podivná válka.avi",
+    "len": 2983,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (3) Blesková válka.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (2) Podivná válka.mkv",
+    "len": 2983,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (3) Blesková válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (2) Podivná válka.mp4",
+    "len": 2983,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (3) Blesková válka.mp4",
+    "ok": false
+   },
+   {
+    "n": "S01E02 Podivná válka - Druhá světová válka, Cena říše (zvuk CZ+EN, 720p) JackRIPper.mp4",
+    "len": 2879,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (1) Mračna se stahují.avi",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (4) Bez pomoci.avi",
+    "len": 2983,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (5) Operace Barbarossa.avi",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (6) Potupné datum.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (7) Bod zlomu.avi",
+    "len": 2952,
+    "ok": true
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (8) Konec začátku.avi",
+    "len": 2952,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (9) Začátek konce.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (11) V osidlech pekla.avi",
+    "len": 2954,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (12) Bezpodmínečná kapitulace.avi",
+    "len": 2957,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (13) Tisíc sluncí.avi",
+    "len": 2957,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e03.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e05.mkv",
+    "len": 2960,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e06.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e08.mkv",
+    "len": 2961,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e09.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e10.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e11.mkv",
+    "len": 2961,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka cena říše s01e12.mkv",
+    "len": 2978,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka - Cena říše 10. Operace Overlord.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (1) Mračna se stahují.mkv",
+    "len": 2982,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (4) Bez pomoci.mkv",
+    "len": 2983,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (5) Operace Barbarossa.mkv",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (6) Potupné datum.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (7) Bod zlomu.mkv",
+    "len": 2952,
+    "ok": true
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (8) Konec začátku.mkv",
+    "len": 2952,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (11) V osidlech pekla.mkv",
+    "len": 2954,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (12) Bezpodmínečná kapitulace.mkv",
+    "len": 2957,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (13) Tisíc sluncí.mkv",
+    "len": 2957,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka - Cena říše 10. Operace Overlord.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka - Cena říše 10. Operace Overlord.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E07.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě s01e07.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách_ Cesta k vítězství_S01E07_Bitva ve Filipínském moři.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 2 - Blesková válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 11 - Válka o ostrovy.mkv",
+    "len": 3078,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě 02 Blesková válka CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě 11 Ostrovní válka CZdab.mp4",
+    "len": 3077,
+    "ok": false
+   },
+   {
+    "n": "04. Spravedliva valka (1939-1945 Druhá světová válka).avi",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve - World War II in Colour (2009)(CZ)(EN)(BRRip)(1080p) 11 Válka o ostrovy.mkv",
+    "len": 3080,
+    "ok": false
+   },
+   {
+    "n": "druha-svetova-valka-v-barve-11-ostrovni-valka.avi",
+    "len": 3077,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka-Válka v Atlantiku Válečný.avi",
+    "ok": false
+   },
+   {
+    "n": "Geografie bojišť - Druhá světová válka 2026 S01E04 Válka v tichomoří (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 1 - Přicházející bouře.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 3 - Šach Británii.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 6 - Středomoří a Severní Afrika.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 7 - Bod obratu.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 10 - Kruh se uzavírá.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 13 - Vítězství v Tichomoří.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve 04 Hitlerova invaze na Východ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá.světová.válka.Amerika.vrací.úder.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá.světová.válka.Rozhodující.střetnutí.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá.světová.válka.Vlčí.smečka.avi",
+    "ok": false
+   },
+   {
+    "n": "100 - Druhá světová válka.avi",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E03.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E04.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E06.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E08.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E09.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E10.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E11.mkv",
+    "len": 3080,
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E13.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka s Tomem Hanksem S01E07 1080p CZ",
+    "len": 2569,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě S01E07 - 7. epizoda SD CZ Dabing",
+    "len": 3076,
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E07",
+    "len": 3076,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě S01E07 - 7. epizoda CZ Dabing",
+    "len": 3076,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - S1E7 Turning The Tide CS",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách - Cesta k vítězství S01E07 CZtitulky",
+    "len": 3050,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách: Cesta k vítězství S01E07 - Bitva ve Filipínském moři CZ Titulky",
+    "len": 3049,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách: Cesta k vítězství - S1E7 EN",
+    "len": 3050,
+    "ok": false
+   },
+   {
+    "n": "World War II: The Price of Empire 1x7",
+    "len": 2976,
+    "ok": true
+   },
+   {
+    "n": "The.Price.of.Confession.S01E07.DUAL.1080p.WEBRip.x265-KONTRAST.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Commie] Berserk - Golden Age Chapter II - The Capture of Doldrey [BD 1080p AAC] [F448C168].mkv",
+    "ok": false
+   },
+   {
+    "n": "Falling.Skies.s02e09-The Price of Greatness.avi",
+    "ok": false
+   },
+   {
+    "n": "The White Queen.S01E02.The Price of Power.mkv",
+    "ok": false
+   },
+   {
+    "n": "Z.The.Beginning.of.Everything.S01E07.1080p.AMZN.WEBRip.HEVC.DD5.1.x265.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star.vs.The.Forces.of.Evil.S01E07.Lobster.Claws-Sleep.Spells.1080p.WEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "1x04.Cena zlata (The Price of Gold).avi",
+    "ok": false
+   },
+   {
+    "n": "S01E02 Tajemství války-Secrets of World War II-1998-10.díl-Bitva v Ardénách.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E05 Tajemství války-Secrets of World War II-1998-13.díl-Poslední tajné zbraně Japonců.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E06 Tajemství války-Secrets of World War II-1998-14.díl-Letadla proti raketám.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E07 Tajemství války-Secrets of World War II-1998-15.díl-Nepřítel pod námi.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E08 Tajemství války-Secrets of World War II-1998-16.díl-Lovci min.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E09 Tajemství války-Secrets of World War II-1998-17.díl-Bitva o Guadalcanal.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E15 Tajemství války-Secrets of World War II-1998-22.díl-Merrillovi záškodníci.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E16 Tajemství války-Secrets of World War II-1998-23.díl-Plukovník Doolittle.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E18 Tajemství války-Secrets of World War II-1998-4.díl-Hitlerův vpád do Ameriky.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E19 Tajemství války-Secrets of World War II-1998-5.díl-Přepadení Brunevalu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E22 Tajemství války-Secrets of World War II-1998-8.díl-Živá torpéda.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E24 Tajemství-války-Secrets-of-World-War-II-1998-24.díl-Zničení Hitlerových zásob ropy.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E25 Tajemství-války-Secrets-of-World-War-II-1998-25.díl-Útěk z Koldycu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E26 Tajemství-války-Secrets-of-World-War-II-1998-26.díl-Plavby tajných korzárů.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-2.díl-Poslední dny Adolfa Hitlera.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-4.díl-Hitlerův vpád do Ameriky.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-5.díl-Přepadení Brunevalu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-15.díl-Nepřítel pod námi.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-19.díl-Nacistické drancování Evropy.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-20.díl-Zkáza křižníku Scharnhorst.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-21.díl-Zvláštní úkol-Chaos a zkáza.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství-války-Secrets-of-World-War-II-1998-24.díl-Zničení Hitlerových zásob ropy.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství-války-Secrets-of-World-War-II-1998-25.díl-Útěk z Koldycu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství-války-Secrets-of-World-War-II-1998-26.díl-Plavby tajných korzárů.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S04E04 Tales of the City - The Price of Oil_cz dub.mkv",
+    "ok": false
+   },
+   {
+    "n": "War for the Planet of the Apes - Válka o planetu opic.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Bonfire.of.Destiny.S01E07.720p.CZsub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena za stesti The Price of Happiness 2019 DVDRip.XviD cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Cosmos.Possible.Worlds.S01E06.The.Man.of.a.Trillion.Worlds.1080p.WEBRip.x264-CAFFEiNE.mkv",
+    "ok": false
+   },
+   {
+    "n": "4wk_Two.and.a.Half.Men.S02E06.The.Price.of.Healthy.Gums.Is.Eternal.Vigilance.720p.WEB-DL.AAC2.0.H.264-MC.mkv",
+    "ok": false
+   },
+   {
+    "n": "unnamable-ii-the-statement-of-randolph-carter-1992.mkv",
+    "ok": false
+   },
+   {
+    "n": "She-Ra.and.the.Princesses.of.Power.S03E01.The.Price.of.Power.720p.NF.WEB-DL.DDP5.1.x264-NTG.mkv",
+    "ok": false
+   },
+   {
+    "n": "108 - Rockets_The Price of Exploration.mp4",
+    "ok": false
+   },
+   {
+    "n": "City.Slickers.II.The.Legend.Of.Curlys.Gold.1994.1080p.BluRay.MULTi.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Unnamable II - The Statement of Randolph Carter (1992)  CZ Titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Amy.Winehouse.The.Price.of.Fame.2020.x264-ION10.mp4",
+    "ok": false
+   },
+   {
+    "n": "Diana.2021.S01E05.The.Price.of.Freedom.HDTV.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dramatic World War II combat footage - Battle of stalingrad 19421943.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dramatic World War II combat footage from the Eastern Front 19411942 Hell on Earth.mp4",
+    "ok": false
+   },
+   {
+    "n": "World War II  Intense Combat Footage.mp4",
+    "ok": false
+   },
+   {
+    "n": "MASH.S04E16.The.Price.of.Tomato.Juice.1080p.HULU.WEB-DL.AAC2.0.EN.CZ.FIS.H.264-AJP69.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon.Age.Absolution.S01E06.The.Price.of.Salvation.1080p. - cz.tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dragon Age Absolution S01E06 The Price of Salvation 1080p    cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-07-bod-zvratu--15'-DVBT-(romin).mkv",
+    "len": 2977,
+    "ok": true
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (1) Mračna se stahují.mp4",
+    "len": 2981,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E07 (H264-CZ).mp4",
+    "len": 2960,
+    "ok": true
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-11-ceka-nas-peklo--15'-DVBT-(romin).mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 11 - Čeká nás peklo.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 01 - Blížíci se bouře.mkv",
+    "len": 2972,
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 02 - Podivná válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 03 - Blesková válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 04 - Osamocení.mkv",
+    "len": 2982,
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 05 - Barbarossa.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 07 - Bod zvratu.mkv",
+    "len": 2977,
+    "ok": true
+   },
+   {
+    "n": "Cena Říše 08 - Konec začátku.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 09 - Začátek konce.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 12 - Bezpodnínečná kapitulace.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 13 - Tisíc sluncí.mkv",
+    "len": 2936,
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-04-osamoceni--15'-DVBT-(romin).mkv",
+    "len": 2982,
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-05-barbarossa--15'-DVBT-(romin).mkv",
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-06-den-hanby--15'-DVBT-(romin).mkv",
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-08-konec-zacatku--15'-DVBT-(romin).mkv",
+    "ok": false
+   },
+   {
+    "n": "(2.svetova-valka---cena-rise)-13-tisic-slunci--15'-DVBT-(romin).mkv",
+    "len": 2936,
+    "ok": false
+   },
+   {
+    "n": "Cena Říše 06 - Den hanby.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jak prosté s07e03 Cena za doznání (The Price of Admission) (CZ) by UgarE.mkv",
+    "ok": false
+   },
+   {
+    "n": "War For The Planet Of The Apes 2017 2160p UHD BluRay x265 CZ ENG.mkv",
+    "ok": false
+   },
+   {
+    "n": "War.For.The.Planet.Of.The.Apes.2017.BRRip.XviD.AC3.CZ-PiRaTE.avi",
+    "ok": false
+   },
+   {
+    "n": "180 - Hidden Jutsu The Price of The Ninja Art Kujaku.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 Darkness Falls 1080p NOW WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 Darkness Falls 1080p AMZN WEB-DL DDP2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 Darkness Falls 720p AMZN WEB-DL DDP2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 Darkness Falls 720p NOW WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 Darkness Falls 720p NOW WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 Darkness Falls 1080p NOW WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07 720p WEB H264-JFF.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E07 720p x264-FENiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.720p.x264-FENiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.1080p.x265-ELiTE.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E07 1080p x265-ELiTE[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E07 1080p x265-ELiTE.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E07 Darkness Falls 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E07.Darkness.Falls.1080p.AMZN.WEB-DL.ENG.ITA.H264-TheBlackKing.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E07 Darkness Falls 720p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E07.mp4",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks - S01E07.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E05 The War At Sea 1080p NOW WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E05 The War At Sea 720p NOW WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E05 The War At Sea 1080p NOW WEB-DL AAC2 0 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E05 The War At Sea 1080p AMZN WEB-DL DDP2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E05 The War At Sea 720p NOW WEB-DL AAC2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II With Tom Hanks S01E05 The War At Sea 720p AMZN WEB-DL DDP2 0 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E05 The War at Sea 1080p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E05.The.War.at.Sea.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E05 The War at Sea 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.With.Tom.Hanks.S01E05.The.War.At.Sea.1080p.AMZN.WEB-DL.ENG.ITA.H264-TheBlackKing.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E05 The War at Sea 720p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II From the Frontlines S01E02 World Domination.mkv",
+    "ok": false
+   },
+   {
+    "n": "30760-24 - World War II and Ever-Faster Travel, 1930–1960 - The Story of the Mediterranean World - EDU4U.mp4",
+    "ok": false
+   },
+   {
+    "n": "World War II From the Frontlines S01E02 World Domination REPACK 1080p NF WEB-DL DDP5 1 Atmos H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II From the Frontlines S01E02 World Domination 2160p NF WEB-DL DDP5 1 Atmos DV HDR H 265-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Bitvy o Evropu 2019 S01E07 Bitva v Ardenách (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E07 Zlomové události - Bitva v Ardenách (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cesta k vítězství 2021 S01E07 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2. světová válka Ztracené filmy s01e07.mkv",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Peklo na zemi 2021 S01E07 Hanba z návratu domů živý (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "II. sv. válka - Apokalypsa 2 světová válka  2-6  Zdrcující porážka.mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 13. Letecká válka (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 15. Partyzánská válka (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 18. Válka s Japonskem (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 02. Světelná válka (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 11. Ostrovní válka (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - peklo v hlubinách 2018 S02E06 Krize studené války (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Peklo na zemi 2021 S01E06 Krysí válka (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip.by.Nuke.mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (2-6) Zdrcující porážka.DVB-T.rip..mkv",
+    "ok": false
+   },
+   {
+    "n": "2 Podrobení-Apokalypsa,-2.světová-válka-1940---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Jak jsem rozpoutal 2 světovou válku 2 díl Putování za zbraní Cz Tit.- .avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2 světová válka - 2(6).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bitevní pole První světová válka (2 2) - dokument cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "2. světová válka za zavřenými dveřmi - 02. Stalin, nacisté a západ 2. část.avi",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (3-6) Nečekaná rána.DVB-T.rip..mkv",
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa - 2. světová válka (5-6) Vylodění pro vítězství.DVB-T.rip.mkv",
+    "ok": false
+   },
+   {
+    "n": "1---Napadení-Apokalypsa,-2.světová-válka-1933-40---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "3---Úder-Apokalypsa,-2.světová-válka-1941---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "4---Požár-Apokalypsa,-2.světová-válka,-1942-43---DVB-T-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 01. Plán Barabarosa (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 02. Boj o Moskvu (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 03. Boj o Leningrad (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 04. Boj o Stalingrad (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 05. Bitva u Kurska (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 06. Operace Bagration (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 07. Osvětová válkaobození Ukrajiny (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 09. Boj o Kyjev (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 10. Obrana Sevastopolu (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 12. Ržev-syčevská ofenziva (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 17. Boj o Německo (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 01. Bouřlivé setkání (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "[CBM]_The_Book_of_Bantorra_-_07_-_A_Smile,_a_Mask,_and_a_Man_with_a_Death_Wish_[7D503F3B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[AnimeFox] Druaga no Tou the Aegis of Uruk 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "[gg-TakaJun]_Kara_no_Kyoukai_-_The_Garden_of_Sinners_-_07_[9789CE05].mkv",
+    "ok": false
+   },
+   {
+    "n": "Magi The labyrinth of magic 07 cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Magi_The_Labyrinth_Of_Magic_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "HNS_Magi_The_Kingdom_of_Magic_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "[O-L]_Druaga_no_Tou_-_the_Sword_of_URUK_-_07_[1280x720_h264][7714EEC9].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Legend of Dugu 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E01 (H264-CZ).mp4",
+    "len": 2965,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E02 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E03 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E04 (H264-CZ).mp4",
+    "len": 2960,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E05 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E08 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E09 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E10 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E11 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E12 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E06 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cena říše 2015 S01E13 (H264-CZ).mp4",
+    "len": 2966,
+    "ok": false
+   },
+   {
+    "n": "The Fall of the House of Usher S01E07 - Jáma a kyvadlo-CZ dab.2023.mp4",
+    "ok": false
+   },
+   {
+    "n": "089 - The Price of Power.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pád domu Usherů_The.Fall.of.the.House.of.Usher.S01E07.Jama.a.kyvadlo.1080p.NF.WEB-DL.DD+5.1.Atmos.H.264-DeDo.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Fall.of.the.House.of.Usher.S01E07.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mash.S04e16.The.Price.Of.Tomato.Juice.1080P.Hulu.Web-Dl.Aac2.0.En.Cz.Fis.H.264-Ajp69 (1)-16.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Worst.of.Evil.S01E07.2023.1080p.DSNP.WEB-DL.DDP5.1.H264-HHWEB.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 2023.1080p.CZ.dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Fall.of.the.House.of.Usher.S01E07.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 720p 10bit WEBRip 6CH x265 CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 1080p 10bit WEBRip DDP5.1 x265 CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Price.Of.Nonnas.Inheritance.2024.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
+    "ok": false
+   },
+   {
+    "n": "01x04 Cena zlata-The price of Gold.avi",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 HMAX 1080p x264 CZ SK EN SMURF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bryan Ferry - The Price Of Love (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "Everly Brothers - The Price Of Love (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us - S01E07 CZ dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Price of Money A Largo Winch Adventure 2024 CZ dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 FHD 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 Napospas CZ SK EN 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us - S01E07_Napospas.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E07 Napospas (2023) 1080p CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "MASH.S04E16.The.Price.of.Tomato.Juice.1080p.HULU.WEB-DL.AAC2.0.EN.CZ.FIS.H.264-AJP69_h265.mkv",
+    "ok": false
+   },
+   {
+    "n": "Naruto_Episode_43_The_Price_of_Power.mp4",
+    "ok": false
+   },
+   {
+    "n": "four.corners.s65e27.the.price.of.justice.1080p.hdtv.h264-cbfm[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Watari-kun's XX Is on the Brink of Collapse S01E07 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Watari-kun's XX Is on the Brink of Collapse S01E07 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cesta k vítězství S01E07 CZdab",
+    "len": 3010,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E07 Zlomové události - Bitva v Ardenách (H264-CZ)",
+    "len": 2999,
+    "ok": false
+   }
+  ],
+  "at": "2026-11-06T21:38:34.071Z"
  }
 ]

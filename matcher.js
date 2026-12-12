@@ -12,8 +12,15 @@ const FOLD = {
     'æ': 'ae', 'Æ': 'AE', 'œ': 'oe', 'Œ': 'OE', 'þ': 'th', 'Þ': 'Th', 'ı': 'i', 'ħ': 'h', 'Ħ': 'H'
 };
 function fold(str) {
-    return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    return unescapePct(String(str || '')).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
         .replace(/[łŁøØßẞđĐðÐæÆœŒþÞıħĦ]/g, c => FOLD[c]);
+}
+// Hellspy vrací v názvu zakódované znaky ("Fugú-šoku %22kanteiši%22", "Mlad%C3%A9_pu%C5%A1ky") → %XX jako UTF-8;
+// "+" jako mezera jen v takovém názvu; neplatná sekvence zůstane, jak je
+function unescapePct(s) {
+    if (!/%[0-9a-f]{2}/i.test(s)) return s;
+    return s.replace(/(?:%[0-9a-f]{2})+/gi, m => { try { return decodeURIComponent(m); } catch (_) { return m; } })
+        .replace(/\+/g, ' ');
 }
 
 function normalize(str) {
@@ -30,9 +37,19 @@ function normalize(str) {
 const ORDINALS = { prvni: '1', druha: '2', druhy: '2', druhe: '2', treti: '3', ctvrta: '4', ctvrty: '4', ii: '2', iii: '3',
     vs: 'v', versus: 'v', doktor: 'dr', doctor: 'dr', volume: 'vol' };
 
+// francouzské řadové číslovky "1ère", "2ème", "1er", "2e" → číslo ("Apocalypse la 2ème Guerre mondiale")
+const FR_ORD = /^(\d{1,2})(?:er|ere|eme|e)$/;
 function tokens(str) {
     const n = normalize(str);
-    return n ? fiveO(n.split(' ').map(t => ORDINALS[t] || t)) : [];
+    return n ? fiveO(n.split(' ').map(t => ORDINALS[t] || (FR_ORD.test(t) ? t.replace(FR_ORD, '$1') : t))) : [];
+}
+// Oddělovač před každým tokenem, zarovnané s tokens() (pomlčka mezi číslem a slovy apod.)
+function tokenSeps(str) {
+    const s = fold(str).toLowerCase().replace(/&/g, ' and ').replace(/['’`´]/g, '');
+    const out = [];
+    let last = 0;
+    for (const m of s.matchAll(/[a-z0-9]+/g)) { out.push(s.slice(last, m.index)); last = m.index + m[0].length; }
+    return out;
 }
 // "Hawaii 5-0" = "5-O" = "5 O" = "Five-0" = "Five-O" → "5 0"
 function fiveO(t) {
@@ -479,6 +496,8 @@ function shortNameIsNoise(fileName, shortName, fullName, allow) {
     }
     const hq = afterName(stopAtParen(fileName), shortName);
     if (hq && numberThenTitle(hq.rest, allow || full)) return true;
+    if (hq && numberTwoWords(stopAtParen(fileName), hq.rest, allow || full)) return true;
+    if (initialsOther(hit.rest, shortName, fullName)) return true;
     const next = hit.rest.find(t => !(t.length < 2 && /^[a-z]$/.test(t)));
     if (!next) return false;
     if (!/^[a-z]+$/.test(next)) return false;          // číslo, S02E05, 1080p, 2nd …
@@ -506,6 +525,44 @@ function numberThenTitle(rest, allow) {
         if (/^(s\d{1,2}e\d{1,4}|\d{1,2}x\d{1,4})$/.test(rest[i])) return true;
     }
     return false;
+}
+
+// Číslo 1–99 bez úvodní nuly za zkráceným názvem a za ním bez pomlčky dvě cizí slova (3+ písmena, ne technická,
+// řada, naše názvy) = podtitul jiného dílu série i bez značky dílu ("Apokalypsa - 2. světová válka (3-6) …",
+// "Apokalypsa_2.svetova_valka_cz_6…" × Apokalypsa: Stalin); "Cena Říše 07 - Bod zvratu" zůstává.
+// x = název souboru se značkou závorky (stopAtParen), rest = tokeny za názvem
+function numberTwoWords(x, rest, allow) {
+    const num = rest[0];
+    if (!/^[1-9]\d?$/.test(num || '') || (allow && allow.has(num))) return false;
+    const ws = rest.slice(1, 3);
+    if (ws.length < 2 || !ws.every(w => /^[a-z]{3,}$/.test(w) && w !== 'qqstopqq' && !STOPWORDS.has(w) && !TECH_WORDS.has(w)
+        && !DESC_WORDS.has(w) && !SEASON_WORD.test(w) && !ROMAN[w] && !(allow && allow.has(w)))) return false;
+    const seps = tokenSeps(x), i = seps.length - rest.length;
+    return [1, 2].every(k => !/[-–—]/.test(seps[i + k] || ''));
+}
+
+// 3 a víc jednopísmenných slov hned za zkráceným názvem = zkratka jiného podtitulu ("Apokalypsa- H.m.n.v S01E01"
+// = Hitler míří na východ), pokud to nejsou počáteční písmena zbytku našeho plného názvu
+function initialsOther(rest, shortName, fullName) {
+    let k = 0;
+    while (k < rest.length && /^[a-z]$/.test(rest[k])) k++;
+    if (k < 3) return false;
+    const fr = fullName ? afterName(fullName, shortName) : null;
+    const ini = fr ? fr.rest.map(t => t[0]).join('') : '';
+    return !ini.startsWith(rest.slice(0, k).join(''));
+}
+
+// Slovo před „of (the) <název>“ ("The Trial of the Incredible Hulk" → 'trial'); prochází všechny výskyty názvu
+function wordBeforeOf(fileName, name) {
+    const all = fileTokens(fileName), nAll = tokens(name);
+    if (!nAll.length) return null;
+    for (let i = 1; i + nAll.length <= all.length; i++) {
+        if (!nAll.every((t, j) => all[i + j] === t)) continue;
+        let k = i - 1;
+        if (['the', 'a', 'an'].includes(all[k])) k--;
+        if (k >= 1 && all[k] === 'of') return all[k - 1];
+    }
+    return null;
 }
 
 function prevWordOk(w, full, fullAll) {
@@ -735,7 +792,7 @@ function repairAbsolute(raw, names, eps) {
 
 module.exports = {
     repairName, episodeTitleYears, partNumber, partNumberInfo, nameNumbers, hasPartNumber,
-    spinoffAbbrev, rawTokens,
+    spinoffAbbrev, rawTokens, wordBeforeOf, tokenSeps, unescapePct,
     stripLeadingGroups, subtitleNoise,
     isNonVideo, afterName, sequelSeason, shortNameIsNoise, subTitle,
     normalize, tokens, nameTokens, queryText, isLatin, shortTitle,

@@ -15,6 +15,7 @@ for (const c of cases) {
     // posouzení názvu po souborech, délková pravidla nad celou sadou (jako v addonu)
     const judged = c.files.map((f, i) => ({ f, i, j: S.judgeFile({ name: f.n }, plan) }));
     plan.olderSame = S.olderSameFromReasons ? S.olderSameFromReasons(judged.map(x => x.j.reason), plan) : 0;
+    plan.newerSame = S.newerSameFromReasons ? S.newerSameFromReasons(judged.map(x => x.j.reason), plan) : 0;
     const item = x => ({ f: { name: x.f.n, ident: x.i }, info: x.f.len ? { len: x.f.len } : null, why: x.j.reason });
     const okItems = judged.filter(x => x.j.ok).map(item);
     // vrácené soubory bez roku (starší stejnojmenný seriál) podle délky

@@ -341,4 +341,40 @@ assert.deepStrictEqual([...S.durationFilter({ ...hulk, newerSame: 1 }, hOk).keys
 const twoOurs = hOk.concat({ f: { ident: 'h5', name: 'Neuvěřitelný Hulk (1977) CZ.mkv' }, info: { len: 5700 } });
 assert.deepStrictEqual([...S.durationFilter({ ...hulk, newerSame: 3 }, twoOurs).keys()], [], 'novějších méně než 2× našich s rokem');
 
+// ── report 2026-12-14 ──
+// 1) prodloužená verze: "ext" jako značka; kopie bez značky se stejnou délkou (±0,5 %) jako ≥ 2 přijaté se značkou
+const brasco = named('movie', [['Krycí jméno Donnie Brasco'], ['Donnie Brasco']], { year: 1997, runtime: 127 });
+const bItems = [
+    ['Donnie.Brasco.1997.EXTENDED.CUT.1080p.BluRay.H264.AAC-RARBG.mp4', 8828],
+    ['Krycí jméno Donnie Brasco (1997) CZ, EN.51 (prodloužená verze).mkv', 8828],
+    ['Krycí jméno Donnie Brasco - 1997 CS', 8827],                     // stejná délka → projde
+    ['Donnie.Brasco.1997.ext.1080p.mkv', 8830],                        // značka "ext"
+    ['Krycí jméno Donnie Brasco 1997 CZ dab.avi', 7289],               // kino verze
+    ['Donnie Brasco 1997 CZ.mkv', 8770],                               // nad 115 % a −0,7 % od prodloužené → vyřazená
+    ['Donnie Brasco 1997 1080p.mkv', 11500]                            // nad 145 % TMDB
+].map(([name, len], i) => ({ f: { ident: `b${i}`, name }, info: { len } }));
+const bOk = bItems.filter(it => S.judgeFile(it.f, brasco).ok);
+assert.strictEqual(bOk.length, bItems.length, 'všechny projdou názvem');
+assert.deepStrictEqual([...S.durationFilter(brasco, bOk).keys()].sort(), ['b5', 'b6']);
+// jen jedna kopie se značkou → beze změny
+const oneExt = bOk.filter(it => !['b1', 'b3'].includes(it.f.ident));
+assert.deepStrictEqual([...S.durationFilter(brasco, oneExt).keys()].sort(), ['b2', 'b5', 'b6']);
+ok(brasco, 'Donnie Brasco EXT 1997 BDRip 1080p CZ.mkv');               // "ext" není podtitul
+
+// 2) trojmístné číslo za zkráceným názvem + značka dílu = jiný titul
+const stalin3 = named('series', [['Apokalypsa: Stalin'], ['Apocalypse: Staline'],
+    ['Apocalypse', 'franchise', { short: true, full: 'Apocalypse: Staline' }]], { year: 2015, season: 1, episode: 2 });
+no(stalin3, 'Apocalypse 101 S01E02 - EN');
+assert.strictEqual(M.shortNameIsNoise('Mob Psycho 100 S01E02.mkv', 'Mob Psycho', 'Mob Psycho 100', new Set(['mob', 'psycho', '100'])), false);
+
+// 3) "anim." jako popisné slovo
+const berserk3 = named('movie', [['Berserk: Golden Age Arc III - Descent'], ['Berserk The Golden Age Arc III - The Descent']], { year: 2013, runtime: 107 });
+ok(berserk3, 'Berserk The Golden Age Arc III - The Descent anim. CZ TIT°.mp4');
+
+// 4) nedokončená stahování
+const frierenE1 = named('series', [['Frieren: Když jedna cesta končí'], ['Sousou no Frieren', 'anime']], { year: 2023, season: 1, episode: 1, alEpisode: 1, isAnime: true });
+no(frierenE1, 'Sousou no Frieren - 01 CZ(1).WYZ4XIML.mkv.part', 'nepřehratelný soubor');
+no(named('movie', [['Deadpool']], { year: 2016 }), 'Deadpool-2016-CZ-tit.-by-Slanec.avi.crdownload', 'nepřehratelný soubor');
+no(named('movie', [['Deadpool']], { year: 2016 }), 'Deadpool.2016.avi.0y1uz05.partial', 'nepřehratelný soubor');
+
 console.log('opravy: ✓');

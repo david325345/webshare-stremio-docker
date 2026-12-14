@@ -409,7 +409,7 @@ function detectQuality(fileName) {
 // Slova, která za názvem v souboru nevadí (jazyk, kvalita, zdroj, verze …)
 const TECH_WORDS = new Set(('cz cze czech cesky sk svk slovak en eng english jap jpn japanese cc multi dual dab dabing dabbing dub dubbed ' +
     'tit titulky sub subs forced hd fhd uhd fullhd ultrahd sd bluray bdrip brrip bd remux webrip web dl webdl hdtv dvdrip dvd rip ' +
-    'xvid divx hevc avc aac ac3 dts ddp truehd atmos hdr dv extended edition directors cut uncut unrated remastered ' +
+    'xvid divx hevc avc aac ac3 dts ddp truehd atmos hdr dv extended ext edition directors cut uncut unrated remastered ' +
     'complete kompletni serie series season sezona rada episode ep epizoda dil cast part mp4 mkv avi vostfr ' +
     'tv ova movie film proper repack internal limited anime capitulo episodio folge odcinek bolum aflevering ' +
     'kvalita dobra pekna prodlouzena rozsirena mpg mpeg wmv ts mov flv m4v webm ' +
@@ -496,6 +496,10 @@ function shortNameIsNoise(fileName, shortName, fullName, allow) {
     }
     const hq = afterName(stopAtParen(fileName), shortName);
     if (hq && numberThenTitle(hq.rest, allow || full)) return true;
+    // trojmístné číslo hned za názvem a hned za ním značka dílu = název jiného titulu ("Apocalypse 101 S01E02"
+    // × Apokalypsa: Stalin); ne když je číslo v našich názvech ("Mob Psycho 100")
+    if (hq && /^[1-9]\d{2}$/.test(hq.rest[0] || '') && !(allow || full).has(hq.rest[0])
+        && /^(s\d{1,2}e\d{1,4}|\d{1,2}x\d{1,4})$/.test(hq.rest[1] || '')) return true;
     if (hq && numberTwoWords(stopAtParen(fileName), hq.rest, allow || full)) return true;
     if (initialsOther(hit.rest, shortName, fullName)) return true;
     const next = hit.rest.find(t => !(t.length < 2 && /^[a-z]$/.test(t)));
@@ -582,14 +586,15 @@ function prevWordOk(w, full, fullAll) {
 }
 
 // Soubory, které nejdou přehrát: archivy, titulky, obrázky, hudba, dokumenty…
-const NON_VIDEO = /\.(zip|rar|7z|tar|gz|tgz|bz2|xz|iso|img|r\d{2}|\d{3}|srt|ass|ssa|sub|idx|vtt|sup|smi|nfo|txt|doc|docx|pdf|jpg|jpeg|png|gif|webp|bmp|exe|apk|msi|torrent|mp3|flac|m4a|m4b|mka|aax|aac|ogg|opus|wav|wma)$/i;
+// nedokončená stahování (.part, .crdownload, .partial) jsou useknutá – „Sousou no Frieren - 01 CZ(1).WYZ4XIML.mkv.part“
+const NON_VIDEO = /\.(part|crdownload|partial|zip|rar|7z|tar|gz|tgz|bz2|xz|iso|img|r\d{2}|\d{3}|srt|ass|ssa|sub|idx|vtt|sup|smi|nfo|txt|doc|docx|pdf|jpg|jpeg|png|gif|webp|bmp|exe|apk|msi|torrent|mp3|flac|m4a|m4b|mka|aax|aac|ogg|opus|wav|wma)$/i;
 function isNonVideo(fileName) {
     return NON_VIDEO.test(String(fileName || '').trim());
 }
 
 // Slova, kterými v názvu souboru začíná popis, ne název (žánry, poznámky uploaderů)
 const DESC_WORDS = new Set(('akcni akcia akcny krimi drama thriller scifi sci fi fantasy horor horror komedie komedia ' +
-    'rodinny animovany animak dobrodruzny valecny western dokument dokumentarni romanticky mysteriozni zivotopisny sportovni ' +
+    'rodinny animovany animak anim animace dobrodruzny valecny western dokument dokumentarni romanticky mysteriozni zivotopisny sportovni ' +
     'hudebni historicky psychologicky ' +
     // tvary přídavných jmen a zkratky žánrů ("válečné drama", "romant.komedie", "histor.drama", "animovaná pohádka")
     'valecne romanticke romanticka romant historicke historicka histor rodinne rodinna animovane animovana ' +

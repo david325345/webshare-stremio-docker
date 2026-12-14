@@ -52677,7 +52677,7 @@
    {
     "n": "Batman-vs.-Superman-Usvit-spravedlnosti_Batman-v-Superman-Dawn-of-Justice_2016_titulky.CZ.Ultimate.Edition.720p.mkv",
     "len": 10952,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman vs. Superman Úsvit spravedlnosti DOBRA KVALITA CZ.avi",
@@ -52777,12 +52777,12 @@
    {
     "n": "Batman vs Superman - Úsvit spravedlnosti (2016) 1080p, cz dab.mp4",
     "len": 10936,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman vs Superman - Úsvit spravedlnosti (2016) 1080p, en, cz dab.mkv",
     "len": 10953,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman vs. Superman - Usvit spravedlnosti (CZ dabing) (SCI-FI).mp4",
@@ -52866,7 +52866,7 @@
    {
     "n": "Batman 7 vs Superman Úsvit spravedlnosti (2016) UHDRDV cz en.mkv",
     "len": 10954,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman v Superman - Úsvit spravedlnosti 2016 CZ dab 1080p.mkv",
@@ -52912,7 +52912,7 @@
    {
     "n": "Batman v Superman - Dawn of Justice (2016)(SE)(BluRay)(CZ-EN) PHDTeam.mkv",
     "len": 10954,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman v Superman Dawn of Justice 2016_h265.mkv",
@@ -53004,7 +53004,7 @@
    {
     "n": "Batman vs Superman - Úsvit spravodlivosti 2016 CZ Dabing",
     "len": 10954,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman vs Superman úsvit spravedlnosti 2016 1080p cz dab",
@@ -53059,12 +53059,12 @@
    {
     "n": "4 Batman vs Superman Úsvit spravedlnosti 2016 byDejv",
     "len": 10953,
-    "ok": false
+    "ok": true
    },
    {
     "n": "4 Batman vs Superman Úsvit spravedlnosti (2016) UHDRDV cz en",
     "len": 10953,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Batman.v.Superman.Dawn.of.Justice.2016.EXTENDED.1080p.Hybrid.IMAX.DL.DTS.x264-MAJO",
@@ -116444,7 +116444,7 @@
    {
     "n": "Apocalypse 101 S01E02 - EN",
     "len": 2702,
-    "ok": true
+    "ok": false
    },
    {
     "n": "Ancient Apocalypse S01E02 CZtitulky",
@@ -120076,5 +120076,3565 @@
    }
   ],
   "at": "2026-11-06T21:38:34.071Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt0119008",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Krycí jméno Donnie Brasco",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Krycie meno Donnie Brasco",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Donnie Brasco",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "kryci",
+    "jmeno",
+    "donnie",
+    "brasco",
+    "krycie",
+    "meno"
+   ],
+   "year": 1997,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 127,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Krycí jméno Donnie Brasco.avi",
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco (CZ).avi",
+    "ok": true
+   },
+   {
+    "n": "Kryci-jmeno-Donnie-Brasco-1997.avi",
+    "ok": true
+   },
+   {
+    "n": "Krycí-jméno-Donnie-Brasco.AVI",
+    "len": 7262,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco - CZ.avi",
+    "len": 7080,
+    "ok": true
+   },
+   {
+    "n": "Krycí-jméno-Donnie-Brasco-cz(od-Lukuz).avi",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco-(Al Pacino)-Krimi-1997-CZ.avi",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí-jméno-Donnie-Brasco-(1997).CZdub.DVDrip_by_peg_.avi",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco 1997 FHD 1080p CZ  [230].mkv",
+    "len": 7261,
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco (1997) CZdab -.mp4",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco (1997) 1080p CZ  .....232.....mkv",
+    "len": 7261,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco 1997 CZ dab.avi",
+    "len": 7289,
+    "ok": true
+   },
+   {
+    "n": "1997 Kryci jmeno Donnie Brasco.avi",
+    "ok": true
+   },
+   {
+    "n": "1x08-Největší-esa-mafie---Krycí-jméno-Donnie-Brasco.mp4",
+    "ok": false
+   },
+   {
+    "n": "Největší esa mafie 1x8 Krycí jméno Donnie Brasco AVI Cz dab lum.avi",
+    "ok": false
+   },
+   {
+    "n": "27. Krycí jméno Donnie Brasco.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "22x09 Kryci jmeno Donnie Spekoun.avi",
+    "ok": false
+   },
+   {
+    "n": "09. Krycí jméno Donnie Špekoun.avi",
+    "ok": false
+   },
+   {
+    "n": "22x09 Krycí jméno Donnie Špekoun.avi",
+    "ok": false
+   },
+   {
+    "n": "09 Krycí jméno Donnie Špekoun.mkv",
+    "ok": false
+   },
+   {
+    "n": "Krycí jméno Donie Brasco 1997 cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "22x09 Kryci jmeno Donnie Spekoun.mkv",
+    "ok": false
+   },
+   {
+    "n": "9. Krycí jméno Donnie Špekoun.avi",
+    "ok": false
+   },
+   {
+    "n": "22-09 Kryci jmeno Donnie Spekoun.avi",
+    "ok": false
+   },
+   {
+    "n": "22x09 Krycí jméno Donnie Špekoun.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zohan-Krycí jméno kadeřník.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan Krycí jméno kadeřník.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan kryci jmeno kadernik.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan - Krycí jméno Kadeřník (2008.CZdub).avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan.Kryci.jmeno.Kaderník.2008.DVDRip.XviD.CZ-UniQue.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan-krycí jméno kadeřník.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan krycí jméno Kadeřník cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju.se.Earl.S04E19.Kryci.jmeno.Otec.DVDRip.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan krycí jméno kadeřník (2008) Komedie Akční Drama CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan-Kryci-jmeno-kadernik.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju se Earl 04x19 - Krycí jmeno Otec.avi",
+    "ok": false
+   },
+   {
+    "n": "Válečný - Krycí jméno Smaragd (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan kryci jmeno kadernik (CZ).avi",
+    "ok": false
+   },
+   {
+    "n": "Donnie.Brasco.1997.1080p.BluRay.x264.YIFY.mp4",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Zohan krycí jméno kadeřník by P!.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan-kryci-jmeno-kadernik-CZ dabing  SABRI.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju se Earl 04x19.Kryci.jmeno.Otec.DVDRip.XviD.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Krycí jméno U.N.C.L.E. CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Donnie.Brasco.1997.Extended.Cut.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie.Brasco(1997).1080p.CZ.Vykonavatel.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie.Brasco.1997.EXTENDED.CUT.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco [1997] [Extended Cut] 720p.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie.Brasco.1997.THEATRICAL.MULTi.1080p.BluRay.x264.DTS.AC3-DENDA.mkv",
+    "ok": true
+   },
+   {
+    "n": "Donnie.Brasco.1997.EXTENDED.1080p.BluRay.MULTi.x264-MAJO.mkv",
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco (1997)(Extended Cut)(FHD)(Mastered)(Hevc)(1080p)(BluRay)(English-CZ) PHDTeam.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco (1997) Bluray-1080p.mkv",
+    "len": 7608,
+    "ok": true
+   },
+   {
+    "n": "Donnie.Brasco.1997.ext.1080p.mkv",
+    "len": 8830,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco (1997) FHD Extended Cut CZ dab force HEVComet.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco 1997 Extended 1080p AV1 10Bit DKong.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco 1997 BDRip ITA ENG 1080p x265 Paso77.mkv",
+    "len": 7598,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco (1997) Extended Cut 1080p GER 10bit Bluray x265 HEVC [Org DDP 2.0 Hindi + DDP 5.1 English] ESubs ~ TombDoc.mkv",
+    "len": 8829,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco (1997) CZ, EN.51 (prodloužená verze).mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco.avi",
+    "len": 7441,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco EXT 1997 BDRip ENG 1080p x265 Paso77.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pohled zevnitř - Americká mafie - S01E02 - Operace Donnie Brasco.mp4",
+    "ok": false
+   },
+   {
+    "n": "1x08 Největší esa mafie -  Krycí jméno Donnie Brasco.MP4",
+    "ok": false
+   },
+   {
+    "n": "1997.Donnie.Brasco.E.C.mkv",
+    "len": 8828,
+    "ok": true
+   },
+   {
+    "n": "Tygri klec 2 akcni Donnie Yen CZ Dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju.se.Earl.S04E08.Muj.braska.umi.voodoo.DVDRip.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "KAMARÁDI-Z-LESA_Malý_bráška_CZ[@].mp4",
+    "ok": false
+   },
+   {
+    "n": "Dan Balan & Tany Vander _ Brasco -  Lendo Calendo ( Official video).mp4",
+    "ok": false
+   },
+   {
+    "n": "Jmenuju se Earl 04x08 - Můj braška umí voodoo.avi",
+    "ok": false
+   },
+   {
+    "n": "Zlatá Sedmdesátá S02E26 Donnino tajemstvi",
+    "ok": false
+   },
+   {
+    "n": "donnie-darko-2001-cz-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Donnie Darko.avi",
+    "ok": false
+   },
+   {
+    "n": "Donnie Darko (2001).mkv",
+    "ok": false
+   },
+   {
+    "n": "Zohan - Krycie meno kaderník.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan - Krycie meno Kaderník  2008   1080p  CZE.ENG   mkv",
+    "ok": false
+   },
+   {
+    "n": "Krycie meno U.N.C.L.E.avi",
+    "ok": false
+   },
+   {
+    "n": "Zohan.Krycie.Meno.Kadernik.[You.Dont.Mess.with.the.Zhoan].2008.1080p.AVC.SK.AC3[2.0].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Hareem.Al.Sultan.S02E95.HDTV.x264-HD7.Me.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hareem.Al.Sultan.S02E96.HDTV.x264-HD7.Me.mp4",
+    "ok": false
+   },
+   {
+    "n": "chyt-me-kdyz-to-dokazes-dvdrip-divx-cz-dobrodruzny-komedie-krimi-drama.avi",
+    "ok": false
+   },
+   {
+    "n": "24. Klementýnka v Japonsku Svištění mečů.rm",
+    "ok": false
+   },
+   {
+    "n": "09x15 - Zab me kdyz to dokazes.avi",
+    "ok": false
+   },
+   {
+    "n": "Má mě rád, nemá mě rád (2010) - CZ dabing - Kom.,Dr.,Romant., USA 2010, 90 min.avi",
+    "ok": false
+   },
+   {
+    "n": "Svatba mého nejlepšího přítele (1997) 1080p cz,sk dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Svatba mého nejlepšího přítele 1997 FHD 1080p CZ {2079}.mkv",
+    "ok": false
+   },
+   {
+    "n": "Svatba mého nejlepšího přítele (1997) 1080p CZ ....1979.....mkv",
+    "ok": false
+   },
+   {
+    "n": "Svatba mého nejlepšího přítele (1997)(SK).mp4",
+    "ok": false
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco 1997 FHD 1080p CZ  [230]",
+    "len": 7260,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco | CZ (1997) CZ Dabing",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "P.F. Mafia-Kryci jmeno Donnie Brasco (1997) CZdab -",
+    "len": 7287,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco - 1997 SK",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco - 1997 CS",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco-1997-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco 1997 CZ dab 290p",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco | CZ (1997) Drama-Krimi-Životopisný-Bdrip 1080p.) en+Cz dabing.mp4",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Krycí-jméno-Donnie-Brasco CZ",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco_CZ",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco (1997) CZdab -",
+    "len": 7287,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco 1997 CZ dab",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco-1997,USA-drama,krimi,zivotopisny",
+    "len": 7288,
+    "ok": true
+   },
+   {
+    "n": "Krycí jméno Donnie Brasco (Al Pacino,Johnny Depp,Michael Madsen-1997 Drama-Krimi-Životopisný-Bdrip 1080p.) en+Cz dabing",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco 1997.avi",
+    "len": 7287,
+    "ok": true
+   },
+   {
+    "n": "27. Krycí jméno Donnie Brasco",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Kryci jmeno Donnie Brasco CZ dab°",
+    "len": 7287,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco (1997)(Extended Cut)(FHD)(Mastered)(Hevc)(1080p)(BluRay)(English-CZ) PHDTeam",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Donnie_Brasco_1997_Extended_Cut",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "Donnie Brasco-1997-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "len": 8827,
+    "ok": true
+   },
+   {
+    "n": "P.F. TV.Dok-Pohled zevnitř_ Americká mafie (2) - Operace Donnie Brasco",
+    "len": 2670,
+    "ok": false
+   },
+   {
+    "n": "Pohled zevnitř_ Americká mafie (2) - Operace Donnie Brasco",
+    "len": 2670,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-12T21:21:55.489Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt0120737",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Pán prstenů: Společenstvo Prstenu",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Pán prsteňov: Spoločenstvo Prsteňa",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Lord of the Rings: The Fellowship of the Ring",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Pán prstenů",
+     "kind": "franchise",
+     "short": true,
+     "full": "Pán prstenů: Společenstvo Prstenu"
+    },
+    {
+     "text": "Společenstvo Prstenu",
+     "kind": "franchise",
+     "short": true,
+     "full": "Pán prstenů: Společenstvo Prstenu"
+    },
+    {
+     "text": "The Lord of the Rings",
+     "kind": "franchise",
+     "short": true,
+     "full": "The Lord of the Rings: The Fellowship of the Ring"
+    },
+    {
+     "text": "The Fellowship of the Ring",
+     "kind": "franchise",
+     "short": true,
+     "full": "The Lord of the Rings: The Fellowship of the Ring"
+    }
+   ],
+   "allow": [
+    "pan",
+    "prstenu",
+    "spolecenstvo",
+    "prstenov",
+    "spolocenstvo",
+    "prstena",
+    "lord",
+    "rings",
+    "fellowship",
+    "ring"
+   ],
+   "year": 2001,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 178,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Pán prstenů: Společenstvo Prstenu (Pán prsteňov: Spoločenstvo Prsteňa) (2001) 1080p Bluray CZ+SK+EN DABING-Buliwyf.mkv",
+    "len": 10706,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů-Společenstvo Prstenu CZ (2001).avi",
+    "len": 10264,
+    "ok": true
+   },
+   {
+    "n": "Pan-Prstenu--Spolecenstvo-prstenu-CZ-Dabing By Kain.avi",
+    "len": 10264,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo prstenu Prodloužená verze 2001 CZ dabing TOP kvalita.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pan-prstenů-Společenstvo-prstenu.2001.m720p.BDRip.x264.DD5.1.ENG.CZ.SK.mkv",
+    "len": 10706,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ Dabing.avi",
+    "len": 10264,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenú - Společenstvo Prstenu Prodloužená verze The Lord of the Rings - The Fellowship of the Ring Extended Edition 1920x800 2001 CZ dabing.mkv",
+    "len": 13696,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu (2001).avi",
+    "ok": true
+   },
+   {
+    "n": "Pán Prstenů - Společenstvo prstenu - rozšířená verze   cz titulky - HD.mp4",
+    "ok": true
+   },
+   {
+    "n": "Pán-prstenů-Společenstvo-Prstenu-CZ-1080p-.mkv",
+    "len": 10706,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo prstenu  - Prodloužená verze 2001 CZ dabing TOP kvalita.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo prstenu (2001) prodloužená verze CZ dab by Majky776.mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "Pan-prstenu---Spolecenstvo-Prstenu-2001-CZ.avi",
+    "len": 10276,
+    "ok": true
+   },
+   {
+    "n": "Pan Prstenu - Spolecenstvo Prstenu (Rozsirena verze).mkv",
+    "ok": true
+   },
+   {
+    "n": "Pan-prstenu-Spolecenstvo-prstenu--cz-dabing.avi",
+    "len": 10276,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů-Společenstvo prstenů-Rozšířená verze-HD CZ dab.mp4",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu - Extended Cut ( The Lord of the Rings The Fellowship of the Ring 2001 ) CZ dab DTS-HD MA 6.1 + tit + forced tit 1080p BluRay.mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "Pán prsteňov - Společenstvo prsteňa  2001  (predĺžená verzia)  720p  5.1 CZ + cz tit. mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu  cz-amstaff.avi",
+    "len": 13699,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001).avi",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu 2001 CZ (5GB) (prodloužená verze).mkv",
+    "len": 13698,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů: Společenstvo Prstenu TOP-kvalita.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán-prstenů---Společenstvo-prstenu--CZ-(2001)HD-1080p.mkv",
+    "len": 10706,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu HD CZ+EN EXTENDED.mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pán Prstenů- Společenstvo Prstenu (2001)- Rozšířená verze CZ dabing cz title forced Full HD.mkv",
+    "len": 13698,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu prodloužená verze.avi",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu 2001 CZ dab (prodloužená verze).mp4",
+    "ok": true
+   },
+   {
+    "n": "PÁN PRSTENŮ - SPOLEČENSTVO PRSTENŮ.mp4",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu (2001)_Nezkrácená verze_.avi",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů společenstvo prstenu 4K CZ (prodloužená verze).mkv",
+    "len": 13699,
+    "ok": true
+   },
+   {
+    "n": "Pan.prstenu.Spolecenstvo.Prstenu-The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pán.Prstenů.Společenstvo.Prstenu.(The.Lord.Of.The.Rings.Fellowship.Of.The.Ring)_EXTENDED_CZ_EN.dub_CZ.sub.mkv",
+    "len": 13699,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - prodloužená verze.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) UHD 4K HDR10 HEVC H.265 EN atmos, CZ 5.1_WarezFILM.mkv",
+    "len": 13699,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenu: Společenstvo prstenu CZ (Prodloužená verze) (4KHDR).mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu   The Lord Of The Rings The Fellowship Of The Ring (2001) [EXTENDED REMASTERED] [1080p] CZ titulky.mkv",
+    "len": 13699,
+    "ok": true
+   },
+   {
+    "n": "Pan prstenů Společenstvo Prstenu (2001) 1080p CZ ....667...mkv",
+    "len": 13699,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo prstenu.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pan prstenu - Spolocenstvo prstenu - EXTENDED (CZ tit) - part1.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenu - Spolocenstvo prstenu - EXTENDED (CZ tit) - part2.avi",
+    "ok": false
+   },
+   {
+    "n": "PÁN PRSTENOV - SPOLOCENSTVO PRSTENA CZ.avi",
+    "len": 10264,
+    "ok": true
+   },
+   {
+    "n": "pan_prstenov_spolocenstvo_prstena_CD_2_upload_by_looney.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenov  Spolocenstvo Prstena cz ☼   2001.avi",
+    "ok": true
+   },
+   {
+    "n": "Pan prstenu Spolocenstvo Prstenu 2001 2160p EXT BRRip CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pan.Prstenov.Spolocenstvo.Prstena.[The.Lord.of.the.Rings.The.Fellowship.of.the.Ring].2001.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "len": 10706,
+    "ok": true
+   },
+   {
+    "n": "Pán prsteňov- Spoločenstvo Prsteňa (The Lord of the Rings- The Fellowship of the Ring) (2001) (Theatrical Cut) - [2160p BluRay Remux HEVC DV HDR10] {SK AC3 2.0, CZ AC3 5.1, EN DTS-ES 6.1, EN AC3 5.1}   {SK, CZ, EN Subs}.mkv",
+    "len": 10706,
+    "ok": true
+   },
+   {
+    "n": "Pan prstenu III - Navrat krale - Lord of the Rings - The Return of the King, The BRrip CZ-EN dabing 2003.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu-1-Spolecenstvo-prstenu-CZ-Dabing.avi",
+    "len": 10264,
+    "ok": false
+   },
+   {
+    "n": "Pan-prstenu-2-Dve-veze-2002-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-prstenu-3-Navrat-krale-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-prstenu-3---Navrat-krale (1).avi",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenov Dve veze (2002) cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán Prstenú Návrat Krále CZ Dabing (2003) by Reznik.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu-2---Dve-veze.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán Prstenů - Dvě Věže (CZ).avi",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů-Návrat krále CZ (2003).avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-prstenu-2---Dve-veze By Kain.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu-3-Navrat-Krale-2003 By Kain.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenu - Dve veze (2002) CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů - Návrat krále (2003) CZ .avi",
+    "ok": false
+   },
+   {
+    "n": "Pán Prstenů 1 Společenstvo prstenu CZ by Stifler.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán Prstenů 2 Dvě věže CZ by Stifler.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu---Navrat-krale-1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů 1 CZ (top kvalita).avi",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů dvě věže 1080p K8.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů - Návrat krále (The Lord of the Rings - The Return of the King) (USA-NZ, 2003 - HD 720p - CZ dabing).mkv",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenu - Dve veze - EXTENDED (CZ tit) - part2.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenu - Navrat krale - EXTENDED (CZ tit) - part1.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů 2 - Dvě věže.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenu -Dve veze.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pan-prstenu---Navrat-krale-720p-CZ-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenov 1-Lord of the rings-Fellowship of the ring-eng-Extended-bluray.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenov 2-Lord of the rings-Two towers-eng-Extended-Bluray.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pan prstenov 3-Lord of the rings-Return of the King-eng-Extended-Bluray.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu---Dve-Veze-rozsirena-verze.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-prstenu-Navrat-krale-Rozsirena-verze.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu-3-Navrat-Krale-2003.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů - Návrat krále  CZDabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán Prstenů 1-Společenstvo prstenů 1080p Bluray(Prodloužená verze).mp4",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů 2-Dvě věže 1080p Bluray(Prodloužená verze).mp4",
+    "ok": false
+   },
+   {
+    "n": "Pán Prstenu Dvě věže-del.verze.pov.tit.CZdab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu (2001) 1080p, cz.mp4",
+    "len": 10686,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo prstenu (2001, Extended) 1080p, cz, cz tit forced v obraze.mp4",
+    "len": 13674,
+    "ok": true
+   },
+   {
+    "n": "1. Pán prstenů,Společenstvo prstenu,(2001),(prodloužená verze),CZdab.mp4",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "1.Pán.prstenu,Společenstvo.prstenu,(2001),(prodloužená.verze),CZdab.mp4",
+    "ok": true
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.EXTENDED.2001.1080p.BrRip.x264.YIFY - Pán prstenů Společenstvo prstenu 1080p prodloužená edice.mp4",
+    "ok": true
+   },
+   {
+    "n": "1.Pán prstenů - Společenstvo Prstenu Prodloužená verze.mkv",
+    "ok": true
+   },
+   {
+    "n": "1. Pan prstenu Spolecenstvo prstenu Prodlouzena verze 2001 CZ dabing.mkv",
+    "ok": true
+   },
+   {
+    "n": "Pan-prstenu---Navrat-krale-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Pan-Prstenu-2--Dve-Veze-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů 1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kosmos.Tajemný vesmír-E01S08 - Saturn - Pan prstenu.avi",
+    "ok": false
+   },
+   {
+    "n": "The Lord of the Rings The Fellowship of the Ring (2001) 1720p HD CZ",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "THE LORD OF THE RINGS The Fellowship of the Ring - 1950s Super Panavision 70",
+    "len": 155,
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - The Lord of the Rings The Fellowship of the Ring více (2001).mp4",
+    "len": 4007,
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - The Lord of the Rings The Fellowship of the Ring (2001) [1080p].mp4",
+    "len": 13721,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - The Lord of the Rings The Fellowship of the Ring (2001) [1].mp4",
+    "len": 245,
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - The Lord of the Rings The Fellowship of the Ring (2001) [720p].mp4",
+    "len": 13781,
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - The Lord of the Rings The Fellowship of the Ring (2001).mp4",
+    "len": 245,
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu - The Lord of the Rings The Fellowship of the Ring více (2001) [1].mp4",
+    "len": 181,
+    "ok": false
+   },
+   {
+    "n": "Pán prsteňov Spoločenstvo Prsteňa 2001 Cz",
+    "len": 10263,
+    "ok": true
+   },
+   {
+    "n": "PÁN PRSTENOV - SPOLOCENSTVO PRSTENA CZ",
+    "len": 10263,
+    "ok": true
+   },
+   {
+    "n": "PÁN PRSTENOV - SPOLOCENSTVO PRSTENA CZ (MirkoDrizi)",
+    "len": 10263,
+    "ok": true
+   },
+   {
+    "n": "Pán prsteňov Spoločenstvo Prsteňa",
+    "len": 10263,
+    "ok": true
+   },
+   {
+    "n": "Pán Prsteňov - Spoločenstvo prsteňa UHD",
+    "len": 13698,
+    "ok": true
+   },
+   {
+    "n": "Pán prsteňov - Spoločenstvo prsteňa - časť 2 -  film NZ - USA 2001 HD dab. SK - G -",
+    "len": 4765,
+    "ok": false
+   },
+   {
+    "n": "Pán prsteňov - Spoločenstvo prsteňa - časť 1 -  film NZ - USA 2001 HD dab. SK - G -",
+    "len": 5133,
+    "ok": false
+   },
+   {
+    "n": "Pán prsteňov - Spoločenstvo prsteňa - časť 1 - film NZ - USA 2001 HD dab SK - G",
+    "len": 5133,
+    "ok": false
+   },
+   {
+    "n": "Pán prsteňov - Spoločenstvo prsteňa - časť 2 - film NZ - USA 2001 HD dab SK - G",
+    "len": 4765,
+    "ok": false
+   },
+   {
+    "n": "Pán_prstenů Společenstvo Prstenu (2001) CZ_2026@",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit sertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit sertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit jertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit bertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit bertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit fertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit tertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit qertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit  T.O.P Movie",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit OGGY",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit -UP-",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit jertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit qertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit fertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit OGGY",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit  T.O.P-M-",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit tertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán_prstenů_Společenstvo_Prstenu_HDR10_[CZ_Dabing]",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán_prstenů_Společenstvo_Prstenu_2001_CZ",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing OGGY",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ-UP-",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán_prstenů_Společenstvo_Prstenu_2001_CZ_Dabing O.G.",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ T.O.P Movie",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ TopCZ TopCZ",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ T.O.P-M-",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing ROY",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing GO",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu HDR10 [CZ Dabing] T.O.P-M-",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán_prstenů_Společenstvo_Prstenu_2001_CZ_Dabing OGGY",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu HDR10 [CZ Dabing] Dop.",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing A+B",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu HDR10 [CZ Dabing]-UP-",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ 2026",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ Top2026",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ BeDev2026",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů - Společenstvo Prstenu 2001 CZ dabing 1080p FHD",
+    "len": 10261,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2002) CZ dab tit en dab tit",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit mag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit tag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit Dop.",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit tetrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit wertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit tag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit Dop.",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2002 CZ dab tit en dab tit etag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.EXTENDED.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": true
+   },
+   {
+    "n": "The Lord of the Rings-The Fellowship of the Ring-Extended Edition[2001]DVDrip[AC-3(5.1)ENG][UKB-RG Xvid]-keltz.avi",
+    "ok": true
+   },
+   {
+    "n": "The-Lord-of-the-Rings---The-Fellowship-of-the-Ring---2001---720p---Extended.mp4",
+    "ok": true
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.Extended.Edition.2001.m-720p.BluRay.x264.AC3-SC4Rcz.mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "The Lord of the Rings-The Fellowship of the Ring (2001) ..Extended.mkv",
+    "ok": true
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.Extended.Editions.MULTi.720p.BluRay.x264-Izyk .mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Fellowship.of.the.Ring.2001.EXTENDED.PROPER.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": true
+   },
+   {
+    "n": "The.Lord.Of.The.Rings.The.Fellowship.Of.The.Ring.2001.EXTENDED.2160p.4K.BluRay.x265.10bit.AAC5.1-[YTS.MX].mkv",
+    "ok": true
+   },
+   {
+    "n": "The Lord of the Rings - The Fellowship of the Ring (2001).mkv",
+    "ok": true
+   },
+   {
+    "n": "THE LORD OF THE RINGS The Fellowship of the Ring - 1950s Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Lord of the Rings The Fellowship of the Ring 2001 1080p HBO Max WEB-DL H264 DUAL EAC3 -TSRG.mkv",
+    "len": 10702,
+    "ok": true
+   },
+   {
+    "n": "The Lord of the Rings The Fellowship of the Ring (2001) Extended (1080p DS4K BluRay x265 10-bit HDR AAC 7.1) [WeSLeY].mkv",
+    "len": 13692,
+    "ok": true
+   },
+   {
+    "n": "The Lord of the Rings The Fellowship of the Ring 2001 1080p BluRay DoVi HDR10 TrueHD Atmos 7 1 x265-GeneMige.mkv",
+    "len": 7359,
+    "ok": false
+   },
+   {
+    "n": "1. Lord of the Rings - The Fellowship of the Ring - Documentary Bonus.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lord of the Rings - The Fellowship of the Ring [extended cut] (2001).mp4",
+    "ok": true
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Return.of.the.King.Extended.Edition.2003.m-720p.BluRay.x264.AC3-SC4Rcz.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Lord of the Rings-The Return of the King (2003) ..Extended.mp4",
+    "ok": false
+   },
+   {
+    "n": "Lord of The Rings The Return of The Ring EXTENDED CD1.avi",
+    "ok": false
+   },
+   {
+    "n": "Lord of The Rings The Return of The Ring EXTENDED CD2.avi",
+    "ok": false
+   },
+   {
+    "n": "Lord of The Rings The Return of The Ring EXTENDED CD3.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Return.of.the.King.EXTENDED.2003.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Return.of.the.King.2003.EXTENDED.1080p.BluRay.x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Lord of the Rings - The Return of the King (2003) Extended (2160p BluRay x265 10bit HDR Tigole).mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů - Návrat krále Prodloužená verze The Lord of the Rings - The Return of the King Extended Edition1920x800 2003 CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Lord of the Rings   The Return of the King (2003) Extended (2160p BluRay x265 10bit HDR Tigole).mkv",
+    "ok": false
+   },
+   {
+    "n": "Pan.Prstenov.Navrat.Krala.[The.Lord.of.the.Rings.The.Return.of.the.King].2003.1080p.AVC.SK.AC3[2.0].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.Of.The.Rings.The.Return.Of.The.King.2003.EXTENDED.2160p.4K.BluRay.x265.10bit.AAC5.1-[YTS.MX].mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.Return.of.the.King.2003.EXTENDED.PROPER.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů: Válka Rohirů - The Lord of the Rings: The War of the Rohirrim - 1080p - 2024.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.Of.The.Rings.The.War.Of.The.Rohirrim.2024.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.Of.The.Rings.The.War.Of.The.Rohirrim.2024.1080p.WEBRip.x264.AAC5.1.CZ-Titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Lord.of.the.Rings.The.War.of.the.Rohirrim.2024.Hybrid.2160p.WEB-DL.DV.HDR.DDP5.1.Atmos.H265-AOC-CZsubs.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů-Válka Rohirů-The Lord of the Rings-The War of the Rohirrim.(2024)(CZ)dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů-Válka Rohirů-The Lord of the Rings-The War of the Rohirrim.(2024)(CZ).1080p.dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů-Válka Rohirů-The Lord of the Rings-The War of the Rohirrim.(2024)(CZ)dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit tetrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit mag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit etag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab tit en dab tit wertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ dab tit en dab tit",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ Dabing",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán-prstenů-Společenstvo-Prstenu-(2001)-CZ-dab-tit-en-dab-tit",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ dab  tit + en dab  tit",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ T.O.P",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ CZ-SK-(CZ)",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing (Kvalitni)",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ - T.o.P 2026",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing (BoBo)",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing  (Top Movie)",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing Dop.",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ Dabing (BOU)",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu (2001) CZ DABING",
+    "len": 10700,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab bertrag",
+    "len": 13691,
+    "ok": true
+   },
+   {
+    "n": "Pán prstenů Společenstvo Prstenu 2001 CZ dab sertrag",
+    "len": 13691,
+    "ok": true
+   }
+  ],
+  "at": "2026-10-12T20:33:31.165Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 3,
+    "n": 3,
+    "w": [
+     "berserk",
+     "golden",
+     "age",
+     "arc",
+     "i",
+     "egg",
+     "king",
+     "2",
+     "battle",
+     "for",
+     "doldrey"
+    ]
+   },
+   "type": "movie",
+   "id": "tt2358913",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Berserk: Golden Age Arc III - Descent",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Berserk: The Golden Age Arc III - The Advent",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Berserk",
+     "kind": "franchise",
+     "short": true,
+     "full": "Berserk: Golden Age Arc III - Descent"
+    },
+    {
+     "text": "Golden Age Arc III Descent",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "The Golden Age Arc III The Advent",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "berserk",
+    "golden",
+    "age",
+    "arc",
+    "3",
+    "descent",
+    "advent"
+   ],
+   "year": 2013,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 110,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Berserk The Golden Age Arc III - The Descent.mkv",
+    "len": 6778,
+    "ok": true
+   },
+   {
+    "n": "Berserk- Golden Age Arc I - The Egg of the King (2012).mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk- Golden Age Arc II - The Battle for Doldrey (2012).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Commie] Berserk - Golden Age Chapter III - Advent v2 [BD 720p AAC].mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk.Golden.Age.Arc.I.The.Egg.Of.The.King.2012.720p.BluRay.DTS.x264.CZsub-PublicHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk.Golden.Age.Arc.II.The.Battle.For.Doldrey.1080p.BluRay.x264.CZsub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk Golden Age Arc.I. The Egg Of The King anim. 2012 CZ TIT°.mp4",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc III - The Descent anim. CZ TIT°.mp4",
+    "ok": true
+   },
+   {
+    "n": "Berserk- Golden Age Arc II - The Battle for Doldrey anim. 2012 CZ TIT°.mp4",
+    "ok": false
+   },
+   {
+    "n": "Berserk - The Golden Age Arc III - The Advent (2013).mkv",
+    "len": 6468,
+    "ok": true
+   },
+   {
+    "n": "Berserk - Golden Age Arc I - The Egg of the King (2010).mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk-Golden.Age.Chapter.I-Egg.of.the.High.King.BD.1080p.AAC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc Movie 1 (BD 1280x544 x264 DualAAC(2ch+5.1ch) JP+ENSub[534B700D].mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc Movie 2 (BD 1280x544 x264 DualAAC(2ch+5.1ch) JP+ENSub[945652D0].mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc Movie 3 (BD 1280x544 x264 DualAAC(2ch+5.1ch) JP+ENSub[AA69E8EE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Commie] Berserk - Golden Age Chapter II - The Capture of Doldrey [BD 1080p AAC] [F448C168].mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserker the golden age arc 1. cz-tit. v obraze.mp4",
+    "ok": false
+   },
+   {
+    "n": "(rs) anime Berserker the golden age arc 1. cz-tit. v obraze.mp4",
+    "ok": false
+   },
+   {
+    "n": "(rs) anime Berserk the golden age arc 2. cz-tit. v obraze.mp4",
+    "ok": false
+   },
+   {
+    "n": "(rs) anime Berserk the golden age arc 3. cz-tit. v obraze.mp4",
+    "ok": false
+   },
+   {
+    "n": "berserk.the.golden.age.arc.memorial.edition.s01e03.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "berserk.the.golden.age.arc.memorial.edition.s01e04.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "Batman The Brave & The Bold - S02E05 - The Golden Age of Justice!.mkv",
+    "ok": false
+   },
+   {
+    "n": "Elizabeth The Golden Age 2007 720p x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Elizabeth The Golden Age 2007 1080p BluRay DTS x264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Elizabeth The Golden Age 2007 1080p BluRay DTS x264 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "04x01 The Golden Age of Ballooning (CZ Titulky).mp4",
+    "ok": false
+   },
+   {
+    "n": "Beck - The Golden Age (Official Music Video).mp4",
+    "ok": false
+   },
+   {
+    "n": "Riverdale.S07E19.Chapter.One.Hundred.and.Thirty-Six.The.Golden.Age.of.Television.1080p.WEBRip.DDP5.1.H265-d3g.mkv",
+    "ok": false
+   },
+   {
+    "n": "Best of Trance - Golden Age Mix.mp4",
+    "ok": false
+   },
+   {
+    "n": "Královna Alžběta  Zlatý Věk   Kráľovná Alžbeta  Zlatý Vek   Elizabeth  The Golden Age 2007, En - Cz Tit - Cz-1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Batman.The.Brave.and.the.Bold.S02E05.The.Golden.Age.of.Justice!.720x400.WEB-DLRip.AAC2.0.Eng.DD2.0.Cz.H264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Golden.Age.2019.1080p.NF.WEB-DL.AAC2.0.x264-SPRITE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Monty Python's Flying Circus - S04E01 - The Golden Age of Ballooning.mkv",
+    "ok": false
+   },
+   {
+    "n": "Elizabeth.The.Golden.Age.2007.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Elizabeth - The Golden Age (2007).mkv",
+    "ok": false
+   },
+   {
+    "n": "Once Upon a Time... Man - 15 - The Golden Age of Spain.mkv",
+    "ok": false
+   },
+   {
+    "n": "Once Upon a Time... Man - 17 - The Golden Age of the Low Countries.mkv",
+    "ok": false
+   },
+   {
+    "n": "Episode 1 - The Golden Age.mkv",
+    "ok": false
+   },
+   {
+    "n": "1901 Golden age of Cricket- Arthur Mold Bowling to A.N. Hornby.avi",
+    "ok": false
+   },
+   {
+    "n": "Golden Earring - Naked III.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Madonna of Darkness_ A 1930s Golden-Age-Style ‘Reverend Shaw’ Murder Mystery [B0GW9NWNGR].m4b",
+    "ok": false
+   },
+   {
+    "n": "30740-10 - Ephesus and the Hellenic Golden Age - Great Tours",
+    "ok": false
+   },
+   {
+    "n": "The Irregular at Magic High School (2014) - S02E03 - Visitor Arc III [Bluray-1080p][Opus 2.0][Dual Audio][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk.2016.S02E09.The.Berserker.Armor.1080p.BluRay.DDP.2.0.H.265.-iVy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk-01-bd1920x1080-h10pi-x264-1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 03 First Battle HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 05 A Wind of Swords HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 06 Zodd the Immortal HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 09 Assassination HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 10 Noble Man HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 12 Together HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 14 Bonfire of Dreams HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 15 The Decisive Battle HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 18 Tombstone of Flames HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 19 Separation HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 23 Eve of the Feas HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 24 The Eclipse HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk 25 Time of Eternity HD 1080p jap ang.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk-2016-My-Brother-Extended-720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "berserk-01-.avi",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_02-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_03-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_04-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_07-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_08-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_11-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_12-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_13-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_14-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_15-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_16-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_17-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_18-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_19-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_21-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_22-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_23-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_24-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk_-_25-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk Ep 13.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk Ep 16.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk Ep 22.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk Ep 24.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pařba na třetí - Hangover Part III, The (2013) CZsub..avi",
+    "ok": false
+   },
+   {
+    "n": "Parba na treti  Hangover Part III, The (2013).avi",
+    "ok": false
+   },
+   {
+    "n": "Sherlock III ( serial 2013 ) - S03E03 CZ dabing - Jeho poslední slib - His Last Vow.avi",
+    "ok": false
+   },
+   {
+    "n": "Pařba na třetí  Hangover Part III, The (2013) CZ dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Sherlock III ( serial 2013 ) - S03E01 CZ dabing - Prazdny katafalk - The Empty Hearse.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Land.Before.Time.III.The.Time.Of.The.Great.Giving.1995.1080p.WEBRip.x264-[YTS.AM].mp4",
+    "ok": false
+   },
+   {
+    "n": "Ep31 - The Phoenix Saga, Part Iii The Cry Of The Banshee (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Ep42 - The Dark Phoenix, Part Iii The Dark Phoenix (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E01.The.Engagement.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E01.The.Engagement.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E05.The.Triangle.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E07.The.Competition.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E10.The.Heart.Attack.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E12.The.Custody.Battle.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E16.The.Truth.Will.Out.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E18.The.Operation.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E21.The.Flu.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "The.Golden.Girls.S01E25.The.Way.We.Met.540p.STAN.WEB-DL.AAC2.0.H.264-playWEB.m4v",
+    "ok": false
+   },
+   {
+    "n": "Worlds.End.The.Legacy.Of.Day.Of.The.Dead.2013.BDRiP.AC3-2.0.x264-AXED.mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk - Episode 7.mkv",
+    "len": 1471,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E13.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E24.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "Berserk: Ógon džidai hen III – Kórin (2013).mp4",
+    "len": 6778,
+    "ok": false
+   },
+   {
+    "n": "Berserk - Episode 5.mkv",
+    "len": 1470,
+    "ok": false
+   },
+   {
+    "n": "Berserk - Episode 10.mkv",
+    "len": 1470,
+    "ok": false
+   },
+   {
+    "n": "Berserk - Sisu - 2024 - NOVINKA - CZ Dabing.mp4",
+    "len": 3600,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E01.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E04.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E09.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E16.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E12.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E20.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E05.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E07.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E08.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E02.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E22.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E17.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E18.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E19.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E14.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E15.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E21.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E23.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E06.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E10.mkv",
+    "len": 1418,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E11a.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E25.mkv",
+    "len": 1387,
+    "ok": false
+   },
+   {
+    "n": "[Anime CZ SK] Kenpuu denki Berserk - S01E03.mkv",
+    "len": 1417,
+    "ok": false
+   },
+   {
+    "n": "Berserker_01.mp4",
+    "len": 4593,
+    "ok": false
+   },
+   {
+    "n": "Berserk Golden Age Arc II - The Battle for Doldrey anim. 2012 CZ TIT°.mp4",
+    "len": 5564,
+    "ok": false
+   },
+   {
+    "n": "rs-anime-Berserker-the-golden-age-arc-1.-cz-tit.-v-obraze.mp4",
+    "len": 4593,
+    "ok": false
+   },
+   {
+    "n": "Berserker.1987-cz tit.mkv",
+    "len": 5114,
+    "ok": false
+   },
+   {
+    "n": "Taggart 066 S14E01 (1998 SD) Berserkr (SD).mp4",
+    "len": 7484,
+    "ok": false
+   },
+   {
+    "n": "Berserk.The.Golden.Age.Arc.Memorial.Edition.S01E06.XviD-AFG.avi",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Berserk: Ógon džidai hen II – Doldrey kórjaku (2012) CZ Titulky.mp4",
+    "len": 5564,
+    "ok": false
+   },
+   {
+    "n": "Berserk.The.Golden.Age.Arc.Memorial.Edition.S01E04.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Berserk.The.Golden.Age.Arc.Memorial.Edition.S01E03.1080p.WEB.HEVC.x265.mkv",
+    "len": 1501,
+    "ok": false
+   },
+   {
+    "n": "berserk.the.golden.age.arc.memorial.edition.s01e02.1080p.web.hevc.x265.mkv",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Berserk.The.Golden.Age.Arc.Memorial.Edition.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 1531,
+    "ok": false
+   },
+   {
+    "n": "berserk.the.golden.age.arc.memorial.edition.s01e01.1080p.web.hevc.x265.mkv",
+    "len": 1531,
+    "ok": false
+   },
+   {
+    "n": "Berserk: Golden Age Arc I - The Egg of the King (2012) CZ Titulky.mp4",
+    "len": 4598,
+    "ok": false
+   },
+   {
+    "n": "Jak vycvičit draky S07E03 Je něco shnilého na ostrově Berserků.mp4",
+    "len": 1295,
+    "ok": false
+   },
+   {
+    "n": "Berserk Golden Age Arc I  The Egg Of The King anim. 2012 CZ TIT°.mp4",
+    "len": 4598,
+    "ok": false
+   },
+   {
+    "n": "SABATON Berserker Official Music Video music video.mp4",
+    "len": 300,
+    "ok": false
+   },
+   {
+    "n": "Bergers (Shepherds) 2024 1080p WEB-DL x265 ⁺ odkaz na ƈƶ titulky.mkv",
+    "len": 6584,
+    "ok": false
+   },
+   {
+    "n": "Jak vycvičit draky: Závod na hřeben S05E03 - Stromy Berserků 720p CZ Dabing.mkv",
+    "len": 1390,
+    "ok": false
+   },
+   {
+    "n": "Spatne basne - Rossz.versek.2018.DVDRip.CZ.dabing.avi",
+    "len": 5676,
+    "ok": false
+   },
+   {
+    "n": "DÁBELSKY VÁŠ  1967  (Diabolically Yours  (Diabiliquement Votre)  89 min.  Alain Delon, Senta Berger).avi",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "Velký žal-1966 (Cast a Giant Shadow-Kirk Douglas,Senta Berger) eng+cz dab..mkv",
+    "len": 8276,
+    "ok": false
+   },
+   {
+    "n": "CGI Animated Short Film HD  Witness   by Alexandre Berger, Christ Ibovy &amp; Hugo Rizzon   CGMeetup.mp4",
+    "len": 266,
+    "ok": false
+   },
+   {
+    "n": "Tváří v tvář (Tomas Milian,Gian Maria Volonté,William Berger-1967 Western-Dobrodružný-Bdrip.-1080p.) Cz dabing.mp4",
+    "len": 3600,
+    "ok": false
+   },
+   {
+    "n": "Tváří v tvář (Tomas Milian,Gian Maria Volonté,William Berger-1967 Western-Dobrodružný-Bdrip.-1080p.) Cz dabing.mkv",
+    "len": 5557,
+    "ok": false
+   },
+   {
+    "n": "Tváří v tvář (Tomas Milian,Gian Maria Volonté,William Berger-1967 Western-Dobrodružný-Bdrip.-1080p.) Cz dabing.avi",
+    "len": 5557,
+    "ok": false
+   },
+   {
+    "n": "Freaks-Jedni z nás (Finnlay Berger, Thelma Buabeng-2020 Drama Fantasy Sci-Fi-Bdrip.1080p.) de dabing+Cz titulky.avi",
+    "len": 5561,
+    "ok": false
+   },
+   {
+    "n": "Freaks-Jedni z nás (Finnlay Berger, Thelma Buabeng-2020 Drama Fantasy Sci-Fi-Bdrip.1080p.) de dabing+Cz titulky.mp4",
+    "len": 5561,
+    "ok": false
+   },
+   {
+    "n": "Freaks-Jedni z nás (Finnlay Berger, Thelma Buabeng-2020 Drama Fantasy Sci-Fi-Bdrip.1080p.) de dabing+Cz titulky.mkv",
+    "len": 5561,
+    "ok": false
+   },
+   {
+    "n": "Freaks-Jedni z nás (Finnlay Berger,Thelma Buabeng-Gisa Flake-2020 Drama-Fantasy-Sci-Fi-Bdrip.-1080p.) En dabing-Cz titulky.mp4",
+    "len": 5561,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-13T19:00:36.785Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt22248376:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Frieren: Když jedna cesta končí",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Frieren: Beyond Journey's End",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Frieren",
+     "kind": "franchise",
+     "short": true,
+     "full": "Frieren: Když jedna cesta končí"
+    },
+    {
+     "text": "Když jedna cesta končí",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Beyond Journey's End",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Sósó no Frieren",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Sousou no Frieren",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Frieren - Oltre la Fine del Viaggio",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Frieren - Pháp sư tiễn táng",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "frieren",
+    "kdyz",
+    "jedna",
+    "cesta",
+    "konci",
+    "beyond",
+    "journeys",
+    "end",
+    "soso",
+    "no",
+    "sousou",
+    "oltre",
+    "fine",
+    "del",
+    "viaggio",
+    "phap",
+    "su",
+    "tien",
+    "tang"
+   ],
+   "year": 2023,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 26
+  },
+  "files": [
+   {
+    "n": "Sousou no Frieren - S01E01 cz titulky.mp4",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK)..mkv",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK).-BeDobi.mkv",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Frieren - Když jedna cesta končí S01E01-28 2023 CZ titulky 1080p FHD - Konec cesty.mkv",
+    "len": 1500,
+    "ok": true
+   },
+   {
+    "n": "Pokémon seriál_ Slunce a Měsíc_S20E21_Jedna cesta končí, další začíná….mkv",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Pokémon S20E21 - Jedna cesta končí, další začíná… CZ dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Cesty hruzy S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pokémon - 11x21.Kdyz se cesty rozejdou.avi",
+    "ok": false
+   },
+   {
+    "n": "Dlouha_cesta_domu.S01E01.TVRip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Milovníci vína - S01 E16 - Cesta končí.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nejmalebnejsi cesty vlakem S01E01 (2019) Kanada HDTV 720p.cz .mkv",
+    "ok": false
+   },
+   {
+    "n": "Zivi mrtvi Pocatek konce S01E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí CZ 2022.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tady.cesta.konci-End.of.the.Road(2022).1080p.CZ.Vykonavatel.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (End of the Road-2022 Akční-Drama-Krimi-Mysteriózní-Thriller-Full-HD.) Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (End of the Road-2022 Akční-Drama-Krimi-Mysteriózní-Thriller-Full-HD.) Cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Michael Palin - Nezapomenutelné cesty 2020 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Michael Palin   Nezapomenutelné cesty 2020 S01E01 (H264 CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí - End.of.the.Road.2022.1080p.WEB-DL.DDP5.1.CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (End of the Road 2022 Akční Drama Krimi Mysteriózní Thriller Full HD ) Cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (End of the Road 2022 Akční Drama Krimi Mysteriózní Thriller Full HD ) Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (2022).mkv",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (End of the Road-2022 Akční-Drama-Krimi-Mysteriózní-Thriller-1080p.) cz dabing-partner-23637728.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí (End of the Road-2022 Akční-Drama-Krimi-Mysteriózní-Thriller-1080p.) cz dabing-partner-23637728.avi",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven s01e01 From s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "S11E21 - Kdyz se cesty rozejdou.avi",
+    "ok": false
+   },
+   {
+    "n": "Pokémon_ Vrcholné cesty – seriál_S01E01_Strašidelný expres!.mp4",
+    "ok": false
+   },
+   {
+    "n": "Když dravci útočí 2019 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Tady cesta končí CZ 2022-filmy DESTRO.mp4",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven S01E01 CZ dab°.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sweet Tooth Chlapec s parožím S03E07 Tady cesta končí.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sweet Tooth - Chlapec s parožím 3x07 Tady cesta končí.mp4",
+    "ok": false
+   },
+   {
+    "n": "(Lena) Pokémon S11E21 - Kdyz se cesty rozejdou CZ dab.avi",
+    "ok": false
+   },
+   {
+    "n": "Jakub Voráček; Když jsem cestou z baru potkal Jágra, jak jde běhat, říkal jsem si, kde dělám chybu (1080p_50fps_H264-128kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Česká detektivka S01E01  Cliftonky a Karel Čapek [dok. ČT 2022, O.Vetchý, 1080p] JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Vesmír - Mezihvězdné cesty 2021 S01E01 (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Mirette.detektiv.na.cestách.S01E01.Krádež.velké.čínské.zdi.SDTV.x264-PiP.mp4",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven_S01E01_Cesta dlouhým dnem do noci.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven - S01E01 Cesta dlouhým dnem do noci.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ceska.soda.S01E01.04.06.1993.DVDRip.AC3.CZ.H264-FCtU.mp4",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven S01E01 Cesta dlouhým dnem do noci CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Když se nikdo nedívá_S01E01_Květná neděle.mkv",
+    "ok": false
+   },
+   {
+    "n": "Když se nikdo nedívá S01E01 FHD WEB-DL 10bit CZ dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Cesta ven.S01E01 Cesta dlouhým dnem do noci.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Wars Tales Of The Underworld Příběhy z podsvět Cesta vpřed S01E01 CZ SK EN.mkv",
+    "ok": false
+   },
+   {
+    "n": "021.Kdyz se cesty rozejdou.avi",
+    "ok": false
+   },
+   {
+    "n": "Byl jednou jeden zabiják_S01E01_Zabiják.mkv",
+    "ok": false
+   },
+   {
+    "n": "Byl jednou jeden zabiják S01e01 Zabiják cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "Byl jednou jeden zabiják S01E01 FHD NF HDR10 5.1 CZ dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End - S01E01 - The Journey's End.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Frieren - Beyond Journey's End (2023) - S01E01 - The Journeys End [Bluray-1080p][Opus 2.0][AV1]-BlackRabbit.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E01.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Frieren - Beyond Journey's End S01E01 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Frieren Beyond Journey's End - S01E08 - Frieren The Slayer.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End (2023) - S01E08 - Frieren the Slayer [Bluray-1080p][Opus 2.0][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E08 - A Magnificent End WEBRip-1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E08 - A Magnificent End_x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End (2023) - S02E08 - A Magnificent End [WEBDL-1080p][Opus 2.0][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End (2023) - S02E08 - A Magnificent End [Bluray-1080p][Opus 2.0][AV1]-BlackRabbit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E04 - Other People's Homes.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E04 - Other People's Homes WEBDL-1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E04 - Other People's Homes HDTV-1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E09 - Himmel's Memoirs WEBRip-1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End - S01E13 - Aversion To One's Own Kind.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E04 - Other People's Homes_x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E09 - Himmel's Memoirs_x265.mp4",
+    "ok": false
+   },
+   {
+    "n": "Frieren- Beyond Journey's End S01E13 Aversion to One's Own Kind 1080p CR WEB-DL x264 [Multi-Audio] (AAC 2.0) MSubs_ToonsHub_.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E01 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E01 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E01 1080p WEB H.264 AAC -Tsundere-Raws (DSNP).mkv",
+    "len": 1443,
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E01 - Shall We Go, Then.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E02 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E02 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E02 1080p WEB H.264 AAC -Tsundere-Raws (DSNP).mkv",
+    "ok": false
+   },
+   {
+    "n": "[H3LL] Frieren ~ Beyond Journey's End (葬送のフリーレン ) - S02E02 [1080p][x264 10bits][AAC][Multiple Subtitles].mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E02 - The Hero of the South.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End - S02E01 [4K Upscale].mkv",
+    "len": 1471,
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E03 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E03 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E03 1080p WEB H.264 AAC -Tsundere-Raws (DSNP).mkv",
+    "ok": false
+   },
+   {
+    "n": "[H3LL] Frieren ~ Beyond Journey's End (葬送のフリーレン ) - S02E03 [1080p][x264 10bits][AAC][Multiple Subtitles].mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S02E03 - Somewhere She'd Like.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E04 VOSTFR 720p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E04 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E01 MULTi 1080p WEB x264 AAC -Tsundere-Raws (CR).mkv",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Frieren Beyond Journey's End S02E04 1080p WEB H.264 AAC -Tsundere-Raws (DSNP).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yameii] Frieren - Beyond Journey's End - S02E01 [English Dub] [CR WEB-DL 720p H264 AAC] [2793310E].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yameii] Frieren - Beyond Journey's End - S02E01 [English Dub] [CR WEB-DL 1080p H264 AAC] [0BA7FF44].mkv",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "[Subeteka] Frieren Beyond Journey's End - S02E01 [1080p WEB DUAL DDP2.0 H.264] [26F35C04].mkv",
+    "len": 1471,
+    "ok": false
+   },
+   {
+    "n": "[H3LL] Frieren ~ Beyond Journey's End (葬送のフリーレン ) - S02E04 [1080p][x264 10bits][AAC][Multiple Subtitles].mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E03.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E02.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E04.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E06.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren - Beyond Journey's End - S01E07.mkv",
+    "ok": false
+   },
+   {
+    "n": "Frieren S01E01.mkv",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Frieren S01E01 MULTi 1080p WEB x264 AAC -Tsundere-Raws (NF).mkv",
+    "len": 1562,
+    "ok": true
+   },
+   {
+    "n": "Sousou.No.Frieren.S01E01.MULTi.1080p.BluRay.x265-KAF.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01.mkv",
+    "len": 1585,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren S01E01 [1080p VVC xHE-AAC].mp4",
+    "ok": true
+   },
+   {
+    "n": "Frieren.Beyond.Journeys.End.S01E01.1080p.BluRay.AV1.Opus.2.0-Kyoso.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Frieren.Beyond.Journeys.End.S01E01.Shall.We.Go.Then.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mkv",
+    "len": 1441,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren 2023 S01E01-[1080p][BDRIP][AV1.OPUS].mkv",
+    "len": 1562,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 04 CZ - 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 03 CZ - 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [02][HEVC-10bit 1080p AAC][CHS&CHT] CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [01][HEVC-10bit 1080p AAC][CHS&CHT] CZ.mkv",
+    "len": 1562,
+    "ok": true
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [04][HEVC-10bit 1080p AAC][CHS&CHT] CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [03][HEVC-10bit 1080p AAC][CHS&CHT] CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 05 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [03][HEVC-10bit 1080p AAC][CHS&CHT] CZ [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [02][HEVC-10bit 1080p AAC][CHS&CHT] CZ [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Sakurato] Sousou no Frieren [01][HEVC-10bit 1080p AAC][CHS&CHT] CZ [Širase].mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01 CZ - 1080p [Širase].mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 02 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 03 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 04 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Sousou no Frieren - 06 [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 06 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 07 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 01 CZ TITULKY.mkv",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 03 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 04 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 05 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 06 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 07 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 08 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 08 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 09 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 10 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 01 CZ.mkv",
+    "len": 1562,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 04 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 06 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 07 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 09 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 12 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 13 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 01 (BD 3840x2160 x265-10Bit FLACx2).mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "len": 1442,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren 2nd Season - 01 CZ - Můžeme tedy vyrazit.mkv",
+    "len": 1441,
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 01 CZ(1).WYZ4XIML.mkv.part",
+    "len": 1562,
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 01 (1080p) cz.mkv",
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren 01.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01.mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "[SubsPlease] Sousou no Frieren - 01 (1080p) [F02B9CEE].mkv",
+    "ok": true
+   },
+   {
+    "n": "[Shiniori-Raws] Sousou no Frieren - 01 v2 (BD 1280x720 x265 10bit AAC).mp4",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "[Shiniori-Raws] Sousou no Frieren - 01 (BD 1920x1080 x265 10bit FLAC).mkv",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "[AsukaRaws] Sousou no Frieren - 01 (BD 1280x720 x264 AAC).mp4",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 09 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 10 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 13 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 14 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 16 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 15 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sousou no Frieren - 17 CZ - 1080p [Širase].mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Trek꞉ The Next Generation S07E20 La fine del viaggio.mkv",
+    "ok": false
+   },
+   {
+    "n": "ONE PIECE 855 La fine della battaglia mortale! Katakuri e il risveglio del frutto.mkv",
+    "ok": false
+   },
+   {
+    "n": "Io.Sono.La.Fine.Del.Mondo.2025.1080p.WEBRip.x265.10bit.AAC5.1-WORLD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Naruto Shippuden - S03E12 - La fine del buio [tt0988824] By WikiRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Io sono la fine del mondo (2025) WEBRip 1080p HEVC EAC3 ITA SUB ITA - Lullozzo.mkv",
+    "ok": false
+   },
+   {
+    "n": "The World's End - La fine del mondo (2013) 1080p x265 10bit Ita Eng EAC3 5.1 Sub Ita Eng-K0rS4R.mkv",
+    "ok": false
+   },
+   {
+    "n": "Já jsem konec světa  Io sono la fine del mondo 2025 CZ Dab. 720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Io.Sono.La.Fine.Del.Mondo.2025.1080p.WEBRip.DL.EAC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ghosts.4x12.A.Che.Ora.E.La.Fine.Del.Mondo.ITA.ENG.1080p.NFRip.AAC.x265-Pir8.mkv",
+    "ok": false
+   },
+   {
+    "n": "Formula 1 - Drive to Survive S05E10 La Fine Del Cammino DLMux 1080p E-AC3+AC3 ITA ENG SUBS.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.con.Tom.Hanks.S01E19.La.fine.del.conflitto.1080p.WEB-DL.ITA.ENG.AAC2.0.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.con.Tom.Hanks.S01E18.La.fine.del.Terzo.Reich.1080p.WEB-DL.ITA.ENG.AAC2.0.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Hatsuyuki]_La_storia_della_Arcana_Famiglia_-_01_[10bit][1280x720][BB233D27].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Hatsuyuki]_La_storia_della_Arcana_Famiglia_-_02_[10bit][1280x720][5FB0C939].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Hatsuyuki]_La_storia_della_Arcana_Famiglia_-_03_[10bit][1280x720][C5E78850].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Hatsuyuki]_La_storia_della_Arcana_Famiglia_-_12_END_[10bit][1280x720][8CB7822F].mkv",
+    "ok": false
+   },
+   {
+    "n": "Útěk z vězení.S02E21.Fin del camino.BRrip.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Prison Break s02e21 - Fin del camino.avi",
+    "ok": false
+   },
+   {
+    "n": "La-Corda-d'Oro-01-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Utek-z-vezeni-2x21-Fin-Del-Camino CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "The Recruit (2003) 1080p ENG-ITA x264 bluray - La Regola Del Sospetto -Shiv@.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vajont---šílenství-mužů-Vajont---La-diga-del-disonore-.mov",
+    "ok": false
+   },
+   {
+    "n": "La punta del iceberg (microHD) 720p (EliteTorrent.net).mkv",
+    "ok": false
+   },
+   {
+    "n": "La punta del iceberg m1080p 5.1 www.DESCARGASMIX.com.mkv",
+    "ok": false
+   },
+   {
+    "n": "Juste.La.Fin.Du.Monde.2016.FRENCH.1080p.AC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Silvio Caiozzi - A la sombra del sol.avi",
+    "ok": false
+   },
+   {
+    "n": "Yo Claudio - 11 La suerte del tonto.avi",
+    "ok": false
+   },
+   {
+    "n": "La.Noche.Del.Virgen.2016.BDRiP.SPANiSH.AC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Noche.Del.Virgen.2016.720p.BluRay.SPANiSH.AC3.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Noche.Del.Virgen.2016.1080p.BluRay.SPANiSH.DTS.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Noche.Del.Virgen.2016.1080p.BluRay.10Bit.HEVC.SPANiSH.DTS.x265-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Forma.Del.Agua.2017.1080p.BluRay.DTS.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "La bomba del Liceu (Carles Balagué, 2010)WEB-DL PdB.mp4",
+    "ok": false
+   },
+   {
+    "n": "La.Catedral.del.Mar.S01E01.1080p.WEB.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Catedral.del.Mar.S01E02.1080p.WEB.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Catedral.del.Mar.S01E04.1080p.WEB.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Catedral.del.Mar.S01E06.1080p.WEB.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Catedral.del.Mar.S01E08.1080p.WEB.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "La reina del condón (Silvana Ceschi & Reto Stamm, 2017)WEB-HD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Todas.las.pecas.del.mundo.2020.1080p.WEB-DL.DDP.5.1.H264-LATiNFX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grafinja de Monsoro - La dame de Monsoreau 01.mp4",
+    "ok": false
+   },
+   {
+    "n": "La Mujer del Puerto (1934) -- Arcady Boytler, Raphael J. Sevilla.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ojo y vista: peligra la vida del artista (Luis Ospina, 1988)WEB-DL PdB.mkv",
+    "ok": false
+   },
+   {
+    "n": "La boca del lobo (Francisco J. Lombardi, 1988)WEB-HD PdB.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.diosa.del.asfalto.2020.720p.NF.WEB-DL.DDP5.1.x264-SPRITE.cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Carlos Vives - La Tierra del Olvido (Official Video Remastered).mp4",
+    "ok": false
+   },
+   {
+    "n": "La espalda del mundo (Javier Corcuera, 2000)PdB.mkv",
+    "ok": false
+   },
+   {
+    "n": "La.Noche.Del.Terror.Ciego.(aka.Tombs.Of.The.Blind.Dead).1972.720p.BluRay.x264-[YTS.LT].mp4",
+    "ok": false
+   },
+   {
+    "n": "Everyday feat. Dj Piere - La Esencia Del Amor (extended) (1080p_60fps_H264-128kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Frieren: Beyond Journey's End - S1E1 The Journey's End JA",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (B.H.)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p [Anime CZ SK] TOP",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p [Anime CZ SK] (TOP KVALITA)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). - (T.o.P)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). DvD",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p [Anime CZ SK].",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). Top2026",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). Aktální TOP (16.8.)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p [Anime CZ SK]",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Frieren když jedna cesta končí - 01x01 - Konec cesty",
+    "len": 1499,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. 4K,HD,CZ,SK,ENG,XD",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. (Sub)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK).",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou_no_Frieren S01E01_CZ_Titulky_1080p.",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). beBeHe",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK) TOP.nov.V2",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). BeHe",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p.",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. (BeHe)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). SubNaut",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. -(SmrtJ)-",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p TOP KVALITA",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. 2026",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p 4K,HD,CZ,SK",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). (SuB)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. CZ",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. vnkxgj ",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. (B.ehe)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK) BeDobi",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). (M)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Frieren - Když jedna cesta končí S01E01-28 2023 CZ titulky 1080p FHD - Konec cesty",
+    "len": 1499,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). ByAr",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). Be2026",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). (Baby.M.)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. Be.Behe",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). TopCZ",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. (RaFf)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). HDR.DDP5.1",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). Love",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). ByArm",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Frieren.Beyond.Journeys.End.S01E01.1080p.BluRay.AV1.Opus.2.0-Kyoso",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. (Meff)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK). CHill",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p (Anime CZ SK) To.p.",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. (Naut)",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p ) (",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - S01E01 CZ Titulky 1080p. Like",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01 CZtitulky",
+    "len": 1561,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01 CZ TITULKY",
+    "len": 1559,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01 (BD 3840x2160 x265-10Bit FLAC)",
+    "len": 1441,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren - 01 (BD 3840x2160 x265-10Bit FLACx2)",
+    "len": 1560,
+    "ok": true
+   },
+   {
+    "n": "Sousou no Frieren 01",
+    "len": 1560,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-13T20:02:58.365Z"
  }
 ]

@@ -19,9 +19,13 @@ for (const c of cases) {
     const item = x => ({ f: { name: x.f.n, ident: x.i }, info: x.f.len ? { len: x.f.len } : null, why: x.j.reason });
     const okItems = judged.filter(x => x.j.ok).map(item);
     // vrácené soubory bez roku (starší stejnojmenný seriál) podle délky
-    const rescued = S.rescueOlderSeries ? S.rescueOlderSeries(plan, okItems, judged.filter(x => !x.j.ok && x.f.len).map(item)) : [];
+    const rej = judged.filter(x => !x.j.ok && x.f.len).map(item);
+    const rescue = S.rescueFiles || S.rescueOlderSeries;
+    const rescued = rescue ? rescue(plan, okItems, rej) : [];
     for (const it of rescued) { judged[it.f.ident].j = { ok: true, reason: it.why }; okItems.push(it); }
-    const bad = S.durationFilter ? S.durationFilter(plan, okItems, new Date(c.at || '2026-10-23T00:00:00Z'))   // pevné datum: pravidlo „nový film“ závisí na roce
+    const back = new Set(rescued.map(it => it.f.ident));
+    const bad = S.durationFilter ? S.durationFilter(plan, okItems, new Date(c.at || '2026-10-23T00:00:00Z'),   // pevné datum: pravidlo „nový film“ závisí na roce
+        rej.filter(it => !back.has(it.f.ident)))
         : new Map(okItems.map(it => [it.f.ident, it.info && S.durationMismatch(plan, it)]).filter(x => x[1]));
     for (const { f, i, j } of judged) {
         total++;

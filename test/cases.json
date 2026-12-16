@@ -45725,7 +45725,7 @@
    {
     "n": "Le-Mans-66,Ford-vers-Ferrari,2019,CZdab.mp4",
     "len": 9154,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Le-Mans 66-2019-CZ-dab (HDR10)",
@@ -47358,6 +47358,883 @@
    }
   ],
   "at": "2026-11-11T21:29:23.763Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt35538033",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Resident Evil",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "resident",
+    "evil"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 94,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Resident Evil S01E03 The Light 1080p CZ Dabing",
+    "len": 3056,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky 1 OGGY [1].mp4",
+    "len": 3143,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E04 1080P CZ EN Dabing a Titulky Dop [1].mp4",
+    "len": 3376,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Odveta - CZ DABING",
+    "len": 5737,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E05 1080P CZ-EN Dabing a Titulky",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Lék S01E05 CZ Dabing 1080p Full HD  Luky",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "#Resident Evil 1 (2002)_CZ_DABING_TOPKVALITA",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Lék S01E05 CZ Dabing 1080p Full HD GroB",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - S01E03 - Světlo",
+    "len": 3057,
+    "ok": false
+   },
+   {
+    "n": "Resident evil 01x06 - Něčí malá holčička",
+    "len": 2789,
+    "ok": false
+   },
+   {
+    "n": " Resident Evil Lék S01E05 CZ Dabing 1080p Full HD   26",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil S01E05 Home Movies 1080p CZ Dabing",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Poslední kapitola 4K CZ",
+    "len": 6392,
+    "ok": false
+   },
+   {
+    "n": " Resident Evil Lék S01E05 CZ Dabing 1080p Full HD   LOTR",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E08 1080P CZ EN Dabing a Titulky [1].mp4",
+    "len": 3862,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - S01E08 - Odhalení",
+    "len": 3818,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky Dop [1].mp4",
+    "len": 3193,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky o G [1].mp4",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 1 (2002) CZ DABING  V.poho",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ-EN Dabing a Titulky",
+    "len": 3103,
+    "ok": false
+   },
+   {
+    "n": "=Resident-Evil-1-(2002)-CZ-DABING=",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky [3].mp4",
+    "len": 3163,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Lék S01E05 CZ Dabing 1080p Full HD  V.poho",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil S01E05 CZ 1080p - malasorte",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Apokalypsa (2004) CZ dab",
+    "len": 5628,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E02 1080P CZ-EN Dabing a Titulky",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "#Resident Evil 2026 HD_TOPKVALITA CZ SK TITULKY NEJNOVĚJŠÍ RIP",
+    "len": 5632,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 1 (2002) CZ DABING Br0",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - Zatracení (2012) Animovaný  2 -CZ Dabing 1920x1080",
+    "len": 6004,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil S01E06 CZ 1080p - malasorte",
+    "len": 2783,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky 1 o G [1].mp4",
+    "len": 3153,
+    "ok": false
+   },
+   {
+    "n": " Resident Evil 1 (2002) CZ DABING  P.",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": " Resident Evil Lék S01E05 CZ Dabing 1080p Full HD   ByAKR",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 4 - Afterlife - CZ",
+    "len": 5812,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 3 (2007)_Zánik_CZ",
+    "len": 5645,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky [1].mp4",
+    "len": 3223,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Afterlife (2010) CZ DABING",
+    "len": 5270,
+    "ok": false
+   },
+   {
+    "n": "#Resident evil 2 Apokalypsa_CZ",
+    "len": 5628,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil S01E07 CZ 1080p - malasorte",
+    "len": 3103,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil S01E01 CZ 1080p - malasorte",
+    "len": 3716,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky OGGY [1].mp4",
+    "len": 3193,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E08 1080P CZ EN Dabing a Titulky OGGY [1].mp4",
+    "len": 3887,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E08 1080P CZ EN Dabing a Titulky Dop [1].mp4",
+    "len": 3902,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E07 1080P CZ EN Dabing a Titulky 1 Dop [1].mp4",
+    "len": 3133,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E08 1080P CZ-EN Dabing a Titulky",
+    "len": 3812,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Lék S01E07 CZ Dabing 1080p Full HD HDR.DDP5.1",
+    "len": 3103,
+    "ok": false
+   },
+   {
+    "n": " Resident Evil 1 (2002) CZ DABING   ByAKR",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Lék S01E05 CZ Dabing 1080p Full HD HDR.DDP5.1",
+    "len": 2959,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil S01E02 CZ 1080p - malasorte",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2022 S01E08 1080P CZ EN Dabing a Titulky o G [1].mp4",
+    "len": 3862,
+    "ok": false
+   },
+   {
+    "n": "#Resident+Evil+2026+CZ+DABING",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.jaydee",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "#Resident Evil 2026 HD_TOPKVALITA CZ SK TITULKY.zombie",
+    "len": 5632,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING)",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.dulik",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING_",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil (2026) CZ-DABING",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING.avi",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ  .avi",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.daffy.avi",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.robotonka",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil (2026) CZ Dabing beBeHe",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING)))",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil (2002) CZ Dabing 1080p. Be2026",
+    "len": 5788,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2026",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.dildík",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "=Resident+Evil+2026+CZ+DABING",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.bubik",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.magický.koko",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING.zombies.avi",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ_DABING",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "«Resident+Evil+2026+CZ+DABING»",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "»Resident+Evil+2026+CZ+DABING",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 1080p CZ Dabing 2026.mp4",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "«Resident+Evil+2026+CZ+DABING«",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING.",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING,)",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "=Resident+Evil+2026+CZ+DABING=",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA avi",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING))",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING-)",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "#Resident+Evil+2026+CZ+DABING#",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA -",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil (2010) CZ Dabing 1080p. Be2026",
+    "len": 5812,
+    "ok": false
+   },
+   {
+    "n": "#Resident Evil 2026 CZ DABING_TOPKVALITA",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil (2026)(CZ.mp4",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.magický voko",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil 2026 CZ DABING_TOPKVALITA.babka_chňapka",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "»Resident+Evil+2026+CZ+DABING«",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "«Resident+Evil+2026+CZ+DABING",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "»Resident+Evil+2026+CZ+DABING»",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident Evil (2026) CZ Dabing CHill",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "#Resident Evil 2026 HD_TOPKVALITA CZ TITULKY",
+    "len": 5632,
+    "ok": true
+   },
+   {
+    "n": "#Resident Evil 2026 HD_TOPKVALITA CZ SK TITULKY",
+    "len": 5632,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING°",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING,",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING_)",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING.)",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident+Evil+2026+CZ+DABING-",
+    "len": 5630,
+    "ok": true
+   },
+   {
+    "n": "Resident_Evil_Zatracení-Resident_Evil_Damnation_(2012)_Animovaný__Akční__Thriller__Horor__Sci-Fi_CZ_dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "resident_evil_degenerace_resident_evil_degeneration_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "resident_evil_apocalypse_resident_evil_apokalypsa_cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.The.Final.Chapter.2017.1080p.WEB-DL.H264.AC3-EVO[EtHD] - Resident Evil: Poslední kapitola 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-Posledni-kapitola-Resident-Evil-6-The-Final-Chapter-2016-cz.tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil_ Poslední kapitola _ Resident Evil 6_ The Final Chapter (2016)-prehled.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Poslední kapitola  Resident Evil 6 The Final Chapter 2016 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Poslední kapitola Resident Evil 6 The Final Chapter 2016 720p BDRip.XviD AC3 DD5.1 cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Posledni kapitola Resident Evil The Final Chapter 2016 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.Posledni.kapitola-Resident.Evil.6.The.Final.Chapter.2016.1080p.BluRay.x264.DTS-5.1.EN.CZ.dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Vendeta~Resident.Evil.Vendetta.2017.CZ.BRRip.XViD.DD5.1-BST.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-Posledni-kapitola-Resident-Evil-The-Final-Chapter-2016-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 5 Odveta -- Resident Evil Retribution (2012) cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 6 Poslední kapitola -- Resident Evil 6 The Final Chapter (2016) cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Zánik - Resident Evil Extinction (2007) GB Akčni Sci-Fi Cz dab DvdRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Poslední kapitola - Resident Evil 6 The Final Chapter (2016) GB Akčni Sci-Fi Cz dab DD5.1 1080p HD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Lék Resident Evil 01x01 (2022) FULL HD 1080p EN CZ dabing R.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Posledni kapitola Resident Evil 6 The Final Chapter 2016 1080p BluRay x264 DTS 5 1 EN CZ dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil_ Zatracení  Resident Evil_ Damnation 2012 (CZ + EN) 1080p.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil_ Zatracení  Resident Evil_ Damnation 2012 (CZ + EN) 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil_ Zatracení  Resident Evil_ Damnation 2012 (CZ + EN) 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Poslední kapitola Resident Evil 6 The Final Chapter 1080p BLuray DTS EN AC3 5.1 CZ 2016.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - Apokalypsa (2004) [Resident Evil 2 - Apocalypse].mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 5 - Odveta (2012) [Resident Evil - Retribution].mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 6 - Poslední kapitola (2017) [Resident Evil 6 - The Final Chapter].mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-1-Resident-Evil-CZ-ENG-Dabing-CZ-Titulky-2002-720p-Bluray-Kvalita.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Odveta - Resident Evil Retribution (2012) GB Akčni Sci-Fi Cz dab BluRay.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Apokalypsa _ Resident Evil- Apocalypse (2004)(CZ) - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Poslední kapitola _ Resident Evil 6- The Final Chapter (2016)(CZ) - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Zánik _ Resident Evil- Extinction (2007)(CZ) -.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Apokalypsa - Resident Evil- Apocalypse (2004)(CZ) - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Odveta - Resident Evil- Retribution (2012)(CZ) - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil- Zánik - Resident Evil- Extinction (2007)(CZ) - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-Posledni-kapitola-Resident-Evil-6-The-Final-Chapter-2016-720p-BDRip.XviD-AC3-DD5.1-cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 5 Odveta - Resident Evil Retribution.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident -Evil - Odplata Novinka 2012 Akční Horor Sci-Fi Thriller CZ dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Afterlife[2010]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Apocalypse 2004.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.Retribution.2012.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.2.Apokalypsa.2004.480p.BRRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.3-Extinction[2007]DvDrip-aXXo.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.Retribution.2012.BRRip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 1 cz by Hunys.avi",
+    "len": 5788,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 - apokalypsa cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 3 - zánik cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 5 -odveta cz by Hunys.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident_Evil_Afterlife_cz_2010.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-1-(2002).avi",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-2-SUPER-KVALITA.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-3-CZ.avi",
+    "len": 5414,
+    "ok": false
+   },
+   {
+    "n": "Resident evil - Odveta.horor 2012.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident-evil-1-CZ.avi",
+    "len": 5788,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil (CZdub).avi",
+    "len": 5788,
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-2-cz-dabing.avi",
+    "len": 5010,
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-3--CZ-AVI-SUPER-DABLING-I-KVALITA.AVI",
+    "len": 5410,
+    "ok": false
+   },
+   {
+    "n": "resident-evil-afterlife-2010-dvdrip-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.Afterlife.2010.DVDRip.CZ-MY.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil.Retribution..avi",
+    "len": 5738,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - Damnation (2012).avi",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-Odveta.CZ-dabing.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident-Evil-Damnation-(2012)-CZ-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.Degeneration.avi",
+    "len": 5531,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 1 CZ.avi",
+    "len": 5789,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil - Apokalypsa.avi",
+    "len": 5396,
+    "ok": false
+   },
+   {
+    "n": "RESIDENT EVIL APOKALYPSA.avi",
+    "len": 5395,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2.avi",
+    "len": 5395,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 3.avi",
+    "len": 5415,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 4.avi",
+    "len": 5813,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Damnation.avi",
+    "len": 6002,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Odveta.avi",
+    "len": 5738,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Afterlife (2010) DVDrip CZdab.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Odveta CZ Dub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil Afterlife 2010 480p BRRip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident.Evil.Rozklad.avi",
+    "len": 5532,
+    "ok": false
+   },
+   {
+    "n": "resident-evil-afterlife.avi",
+    "len": 5814,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 1 by Dyk.avi",
+    "len": 5788,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2  Apokalypsa by Dyk.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 3  Zánik by Dyk.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 4 Afterlife by Dyk.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 5 Odveta by Dyk.avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 1 CZ (2002).avi",
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 2 CZ.avi",
+    "len": 5396,
+    "ok": false
+   },
+   {
+    "n": "Resident Evil 3 Zánik CZ (2007).avi",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-15T10:25:04.466Z"
  },
  {
   "plan": {
@@ -123636,5 +124513,5245 @@
    }
   ],
   "at": "2026-12-13T20:02:58.365Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt13918446:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Harry Potter",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Harry Potter and the Philosopher's Stone",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Harry Potter a Kámen mudrců",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "harry",
+    "potter",
+    "philosophers",
+    "stone",
+    "kamen",
+    "mudrcu"
+   ],
+   "year": 2026,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Icons꞉ Harry Potter S01E01.mkv",
+    "len": 2558,
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.Hogwarts.Tournament.of.Houses.S01E01.Gryffindor.v.Hufflepuff.HDTV.x264-CRiMSON.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Bradavicky turnaj ctyr koleji s01e01  CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Wizards of Baking S01E01 Platform 9 3&4 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Order of the Phoenix 2007 1080p Blu-ray Multisub Remux VC-1 LPCM 5.1 - KRaLiMaRKo - Harry Potter a Fénixův řád - 1080p - ultimátní edice + CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 20 let filmové magie_Návrat do Bradavic-Harry Potter 20th Anniversary_Return to Hogwarts (2022) WEBRip Eng_Cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3. Harry Potter a vězeň z Azkabanu.avi",
+    "ok": false
+   },
+   {
+    "n": "8.Harry Potter a Dary smrti - 2.-Harry Potter a Relikvie smrti - část 2-Dobrodružný  Drama  Rodinný  Fantasy-Velká Británie  USA, 2011, 125 min-CZ Dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 a Princ dvojí krve - Harry Potter and the Half-Blood Prince (2009) BFMP 77 CZ 528p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 a Tajemná komnata   Harry Potter and the Chamber of Secrets 2002 (960 kb h264  CZ EN 96 kb AAC (FFmpeg))   PeacE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7  Harry Potter a Relikvie smrti 2  cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Dary smrti   1  Harry Potter a Relikvie smrti   část 1 (2010)  cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajomná komnata  Harry Potter a Tajemná komnata (2002) cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Half Blood Prince 2009 1080p Blu ray Multisub Remux VC 1 TrueHD 5 1   KRaLiMaRKo   Harry Potter a Princ dvojí krve   1080p   ultimátní edice   CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone 2001 Ultimate Extended Edition 1080p Blu ray Multisub Remux VC 1 DTS HD MA 5 1   KRaLiMaRKo   Harry Potter a kámen mudrců   1080p   ultimátní prodloužená edice.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivy pohar   Harry Potter and the Goblet of Fire (2005)(2160p 4K BRRip)   CZ SK dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Ohnivy.pohar-Harry.Potter.and.the.Goblet.of.Fire.2005.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Princ.dvoji.krve-Harry.Potter.and.the.Half-Blood.Prince.2009.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Relikvie.smrti-cast.1-Harry.Potter.and.the.Deathly.Hallows.Part.1.2010.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Relikvie.smrti-cast.2-Harry.Potter.and.the.Deathly.Hallows.Part.2.2011.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Tajemna.komnata-Harry.Potter.and.the.Chamber.of.Secrets.2002.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 a vězeň z Azkabanu - Harry Potter and the Prisoner of Azkaban (2004) FPBM 86 CZ EN 528p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 a Tajemná komnata - Harry Potter and the Chamber of Secrets (2002) FPBM 78 CZ 480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Polovicny.Princ.[Harry.Potter.and.the.Half.Blood.Prince].2009.1080p.AVC.CZ.AC3[5.1].EN.AC3[5.1].SK.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Vazen.z.Azkabanu.[Harry.Potter.and.the.Prisoner.of.Azkaban].2004.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Tajomna.Komnata.[Harry.Potter.and.the.Chamber.of.Secrets].2002.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Ohniva.Casa.[Harry.Potter.and.the.Golbet.of.Fire].2005.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.Mudrcov.[Harry.Potter.and.the.Philospohers.Stone].2001.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Fenixov.Rad.[Harry.Potter.and.the.Order.of.the.Phoenix].2007.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Dary.Smrti.2.[Harry.Potter.and.the.Deathly.Hallows.Part.2].2011.1080.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Dary.Smrti.1.[Harry.Potter.and.the.Deathly.Hallows.Part.1].2010.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Harry Potter a Tajemná komnata.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 a Kámen mudrců - Harry Potter and the Philosopher's Stone (2001) FPBM 80 CZ SK EN 720p.mp4",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 a Fénixův řád - Harry Potter and the Order of the Phoenix (2007) FPBD 80 CZ 720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Fenixuv.rad-Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.mudrcu-Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.vezen.z.Azkabanu-Harry.Potter.and.the.Prisoner.of.Azkaban.2004.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - Harry Potter a kamen mudrcu.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone 2001 Ultimate Extended Edition 1080p Blu ray Multisub Remux VC 1 DTS HD MA 5 1 KRaLiMaRKo Harry Potter a kámen mudrců 1080p ultimátní prodloužená edice.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Kámen-mudrců---CZ-(A)---H264--720p.mp4",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "1.Harry-Potter-a-Kamen-mudrcu.avi",
+    "len": 8639,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců - 1.avi",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a kámen Mudrců by P!.avi",
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců BRRip 720p",
+    "ok": false
+   },
+   {
+    "n": "1-Harry-Potter-a-Kamen-mudrcu-cz-dabing-2001.avi",
+    "ok": false
+   },
+   {
+    "n": "1.Harry-Potter-a-Kamen-mudrcu CZ.avi",
+    "len": 9146,
+    "ok": false
+   },
+   {
+    "n": "1-Harry-Potter-a-Kamen-mudrcu-cz-dabing.avi",
+    "len": 8639,
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců 2001.avi",
+    "ok": false
+   },
+   {
+    "n": "1.-Harry-Potter-a-kamen-mudrcu.avi",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a kámen mudrců cz avi Rihy.mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "01 Harry_Potter_A_Kamen_Mudrcu_2001_CZ_ii_mkv.mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "3.Harry-Potter-a-Kamen-mudrcu-cz-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a kámen mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "1. Harry Potter a kámen Mudrců.avi",
+    "len": 115,
+    "ok": true
+   },
+   {
+    "n": "1-Harry Potter a kámen mudrců.avi",
+    "len": 8778,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců cz.avi",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kameň Mudrcov (2001) SK Dabing!!!.mkv",
+    "len": 9144,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001).avi",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Kámen.mudrců.2001.MULTi.COMPLETE.UHD.BLURAY-NIMA4K.mka",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu 1080p - CZ dab..mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "1-Harry-Potter-a-kamen-mudrcu-cz.avi",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 BRrip CZ dabing.mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Kamen-mudrcu-(2001)--cz-dabing.avi",
+    "len": 9025,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.mkv",
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a kámen mudrců (2001) CZ dab by Majky776.avi",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců (2001).avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2026) S01E01",
+    "len": 3659,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí S01E01 - Nebelvír proti Mrzimoru 1080p CZ Dabing",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Kouzelné pečení - S1E1 EN",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí - S1E1 Gryffindor vs",
+    "len": 2534,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Bradavický turnaj čtyř kolejí S01E01",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí - S1E1 Gryffindor V Hufflepuff EN",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců S01E01 CZ",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí - S1E1 Gryffindor V Hufflepuff CS",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Kouzelné pečení - S1E1 CS",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí S01E01 - Nebelvír proti Mrzimoru CZ Dabing",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter： Kouzelné Pečení - S1E1 Platform 9 3 4 Cs_new.mp4",
+    "len": 5081,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Bradavický turnaj čtyř kolejí S01E01 CZtitulky",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2026) S01E01 NOVINKA serial",
+    "len": 3659,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter_ Čarodejníci v pečení S01E01 CZ dabing HD.mp4",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí S01E01 - Nebelvír proti Mrzimoru 1080p CZ Dabing.mkv",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Kouzelné pečení - S1E1 Platform 9 3 4 CS",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone  - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone (2001) UHD.mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher’s Stone (Full-Cast Edition).m4b",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone 2001 YupiterZone.mkv",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter [1] and the Philosopher's Stone (2001).mp4",
+    "ok": false
+   },
+   {
+    "n": "7HitMovies.tours - Harry Potter and the Sorcerer's Stone 2001 Part 01 Hindi 480p BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "7HitMovies.tours - Harry Potter and the Sorcerer's Stone 2001 Part 01 Hindi 720p BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone - Revisited [Ultimate Edition].mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone - Revisited 12m ver.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.The.Sorcerer's.Stone.(Extended).2160p.TMAX.DTS-HD.MA.7.1.H.265.HDR-TrueMAX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Philosophers.Stone.Extended.EXTENDED.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.BDRip.XviD.AC3.CZ.avi",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 720p MAX WEB-DL DDP5 1 H 264 DUAL-NeX.mkv",
+    "len": 9138,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 Extended 1080p BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.EXTENDED.BluRay.1080p.DTS-HD.MA.5.1.VC-1.REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.The.Philosophers.Stone.2001.1080p.BluRay.AV1.10-Bit.Opus-FELIX12345.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 1080p NF WEB-DL AAC5 1 AV1-Saon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.Open.Matte.1080p.Ai Enhanced.WEBRip.30FPS.H265.SDR.AAC5.1.EngSubs_Marjenbo  .mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.1.BluRay.1080p.x264.5.1.Judas.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.2.BluRay.1080p.x264.5.1.Judas.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.2001.BluRay.1080p.x264.TrueHD.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.1.2010.BluRay.1080p.x264.DTS-HD.MA.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.2.2011.BluRay.1080p.x264.DTS-HD.MA.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Goblet.of.Fire.2005.BluRay.1080p.x264.TrueHD.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Chamber.Of.Secrets.2002.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Goblet.Of.Fire.2005.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_and_the_Half_Blood_Prince_2009.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.1.2010.BRRip.720p.Bluray.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.2.2011.720p.BrRip.264.YIFY.mkv-muxed.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.2005.720p.LowerQuality.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.2005.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Chamber.of.Secrets.2002.720p.LowerQuality.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.EXTENDED.2005.360p.x264man.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Chamber.Of.Secrets.EXTENDED.2002.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Order.of.the.Phoenix.EXTENDED.2007.360p.x264man.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.Extended.EXTENDED.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.2.2011.UHD.2160p.BluRay.HEVC.DTS-X.7.1.CZ.SK-SUPERSIZE (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Deathly Hallows Part 2 (2011) Open Matte (1080p AMZN WEB-DL x265 MONOLITH).mkv",
+    "ok": false
+   },
+   {
+    "n": "#Harry_P0tter 1_CZ Dabing 4K_HD_harry.mp4mkv",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 11. díl - 10 detailů, které jste ve filmu Harry Potter a Princ dvojí krve přehlédli",
+    "len": 513,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD byLorD",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  Luky",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Hedwig's Theme _ SLOW BEGINNER PIANO TUTORIAL   SHEET MUSIC by Betacustic.mp4",
+    "len": 81,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ 4K HD",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná Komnata II (2)  (2002) 720p. (CZE, SK, ENG)",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  -OK-",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Filmová sedmička - co dělají dnes - 01. díl - Co dnes dělají herci ze série Harry Potter",
+    "len": 527,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD  Ghost",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 21. díl - 7 momentů, které z filmu Harry Potter a Kámen mudrců neznáte!",
+    "len": 499,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 07. díl - 10 detailů, které jste ve filmu Harry Potter a Tajemná komnata přehlédli",
+    "len": 620,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD   LOTR",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 1_CZ Dabing 4K HD harry",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Chamber of Torture   AI Video",
+    "len": 113,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD Br0",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD  P.",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 02. díl - Všechna úmrtí v sérii Harry Potter",
+    "len": 1296,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - 1080p CZ Dabing (Pozri sa aj na KUKNI",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "05. Harry Potter a Fénixov rád (2007) (SK,CZ,EN)",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 09. díl - 10 detailů, které jste ve filmu Harry Potter a Ohnivý pohár přehlédli",
+    "len": 510,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 12. díl - 10 detailů, které jste ve filmech Harry Potter a Relikvie smrti přehlédli",
+    "len": 566,
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.1.a.Kámen.mudrců. .By.mina",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD GroB",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 06. díl - 10 detailů, které jste ve filmu Harry Potter a Kámen mudrců přehlédli",
+    "len": 648,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Vazeň z Azkabanu SK  10.26",
+    "len": 8502,
+    "ok": false
+   },
+   {
+    "n": "01. Harry Potter a kameň mudrcov (2000) (SK,CZ,EN)",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD NerD",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD MoBo",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "-Harry-Potter-1-CZ-4K-HD- K.",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "#Harry_P0tter 1_CZ Dabing 4K_HD_harry.mp4mkv.mkv",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "What If AI Ruined Harry Potter 4",
+    "len": 254,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD  Great",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 1_CZ Dabing 4K HD harry.mkv",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "-Harry-Potter-1-CZ-4K-HD SAM.",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 51. díl - Jak dobře znáš film Harry Potter a Relikvie smrti - část 2",
+    "len": 867,
+    "ok": false
+   },
+   {
+    "n": ".Harry.Potter.1.CZ.4K.HD. j.r.",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  V.poho",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "_Harry_Potter_1_CZ_4K_HD_  MOV",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Say Hello To My Little Wand (80s Miami Parody Music Viceo)",
+    "len": 168,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD MoU",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.1.a.Kámen.mudrců .By.mina",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD  G",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 10. díl - 10 detailů, které jste ve filmu Harry Potter a Fénixův řád přehlédli",
+    "len": 571,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  Kent",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Teorie ze světa kouzel - 21. díl - Jediný způsob, jak může Harry Potter seriál uspět",
+    "len": 397,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajomná komnata SK  10.26",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD   ByAKR",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 08. díl - 10+ detailů, které jste ve filmu Harry Potter a vězeň z Azkabanu přehlédli",
+    "len": 565,
+    "ok": false
+   },
+   {
+    "n": "4.Harry Potter a Ohnivý Pohár,Prodloužená verze,Czdab",
+    "len": 9946,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ fajfred",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár (2005) CZ DABING Br0",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Ohnivý pohár (2005) CZ DABING   ByAKR",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  sed         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING fajfred",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata (2002) CZ Dabing 2160p Be2026",
+    "len": 9658,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a tajemná komnata (2002) 1080p CZ DABING GroB",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD heex",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Ohnivý pohár (2005) CZ DABING   MaUx",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  fredy         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ  fredy         ",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD   ByAKR",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 5 - Fénixův řád CZ Dabing 4K HD_TOPKVALITA",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 7 Relikvie smrti 1 část CZ Dabing 4K HD  MooN",
+    "len": 8765,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter  2 -  Tajemná komnata CZ Dabing TOPKVALITA",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  fred         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a tajemná komnata (2002) 1080p CZ DABING  P.",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  fired         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING jed",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Princ Dvojí Krve 2009 UHD CZ fajfred",
+    "len": 9210,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD. Be2026",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 a Fenixův řád 2007  fired         ",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ  fired         ",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a tajemná komnata (2002) 1080p CZ DABING   LOTR",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 a Fenixův řád 2007  fajred         ",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 CZ Dabing REMASTERED EDICE",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  -OK-",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD    MaUx",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "_Harry_Potter_a_tajemná_komnata_(2002)_1080p_CZ_DABING_  MOV",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  fajred         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Tajemná komnata (2002) CZ Dabing 2160p   MooN",
+    "len": 9658,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 - Relikvie smrti 1.část CZ Dabing 4K HD. HDR.DDP5.1",
+    "len": 8765,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ  veex",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ  tex",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata (2002) CZ Dabing 2160p GroB",
+    "len": 9658,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Princ Dvojí Krve (2009) [CZ Dabing]  -OK-",
+    "len": 9210,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 CZ Dabing REMASTERED EDICE",
+    "len": 8765,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 6 CZ Dabing REMASTERED EDICE.",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ  frejdy         ",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ  faxred         ",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Tajemná komnata (2002) CZ Dabing 2160p   ByAKR",
+    "len": 9658,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  frejeedy         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Tajemná komnata CZ Dabing 4K HD. HDR.DDP5.1",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a tajemná komnata (2002) 1080p CZ DABING   ByAKR",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 7 Relikvie smrti 1 část CZ Dabing 4K HD  MaUx",
+    "len": 8765,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár (2005) CZ DABING  -OK-",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  faxred         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  frejdy         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Ohnivý Pohár 2005 UHD CZ tex",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD. BeHe",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  frejed         ",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a tajemná komnata (2002) 1080p CZ DABING  V.poho",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING          semtam ja",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD. HDR.DDP5.1",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár (2005) CZ DABING  Luky",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  Great",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  Luky",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a fénixův řád 2007 CZ DABING  tex",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Fénixův řád 2007 CZ DABING    LOTR",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a tajemná komnata (2002) 1080p CZ DABING",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Ohnivý pohár (2005) CZ DABING  Great",
+    "len": 9425,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-14T13:32:57.529Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt35515227:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "CIA",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "FBI: CIA",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "cia",
+    "fbi"
+   ],
+   "year": 2026,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 43
+  },
+  "files": [
+   {
+    "n": "CIA S01E01 (2026) CZtitulky",
+    "len": 2580,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.HEVC.x265-MeGusta[EZTVx.to]",
+    "len": 2580,
+    "ok": true
+   },
+   {
+    "n": "V síti CIA - S1E1 The Company: Part 1 CS",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA S01E01 - 1. epizoda CZ Dabing",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA - S01E01 - The Company: Part 1",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA - The Company S01E01 (2007) 720p CZ Dabing",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA - S1E1 Night One CS",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "Ve službách CIA - S1E1 Pilot EN",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA - The Company S01E01 - Epizoda 1 (2007) historický thriller czdab.mkv",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "Ve službách CIA S01E01 - 1. epizoda CZ Titulky",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA S01E01 - 1. epizoda 720p CZ Dabing.mkv",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA S01E01-03 2007 CZ dab - Epizoda 1",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E01 - 1. epizoda CZ Dabing",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.WEB.h264-ETHEL.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.XviD-AFG[EZTVx.to].avi",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.WEB.h264-ETHEL[EZTVx.to].mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 720p WEB H264-JFF[EZTVx.to].mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 720p WEB H264-JFF.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 1080p 10bit WEBRip 6CH x265 HEVC-PSA.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.x265-BioRo.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.x265-ELiTE.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 720p x264-FENiX[EZTVx.to].mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 720p x264-FENiX.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 1080p x265-ELiTE.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 Directed Energy 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.Directed.Energy.720p.HEVC.x265-MeGusta.mkv",
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 Directed Energy 720p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.Directed.Energy.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.720p.x264-FENiX.mkv",
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 Directed Energy 720p AMZN WEB-DL DDP5 1 H 264-FLUX.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 Directed Energy 1080p AMZN WEB-DL DDP5 1 H 264-FLUX.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.H.264 (CZ tit).mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.1080p.H.265 (CZ tit).mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 Directed Energy 1080p WEBRip 10bit DDP5 1HEVC-d3g.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E01.Directed.Energy.1080p.MDST.WEB-DL.ITA.ENG.H264-TBK.mkv",
+    "len": 2476,
+    "ok": true
+   },
+   {
+    "n": "CIA 2026 S01E01 1080p AMZN WEB-DL DDP5 1 H 264-FLUX.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "Cia.2026.S01e01.Web.Ddp5.1.H264.mp4",
+    "len": 2582,
+    "ok": true
+   },
+   {
+    "n": "CIA.2026.S01E02.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E02.1080p.WEB.h264-ETHEL.mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E02.1080p.H.265 (CZ tit).mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E03.1080p.H.264 (CZ tit).mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E03.1080p.H.265 (CZ tit).mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E04.1080p.H.264 (CZ tit).mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E04.1080p.H.265 (CZ tit).mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E05.1080p.WEB.h264-ETHEL.mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E06.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E06.720p.HDTV.x264-SYNCOPY[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E06.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E06.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E06.720p.HDTV.x264-SYNCOPY.mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E06.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA 2026 S01E06 Pledge of Allegiance 720p AMZN WEB-DL DDP5 1 H 264-FLUX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA 2026 S01E06 Pledge of Allegiance 720p AMZN WEB-DL DDP5 1 H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA 2026 S01E06 Pledge of Allegiance 1080p AMZN WEB-DL DDP5 1 H 264-FLUX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "CIA.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "len": 2567,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.720p.HDTV.x264-SYNCOPY[EZTVx.to].mkv",
+    "len": 2567,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "len": 2567,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.720p.HDTV.x264-SYNCOPY.mkv",
+    "len": 2567,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "len": 2567,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.XviD-AFG[EZTVx.to].avi",
+    "len": 2567,
+    "ok": true
+   },
+   {
+    "n": "CIA S01E01 WEB-DL 1080p x264 DUAL 2.0.mkv",
+    "len": 2586,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.Attacco.invisibile.1080p.WEB-DL.ITA.ENG.AAC2.0.H.265-G66.mkv",
+    "len": 2476,
+    "ok": true
+   },
+   {
+    "n": "CIA.S01E01.Attacco.invisibile.1080p.WEB-DL.ITA.ENG.AAC2.0.H.264-G66.mkv",
+    "len": 2476,
+    "ok": true
+   },
+   {
+    "n": "CIA.1x01.Attacco.Invisibile.ITA.ENG.1080p.DLMux.AAC.x265-Pir8.mkv",
+    "len": 2581,
+    "ok": true
+   },
+   {
+    "n": "Problem trzech ciał_S01E01 [HDR 10Bit NF] [1080p.WEB-DL.H265-FT] [ENG-Lektor PL] [Alusia].mkv",
+    "ok": false
+   },
+   {
+    "n": "cia.inside.the.aftermath.of.9.11.s01e01.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "cia.inside.the.aftermath.of.9.11.s01e01.1080p.web.h264-cbfm[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "V síti CIA - The Company S01E01 (2007) 720p CZ Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Inside.the.CIA.Secrets.and.Spies.S01E01.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "FBI.International.S01E01.Pilot.1080p.AMZN.WEB-DL.DDP5.1.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "FBI International S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "FBI.International.S01E01.Pilot.1080p.AMZN.WEB-DL.DDP5.1.H.264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "FBI. International S01E01 1080p WEB-DL H264 CZ-dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zelenáčka FBI (2022) S01E01 Sk dabing 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "FBI. International S01E01 CZ_dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E01.New.Kid.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Surface.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E01.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Cult-S01E01-WEBRip-[You're-Next].mp4",
+    "ok": false
+   },
+   {
+    "n": "03x04 - Ciary v piesku.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Bates.Motel.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E01.WebRip.XviD.EngSub-Bruzsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S01E01.iNTERNAL.BDRip.XviD-INQUISITION.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.XviD-PTpOWeR.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "race.against.time.the.cia.and.9.11.2021.1080p.web.h264-bigdoc",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "Rytmix - 41. díl - Cha-cha-cha",
+    "len": 609,
+    "ok": false
+   },
+   {
+    "n": "Oblast 51 - Tajné spisy CIA",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Profesionálové-CI5-04x.01",
+    "len": 3027,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - Závod [21.04.2024]",
+    "len": 8073,
+    "ok": false
+   },
+   {
+    "n": "Přísně tajné - Důvěrné informace CIA - Strůjce útoků z 11.září",
+    "len": 2695,
+    "ok": false
+   },
+   {
+    "n": "Profesionálové-CI5-02x.01",
+    "len": 3050,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Natsume Yuujinchou Go 01 (BD 1080p Hi10 x264 FLAC) [0B333703]",
+    "len": 1432,
+    "ok": false
+   },
+   {
+    "n": "Pokoj č10 (THE LOST ROOM) 01, ENG dabing - by LED",
+    "len": 2815,
+    "ok": false
+   },
+   {
+    "n": "race.against.time.the.cia.and.9.11.2021.720p.web.h264-bigdoc",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Natsume Yuujinchou Roku 01 (BD 1080p Hi10 x264 FLAC) [B111F798]",
+    "len": 1432,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - Studia predzavodni [21.04.2024]",
+    "len": 2776,
+    "ok": false
+   },
+   {
+    "n": "Kyouran Reijou Nia Liston - 01 CZ - Stoupající z temnoty",
+    "len": 1443,
+    "ok": false
+   },
+   {
+    "n": "F1_Cina_2026 OGGY",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Natsume Yuujinchou 01 (BD 1920x1080 x264 FLAC) [F2CA56F9]",
+    "len": 1432,
+    "ok": false
+   },
+   {
+    "n": "Dia no Ace 01 SKtitulky",
+    "len": 1444,
+    "ok": false
+   },
+   {
+    "n": "Pokoj č10 (THE LOST ROOM) 01, CZ dabing",
+    "len": 2815,
+    "ok": false
+   },
+   {
+    "n": "CIA-proti-teroristum_Hon-na-strujce-11-zari dokument",
+    "len": 2697,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Natsume Yuujinchou San 01 (BD 1080p Hi10 x264 FLAC) [81DD3441]",
+    "len": 1457,
+    "ok": false
+   },
+   {
+    "n": "Byt č10 01 2023 CZ dabing 1080p",
+    "len": 7029,
+    "ok": false
+   },
+   {
+    "n": "Race.Against.Time.The.CIA.And.9.11.2021.720p.WEBRip.x264.AAC-[YTS.MX]",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "Race.Against.Time.The.CIA.and.9.11.2021.WEBRip.XviD.MP3-XVID",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "01. Cartmanův trestný čin",
+    "len": 1326,
+    "ok": false
+   },
+   {
+    "n": "F1_Cina_2026 Dop.",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "Ace Profesionálové #03 01 Útok na CI5",
+    "len": 3029,
+    "ok": false
+   },
+   {
+    "n": "Profesionálové (séria 3)-01.Útok na CI5 (1979)",
+    "len": 3018,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Natsume Yuujinchou Shi 01 (BD 1080p Hi10 x264 FLAC) [1C3C1194]",
+    "len": 1457,
+    "ok": false
+   },
+   {
+    "n": "Race.Against.Time.The.CIA.and.9.11.2021.WEBRip.x264-ION10",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "Pokoj č10 (THE LOST ROOM) 01, ENG dabing",
+    "len": 2815,
+    "ok": false
+   },
+   {
+    "n": "F1_Cina_2026 O.G.",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "Sponge_Bob_season_01_episod_11a MuscleBob_BuffPants",
+    "len": 664,
+    "ok": false
+   },
+   {
+    "n": "Nebezpečná inteligence - 02 Drogové spiknutí CIA",
+    "len": 2550,
+    "ok": false
+   },
+   {
+    "n": "Profesionálové-CI5-03x.01",
+    "len": 3029,
+    "ok": false
+   },
+   {
+    "n": "F1_Cina_2026",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "Expremiéri 01 - Milan Čič",
+    "len": 1761,
+    "ok": false
+   },
+   {
+    "n": "Mia Martini, Io Sono Mia (2019) CZtitulky",
+    "len": 6195,
+    "ok": false
+   },
+   {
+    "n": "Čím dnes budu - 01. díl - Novinář",
+    "len": 660,
+    "ok": false
+   },
+   {
+    "n": "Bigbít 01 Rock'n'rollový pravěk cca 1955-62",
+    "len": 3542,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Zoku Natsume Yuujinchou 01 (BD 1080p Hi10 x264 FLAC) [F3D986B0]",
+    "len": 1432,
+    "ok": false
+   },
+   {
+    "n": "Městečko otrávené CIA by_(UgarE)",
+    "len": 3347,
+    "ok": false
+   },
+   {
+    "n": "[CyC] Kyoukai no Kanata 01 (BD 1080p Hi10 x264 FLAC) [Dual-Audio] [92DCC478]",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Na plese s honzou onderem - 01. díl - Cha cha",
+    "len": 608,
+    "ok": false
+   },
+   {
+    "n": "Race.Against.Time.The.CIA.And.9.11.2021.1080p.WEBRip.x264.AAC5.1-[YTS.MX]",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "Oblast 51: tajné spisy CIA - 2014 CS",
+    "len": 2642,
+    "ok": false
+   },
+   {
+    "n": "(cin-cin) 01 cimo cimcara (animovany)-70 DVBT_SK-(romin)",
+    "len": 439,
+    "ok": false
+   },
+   {
+    "n": "Oblast-51 tajne-spisy-CIA",
+    "len": 2639,
+    "ok": false
+   },
+   {
+    "n": "Race.Against.Time.The.CIA.and.9.11.2021.1080p.WEBRip.x264-RARBG",
+    "len": 5317,
+    "ok": false
+   },
+   {
+    "n": "Čína ve filmu 01 CZdab",
+    "len": 2832,
+    "ok": false
+   },
+   {
+    "n": "#03_01_Útok na CI5_The Purging of CI5",
+    "len": 3029,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - Studia pozavodni [21.04.2024]",
+    "len": 1227,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - Trénink 1 [19.04.2024]",
+    "len": 4133,
+    "ok": false
+   },
+   {
+    "n": "CGI Animated Short Film  Dia de los Muertos  by Ashley Graham, Kate Reynolds, Lindsey St   CGMeetup",
+    "len": 184,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-PREDzavodni-15-03-2026",
+    "len": 2565,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - Sprint [20.04.2024]",
+    "len": 3203,
+    "ok": false
+   },
+   {
+    "n": "Hádej, hádej s kocourkem - 34 Čím by mohla být přírodní sbírka užitečná",
+    "len": 604,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-R-15-03-2026",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "F1 - Cina - R - 15 - 03 - 2026",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-R-15-03-2026-[X]",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-S-14-03-2026",
+    "len": 3235,
+    "ok": false
+   },
+   {
+    "n": "Joe McFadden & Katya Jones Cha Cha to 'You Keep Me Hanging On' by Human Nature - Strictly 2017",
+    "len": 105,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-R-15-03-2026 (HDR10)",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "Pravá krev 503_To čím jsem je tvoje dílo by_UgarE",
+    "len": 3380,
+    "ok": false
+   },
+   {
+    "n": "Pamela Stephenson & Pasha Kovalev Cha Cha to ‘Jump (For My Love)' by Girls Aloud - Strictly 2016",
+    "len": 123,
+    "ok": false
+   },
+   {
+    "n": "Mama.mia.2.Here.We.Go.Again.(.2018.).Muzikál.Cz.By.mina.",
+    "len": 6819,
+    "ok": false
+   },
+   {
+    "n": "Mezi dimenzemi akční sci-fi Čína 2019.480p.2.0.x264.CZ.41 STEN.ok",
+    "len": 5870,
+    "ok": false
+   },
+   {
+    "n": "CGI Animated Short Film  Tiki Time  by Mia Pray, Tessa Pray   CGMeetup",
+    "len": 130,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - Kvalifikace na Hlavní závod [20.04.2024]",
+    "len": 5523,
+    "ok": false
+   },
+   {
+    "n": "Reset akční sci-fi Čína 2017.1080px264.s.CZtitulky.47 STEN.ok",
+    "len": 6366,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-SQ-13-03-2026",
+    "len": 3386,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-POzavodni-15-03-2026",
+    "len": 1235,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-R-15-03-2026-[X]Vše-OK",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "Kdopak by se čertů bál - S čím kdo zachází, tím také schází - 6 [iVysílání].x265",
+    "len": 487,
+    "ok": false
+   },
+   {
+    "n": "Rychlé kolo - Kia Stinger GT (by Nexsus)",
+    "len": 1487,
+    "ok": false
+   },
+   {
+    "n": "Encyklopedie-2 sv války 24 Cíl-Německo (by_UgarE)",
+    "len": 2919,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-R-15-03-2026 [OK]",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "Mezi dimenzemi _ Abduction (Akční, Sci-fi, Čína 2019) Cz dabing 1080p FullHD",
+    "len": 5870,
+    "ok": false
+   },
+   {
+    "n": "Pomáhala detektivům v Bitcoingate AI A jak by Bradáčová změnila trestný čin vyzvědačství",
+    "len": 2106,
+    "ok": false
+   },
+   {
+    "n": "The Wandering Earth sci-fi Čína 2019.1080p.5.1.x264.s.Cztitulky.50 STEN.ok",
+    "len": 7530,
+    "ok": false
+   },
+   {
+    "n": "F1 Čína - kvalifikace na Sprint [19.04.2024]",
+    "len": 3822,
+    "ok": false
+   },
+   {
+    "n": "Shanghai Fortress válečné sci¨fi Čína 2019.480p.x264.s.Cztitulky.49 STEN.ok",
+    "len": 6423,
+    "ok": false
+   },
+   {
+    "n": "The Wandering Earth sci-fi Čína 2019.1080p.5.1.x264.s.Cztitulky.58 STEN.ok",
+    "len": 7530,
+    "ok": false
+   },
+   {
+    "n": "Čína pro pokročilé - 71. díl - Jak vypadá čínský Černobyl a sci-fi město budoucnosti",
+    "len": 1196,
+    "ok": false
+   },
+   {
+    "n": "F1_Cina_R_15_03_2026 Top-Verze",
+    "len": 7817,
+    "ok": false
+   },
+   {
+    "n": "F1-Cina-S-14-03-2026.mkv",
+    "len": 3235,
+    "ok": false
+   },
+   {
+    "n": "Poslední úsvit sci-fi Čína (2019.1080p.2.0. x264.CHI.s.Cztitulky.71 STEN.ok",
+    "len": 6259,
+    "ok": false
+   },
+   {
+    "n": "Hádej hádej-s-kocourkem-34-Čím-by-mohla-být-přírodní-sbírka-užitečná-CZ-Dabing-Animovaný Rodinný Velká-Británie Kanada 2009 ID 154291",
+    "len": 604,
+    "ok": false
+   },
+   {
+    "n": "Pussycat Dolls - Don't Cha (uncensored) 640x480 (Created by Wil) Xvid",
+    "len": 276,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E07 (2026)",
+    "len": 2449,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E04 (2026)",
+    "len": 2353,
+    "ok": false
+   },
+   {
+    "n": "CIA 2026 S01E07 Elimination Game",
+    "len": 2580,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E11 (2026)",
+    "len": 2539,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E05 (2026)",
+    "len": 2493,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E03 (2026) CZtitulky",
+    "len": 2567,
+    "ok": false
+   },
+   {
+    "n": "CIA+S01E09+(2026)+CZtitulky.mp4",
+    "len": 2379,
+    "ok": false
+   },
+   {
+    "n": "CIA 2026 S01E05 1080p 10bit WEBRip 6CH x265 HEVC-PSA",
+    "len": 2493,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E04 (2026) CZtitulky",
+    "len": 2353,
+    "ok": false
+   },
+   {
+    "n": "CIA+S01E06+(2026)+CZtitulky.mp4",
+    "len": 2516,
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E02.1080p.HEVC.x265-MeGusta[EZTVx.to]",
+    "len": 2588,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E02 (2026) CZtitulky",
+    "len": 2588,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E04 (2026) CZ titulky",
+    "len": 2353,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E03 (2026)",
+    "len": 2567,
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E04.1080p.HEVC.x265-MeGusta[EZTVx.to]",
+    "len": 2353,
+    "ok": false
+   },
+   {
+    "n": "CIA.2026.S01E03.1080p.HEVC.x265-MeGusta",
+    "len": 2567,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E12 (2026)",
+    "len": 2541,
+    "ok": false
+   },
+   {
+    "n": "CIA+S01E08+(2026)+CZtitulky.mp4",
+    "len": 2521,
+    "ok": false
+   },
+   {
+    "n": "Top Gear-S12E08-Vietnam.Special.[28.12.2008]",
+    "len": 4419,
+    "ok": false
+   },
+   {
+    "n": "Top Gear-S09E03-US Special[11.02.2007]",
+    "len": 3585,
+    "ok": false
+   },
+   {
+    "n": "Top Gear (2002) - S10E04 - Botswana Special [04.11.2007]",
+    "len": 3591,
+    "ok": false
+   },
+   {
+    "n": "Emigrate - 1234 feat. Ben Kowalewicz (Official Video)",
+    "len": 203,
+    "ok": false
+   },
+   {
+    "n": "Captain America： Brave New World ｜ Official Trailer",
+    "len": 158,
+    "ok": false
+   },
+   {
+    "n": "PTK - VZHŮRU CELOU NOC feat. VIKTOR SHEEN (OFFICIALVID)",
+    "len": 12,
+    "ok": false
+   },
+   {
+    "n": "Foundations of Eastern Civilization - 08 - Great Ideas of the Zhou. Later Confucianism",
+    "len": 1714,
+    "ok": false
+   },
+   {
+    "n": "Foundations of Eastern Civilization - 07 - Great Ideas of the Zhou. Confucianism",
+    "len": 1714,
+    "ok": false
+   },
+   {
+    "n": "Zdeněk a Ringo POPRVÉ U JEDNOHO STOLU! Vánočně-novoroční speciál_",
+    "len": 6403,
+    "ok": false
+   },
+   {
+    "n": "Zdeněk a Ringo POPRVÉ U JEDNOHO STOLU! Vánočně-novoroční speciál",
+    "len": 6403,
+    "ok": false
+   },
+   {
+    "n": "Akcia Edelstein  krimi CSSR 1986",
+    "len": 4802,
+    "ok": false
+   },
+   {
+    "n": "Socialisticka reklama 60-80 leta.avi",
+    "len": 5879,
+    "ok": false
+   },
+   {
+    "n": "Lietanie pre začiatočníkov_ 2024_tit",
+    "len": 5567,
+    "ok": false
+   },
+   {
+    "n": "Když.muž.miluje.ženu,(Andy.Garcia,Meg.Ryan,1994,Romantický,Thriller),CZdab",
+    "len": 7533,
+    "ok": false
+   },
+   {
+    "n": "Dva.nosáči.a.video,(1985),Komedie,CZdab",
+    "len": 5936,
+    "ok": false
+   },
+   {
+    "n": "Hochverrat - Karl Koecher Maulwurf des CIA - 2003",
+    "len": 2937,
+    "ok": false
+   },
+   {
+    "n": "Kauza CIA (2006) FHD 1080p CZ [1528]",
+    "len": 7790,
+    "ok": false
+   },
+   {
+    "n": "V síti CIA - S01E03 - The Company: Part 3",
+    "len": 5492,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E07 - 7. epizoda CZ Titulky",
+    "len": 2449,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E02 - 2. epizoda CZ Dabing",
+    "len": 5492,
+    "ok": false
+   },
+   {
+    "n": "CIA S02E01 EN.mkv",
+    "len": 2457,
+    "ok": false
+   },
+   {
+    "n": "CIA Kryci jmeno Alexa-1992,USA-akcny,dobrodruzny,thriller",
+    "len": 5424,
+    "ok": false
+   },
+   {
+    "n": "Teorie spiknutí - Je Facebook ovládaný CIA_",
+    "len": 233,
+    "ok": false
+   },
+   {
+    "n": "CIA vs. Usáma bin Ládin (2021) 1080p CZ Dabing",
+    "len": 5129,
+    "ok": false
+   },
+   {
+    "n": "C.I.A. Code Name: Alexa (1992) CZ Dabing",
+    "len": 5424,
+    "ok": false
+   },
+   {
+    "n": "C.I.A. KRYCÍ JMÉNO ALEXA 1  1992  (CIA Code Name-Alexa  91 min.  Lorenzo Lamas,",
+    "len": 5424,
+    "ok": false
+   },
+   {
+    "n": "CIA-proti-teroristum CIA-Confidental-2012CZ",
+    "len": 2713,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E04 - 4. epizoda CZ Titulky",
+    "len": 2533,
+    "ok": false
+   },
+   {
+    "n": "CIA vs. Usáma bin Ládin CZ (2021)",
+    "len": 5132,
+    "ok": false
+   },
+   {
+    "n": "CIA   Dešifrováno   Guatemalský státní převrat dokumentcz",
+    "len": 2899,
+    "ok": false
+   },
+   {
+    "n": "CIA vs. Usáma bin Ládin (2021) cz",
+    "len": 5129,
+    "ok": false
+   },
+   {
+    "n": "CIA   Dešifrováno   Skutečných 30 minut po půlnoci dokumentcz",
+    "len": 2902,
+    "ok": false
+   },
+   {
+    "n": "CIA vs. Usáma bin Ládin (2021) CZ",
+    "len": 5129,
+    "ok": false
+   },
+   {
+    "n": "Osama Bin Laden kontra CIA (2021) CZ",
+    "len": 5129,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E03 - 3. epizoda CZ Dabing",
+    "len": 5493,
+    "ok": false
+   },
+   {
+    "n": "CIA vs. Usáma bin Ládin cz 2021",
+    "len": 5129,
+    "ok": false
+   },
+   {
+    "n": "CIA S01E11 - 11. epizoda CZ Titulky",
+    "len": 2539,
+    "ok": false
+   },
+   {
+    "n": "C.I.A. Code Name: Alexa (1992) SD",
+    "len": 5424,
+    "ok": false
+   },
+   {
+    "n": "CIA   Dešifrováno   Pumový útok v Bejrútu dokumentcz",
+    "len": 2884,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-14T19:03:46.967Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt9103932:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Nejdůležitější okamžiky 2. světové války v barvě",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Greatest Events of World War II in Colour",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "nejdulezitejsi",
+    "okamziky",
+    "2",
+    "svetove",
+    "valky",
+    "v",
+    "barve",
+    "greatest",
+    "events",
+    "world",
+    "war",
+    "in",
+    "colour"
+   ],
+   "year": 2019,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 50
+  },
+  "files": [
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E02 - Bitva o Británii (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E07 - Bitva v Ardenách (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E01 - Blitzkrieg (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": true
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E03 - Pearl Harbor (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E04 - Bitva u Midwaye (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E05 - Obléhání Stalingradu (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E06 - Den D (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E08 - Bombardování Drážďan (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E09 - Osvobození Buchenwaldu (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější události 2. světové války v barvě E10 - Hirošima (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Berlín - Bitvy 2 světové války v barvě.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bitvy 2. světové války v barvě E01 - Blitzkrieg (2022) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bitvy 2. světové války v barvě E02 - Barbarossa (2022) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bitvy 2. světové války v barvě E03 - El Alamein (2022) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bitvy 2. světové války v barvě E04 - Kursk (2022) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bitvy 2. světové války v barvě E05 - Ardeny (2022) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bitvy 2. světové války v barvě E06 - Berlín (2022) (CZ, EN, CZ Sub, DVB 1080i).mkv",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 01. Bouřlivé setkání (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 02. Světelná válka (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 05. Bouřlivé rudé slunce (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 07. Otočení ve válce (TVRIP-Cz SS23 bt).avi",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 08. Ústup z Ruska (TVRIP-Cz SS23 bt).avi",
+    "len": 3001,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 11. Ostrovní válka (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 12. Vítězství v Evropě (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě - 13. Vítězství v Pacifiku (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "2.-svetova-valka-v-barve.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější zbraně 2.světové války...Válečný dokument CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E01 Zlomové události - Blitzkrieg (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E02 Zlomové události - Bitva o Británii (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E03 Zlomové události - Pearl Harbor (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E06 Zlomové události - Den D (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E07 Zlomové události - Bitva v Ardenách (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E08 Zlomové události - Bombardování Drážďan (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E09 Zlomové události - Buchenwald (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E10 Zlomové události - Hirošima (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E05 Zlomové události - Obléhání Stalingradu (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Konec války v barvě S01E01 V srdci Třetí říše.mkv",
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E04 Zlomové události - Bitva o Midway (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Korejská válka v barvě - Korean War in colour.avi",
+    "ok": false
+   },
+   {
+    "n": "1.světová válka v barvě - 1. Katastrofa (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "1.světová válka v barvě - 4. Boje na mořích (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "1.světová válka v barvě - 6. Vítězství a beznaděj (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 1 - Přicházející bouře.mkv",
+    "len": 3075,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 2 - Blesková válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 3 - Šach Británii.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 6 - Středomoří a Severní Afrika.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 7 - Bod obratu.mkv",
+    "len": 3074,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 10 - Kruh se uzavírá.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve - World War II in Colour (2009)(CZ)(EN)(BRRip)(1080p) 11 Válka o ostrovy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve - World War II in Colour (2009)(CZ)(EN)(BRRip)(1080p) 12 Vítězství v Evropě.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II in Colour_1.avi",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "World War II in Colour_2.avi",
+    "ok": false
+   },
+   {
+    "n": "World War II in Colour_3.avi",
+    "ok": false
+   },
+   {
+    "n": "World War II in Colour_4.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E02 Tajemství války-Secrets of World War II-1998-10.díl-Bitva v Ardénách.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E05 Tajemství války-Secrets of World War II-1998-13.díl-Poslední tajné zbraně Japonců.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E06 Tajemství války-Secrets of World War II-1998-14.díl-Letadla proti raketám.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E07 Tajemství války-Secrets of World War II-1998-15.díl-Nepřítel pod námi.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E08 Tajemství války-Secrets of World War II-1998-16.díl-Lovci min.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E09 Tajemství války-Secrets of World War II-1998-17.díl-Bitva o Guadalcanal.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E15 Tajemství války-Secrets of World War II-1998-22.díl-Merrillovi záškodníci.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E16 Tajemství války-Secrets of World War II-1998-23.díl-Plukovník Doolittle.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E18 Tajemství války-Secrets of World War II-1998-4.díl-Hitlerův vpád do Ameriky.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E19 Tajemství války-Secrets of World War II-1998-5.díl-Přepadení Brunevalu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E22 Tajemství války-Secrets of World War II-1998-8.díl-Živá torpéda.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E24 Tajemství-války-Secrets-of-World-War-II-1998-24.díl-Zničení Hitlerových zásob ropy.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E25 Tajemství-války-Secrets-of-World-War-II-1998-25.díl-Útěk z Koldycu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E26 Tajemství-války-Secrets-of-World-War-II-1998-26.díl-Plavby tajných korzárů.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-2.díl-Poslední dny Adolfa Hitlera.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-4.díl-Hitlerův vpád do Ameriky.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-5.díl-Přepadení Brunevalu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-15.díl-Nepřítel pod námi.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-19.díl-Nacistické drancování Evropy.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-20.díl-Zkáza křižníku Scharnhorst.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství války-Secrets of World War II-1998-21.díl-Zvláštní úkol-Chaos a zkáza.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství-války-Secrets-of-World-War-II-1998-24.díl-Zničení Hitlerových zásob ropy.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství-války-Secrets-of-World-War-II-1998-25.díl-Útěk z Koldycu.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství-války-Secrets-of-World-War-II-1998-26.díl-Plavby tajných korzárů.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "secret.weapons.of.world.war.ii.s01e01.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "secret.weapons.of.world.war.ii.s01e03.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "secret.weapons.of.world.war.ii.s01e02.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "secret.weapons.of.world.war.ii.s01e04.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "secret.weapons.of.world.war.ii.s01e05.1080p.web.h264-cbfm.mkv",
+    "ok": false
+   },
+   {
+    "n": "Secret.Weapons.Of.World.War.II.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Secret.Weapons.Of.World.War.II.S01E03.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Secret.Weapons.Of.World.War.II.S01E05.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Secret.Weapons.Of.World.War.II.S01E06.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Secret.Weapons.Of.World.War.II.S01E04.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války-Secrets of World War II-8.díl-Živá torpéda-1998.cz.dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Great.Raids.of.World.War.II.1of6.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "Great.Raids.of.World.War.II.2of6.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "Great.Raids.of.World.War.II.4of6.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "Great.Raids.of.World.War.II.5of6.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "Great.Raids.of.World.War.II.6of6.x264.AC3.MVGroup.org.mkv",
+    "ok": false
+   },
+   {
+    "n": "Poslední hrdinové 2.světové války - 1 -  (WEBRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá-světová-válka-v-barvě_01.AVI",
+    "len": 3075,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě 01 Přicházející bouře CZdab.mp4",
+    "len": 3075,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Sovětská bouře - 01. Plán Barabarosa (TVRIP-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Pearl Harbor (E03)_720p",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě- Obléhání Stalingradu (E05)_720p",
+    "len": 3024,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě- Obléhání Stalingradu (E05)_720p.mp4",
+    "len": 3024,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bitva u Midwaye (E04)_720p",
+    "len": 3008,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bitva v Ardenách (E07)_720p",
+    "len": 3014,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Pearl Harbor (E03)_720p.mp4",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bitva v Ardenách (E07)_720p.mp4",
+    "len": 3014,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bombardování Drážďan (E08)_720p",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Blitzkrieg (E01)_720p",
+    "len": 3014,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Den D (E06)_720p",
+    "len": 3014,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Den D (E06)_720p.mp4",
+    "len": 3014,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bitva o Británii (E02)_720p.mp4",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bitva o Británii (E02)_720p",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Blitzkrieg (E01)_720p.mp4",
+    "len": 3014,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bombardování Drážďan (E08)_720p.mp4",
+    "len": 3016,
+    "ok": false
+   },
+   {
+    "n": "Nejdůležitější okamžiky 2. světové války v barvě-Bitva u Midwaye (E04)_720p.mp4",
+    "len": 3008,
+    "ok": false
+   },
+   {
+    "n": "Poslední hrdinové 2.světové války - 2 -  (WEBRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Poslední hrdinové 2.světové války - 3 -  (WEBRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Poslední hrdinové 2.světové války - 4 -  (WEBRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 11 - Válka o ostrovy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 13 - Vítězství v Tichomoří.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve 04 Hitlerova invaze na Východ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Korejska-valka-v-barve---Korean-War-in-colour.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Bitva o Guadalcanal (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Bombardování Německa (GBR 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Hitlerův vpád do Ameriky (GBR 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Hrdinové z Telemarku (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Letadla proti raketám V2 (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Létání v čínských službách (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Lovci min (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Plavby tajných korzárů (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Merrillovi záškodníci (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Nacistické drancování Evropy (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Největší námořní a letecká bitva v dějinách (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Plukovník Doolittle (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Poslední dny Adolfa Hitlera (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Poslední tajné zbraně Japonců (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Pravda o Rommelovi (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Přepadení Brunevalu (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Tajemství Enigmy (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Tajná mise v severní Africe (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2.světové války - Útěk z Colditzu (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne bojove akce 2. svetove valky 1x01.Utok na Pointe du Hoc.avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne bojove akce 2. svetove valky 1x02.Horsky masakr.avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne bojove akce 2. svetove valky 1x03.Hitleruv posledni most.avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne bojove akce 2. svetove valky 1x04.Uder z oblohy.avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne bojove akce 2. svetove valky 1x05.SAS versus Rommel.avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne bojove akce 2. svetove valky 1x06.Utok na Saint-Nazaire.avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Zkáza křižníku Scharnhorst (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Zničení Hitlerových zásob ropy (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Zvláštní úkol Chaos a zkáza (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemství 2. světové války - Živá torpéda (GB 1998).avi",
+    "ok": false
+   },
+   {
+    "n": "Slavne-bojove-akce-2--svetove-valky--1-6_2016-10-30.mp4",
+    "ok": false
+   },
+   {
+    "n": "Slavne-bojove-akce-2--svetove-valky--2-6_2016-11-01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Slavne-bojove-akce-2--svetove-valky--3-6_2016-11-08.mp4",
+    "ok": false
+   },
+   {
+    "n": "Slavne-bojove-akce-2--svetove-valky--4-6_2016-11-15.mp4",
+    "ok": false
+   },
+   {
+    "n": "Slavne-bojove-akce-2--svetove-valky--5-6_2016-11-22.mp4",
+    "ok": false
+   },
+   {
+    "n": "Slavne-bojove-akce-2--svetove-valky--6-6_2016-11-29.mp4",
+    "ok": false
+   },
+   {
+    "n": "06.-Pravda-o-Rommelovi---Tajemství-2.-světové-války.avi",
+    "ok": false
+   },
+   {
+    "n": "DOKUMENT-Hrdinové 2. světové války_ Bitva v Ardenách CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Odstřelovači ( snipeři ) 2. světové války - dokument.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rozkrytá-tajemství-2.světové-války-01-(dokument-2015)cz---IRISA.avi",
+    "ok": false
+   },
+   {
+    "n": "Rozkrytá-tajemství-2.světové-války-02-(dokument-2015)cz---IRISA.avi",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E03.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E04.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E05.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-14T21:07:51.213Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt0052978",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Král Šumavy",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "King of the Sumava",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "kral",
+    "sumavy",
+    "king",
+    "sumava"
+   ],
+   "year": 1959,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 89,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "The King of Šumava - Smugglers of Death (1959) CZ Dabing",
+    "len": 5377,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-14T13:31:58.577Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt7526136",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "V srdci divočiny",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Heart of the Beast",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "v",
+    "srdci",
+    "divociny",
+    "heart",
+    "beast"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 101,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Heart.Of.The.Beast.2026.1080p.WEB-DL.MULTi[Ben The Men].mp4",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.camrip.1080p.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.camrip.360.mp4",
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.camrip.720p.mp4",
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.1080p.CAM.x264-OnlyFlix.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.TELESYNC.MULTi.x264-DKS.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast.avi",
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 1080.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 720.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.720p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo (cz sk tit).mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.2160p.AMZN.WEB-DL.DDP5.1.H.265-GTM.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.MULTi.VF2.2160p.SDR.WEB.H265.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.720p.WEBRip.x264.AAC-[YTS.GG - YTS.BZ].mp4",
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 1080p WEBRip 10Bit DDP5 1 x265-NeoNoir.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.1080p.WEBRip.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.WEBRip.H264-PlayfulDarkness.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.2160p.iT.WEB.DDP5.1.Atmos.DV.HDR10+.H.265.mkv",
+    "len": 6082,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.MULTi.Ai.1080p.AMZN.WEB-DL.H.264.AC3.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 HuN.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026..CZ.EN.1080p.WEB-DL.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast (2026) CZ dabing + forced.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.2160p.SDR.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.2160p.DV.HDR.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 720p WEBRip x265 AAC-SSN.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast CZ.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264.HUN.ENG-Mafi10.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264 CZ dabing.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.P.WEB-DLRip-AVC.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast - Nel profondo selvaggio (2026) 1080p H265 10Bit iTA EnG AC3 Sub iTA EnG-MIRCrew.mkv",
+    "ok": false
+   },
+   {
+    "n": "Heart of the Beast 2026 1080p AMZN WEB-DL DDP5 1 H 264-KyoGo.cz-sk.sub.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.ITA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.2160p.SDR.ITA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast - Nel profondo selvaggio (2026) 2160p H265 HDR10 DV iTA EnG AC3 Sub iTA EnG-MIRCrew.mkv",
+    "ok": false
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.1080p.WEBRip.x265.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.Of.The.Beast.2026.x265.WEB-DL.2160p.HDR-DV.mkv",
+    "len": 6082,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 26 - 4K - 2.0CZ.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast (2026) 2160p DV-HDR CZ 2.0 Multi.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.720p.AMZN.WEB-DLRip.x264_New-Team_il68k.mkv",
+    "ok": true
+   },
+   {
+    "n": "Heart_of_the_Beast.2026_cz.dab en.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.Hybrid.2160p.WEB-DL.DV.HDR.DDP5.1.Atmos.H265-AOC.mkv",
+    "len": 6082,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.2160p.WEB-DL.DDP5.1.Atmos.SDR.H265-AOC.mkv",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny 2026 CZ Dabing",
+    "len": 6300,
+    "ok": true
+   },
+   {
+    "n": "Vysoké Tatry 1 - V srdci divočiny",
+    "len": 3009,
+    "ok": false
+   },
+   {
+    "n": "#V+srdci+divočiny+2026+CZ+Dabing_TOPKVALITA",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny (2026) CZ TITULKY GroB",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast - 2026 cz dabing   Luky",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny 2026 CZ TIT  -OK-",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " V srdci divočiny   Heart of the Beast   2026 cz dabing   NoX",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny (2026) CZ-EN Dabing + forced 1080p.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V Srdci Divočiny (2026) CZ (4K TOP KVALITA).mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny (2026) CZ Dabing Be2026",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast (2026) akční dobrodružný thriller czdab.mp4",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny (2026) CZ.mp4",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "#V srdci divočiny 2026 CZ Dabing_TOPKVALITA",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "_V_srdci_divočiny_(2026)_CZ_Dabing mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny 2026 CZ TIT   26",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast - 2026 cz dabing Br0",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " V srdci divočiny   Heart of the Beast   2026 cz dabing  Great",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny, CZ dabing (2026)",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast - 2026 cz dabing GroB",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Vysoké Tatry - 01.V srdci divočiny (2018)",
+    "len": 3008,
+    "ok": false
+   },
+   {
+    "n": "V srdci divočiny CZ dabing (2026) mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": " V srdci divočiny   Heart of the Beast   2026 cz dabing   F0X",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny 2026 CZ DABING NOVINKA.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny (2026) CZ TITULKY   26",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny CZ dabing (2026).mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny CZ dabing (2026) HD",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny (2026) CZ Dabing HDR.DDP5.1",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny CZ Dab (2026) HD.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": " V srdci divočiny   Heart of the Beast   2026 cz dabing  P.",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny Heart of the Beast 2026 cz dabing",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "_V_srdci_divočiny Heart_of_the_Beast 2026_cz_dabing_ MOV",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny (2026) CZ TITULKY",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny 2026 CZ Dabing 1080p FullHD.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast - 2026 cz dabing   -OK-",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny (2026) CZ TITULKY   LOTR",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V Srdci Divočiny 2026 1080p CZ Dabing",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny (2026) CZ-Titulky 2160p HEVC.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny (1)",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny _ Heart of the Beast (2026)(CZ).mp4",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Vysoké Tatry - V srdci divočiny (2017) CZdab",
+    "len": 3010,
+    "ok": false
+   },
+   {
+    "n": "V srdci divočiny UHD (2026) CZ Dabing.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny (2026) CZ TITULKY  -OK-",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast - 2026 cz dabing   V.poho",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast   V srdci divočiny (2026) CZ TITULKY  Great",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "#Heart of the Beast - V srdci divočiny (2026)_CZ TITULKY",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny CZ Dabing (2026) HD.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny 2026 CZ Dabing. EAC3 5.1 H264 AVC 1080p.mkv",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny (2026) CZ TITULKY   ByAKR",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "V Srdci Divočiny 2026 1080p CZ SK Titulky",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny (2026) CZ TITULKY  V.poho",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny 2026 CZ TIT   LOTR",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast (2026) CZ titulky",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny 2026 CZ TIT  V.poho",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny (2026) CZ TITULKY   MooN",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny (2026) CZ TITULKY Br0",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny 2026 CZ TIT GroB",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "_Heart_of_the_Beast V_srdci_divočiny_(2026)_CZ_TITULKY_ MOV",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast   V srdci divočiny (2026) CZ TITULKY   NoX",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart Of The Beast 2026 1080p WEBRip x264 AAC5 1",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 2160p AMZN WEB-DL DDP5 1 H 265-GTM",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 1080p CZ Dabing",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny 2026 CZ TIT Br0",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast - V srdci divočiny (2026) - žluté CZ tit. v obraze-moukin",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast   V srdci divočiny (2026) CZ TITULKY   F0X",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart.of.the.Beast.2026.camrip.720p",
+    "len": 5638,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny 2026 CZ TIT   ByAKR",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026  CZ EN 1080p WEB-DL",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast 2026 1080p CZ SK Titulky",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast V srdci divočiny 2026 CZ TIT   MooN",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast, CZ dabing (2026) V srdci divočiny",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny (2026) CZ TITULKY  Luky",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": " Heart of the Beast   V srdci divočiny (2026) CZ TITULKY  P.",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast V srdci divočiny 2026 CZ TIT  Luky",
+    "len": 5629,
+    "ok": true
+   },
+   {
+    "n": "Heart of the Beast (2026) CZ dab .dual",
+    "len": 6299,
+    "ok": true
+   },
+   {
+    "n": "V srdci divočiny - Heart of the Beast (2026)",
+    "len": 6299,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-14T10:40:07.507Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt1979320",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Rivalové",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Rivali",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Rush",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "rivalove",
+    "rivali",
+    "rush"
+   ],
+   "year": 2013,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 123,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Rivalové_2_-_Rivalové_2_online_film_(2025)___bombuj_f_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rivalove (1997) CZ Robie.avi",
+    "ok": false
+   },
+   {
+    "n": "Rivalové-CZ.avi",
+    "len": 5288,
+    "ok": false
+   },
+   {
+    "n": "Rivalove.DVDRip.2013.AAC.x264.mp4",
+    "ok": true
+   },
+   {
+    "n": "Rivalové (RUSH) 2013 - CZ Titulky.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove CZ 720p.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové Rush.2013.BRRip.XviD.CZ.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové HD CZ sportovní 92-.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) - CZ DABING - Gigollo.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (Rush - 2013)  DVDRIP  CZ.avi",
+    "ok": true
+   },
+   {
+    "n": "rivalove-2013-brrip-xvid-cz-dabing bublo.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove - sportovni,akční,cz.dabing.avi",
+    "ok": true
+   },
+   {
+    "n": "RIVALOVE.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rivalové  Rush (2013).avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "RIVALOVE-Rush-(Komedie od stevi)-2013-cz.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalove.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 BRRip CZ Dabing.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalove - Rush CZdabing (2013) NOVINKA .avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove---sportovniakcnicz.dabing-PEKNA-KVALITA.avi",
+    "ok": false
+   },
+   {
+    "n": "Rivalove-Rush-2013-BDRip-cz-dabing.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové-CZ-dab-2013-HD-1080-STK.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové - Rush 2013 FullHD CZ EN 5.1 zvuk csfd 92-.mkv",
+    "len": 7365,
+    "ok": true
+   },
+   {
+    "n": "Rivalove---Rush-CZdabing-2013-NOVINKA by alex.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "RIVALOVE-CZ.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalove 2013..cz.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalove-Rush.2013.BRRip.XviD.CZ.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové cz titulky  by Dyk.avi",
+    "len": 7341,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 cz dabing.avi",
+    "ok": true
+   },
+   {
+    "n": "rivalove-2013-brrip-xvid-cz-dabing.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove-2013---CZ-DABING---Gigollo.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové(CZdab-2013).avi",
+    "len": 6644,
+    "ok": true
+   },
+   {
+    "n": "Rivalove-CZ-dab-2013-HD-1080-STK.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove-2013-cz.avi",
+    "len": 136,
+    "ok": false
+   },
+   {
+    "n": "Rivalove_2013_dvdrip_xvid_cz.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové CZ - D, Ž, S, A - 91- 2013 1080p 1920x800 menší by Stifler.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rivalové.cz.avi.avi",
+    "len": 1624,
+    "ok": false
+   },
+   {
+    "n": "Rivalové.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove (2013).avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové-Rush(2013)_dvdrip.mp4",
+    "ok": true
+   },
+   {
+    "n": "Rivalove.Rush.2013.CZ.720p.mkv",
+    "len": 7365,
+    "ok": true
+   },
+   {
+    "n": "Rivalové CZ.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalove-Rush-2013-FullHD-CZ-EN-5.1.mkv",
+    "len": 7365,
+    "ok": true
+   },
+   {
+    "n": "Rivalove---Rush.2013-CZ-Dabing.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalky na hrazdě - Rodinný - Austrálie - 2016 - cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivali  1996  1080p  5.1 CZE.SVK  5.1 ENG   mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivali - Lady Diana verzus Alžbeta II..mp4",
+    "ok": false
+   },
+   {
+    "n": "Rivali-Rivalové (1996 Komedie-Sportovní-HD) en+Sk+Cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivali-Rivalové (1996 Komedie-Sportovní-HD) en+Sk+Cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rivali pod červeným slnkom.avi",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E01 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E03 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E04 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E05 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E06 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E07 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024 S01E08 720p WEB-DL HEVC x265 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E01.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E02.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E03.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E04.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E05.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E06.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E07.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S01E08.1080p.DSNP.WEB-DL.DDP5.1.Atmos.H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E05.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E08.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E06.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E04.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E03.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E02.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals 2024.E01.David Tennant.cztit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals of The Dragon 1980.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.of.the.Dragon.DVDRIP.1980.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rivals of Kung Fu -CG.avi",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.1080p.WEB.h264-GRACE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.1080p.WEB.h264-GRACE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.1080p.WEB.h264-GRACE[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E02.1080p.WEB.h264-GRACE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.1080p.WEB.h264-GRACE[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E02.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E03.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E02.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivals.2024.S02E01.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rivali - 2013 cz dab drama ",
+    "len": 7351,
+    "ok": true
+   },
+   {
+    "n": "Rivali (2013) CZ dabing",
+    "len": 7361,
+    "ok": true
+   },
+   {
+    "n": "Rivali - 2013 cz dab drama",
+    "len": 7351,
+    "ok": true
+   },
+   {
+    "n": "Rivali (2014) CZ dabing",
+    "len": 11160,
+    "ok": false
+   },
+   {
+    "n": "Arnold a sly rivali, priatelia, ikony Dokumentárny CZ DABING",
+    "len": 2486,
+    "ok": false
+   },
+   {
+    "n": "rivali e01 dasslers",
+    "len": 5253,
+    "ok": false
+   },
+   {
+    "n": "Rivali (2013) SK DABING",
+    "len": 7012,
+    "ok": true
+   },
+   {
+    "n": "Rivali - Lady Diana vs Alžbeta II.",
+    "len": 3066,
+    "ok": false
+   },
+   {
+    "n": "Rivalove-Rivali-Rush(2013) CZ-dabing",
+    "len": 7351,
+    "ok": true
+   },
+   {
+    "n": "Horná-Dolná 01-08 Rivali-byTT.mkv",
+    "len": 2743,
+    "ok": false
+   },
+   {
+    "n": "Rivalové-2013-CZ.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalove 2013 BRrip CZ dabing.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013).avi",
+    "len": 7367,
+    "ok": true
+   },
+   {
+    "n": "Rivalové.2013.CZ.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) 1080p HD CZ 5.1 AC3.mkv",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) By LukynNar.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) CZ.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) 1080p CZ-1.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) cz 1080p.mp4",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) Cz.avi",
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013).mkv",
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) 1080p x264 CZ Dabing.mkv",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové,2013,FullHD,CZdab.mkv",
+    "len": 7365,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) UHDRDV cz en.mkv",
+    "len": 7376,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013.mkv",
+    "len": 7376,
+    "ok": true
+   },
+   {
+    "n": "RUSH RIVALOVE 2013 skutocny dabing.avi",
+    "ok": true
+   },
+   {
+    "n": "FILMY BY BOOS-RIVALOVE 2013 CZ DABING.avi",
+    "ok": true
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "Little Mix - Change Your Life (2013).mp4",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-02-17 22-31-28-29.AVI",
+    "ok": false
+   },
+   {
+    "n": "veto-spiders-2013_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Monster.High.Double.Feature.2013.DVDRiP.XviD.HUN-muxuj.avi",
+    "ok": false
+   },
+   {
+    "n": "Company.Of.Heroes.2013.BRRip.XviD.AC3-BTRG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E02.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E02.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E03.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E03.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E04.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E05.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch - Holiday.Rush.2019.1080p.WEBRip.CZ.dabing.5.1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rush a vanocni ruch Holiday Rush 2019 CZ DABING.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rush.avi",
+    "ok": true
+   },
+   {
+    "n": "Rush 2013 V2 WEBRiP HC XviD Mp3-KingStoner.avi",
+    "ok": true
+   },
+   {
+    "n": "Rush.2013.DVDRip.X264.AC3-BiTo.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rush.2013.720p.Bluray.x264-EVO.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rush.2013.1080p.BluRay.x264.YIFY.mp4",
+    "ok": true
+   },
+   {
+    "n": "Rush 2013 1080p BRRip x264 AC3-JYK.mkv",
+    "ok": true
+   },
+   {
+    "n": "rush.2013.720p.bluray.x264-sparks.mkv",
+    "ok": true
+   },
+   {
+    "n": "rush.2013.internal.bdrip.x264-ccat.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rush-2013-Blu-Ray-1080p-Mpeg-2-Dd5.1-Hdw.mkv",
+    "len": 7347,
+    "ok": true
+   },
+   {
+    "n": "Rush (2013) 1080p BluRay AC3+DTS HQ BR NL Subs.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rush.2013.BluRay.1080p.DTS.x264-CHD.mkv",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rush-2013-CAM-XViD-UNiQUE.avi",
+    "ok": true
+   },
+   {
+    "n": "Rush 2013 720p BRRip x264 aac vice.mp4",
+    "ok": true
+   },
+   {
+    "n": "Rush.2013.DVDRip x264 Ac3-MiLLENiUM.mkv",
+    "ok": true
+   },
+   {
+    "n": "RUSH - Time Machine Live In Clev.- .avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x02.Neptej.se.mě.proč.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x03.Naučit.se.létat.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x05.Kam.jsem.dal.rozum.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x06.Motáš.mi.hlavu.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.US.S01E06.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x07.Protože.jsem.na.tripu.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x10.Hořkosladká.symfonie.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.01x01.Pilot.DVB-T.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush-01x05-Kam-jsem-dal-rozum-Xvid_.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush-01x08-Mít-kliku-Xvid_.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush-01x10-Hořkosladká-sinfonie-Xvid_.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush-Rivalové-cz.avi",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Rush.Hour.2016.S01E01.HDTV.x264-LOL[ettv].mp4",
+    "ok": false
+   },
+   {
+    "n": "Rush.Hour.2016.S01E03.720p.HDTV.X264-DIMENSION.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rush.Hour.2016.S01E03.HDTV.x264-LOL.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rush.Hour.2016.S01E03.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush.Hour.2016.S01E05.HDTV.x264-LOL[ettv].mkv",
+    "ok": false
+   },
+   {
+    "n": "Rush - 01x01 - TVrip - CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rush - 01x02 - TVrip - CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Rivalové (2013) CZ_DABING.mkv",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2 CZ DABING",
+    "len": 7052,
+    "ok": false
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING  Mixam",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB  Mixam",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB   LX",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING chemon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) CZ DABING  10.26",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING iemon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB  LumiX",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING   JAGGER",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING lemon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB  JAGGER",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB  MuMu",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "- Rivalove_(2013)_CZ_DABING",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB   LumiX",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING   LumiX",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) CZ DABING  Mixam",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING mnemon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) CZ DABING  MuMu",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING yemon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB   JAGGER",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING  MuMu",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) CZ DABING  (Ghul)",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "- Rivalové_(2013)_[CZ_Dabing]",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING demon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING on",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING   LX",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING temon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING  LumiX",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB   (Ghul)",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING   (Ghul)",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING  JAGGER",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING bon",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) CZ Dabing",
+    "len": 7364,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 1996 CZ dabing 1080p FHD",
+    "len": 5281,
+    "ok": false
+   },
+   {
+    "n": "RIVALOVÉ-(2024)cz",
+    "len": 7871,
+    "ok": false
+   },
+   {
+    "n": "Rivalové 4K CZ",
+    "len": 7375,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (1996) 1080p CZ-SK-EN",
+    "len": 5515,
+    "ok": false
+   },
+   {
+    "n": "Rivalové (2013) [CZ Dabing]-UP-",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING matrag",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING GO",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) [CZ Dabing] T.O.P-M-",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové-(2013)-CZ-DABING",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING qertrag",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING jertrag",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalove (2013) CZ DABING-UP-",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové_(2013)_[CZ_Dabing]",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové (2013) [CZ Dabing] OGGY",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush-A Third Hour of the Best Live Rush Performances (1981-2015).avi",
+    "len": 4717,
+    "ok": false
+   },
+   {
+    "n": "Rush_for_Berlin_Lolli",
+    "len": 40,
+    "ok": false
+   },
+   {
+    "n": "Rush (2013) 4K CZ Dabing",
+    "len": 7375,
+    "ok": true
+   },
+   {
+    "n": "Rush.Rivalove.CZ.EN.H265.1080p",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush a vánoční ruch romantická komedie 2019.1080p.5.1.H265.Cz.28 (13).STEN.ok",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush Rivalove CZ EN byDejv",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush.Rivalove.CZ.EN.H265",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush a vánoční ruch (2019) 1080p CZ Dabing",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush 2013 CZ",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush a vánoční ruch 2019 CZ Dabing 1080p",
+    "len": 5669,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch _ Holiday Rush (2019) USA Vánoční komedie Czdab forced DD 5.1 1080p BluRay",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch Holiday Rush 2019 CZ dab Super Komedie (Laco)",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush a vanocni ruch - CZ.dabing.2019",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch - Komedie Romantický 2019 CZ dab",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush-Rivalove-1080.cz",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush a Vánoční Ruch - Holiday Rush (2019) CZ Dabing - Vánoční Filmy",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush - Clockwork Angels Tour 2013 (CZdab)",
+    "len": 7359,
+    "ok": false
+   },
+   {
+    "n": "Rush-a-vanocní-ruch-(komedie)-(2019) cz-dabing",
+    "len": 5669,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch 2019 komedie cz dab ",
+    "len": 5669,
+    "ok": false
+   },
+   {
+    "n": "Rush-Rivalové-cz",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush Rivalové CZ dabing",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rush a vanocni ruch-2019,USA-komedie,romanticky",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch (2019)Cz Dabing komedie",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch 2019 komedie cz dab",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch (2019) CZ Dabing",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "Rush (2013) 1080p CZ Titulky",
+    "len": 7363,
+    "ok": true
+   },
+   {
+    "n": "Big Time Rush S01E01 a 02 CZdab HD",
+    "len": 2765,
+    "ok": false
+   },
+   {
+    "n": "Premium.Rush.2012.1080p.BluRay.DTS.x264.CZ",
+    "len": 5457,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S01E07 CZdab HD",
+    "len": 1365,
+    "ok": false
+   },
+   {
+    "n": "Rush 2013 CZ 2160p DV BDRemux kom byDejv",
+    "len": 7375,
+    "ok": true
+   },
+   {
+    "n": "Rush (2013)",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Big Time Rush S02E13 - Big Time realita CZ Titulky",
+    "len": 1413,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S02E11 - 11. epizoda CZ Titulky",
+    "len": 1413,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S02E07 - Big Time žertíky CZ Titulky",
+    "len": 1414,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S02E17 - Souboj o titul krále CZ Titulky",
+    "len": 1412,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S02E17 - Souboj o titul krále CZ Dabing",
+    "len": 1412,
+    "ok": false
+   },
+   {
+    "n": "Big Time Rush S02E18 - Big Time rozchod CZ Titulky",
+    "len": 1413,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E03 CZtit",
+    "len": 2559,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E02 CZtit",
+    "len": 2488,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E01 CZtit",
+    "len": 2548,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E05 CZtit",
+    "len": 2521,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E08 CZtit",
+    "len": 2546,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E07 CZtit",
+    "len": 2543,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E04 CZtit",
+    "len": 2561,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E06 CZtit",
+    "len": 2519,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E09 CZtit",
+    "len": 2531,
+    "ok": false
+   },
+   {
+    "n": "Rush S01E10 CZtit",
+    "len": 2579,
+    "ok": false
+   },
+   {
+    "n": "Rush a vánoční ruch romantická komedie 2019.1080p.x264.s.Cztitulky.STEN.ok",
+    "len": 5668,
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E06.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E06.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Batman.The.Dark.Knight.Returns.Part.2.2013.720p.BluRay.HUN.ENG.x264.easyNFO.mkv",
+    "ok": false
+   },
+   {
+    "n": "G.I.Joe.2013.READNFO.HDCam.Xvid.HUNSUB-crtv.avi",
+    "ok": false
+   },
+   {
+    "n": "hl 2013-04-05 16-42-48-221.avi",
+    "ok": false
+   },
+   {
+    "n": "The Haunting in Connecticut 2 Ghosts of Georgia 2013 720p BRRip x264-PLAYNOW.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spartakus - Válka zatracených 1 díl (2013).avi",
+    "ok": false
+   },
+   {
+    "n": "Spartakus - Válka zatracených 2 díl (2013).mpg",
+    "ok": false
+   },
+   {
+    "n": "Batman.The.Dark.Knight.Returns.Part.2.2013.1080p.BluRay.x264.anoXmous.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pawn.2013.720p.BRRip.x264.AAC-PRiSTiNE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spartakus - Válka zatracených 6 díl (2013).mkv",
+    "ok": false
+   },
+   {
+    "n": "Superman.Unbound.2013.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Hardwell live at Ultra Music Festival 2013 - FULL HD Broadcast by UMF.TV.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hardwell live at Ultra Music Festival 2013 - FULL HD Broadcast by UMF.TV.avi",
+    "ok": false
+   },
+   {
+    "n": "Assassins.Run.2013.DVDRip.XviD.AC3-NYDIC.avi",
+    "ok": false
+   },
+   {
+    "n": "Lovci gangstrov-CZ dab.2013.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Makeover.2013.DTV.AVC.Hun-TBX.avi",
+    "ok": false
+   },
+   {
+    "n": "Spartakus - Válka zatracených 7 díl (2013).mpg",
+    "ok": false
+   },
+   {
+    "n": "Oktoberfest-avi.cz.-dabling.super-komedie_CZ_NOVINKA_2013.avi",
+    "ok": false
+   },
+   {
+    "n": "Coffin.Baby.2013.DVDRiP.Xvid.HunSub-TutiMozi.avi",
+    "ok": false
+   },
+   {
+    "n": "Mickey Tě baví! (Have a Laugh) (Mickey's Rival) - short version.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E09.720p.HDTV.X264-DIMENSION.mkv",
+    "ok": false
+   },
+   {
+    "n": "A Good Day to Die Hard 2013 HDRip Dual Audio Eng-Hindi(camp Audio)-Oyemaza.com.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zasilka-The Package 2013 BDrip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "A.nagy.Gatsby.2013.CAM.XviD.MD.HUN.RNI-muxuj.avi",
+    "ok": false
+   },
+   {
+    "n": "Snitch.2013.720p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Změna k lepšímu Makeover 2013.avi",
+    "ok": false
+   },
+   {
+    "n": "2013 VÍDEO MIX HD ELECTRÓNICA,DANCE,POP,DJ FANKEE & ONLIVE MUSIC.MP4",
+    "ok": false
+   },
+   {
+    "n": "One Direction - Take Me Home Tour - Live at the O₂ 2013 - Full Concert (SoundFrost_WRp8nLap6-c_1369063245).mp4",
+    "ok": false
+   },
+   {
+    "n": "TPB-AFK-The-Pirate-Bay-Away-From-Keyboard-(2013).avi",
+    "ok": false
+   },
+   {
+    "n": "Smrtonosná past Opět v akci (2013).mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.2013.S01E10.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Zasilka CZ-dabing (2013) NOVINKA.avi",
+    "ok": false
+   },
+   {
+    "n": "Ironman-3.2013.CZ-dabing--.avi",
+    "ok": false
+   },
+   {
+    "n": "Zásilka - The Package (2013.BRRip.CZ).avi",
+    "ok": false
+   },
+   {
+    "n": "jack.the.giant.slayer.2013.brrip.xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Commando.(2013).DvdRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "#Rivalové (2013) CZ DABING (SUPER)#",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING fertrag",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DABING hertrag",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalové 2013 CZ DAB GO",
+    "len": 7362,
+    "ok": true
+   },
+   {
+    "n": "Rivalove (2013) CZ DABING T.O.P-M-",
+    "len": 7362,
+    "ok": true
+   }
+  ],
+  "at": "2026-11-01T19:02:27.598Z"
  }
 ]

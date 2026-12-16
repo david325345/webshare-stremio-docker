@@ -16,11 +16,11 @@ const {
     who, userKey, WsError, wsLogin, withToken, wsFileLink, wsUserData, hsSearch,
     hsDetail, convHeight, hsMeta, csfdToInfo, needsCzName, withCsfdCzName, seasonBase, seasonBaseNames, longCut,
     buildPlan, buildQueries, judgeFile, filterFiles, olderSameFromReasons, newerSameFromReasons, describe, rankFiles, durationMismatch,
-    durationFilter, rescueOlderSeries, expandHellspy, handleStream, handleCatalog, handleCatalogHs, handleMeta, md5crypt,
+    durationFilter, rescueOlderSeries, rescueFiles, expandHellspy, handleStream, handleCatalog, handleCatalogHs, handleMeta, md5crypt,
     dbg, hsDown, hasFs, fsLogin, FsError, fsPlayLink, handleCatalogFs, fsDown
 } = E;
 
-const VERSION = '8.23.0';
+const VERSION = '8.24.0';
 const PORT = process.env.PORT || 7000;
 const APP_URL = (process.env.APP_URL || '').replace(/\/+$/, '');
 
@@ -538,5 +538,5 @@ if (require.main === module) {
 
 module.exports = {
     csfdToInfo,
-    seasonBase, seasonBaseNames, longCut, durationFilter, needsCzName, withCsfdCzName, olderSameFromReasons, newerSameFromReasons, rescueOlderSeries, app, hsSearch, hsDetail, hsMeta, describe, expandHellspy, buildPlan, buildQueries, filterFiles, judgeFile, rankFiles, durationMismatch, decodeConfig, maskConfigInUrl, md5crypt,
+    seasonBase, seasonBaseNames, longCut, durationFilter, needsCzName, withCsfdCzName, olderSameFromReasons, newerSameFromReasons, rescueOlderSeries, rescueFiles, app, hsSearch, hsDetail, hsMeta, describe, expandHellspy, buildPlan, buildQueries, filterFiles, judgeFile, rankFiles, durationMismatch, decodeConfig, maskConfigInUrl, md5crypt,
     buildManifest };

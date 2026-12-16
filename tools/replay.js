@@ -55,9 +55,11 @@ for (const r of byId.values()) {
     const all = r.files.map((f, i) => ({ f: { name: f.n, ident: i, hs: f.src === 'hs', fs: f.src === 'fs' }, info: f.len ? { len: f.len } : null, why: js[i].reason }));
     const items = all.filter((_, i) => js[i].ok);
     // vrácené soubory bez roku (starší stejnojmenný seriál) podle délky
-    const rescued = S.rescueOlderSeries ? S.rescueOlderSeries(p2, items, all.filter((it, i) => !js[i].ok && it.info)) : [];
+    const rej = all.filter((it, i) => !js[i].ok && it.info);
+    const rescue = S.rescueFiles || S.rescueOlderSeries;
+    const rescued = rescue ? rescue(p2, items, rej) : [];
     for (const it of rescued) { js[it.f.ident] = { ok: true, reason: it.why }; items.push(it); }
-    const bad = S.durationFilter ? S.durationFilter(p2, items, at)
+    const bad = S.durationFilter ? S.durationFilter(p2, items, at, rej.filter(it => !rescued.some(x => x.f.ident === it.f.ident)))
       : new Map(items.filter(it => it.info && S.durationMismatch && S.durationMismatch(p2, it)).map(it => [it.f.ident, S.durationMismatch(p2, it)]));
     return js.map((j, i) => j.ok && bad.has(i) ? { ok: false, reason: bad.get(i) } : j);
   };

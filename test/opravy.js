@@ -377,4 +377,64 @@ no(frierenE1, 'Sousou no Frieren - 01 CZ(1).WYZ4XIML.mkv.part', 'nepřehratelný
 no(named('movie', [['Deadpool']], { year: 2016 }), 'Deadpool-2016-CZ-tit.-by-Slanec.avi.crdownload', 'nepřehratelný soubor');
 no(named('movie', [['Deadpool']], { year: 2016 }), 'Deadpool.2016.avi.0y1uz05.partial', 'nepřehratelný soubor');
 
+// ── report 2026-12-16 ──
+const lenItems = (list, prefix) => list.map(([name, len], i) => ({ f: { ident: `${prefix}${i}`, name }, info: len ? { len } : null }));
+// 1) dlouhý název seriálu s jedním jiným slovem a s přesně naším rokem
+const ww2 = named('series', [['Nejdůležitější okamžiky 2. světové války v barvě'], ['Greatest Events of WWII in Colour']], { year: 2019, season: 1, episode: 1 });
+assert.strictEqual(S.judgeFile({ name: 'Nejdůležitější události 2. světové války v barvě E01 - Blitzkrieg (2019) (CZ, EN, CZ Sub, DVB 1080i).mkv' }, ww2).reason,
+    'dlouhý název, jedno jiné slovo');
+no(ww2, 'Nejdůležitější události 2. světové války v barvě E02 - Bitva o Británii (2019).mkv');            // jiný díl
+no(ww2, 'Nejdůležitější události 2. světové války v barvě E01 - Blitzkrieg (2020).mkv', 'název nesedí');   // jiný rok
+no(ww2, 'Nejdůležitější události 2. světové války v barvě E01 - Blitzkrieg.mkv', 'název nesedí');          // bez roku
+no(ww2, 'Nejdůležitější události 3. světové války v barvě E01 (2019).mkv', 'název nesedí');                // dvě jiná slova
+
+// 2) seriál bez délky dílu z TMDB: soubor nad 120 min je film
+const hpSeries = named('series', [['Harry Potter'], ['Harry Potter a Kámen mudrců']], { year: 2026, season: 1, episode: 1 });
+const hpItems = lenItems([
+    ['Harry Potter 1 CZ Dabing 4K HD  Luky', 9141], ['Harry Potter a Kámen mudrců (2026) S01E01', 3659],
+    ['Icons꞉ Harry Potter S01E01.mkv', 2558], ['Harry Potter S01E01-03 2026 CZ', 9000], ['Harry Potter S01E01 2026', null]
+], 'hp');
+assert.deepStrictEqual([...S.durationFilter(hpSeries, hpItems).keys()], ['hp0']);
+assert.deepStrictEqual([...S.durationFilter({ ...hpSeries, epRuntime: 60 }, hpItems.slice(0, 1)).keys()], ['hp0'], 's délkou dílu jako dřív');
+
+// 3) cizí seriál stejné délky: aspoň 3 soubory téhož dílu pod cizím názvem se stejnou délkou + 3 správné
+const cia = named('series', [['CIA']], { year: 2026, season: 1, episode: 1, epRuntime: 43 });
+const ciaOk = lenItems([['CIA S01E01 - 1. epizoda CZ Dabing', 5510], ['CIA.2026.S01E01.1080p.WEB.h264-ETHEL.mkv', 2581],
+    ['CIA 2026 S01E01 720p WEB H264-JFF.mkv', 2581], ['CIA.S01E01.720p.HDTV.x264-SYNCOPY.mkv', 2567], ['CIA S01E01-02 CZ', 5162]], 'c');
+const ciaRej = lenItems([['V síti CIA S01E01 - 1. epizoda CZ Dabing', 5510], ['V síti CIA - S1E1 The Company: Part 1 CS', 5510],
+    ['V síti CIA - The Company S01E01 (2007) 720p CZ Dabing', 5511]], 'r').map(it => ({ ...it, why: 'název nesedí' }));
+assert.deepStrictEqual([...S.durationFilter(cia, ciaOk, new Date(), ciaRej).keys()], ['c0']);
+assert.deepStrictEqual([...S.durationFilter(cia, ciaOk, new Date(), ciaRej.slice(0, 2)).keys()], [], 'jen 2 cizí → nic');
+assert.deepStrictEqual([...S.durationFilter(cia, ciaOk.slice(0, 3), new Date(), ciaRej).keys()], [], 'jen 2 správné → nic');
+
+// 4) podpis uploadera při starším jmenovci: ±0,5 % na některou z aspoň 3 našich kopií s rokem
+const re26 = named('movie', [['Resident Evil']], { year: 2026, runtime: 94, olderSame: 40 });
+const reItems = lenItems([['Resident Evil 2026 1080p.mkv', 5630], ['Resident.Evil.2026.CZ.mkv', 5631], ['Resident Evil (2026) CZ dabing', 5629],
+    ['Resident Evil.Retribution..avi', 5760], ['Resident Evil Rozklad.avi', 5530], ['Resident Evil Luky.avi', 5632]], 're')
+    .map(it => ({ ...it, why: /2026/.test(it.f.name) ? 'název' : 'podpis uploadera za názvem' }));
+assert.deepStrictEqual([...S.durationFilter(re26, reItems).keys()].sort(), ['re3', 're4']);
+assert.deepStrictEqual([...S.durationFilter({ ...re26, olderSame: 0 }, reItems).keys()].sort(), [], 'bez staršího jmenovce ±3 % na TMDB');
+
+// 5) film „jiný podtitul“ s přesně naším rokem a délkou se vrátí; koncert ne
+const kral = named('movie', [['Král Šumavy'], ['The King of Šumava']], { year: 1959, runtime: 89 });
+const kralRej = lenItems([['The King of Šumava - Smugglers of Death (1959) CZ Dabing', 5377], ['The King of Šumava - Smugglers of Death (1958)', 5377],
+    ['The King of Šumava - Smugglers of Death (1959) CZ', 5800], ['The King of Šumava - Live Tour (1959)', 5377]], 'k')
+    .map(it => ({ ...it, why: S.judgeFile(it.f, kral).reason }));
+assert.strictEqual(kralRej[0].why, 'jiný podtitul');
+assert.deepStrictEqual(S.rescueFiles(kral, [], kralRej).map(it => it.f.ident), ['k0']);
+// aspoň 2 přijaté kopie s délkou → ±0,2 % i na některou z nich
+const kralOk = lenItems([['Král Šumavy (1959).avi', 5340], ['Král Šumavy 1959 CZ.mkv', 5341]], 'ko');
+assert.deepStrictEqual(S.rescueFiles(kral, kralOk, kralRej), []);
+assert.deepStrictEqual(S.rescueFiles({ ...kral, coll: { i: 1, n: 2 } }, [], kralRej), [], 'film z kolekce ne');
+const rivals = named('movie', [['Rivalové'], ['Rush']], { year: 2013, runtime: 123 });
+const rush = lenItems([['Rush - Clockwork Angels Tour 2013 (CZdab)', 7380]], 'ru').map(it => ({ ...it, why: S.judgeFile(it.f, rivals).reason }));
+assert.deepStrictEqual(S.rescueFiles(rivals, [], rush), [], 'koncert se nevrací');
+
+// 6) rozlišení a číslo kopie v závorce se nepočítají jako čísla dílů
+const beast = named('movie', [['V srdci divočiny'], ['Heart of the Beast']], { year: 2026, runtime: 105 });
+const beastItems = lenItems([['Heart of the Beast 720.mkv', null], ['Heart of the Beast 26 - 4K - 2.0CZ.mkv', null], ['V srdci divočiny (1)', null]], 'hb');
+assert.deepStrictEqual([...S.durationFilter(beast, beastItems).keys()], []);
+const deathNote = named('movie', [['The Death Note']], { year: 2017, runtime: 100 });
+assert.deepStrictEqual([...S.durationFilter(deathNote, lenItems([['Death Note - 01.avi', null], ['Death Note - 02.avi', null], ['Death Note - 16.avi', null]], 'dn')).keys()].length, 3);
+
 console.log('opravy: ✓');

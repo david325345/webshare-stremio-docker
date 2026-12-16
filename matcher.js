@@ -556,6 +556,24 @@ function initialsOther(rest, shortName, fullName) {
     return !ini.startsWith(rest.slice(0, k).join(''));
 }
 
+// Dlouhý název (6+ významných slov) na začátku souboru s právě jedním jiným slovem (4+ písmena, ne číslo, i v našem
+// názvu) → náš název s tím slovem, jinak null ("Nejdůležitější události 2. světové války v barvě E01 …"
+// × Nejdůležitější okamžiky 2. světové války v barvě)
+function oneWordOff(fileName, name) {
+    const nt = tokens(name).filter(t => !STOPWORDS.has(t));
+    if (nt.length < 6) return null;
+    const ft = fileTokens(fileName).filter(t => !STOPWORDS.has(t));
+    if (ft.length < nt.length) return null;
+    let diff = -1;
+    for (let i = 0; i < nt.length; i++) {
+        if (ft[i] === nt[i]) continue;
+        if (diff !== -1 || !/^[a-z]{4,}$/.test(ft[i]) || !/^[a-z]{4,}$/.test(nt[i])) return null;
+        diff = i;
+    }
+    if (diff === -1) return null;
+    return tokens(name).map(t => (t === nt[diff] ? ft[diff] : t)).join(' ');
+}
+
 // Slovo před „of (the) <název>“ ("The Trial of the Incredible Hulk" → 'trial'); prochází všechny výskyty názvu
 function wordBeforeOf(fileName, name) {
     const all = fileTokens(fileName), nAll = tokens(name);
@@ -797,7 +815,7 @@ function repairAbsolute(raw, names, eps) {
 
 module.exports = {
     repairName, episodeTitleYears, partNumber, partNumberInfo, nameNumbers, hasPartNumber,
-    spinoffAbbrev, rawTokens, wordBeforeOf, tokenSeps, unescapePct,
+    spinoffAbbrev, rawTokens, wordBeforeOf, tokenSeps, unescapePct, oneWordOff,
     stripLeadingGroups, subtitleNoise,
     isNonVideo, afterName, sequelSeason, shortNameIsNoise, subTitle,
     normalize, tokens, nameTokens, queryText, isLatin, shortTitle,

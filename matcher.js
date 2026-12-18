@@ -207,18 +207,24 @@ function titleMatches(fileName, name, others, year, maxYear = year ? year + 1 : 
         const h = afterName(raw.slice(m.index + m[0].length), name);
         if (h && h.start === 0) return true;
     }
-    // před názvem jiný náš název (CZ "Válka ve Vietnamu The Vietnam War")
+    // před názvem jiný náš název (CZ "Válka ve Vietnamu The Vietnam War") – ne když mezi ním a značkou dílu stojí
+    // cizí slovo: náš název je pak až název dílu jiného seriálu ("2 světová válka Ženy v první linii S01E01 Za
+    // nepřátelskou linií" × Druhá světová válka: Za nepřátelskou linií); bez značky dílu beze změny
     const pre = prefix.join(' ');
+    const ours = new Set((others || []).flatMap(o => nameTokens(o || '')));
     return (others || []).some(o => {
         if (!o || o === name) return false;
         const h = afterName(pre, o);
-        return !!h && h.start === 0;
+        if (!h || h.start !== 0) return false;
+        const mi = h.rest.findIndex(t => /^(s\d{1,2}e\d{1,4}|\d{1,2}x\d{1,4})$/.test(t));
+        return !(mi > 0 && h.rest.slice(0, mi).some(t => !PREFIX_OK.test(t) && !ROMAN_ANY.test(t) && !PREFIX_NOISE.has(t) && !ours.has(t)));
     });
 }
 // předložky na začátku názvu ("Na doživotí", "Na útěku", "Z pekla") – samotné "k" ne ("K-pop …")
 const PREPOSITIONS = new Set('na v ve z ze za do po o u ke s se od pro pod nad pred'.split(' '));
-// slova před názvem, která se nepočítají (poznámky uploaderů, přípona kanálu): "Novinka_fv_…", "Horror MKV-…"
-const PREFIX_NOISE = new Set(['novinka', 'novinky', 'fv', 'mkv', 'avi', 'mp4']);
+// slova před názvem, která se nepočítají (poznámky uploaderů, přípona kanálu, jazykové značky): "Novinka_fv_…",
+// "Horror MKV-…", "tit.cz Nedokonalé ženy_S01E01", "[HorribleSubs] CZ(SK) Tensei Shitara Slime Datta Ken - 01"
+const PREFIX_NOISE = new Set(['novinka', 'novinky', 'fv', 'mkv', 'avi', 'mp4', 'tit', 'titulky', 'cz', 'sk', 'dabing', 'dab']);
 // slova, která smí stát před názvem: číslo, značka dílu, rok, římská číslice
 const PREFIX_OK = /^(\d{1,4}|s\d{1,2}(e\d{1,4})?|e\d{1,4}|ep\d{0,4}|\d{1,2}x\d{1,4})$/;
 const ROMAN_ANY = /^(i{1,3}|iv|v|vi{1,3}|ix|x)$/;

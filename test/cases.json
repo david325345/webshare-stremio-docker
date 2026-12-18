@@ -129753,5 +129753,3279 @@
    }
   ],
   "at": "2026-11-01T19:02:27.598Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt50986405:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Druhá světová válka: Za nepřátelskou linií",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "World War II: Behind Enemy Lines",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Druhá světová válka",
+     "kind": "franchise",
+     "short": true,
+     "full": "Druhá světová válka: Za nepřátelskou linií"
+    },
+    {
+     "text": "Za nepřátelskou linií",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "World War II",
+     "kind": "franchise",
+     "short": true,
+     "full": "World War II: Behind Enemy Lines"
+    },
+    {
+     "text": "Behind Enemy Lines",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "2",
+    "svetova",
+    "valka",
+    "za",
+    "nepratelskou",
+    "linii",
+    "world",
+    "war",
+    "behind",
+    "enemy",
+    "lines"
+   ],
+   "year": 2026,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 44
+  },
+  "files": [
+   {
+    "n": "Druhá světová válka z dronu s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka peklo v hlubinách s01e01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka Na fronte  S01E01 CZ (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka Na fronte S01E01 World War II From the Frontlines 2023 CZ dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách_ Cesta k vítězství_S01E01_Dunkerk.mp4",
+    "ok": false
+   },
+   {
+    "n": "S01E01 Mračna se stahují - Druhá světová válka, Cena říše (CZ+EN, 720p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka- Peklo v hlubinách 1x01 Vlčí smečka -.avi",
+    "ok": false
+   },
+   {
+    "n": "Geografie bojišť - Druhá světová válka 2026 S01E01 Západní Evropa (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 2 - Blesková válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 11 - Válka o ostrovy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (2) Podivná válka.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (3) Blesková válka.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě 02 Blesková válka CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě 11 Ostrovní válka CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "04. Spravedliva valka (1939-1945 Druhá světová válka).avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (2) Podivná válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (3) Blesková válka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (2) Podivná válka.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (3) Blesková válka.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve - World War II in Colour (2009)(CZ)(EN)(BRRip)(1080p) 11 Válka o ostrovy.mkv",
+    "ok": false
+   },
+   {
+    "n": "druha-svetova-valka-v-barve-11-ostrovni-valka.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka-Válka v Atlantiku Válečný.avi",
+    "ok": false
+   },
+   {
+    "n": "S01E02 Podivná válka - Druhá světová válka, Cena říše (zvuk CZ+EN, 720p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Geografie bojišť - Druhá světová válka 2026 S01E04 Válka v tichomoří (H264-CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 1 - Přicházející bouře.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 3 - Šach Británii.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 6 - Středomoří a Severní Afrika.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 7 - Bod obratu.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 10 - Kruh se uzavírá.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě - díl 13 - Vítězství v Tichomoří.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve 04 Hitlerova invaze na Východ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Druhá.světová.válka.Amerika.vrací.úder.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá.světová.válka.Rozhodující.střetnutí.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá.světová.válka.Vlčí.smečka.avi",
+    "ok": false
+   },
+   {
+    "n": "100 - Druhá světová válka.avi",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E03.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E04.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E06.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E07.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E08.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E09.mkv",
+    "ok": false
+   },
+   {
+    "n": "world.war.ii.behind.enemy.lines.s01e01.1080p.web.h264-thegame.mkv",
+    "len": 2651,
+    "ok": true
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "len": 2651,
+    "ok": true
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "len": 2651,
+    "ok": true
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E01.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": true
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.2026.S01E01.720p.NF.WEB-DL.H264_New-Team_il68k.mkv",
+    "len": 2652,
+    "ok": true
+   },
+   {
+    "n": "world.war.ii.behind.enemy.lines.s01e02.1080p.web.h264-thegame[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E04.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E02.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E04.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.S01E02.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.2026.S01E04.720p.NF.WEB-DL.H264_New-Team_il68k.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.2026.S01E03.720p.NF.WEB-DL.H264_New-Team_il68k.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.Behind.Enemy.Lines.2026.S01E02.720p.NF.WEB-DL.H264_New-Team_il68k.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.From.the.Frontlines.S01E01.480p.x264-RUBiK.mkv",
+    "ok": false
+   },
+   {
+    "n": "World War II From the Frontlines S01E01 The Master Race.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.1080p.WEB.h264-TRB.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "World.War.II.with.Tom.Hanks.S01E01.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "ZA-NEPRATELSKOU-LINII-3---CZ-dabing-dvdrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Za nepratelskou linii 2 Osa zla.avi",
+    "ok": false
+   },
+   {
+    "n": "Za nepřátelskou linií 3.avi",
+    "ok": false
+   },
+   {
+    "n": "ZA NEPŘÁTELSKOU LINIÍ - 1.avi",
+    "len": 6088,
+    "ok": false
+   },
+   {
+    "n": "ZA NEPŘÁTELSKOU LINIÍ - 2.avi",
+    "ok": false
+   },
+   {
+    "n": "ZA NEPŘÁTELSKOU LINIÍ - 3.avi",
+    "ok": false
+   },
+   {
+    "n": "Za nepratelskou linii 3 - Kolumbie.avi",
+    "ok": false
+   },
+   {
+    "n": "Za nepratelskou linii, 2001 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Seal Team 8 Za nepratelskou linii Seal Team Eight Behind Enemy Lines 2015 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Za nepřátelskou linii 1 cz.avi",
+    "len": 6088,
+    "ok": false
+   },
+   {
+    "n": "Za nepřátelskou linii 3 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Za-nepratelskou-linii-2---Osa-zla-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E10.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E11.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E13.mkv",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (1) Mračna se stahují.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (4) Bez pomoci.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (5) Operace Barbarossa.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (6) Potupné datum.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (7) Bod zlomu.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (8) Konec začátku.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (9) Začátek konce.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (11) V osidlech pekla.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (12) Bezpodmínečná kapitulace.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Cena říše (13) Tisíc sluncí.avi",
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách - Cesta k vítězství S01E01 CZtitulky",
+    "len": 3136,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka Na frontě S01E01 CZ",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě S01E01 - 1. epizoda CZ Dabing",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka: Na frontě - S1E1 EN",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě S01E01 - 1. epizoda SD CZ Dabing",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách: Cesta k vítězství S01E01 - Dunkerk CZ Titulky",
+    "len": 3136,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka: Peklo v hlubinách - S1E1 America Fights Back CS",
+    "len": 2534,
+    "ok": false
+   },
+   {
+    "n": "P.F. TV Dok-Druhá světová válka- Peklo v hlubinách 1x01 Vlčí smečka -",
+    "len": 2642,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě s01e01.mkv",
+    "len": 3074,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka_ Na frontě_S01E01_Nadřazená rasa",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka- Peklo v hlubinách 1x01 Vlčí smečka -",
+    "len": 2642,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka Na frontě S01E01 1080p CZ",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E01",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka - Na frontě - S01E01 - Nadřazená rasa  .mkv",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka - bitva o Evropu S01E01 - Den D (2019) dokumentární historický válečný czdab",
+    "len": 3119,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvách: Cesta k vítězství - S1E1 EN",
+    "len": 3130,
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka - Na fronte S01E01 CZdab",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druha svetova valka v barve  S01E01.mkv",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka - Na frontě S01E01 - Nadřazená rasa (2023) dokumentární historický válečný czdab",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka: Cena říše - S1E1 CS",
+    "len": 2971,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka v barvě s01e01",
+    "len": 3074,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka: Na frontě S01E01 - Nadřazená rasa CZ Dabing",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka: Peklo v hlubinách S01E01 - CZ",
+    "len": 2534,
+    "ok": false
+   },
+   {
+    "n": "Druhá světová válka: Na frontě S01E01 - Nadřazená rasa 1080p CZ Dabing",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "World War II: The Price of Empire 1x1",
+    "len": 2971,
+    "ok": false
+   },
+   {
+    "n": "World War II- From the Frontlines S01E01",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E01 The Beginning 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "len": 2569,
+    "ok": false
+   },
+   {
+    "n": "World War II with Tom Hanks S01E01 The Beginning 1080p AMZN WEB-DL DD 5 1 H 264-playWEB",
+    "len": 2569,
+    "ok": false
+   },
+   {
+    "n": "World War II in Colour S01E01 The Gathering Storm SD CZ Dabing",
+    "len": 3073,
+    "ok": false
+   },
+   {
+    "n": "Secret Weapons Of World War II S01E01",
+    "len": 3000,
+    "ok": false
+   },
+   {
+    "n": "World.War.II-From.the.Frontlines.S1.E1.The Master Race (by_UgarE)",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "World War II: From the Frontlines S01E01 The Master Race 1080p CZ Dabing",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "Secret Weapons of World War II S01E01 Guns 1080p CZ Dabing",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "World.War.II-From.the.Frontlines.S1.E1.The Master Race",
+    "len": 2836,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E01 Zlomové události - Blitzkrieg (H264-CZ).mp4",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka z výšky 2022 S01E01 Vstříc dni D (H264-CZ)",
+    "len": 2640,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka Ženy v první linii S01E01 Za nepřátelskou linií",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka z dronu S01E01 Bitva v Ardenách",
+    "len": 2643,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka - ženy v první linii S01E01 CZdab",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese 1080p CZ Dabing.mp4",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - Bitvy o Evropu 2019 S01E01 Den D (H264-CZ)",
+    "len": 3119,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka Ženy v první linii S01E01 Za nepřátelskou linií  1080p  .ts",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě 2019 S01E01 Zlomové události - Blitzkrieg (H264-CZ)",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka z výšky 2022 S01E01 Vstříc dni D (H264-CZ).mp4",
+    "len": 2640,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka - Peklo na zemi S01E01 Jsme ve válce",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "2. světová válka: Ženy v první linii S01E01 - 1. epizoda 1080p CZ Dabing",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě S01E01 Zlomové události - Blitzkrieg",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka - Ženy v první linii S01E01 (2023) dokumentární historický czdab.mp4",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "2. světová válka: Ženy v první linii S01E01 - 1. epizoda CZ Dabing",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka v barvě S01E01 Zlomové události",
+    "len": 2999,
+    "ok": false
+   },
+   {
+    "n": "2.světová válka - cesta k vítězství S01E01 CZdab",
+    "len": 3093,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka Ženy v první linii S01E01 CZ",
+    "len": 2800,
+    "ok": false
+   },
+   {
+    "n": "Apokalypsa: 2. světová válka S01E01 - Agrese 1080p CZ Dabing",
+    "len": 3122,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka z výšky 2022 S01E01 Vstříc dni D .mp4",
+    "len": 2640,
+    "ok": false
+   },
+   {
+    "n": "2. světová válka: Ztracené filmy S01E01 - 1. epizoda SD CZ Dabing",
+    "len": 2671,
+    "ok": false
+   },
+   {
+    "n": "2 světová válka z výšky S01E01 Vstříc dni D",
+    "len": 2640,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-16T10:25:33.942Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt31937954:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Nedokonalé ženy",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Imperfect Women",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "nedokonale",
+    "zeny",
+    "imperfect",
+    "women"
+   ],
+   "year": 2026,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 48
+  },
+  "files": [
+   {
+    "n": "Imperfect.Women.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.WEB-DLRip.x264.seleZen.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.WEB-DL.1080p.LE-Production.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women S01E01 Eleanor 1080p WEBRip 10bit DDP5 1 HEVC-d3g.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.MULTi.VFF.1080p.WEB.AC3.5.1.H264-TFA.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.WEB-DLRip-AVC.x264.seleZen.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.1080p.HEVC.x265.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.720p.x264-FENiX.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.1080p.x265-ELiTE.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women (2026) - S01E01 - Eleanor (1080p ATVP WEB-DL x265 Celdra).mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E02.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E03.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women (2026) S01E03 720p hevc x265 [WD-13].mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.MULTI.1080p.WEB.H264-HiggsBoson.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.Nancy.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 1080p ATVP WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 720p ATVP WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.Nancy.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.Nancy.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos DV HDR10Plus H 265-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.Nancy.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 720p ATVP WEB-DL DDP5 1 Atmos H 264-FLUX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.1080p.WEB.h264-ETHEL.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.720p.x264-FENiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 1080p ATVP WEB-DL DDP5 1 Atmos H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.Nancy.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.1080p.x265-ELiTE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 1080p x265-ELiTE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 720p ATVP WEB-DL DDP5 1 Atmos H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 1080p ATVP WEB-DL DDP5 1 Atmos H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos H 265-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos DV HDR H 265-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos H 265-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos H 265-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 1080p ATVP WEB-DL DDP5 1 Atmos H 264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos DV HDR H 265-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E03.Monster.2160p.ATVP.WEB-DL.ITA.ENG.DD5.1.DV.HDR.H.265-G66.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos DV H 265-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 Nancy 2160p ATVP WEB-DL DDP5 1 Atmos DV H 265-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "imperfect.women.s01e04.720p.web.h264-sylix.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 2026 2160p ATVP WEB-DL DDP5 1 Atmos HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect Women S01E04 2026 2160p ATVP WEB-DL DDP5 1 Atmos DV H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.S01E04.Nancy.1080p.ATVP.WEB-DL.DDP5.1.ENG.Atmos.ITA.H265-TheBlackKing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Imperfect.Women.Le.mie.amiche.del.cuore.S01E04.Nancy.ITA.ENG.2160p.ATVP.WEB-DL.DD5.1.DV.HDR.H.265-MeM.GP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé.ženy.S01E01..4K.ENTit.CZ.Eleanor.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy_S01E01_Eleanor.mkv",
+    "len": 2871,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé.ženy.S01E02..4K.ENTit.CZ.Zamilovanost.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé.ženy.S01E03..4K.ENTit.CZ.Zrůda.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé.ženy.S01E04..4K.ENTit.CZ.Nancy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé.ženy.S01E05..4K.ENTit.CZ.Louise.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E02_Zamilovanost.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E03_Zrůda.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E04_Nancy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E05_Louise.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E06_Mary.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E07_Fabulace.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nedokonalé ženy_S01E08_Most.mkv",
+    "ok": false
+   },
+   {
+    "n": "Channel.Zero.S01E01. HD 1080p. - CZ titulky by HanzeST.avi",
+    "ok": false
+   },
+   {
+    "n": "Channel.Zero.S01E01 - CZ titulky by HanzeST.avi",
+    "ok": false
+   },
+   {
+    "n": "[Darker] Edens Zero S01E01 cz tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Re Zero s01e01 (Cz.tit).mp4",
+    "ok": false
+   },
+   {
+    "n": "Farmár hľadá ženu S01E01 SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Terminator.Zero.S01E01.GERMAN.DL.ANiME.720p.WEB.h264-SAUERKRAUT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Terminator Zero - S01E01 - Model 101.mkv",
+    "ok": false
+   },
+   {
+    "n": "Terminator.Zero.S01E01.1080p.cz tit..mkv",
+    "ok": false
+   },
+   {
+    "n": "Towards Zero S01E01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Terminator.Zero.S01E01.DUBBED.720p.NF.WEBRip.x264-GalaxyTV.mkv",
+    "ok": false
+   },
+   {
+    "n": "Malé ženy S01E01-03 2017 CZ dab 1080p - Epizoda 1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.480p.x264-mSD[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.1080p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.720p.HEVC.x265-MeGusta[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.1080p.WEB.h264-EDITH.mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.1080p.WEB.h264-EDITH[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.XviD-AFG[EZTVx.to].avi",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Black.Death.Patient.Zero.S01E01.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "4 Blocks Zero S01E01 Welcome to Germany 1080p AMZN WEB-DL DUAL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "4 Blocks Zero S01E01 Welcome to Germany 1080p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "4 Blocks Zero S01E01 Welcome to Germany 1080p AMZN WEB-DL DUAL DDP5 1 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "4.blocks.zero.s01e01.multi.1080p.web.h264-higgsboson.mkv",
+    "ok": false
+   },
+   {
+    "n": "4.blocks.zero.s01e01.1080p.web.h264-9minus5in.mkv",
+    "ok": false
+   },
+   {
+    "n": "4 Blocks Zero S01E01 Welcome to Germany REPACK 1080p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "4.Blocks.Zero.S01E01.Welcome.to.Germany.1080p.HMAX.WEB-DL.ENG.ITA.GER.DDP5.1.H265-TBK.mkv",
+    "ok": false
+   },
+   {
+    "n": "4 Blocks Zero S01E01 1080p DUAL HMAX WEB-DL x264 EAC3 5 1 - MiRA.mkv",
+    "ok": false
+   },
+   {
+    "n": "4 Blocks Zero S01E01 2160p DUAL HMAX WEB-DL x265 EAC3 5 1 - MiRA.mkv",
+    "ok": false
+   },
+   {
+    "n": "4.Blocks.Zero.S01e01.Vostfr.Amzn.Web-Dl.Ddp5.1.H264.mp4",
+    "ok": false
+   },
+   {
+    "n": "4.Blocks.Zero.S01e01.Amzn.Web-Dl.Ddp5.1.H264.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Judas] Shinja Zero - S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Terminator.Zero.S01E01.DUAL-AUDIO.JAP-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "tit.cz Nedokonalé ženy_S01E01_Eleanor",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy S01E01 - Eleanor CZ Dabing",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy S01E01 CZ Titulky 1080p FULL HD",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy_S01E01_Eleanor",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy S01E01 1080p CZtit",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy s01e01 CZ- Eleanor",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy S01E01 CZ Titulky.mkv",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Nedokonalé ženy - S1E1 Eleanor EN",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women (S01E01) CZ titulky",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women S01E01 CZ Titulky.mkv",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women S01E01 CZtit V OBRAZE 1080p",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women S01E01 CzTit",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women s01e01 CZ- Eleanor",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect.Women.S01E01.Eleanor.1080p.WEB-DL.DDP5.1.Atmos.H.264 CZ tit.mkv",
+    "len": 2870,
+    "ok": true
+   },
+   {
+    "n": "Imperfect Women - S1E1 EN",
+    "len": 2870,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-17T02:34:56.905Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 1,
+    "n": 2
+   },
+   "type": "movie",
+   "id": "tt2096673",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "V hlavě",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Inside Out",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Inside Out 3D",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "v",
+    "hlave",
+    "inside",
+    "out",
+    "3d"
+   ],
+   "year": 2015,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 95,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Inside Out (2015) [imdb-tt2096673][WEBDL-2160p][AC3 5.1][HDR][h265]-xh",
+    "len": 5691,
+    "ok": true
+   },
+   {
+    "n": "SKT_V hlave _ Inside Out (2015)(CZ) CSFD 81 720p",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "Oggy a Šváby - 173 - Inside out (by_UgarE)",
+    "len": 399,
+    "ok": false
+   },
+   {
+    "n": "Oggy a Šváby - 173 - Inside out",
+    "len": 399,
+    "ok": false
+   },
+   {
+    "n": "16. Inside Out",
+    "len": 399,
+    "ok": false
+   },
+   {
+    "n": "Culture Beat - Inside Out (Doug Laurent Euro Mix 2023),přes Covid - 19 a pořád.mp4",
+    "len": 262,
+    "ok": false
+   },
+   {
+    "n": "Phuture - Inside Out [1993]",
+    "len": 588,
+    "ok": false
+   },
+   {
+    "n": "The Chainsmokers - Inside Out (Not Your Dope x Spirix Remix) (Feat. Charlee)",
+    "len": 210,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 2 (2024) 1080p 5.1 CZ animovaný",
+    "len": 5780,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V Hlavě 2 (2026) CZ Dabing 2160p CHill",
+    "len": 5785,
+    "ok": false
+   },
+   {
+    "n": "V hlavě [2015]",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1   SiC",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 jed",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 mark",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 semtam",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 led",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "_V_hlavě_1",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 jentam",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1   PG",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 ded",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě zločince 2016 CZ (3GB)",
+    "len": 6814,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 matrag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 demon",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 mnemon",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 4K CZ",
+    "len": 5679,
+    "ok": true
+   },
+   {
+    "n": "V hlavě CZ",
+    "len": 5690,
+    "ok": true
+   },
+   {
+    "n": "V hlavě S01E01 - Ágnes 720p CZ Dabing.mkv",
+    "len": 3079,
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E06 - Ana 720p CZ Dabing.mkv",
+    "len": 3076,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 OGGY",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 T.O.P Movie",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 wertrag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 ROY",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 GO",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 fertrag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 jertrag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 Dop.",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 tetrag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V Hlavě (2015) 2160p 4K HDR10+ CZ Dabing",
+    "len": 5691,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 qertrag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1  T.O.P Movie",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V_hlavě_1_[CZ_Dabing]",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "#V_hlavě_2_(2024) 1080p 5.1 CZ",
+    "len": 5780,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 2015 CZ SK Dabing",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "[#] V hlavě 1 dastan (ck) [#]",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V.hlavě.1 ByDv",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 dardy_2",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V.hlavě.1 .By.mina",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 mag",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1 [CZ Dabing] T.O.P",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 (BOU)",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V.hlavě.1 KVALITNÍ",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V hlavě 1  (Top Movie)",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 [CZ Dabing]",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V-hlavě-1 [OK]",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V.hlavě.1(OKEJ)",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V-hlavě-1-[X]",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V.hlavě.1  JOKI",
+    "len": 5677,
+    "ok": false
+   },
+   {
+    "n": "V Hlave 2015 Cz dabing",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (2015) 1080p CZ Dabing",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 CZ dabing 1080p FHD",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 CZ dab",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 CZ dab 1080p",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě CZ (2015) 1080p",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 Animovaný Fantasy Dobrodružný Komedie Drama Rodinný Cz Sk dabing  T.O.P-M-",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 Animovaný Fantasy Dobrodružný Komedie Drama Rodinný Cz Sk dabing  T.O.P Movie",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V Hlave  2015 FHD 1080p CZ [1584]",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (-2015 Animovaný-Fantasy-Dobrodružný-Komedie-Drama-Rodinný) Cz-Sk dabing",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 Animovaný Fantasy Dobrodružný Komedie Drama Rodinný Cz Sk dabing",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (2015) CZ Dabing",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě [2015] byDejv",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (-2015 Animovaný-Fantasy-Dobrodružný-Komedie-Drama-Rodinný) Cz-Sk dabing (PVIO)",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "v-hlave-2015-animovany-fantasy-dobrodruzny-komedie-drama-rodinny-cz-sk-dabing",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (-2015 Animovaný-Fantasy-Dobrodružný-Komedie-Drama-Rodinný) Cz-Sk dabing.mp4",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V-Hlavě Inside-Out-CZ 2015",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015.avi",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 - 2015 (OOR)",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlave 1, CZ dabing (2015) Inside Out",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě -animovaná pohádka (2015) cz.dabing.avi",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě -animovaná pohádka (2015) cz.dabing",
+    "len": 5689,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (2015)",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě - 2015 CS",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě - 2015 SK",
+    "len": 5677,
+    "ok": true
+   },
+   {
+    "n": "V hlavě - 2015 EN",
+    "len": 5162,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 1 (2015)",
+    "len": 5680,
+    "ok": true
+   },
+   {
+    "n": "Strepy-v-hlave-CZ-dabing-2015",
+    "len": 5280,
+    "ok": false
+   },
+   {
+    "n": "Hřebík v hlavě - 2015 EN",
+    "len": 6041,
+    "ok": false
+   },
+   {
+    "n": "Hřebík v hlavě (2015) CZ",
+    "len": 6031,
+    "ok": false
+   },
+   {
+    "n": "V hlave (Inside Out 3D 2015) 1080p CZ EN H-SBS.mkv",
+    "len": 5691,
+    "ok": true
+   },
+   {
+    "n": "Angel-4x17_Inside-Out.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Unit.03x05.Inside.Out.avi",
+    "ok": false
+   },
+   {
+    "n": "Gun - Inside Out.mp4",
+    "len": 254,
+    "ok": false
+   },
+   {
+    "n": "06-Wearing the Inside Out.wma",
+    "ok": false
+   },
+   {
+    "n": "Brutální Nikita 2x17-Nákaza (Inside Out).avi",
+    "ok": false
+   },
+   {
+    "n": "Inside Out (2015).mp4",
+    "ok": true
+   },
+   {
+    "n": "Bon Jovi - Inside Out 2012 (2K).mp4",
+    "ok": false
+   },
+   {
+    "n": "inside out 3 rUnusualVideos.mp4",
+    "ok": false
+   },
+   {
+    "n": "Culture Beat - Inside Out (Doug Laurent Euro Mix 1995).mp4",
+    "ok": false
+   },
+   {
+    "n": "Inside Out (2015) 8.1 (Artard).mkv",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "Culture Beat - Inside Out (Official Video).mp4",
+    "len": 247,
+    "ok": false
+   },
+   {
+    "n": "Inside Out 2005 1080p AMZN WEB-DL DD5 1 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Inside Out 2015 1080p DSNP WEB-DL DDP5 1 H 265-HDSWEB.mkv",
+    "len": 5679,
+    "ok": true
+   },
+   {
+    "n": "Inside Out (2015) [CZ Dabing][WEBDL-2160p][AC3 5.1][HDR][h265]-xh.mkv",
+    "len": 5692,
+    "ok": true
+   },
+   {
+    "n": "Inside.Out.2015.BRRip.XviD.AC3-RiSiNG.avi",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "RoboCop (1998) - 26 - Inside Out.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Next Step S10E08 Inside Out 1080p CBC WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "CSI Miami S06E03 Inside Out 1080p BluRay x264-OFT.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě - Inside.Out.2015.1080p.BluRay.CZ.SK.DD.5.1.x264-MTK.mkv",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "CSI Miami S06E03 Inside Out 1080p AMZN WEB-DL DDP5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Inside Out (2015).mkv",
+    "len": 5679,
+    "ok": true
+   },
+   {
+    "n": "V hlave 1 [Inside Out 2015] (cz 1080p).mkv",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "Inside.Out.2011.1080p.BluRay.x264.AAC5.1-LAMA.mp4",
+    "ok": false
+   },
+   {
+    "n": "Inside.Out.2011.720p.BluRay.x264.AAC-[YTS.GG - YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "Inside.Out.2011.1080p.BluRay.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "Counterpart S02E01 Inside Out 1080p Webrip x265 EAC3 5.1 Goki [SEV].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokijske gangy (Inside Tokyo's Gangland) 2011.avi",
+    "ok": false
+   },
+   {
+    "n": "Giganti Patagonie 3D SBS(CZ-EN 2007) (1)-002.mkv",
+    "ok": false
+   },
+   {
+    "n": "the-devil-inside_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Silent-Hill-Revelation-3D---CZ-Titulky-(2012)-NOVINKA.avi",
+    "ok": false
+   },
+   {
+    "n": "On.The.Inside.2011.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Baby-'s Day Out_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "firefly.s01e08.out.of.gas.dvdrip.xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "Night of the Living Dead 3D- Re-Animation.2012.DvdRip.Xvid.hun-horhe.avi",
+    "ok": false
+   },
+   {
+    "n": "Hodně štěstí Charlie S01E10 Staré křivdy (Take Mel Out to the Ball Game).AVI",
+    "ok": false
+   },
+   {
+    "n": "3D-LG Cinema.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nanga.Parbat.3D.2010.1080p.BluRay.Half-OU.DTS.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S02E01 Nejsem v kapele, 1. část (I'm Out of the Band, part 1).AVI",
+    "ok": false
+   },
+   {
+    "n": "Farscape [2x09] - Out of Their Minds.avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy 1x11 Out Of Mind, Out Of Sight.avi",
+    "ok": false
+   },
+   {
+    "n": "pirana 3D - Horor-komedie 2010.avi",
+    "ok": false
+   },
+   {
+    "n": "StreetDance 3D 2010-dabing-tanecni-komedie-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "3D--John-Carter-Mezi-dvěma-světy---cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mickey Tě baví! (Have a Laugh) (Out of Scale) - short version.avi",
+    "ok": false
+   },
+   {
+    "n": "Mickey Tě baví! (Have a Laugh) (Mr. Duck Steps Out) - short version.avi",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci-z-Waverly-Place-S03E18-Táta-brouk-(Dad_'s-Buggin_'-Out).AVI",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci-z-Waverly-Place-S04E12-Zeke-se-to-dozví-(Zeke-Finds-Out).avi",
+    "ok": false
+   },
+   {
+    "n": "Seinfeld.S07E23.The.Wait.Out.DVDRip.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E03.Inside Track.720p.WEB-DL.DD5.1.H.264-TB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E05.Bail Out.720p.WEB-DL.DD5.1.H.264-TB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci z Waverly Place S03E19 Táta brouk (Dad's Buggin' Out).avi",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci z Waverly Place S04E12 Zeke se to dozví (Zeke Finds Out).avi",
+    "ok": false
+   },
+   {
+    "n": "V hlavě zločince (Criminal V hlavě zločince) - Criminal (2016) GB Mysteri Czdab DvdRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě zločince_bdrip_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "V hlavě.1080.CZ.AC3_5.1.mkv",
+    "len": 20871,
+    "ok": false
+   },
+   {
+    "n": "V Hlavě 2015.mkv",
+    "len": 5690,
+    "ok": true
+   },
+   {
+    "n": "V hlavě zločince 2016 CZ (3GB).mkv",
+    "ok": false
+   },
+   {
+    "n": "V-HLAVE.mkv",
+    "ok": true
+   },
+   {
+    "n": "V hlavě.mkv",
+    "ok": true
+   },
+   {
+    "n": "V hlavě (2015) 1080p FHD.mp4",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlave_2015.BDRip.x264.HD.AC3.CZ.dab.1500-BIGbob.mkv",
+    "len": 5690,
+    "ok": true
+   },
+   {
+    "n": "V hlavě zločince (Criminal)(2016) Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "V hlavě (-2015 Animovaný-Fantasy-Dobrodružný-Komedie-Drama-Rodinný-Bdrip.-1080p.) Cz-Sk dab..mkv",
+    "ok": true
+   },
+   {
+    "n": "V hlavě (-2015 Animovaný-Fantasy-Dobrodružný-Komedie-Drama-Rodinný-Bdrip.-1080p.) Cz-Sk dab..mp4",
+    "ok": true
+   },
+   {
+    "n": "V hlavě (-2015 Animovaný-Fantasy-Dobrodružný-Komedie-Drama-Rodinný-Bdrip.-1080p.) Cz-Sk dabing.mkv",
+    "ok": true
+   },
+   {
+    "n": "V hlavě - CZ dab.2015.mkv",
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 1080.p CZ Dab.mkv",
+    "ok": true
+   },
+   {
+    "n": "v-hlave-1-cz-sk.mkv",
+    "ok": true
+   },
+   {
+    "n": "V hlavě zločince (2016).avi",
+    "ok": false
+   },
+   {
+    "n": "V hlave zločince [CZ dabing, 2016] CRIMINAL [4K 2160p].mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě (2015) CZ-dabing.avi",
+    "ok": true
+   },
+   {
+    "n": "V Hlave  2015 FHD 1080p CZ [1584].mkv",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlavě (1080p HD).mp4",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlavě-animovaný rodinný film USA 2015 cz.avi",
+    "len": 5680,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 CZ FULLHD.mkv",
+    "len": 5691,
+    "ok": true
+   },
+   {
+    "n": "V hlavě.2015.CZ.EN.UHDR.2160p.mkv",
+    "len": 5681,
+    "ok": true
+   },
+   {
+    "n": "V hlave - Rileyno prvni rande [DVD bonus] (cz sk en 576p).mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě (2015) 1080p CZ .....286.....mkv",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlavě S1, E1.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S1, E2.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S1, E3.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S1, E4.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S1, E5.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S1, E6.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E01.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E02.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E03.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E04.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě S01E06.mkv",
+    "ok": false
+   },
+   {
+    "n": "V hlavě.mp4",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2015 CZ dab.mkv",
+    "len": 5690,
+    "ok": true
+   },
+   {
+    "n": "V hlavě zločince (2016) UHDR cz en.mkv",
+    "ok": false
+   },
+   {
+    "n": "V Hlavě.avi",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlavě  2015 CZ Dab. 480p.mp4",
+    "len": 5678,
+    "ok": true
+   },
+   {
+    "n": "V hlavě 2 2024 CZ Dab. 480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Doktor z hor - 2x05. Brouk v hlavě (DVDRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Děs v Hlavě Mindwarp 1080p x264 Cz dab 1992.mkv",
+    "ok": false
+   },
+   {
+    "n": "Střepy v Hlavě The Broken 1080p Bluray  x264 AC3 5.1 Cz dab 2008.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(01).2015-08-07.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(02).2015-08-09.00-25.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(03).2015-08-09.12-25.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(04).2015-08-11.01-20.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(05).2015-08-11.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(06).2015-08-12.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(07).2015-08-13.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(08).2015-08-14.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(09).2015-08-16.00-05.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(10).2015-08-17.03-20.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Universum:-Na-rieke-v-Írsku.2015-08-15.09-00.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(11).2015-08-17.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(12).2015-08-18.13-05-chyba-uvod.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(13).2015-08-19.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(14).2015-08-20.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Záchranári---pomoc-v-núdzi.2015-08-07.09-55.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Záchranári---pomoc-v-núdzi.2015-08-14.10-00.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Záchranári---pomoc-v-núdzi.2015-08-20.10-55.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Tridsaťdeväť-stupňov-v-tieni.2015-08-18.17-30.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Tridsaťdeväť-stupňov-v-tieni.2015-08-19.17-25.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Tridsaťdeväť-stupňov-v-tieni.2015-08-20.17-25.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Tridsaťdeväť-stupňov-v-tieni.2015-08-21.17-30.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Jánošíkove-dni-v-Terchovej-2015---Prechádzky-po-kraji.2015-08-23.14-55.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(16).2015-08-22.10-55.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(17).2015-08-23.12-35.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Záchranári---pomoc-v-núdzi.2015-08-27.10-30.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Záchranári---pomoc-v-núdzi.2015-08-28.09-55.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(20).2015-08-26.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(21).2015-08-27.13-05.mkv",
+    "ok": false
+   },
+   {
+    "n": "JOJ-Plus-Ničitelia-mýtov-V.-(22).2015-08-28.13-10.mkv",
+    "ok": false
+   },
+   {
+    "n": "STV2-Pamäť-v-kameni.2015-08-29.21-00.mkv",
+    "ok": false
+   },
+   {
+    "n": "A Royal Night Out_2015_h.titulky.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Kralovska.noc-A.Royal.Night.Out(2015).1080p.CZ.Vykonavatel.mkv",
+    "ok": false
+   },
+   {
+    "n": "A.Royal.Night.Out.2015.1080p.BluRay.x264.AAC-ETRG.mp4",
+    "ok": false
+   },
+   {
+    "n": "Horror Comedy-Freak Out (2015) [720p] [BluRay] [YTS.MX]-sk tit.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-11-15T18:59:21.122Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 2,
+    "n": 6
+   },
+   "type": "movie",
+   "id": "tt0103064",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Terminátor 2: Den zúčtování",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Terminátor 2: Deň zúčtovania",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Terminator 2: Judgment Day",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Terminator 2 - Judgment Day (Special Edition)",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Terminátor 2",
+     "kind": "franchise",
+     "short": true,
+     "full": "Terminátor 2: Den zúčtování"
+    },
+    {
+     "text": "Den zúčtování",
+     "kind": "franchise",
+     "short": true,
+     "full": "Terminátor 2: Den zúčtování"
+    },
+    {
+     "text": "Judgment Day",
+     "kind": "franchise",
+     "short": true,
+     "full": "Terminator 2: Judgment Day"
+    }
+   ],
+   "allow": [
+    "terminator",
+    "2",
+    "den",
+    "zuctovani",
+    "zuctovania",
+    "judgment",
+    "day",
+    "special",
+    "edition"
+   ],
+   "year": 1991,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 137,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day  (1991) USA Akčni Cz dab.avi",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) USA Akčni Cz dab DvdRip.mkv",
+    "len": 9206,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování ( Terminator 2 - Judgment Day 1991 )  REMASTERED Tetrical Version 1080p BluRay  2x CZ dab ( 1 a 3 verze )   tit.mkv",
+    "len": 8246,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování ( Terminator 2 - Judgment Day 1991 ) REMASTERED Tetrical Version 1080p BluRay 2x CZ dab ( 1 a 3 verze ) + tit.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) USA Akčni Cz dab.avi",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminator-2-Den-Zuctovani-cz-dabing-Us3capp.avi",
+    "len": 552,
+    "ok": false
+   },
+   {
+    "n": "Terminator-2-Den-zuctovani-(1991)--cz-dabing.avi",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminator.2.Den.zuctovani.1991.480p.DVDRip.XviD.AC3.CZ.avi",
+    "len": 8814,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991).avi",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 -  Den zúčtování.mp4",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování -  CZ (1991).avi",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zůčtování - Judgment Day (1991) [1080p].mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování (1991) 1080p cz,sk dab.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování 1991 1080p CZ Dab.mkv",
+    "len": 9206,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Den zúčtování.avi",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování.avi",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování  _1991 Remastr 2x Cz 2x En (DTS) a tit a forced tit.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování  _1991 Remastr Cz 2xEn a Cz tit.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování  _1991 Remastr Cz EN AAC a tit a forced tit.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991) HLG UHDR DV cz en.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991) HLG UHDR+DV cz en.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování (Open Matte 1991) CZ+EN.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 - Den zúčtování (1991) CZ+EN.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování 1080p AC3 5.1 CZ.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zůčtování (1991) CZ.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování 1991 CZ dab.avi",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování (1991) 1080p, cz.mp4",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování (1991) 4K CZ, EN.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991) 1080p CZ ....185....mkv",
+    "ok": true
+   },
+   {
+    "n": "The Terminator 2-Judgment Day - Terminátor 2-Den zúčtování.avi",
+    "ok": true
+   },
+   {
+    "n": "1.Terminator 2 Den zúčtování - 1991",
+    "ok": true
+   },
+   {
+    "n": "18. Terminátor II. - Den zúčtování.mkv",
+    "ok": false
+   },
+   {
+    "n": "X-Men-Evolution---2x16---Den-zuctovani-cast-prvni.avi",
+    "ok": false
+   },
+   {
+    "n": "X-Men-Evolution---2x17---Den-zuctovani-cast-druha.avi",
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2  CZ  RADIOSUBA.avi",
+    "ok": false
+   },
+   {
+    "n": "beverly-hills-90210-7x12-den-zuctovani-dvd-rip-xvid-cz-spb-ryan1982.avi",
+    "ok": false
+   },
+   {
+    "n": "Arnold Schwarzenegger - Terminátor 2 (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Terminator 2 - DVDRip - CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Stíny nad Waikiki - 2x06. Den zúčtování (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Terminator.2.Judgment.Day.1991.DC.1080p.BRrip.x264.GAZ.YIFY.mp4",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2   Judgment Day (1991)(Extended)(Remastered)(MAX)(BluRay)(1080p)   CZ dab.mkv",
+    "len": 9400,
+    "ok": true
+   },
+   {
+    "n": "Terminator.2.Judgment.Day.1991.MULTI.Skynet.Edition.HDR.UP.2160p.AI.BluRay.DTS.HD.MA.AC3-ChrisVPS.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator.2-Judgment.Day[1991]DvDrip-aXXo.avi",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 [Judgment Day] (1991) 480p CZ dabing.avi",
+    "len": 8814,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day (1991) CZ EN 1080p (Artard).mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day (1991) UHD.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator.2.Judgment.Day.1991.Theatrical.1080p.BluRay.AV1.DDP5.1.Multi3-dAV1nci.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator.2.Judgment.Day.1991.Directors.Cut.1080p.BluRay.AV1.DDP5.1.Multi3-dAV1nci.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 - Judgment Day (1991)(Extended)(Remastered)(MAX)(BluRay)(1080p)(4xEN-4xCZ) PHDTeam.mkv",
+    "len": 9400,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day (1991) 4320p HDR Ai Upscale -Mesc.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day - 1950's Super Panavision 70,.mp4",
+    "ok": false
+   },
+   {
+    "n": "Terminator 2 Judgment Day - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Terminator 2 - Judgment Day MQ h.265.mp4",
+    "ok": false
+   },
+   {
+    "n": "Terminator 2 - Judgment Day (1991) BluRay 1080p x265 RM4K.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Soudny den [Terminator 2 Judgment Day 1991] (cz en 1080p).mkv",
+    "ok": true
+   },
+   {
+    "n": "E02. Terminator.2.Judgment.Day.1991.BD.HB-ENCODE-1080p.HEVC-6144.OPUS-320.RaZiCZ-2021.mkv",
+    "ok": false
+   },
+   {
+    "n": "1991 Terminator 2 Judgment Day 4K cz-eng.mkv",
+    "len": 8248,
+    "ok": true
+   },
+   {
+    "n": "Guns N' Roses - You Could Be Mine (Terminator 2_Judgment Day OST) (1080).mp4",
+    "ok": false
+   },
+   {
+    "n": "Termin-c3-a1tor-202-Den-20z-c3-ba-c4-8dtov-c3-a1n-c3-ad-20(Terminator-202-Judgement-20Day)-20CZ-ENG-20Dabing+CZ-20Titulky-20(1991)-20720p-Bluray-20(Director-27s-20Cut).mkv",
+    "ok": false
+   },
+   {
+    "n": "Terminator.2.DirCut.1991.720p.2xCz.Stary.Dabing.s.Ceskymi.cutscenes&Novy.Dabing.5.1.RaReDabing.mka",
+    "ok": false
+   },
+   {
+    "n": "Terminator 2 (Původní dabing - Jiří Zavřel).avi",
+    "ok": false
+   },
+   {
+    "n": "A-team.4-01---Judgment-Day-(Part-1).avi",
+    "ok": false
+   },
+   {
+    "n": "A-team.4-02---Judgment-Day-(Part-2).avi",
+    "ok": false
+   },
+   {
+    "n": "Terminator-2 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "terminator-2-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Den trifidů.2-The Day of the Triffids.CZ dabing.2009.avi",
+    "ok": false
+   },
+   {
+    "n": "TERMINATOR 2.avi",
+    "ok": false
+   },
+   {
+    "n": "TERMINATOR_2.avi",
+    "ok": false
+   },
+   {
+    "n": "Banditskiy Peterburg.8.Terminal.(2.seriya.iz12).avi",
+    "ok": false
+   },
+   {
+    "n": "A-team.4-01 - Judgment Day (Part 1).avi",
+    "ok": false
+   },
+   {
+    "n": "Terminator.2.1991.2160p.4K.BluRay.x265.10bit.AAC5.1.CZ Dabing.mkv",
+    "len": 8230,
+    "ok": true
+   },
+   {
+    "n": "Terminátor Den zúčtování 1991.mkv",
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2_ Deň zúčtovania 1991 1080p 5.1 CZ.ENG by_UgarE",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2_ Deň zúčtovania  1991   1080p  5.1 CZ.ENG by_UgarE",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Deň zúčtovania 1991.mp4",
+    "len": 8246,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Deň Zúčtovania 5 1 ENG By UgarE (by UgarE (1991) [1080p].mp4",
+    "len": 9310,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Deň zúčtovania (TVrip [4_3] 130 mins, 1991)",
+    "len": 7857,
+    "ok": true
+   },
+   {
+    "n": "Terminator_2 Judgment_Day_1991_CZ+EN",
+    "len": 8247,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2- Judgment Day (1991) (Open Matte)TC.HybridRip.CZ.EN",
+    "len": 8227,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2- Judgment Day (1991) (Open Matte)TC.HybridRip.CZ.EN.1080p",
+    "len": 8227,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 - Judgment Day.1991.CZ.2160p",
+    "len": 8246,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day (Extended)(Remastered)(Max (1991) [1080p] [CZ Dabing]_new.mp4",
+    "len": 9430,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day (1991)(Extended)(Remastered)(MAX)(BluRay)(1080p)   CZ dab",
+    "len": 9399,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 - Judgment Day (1991)(Extended)(Remastered)(BluRay)(1080p)(HEVC)(4xEN-CZ-DE)",
+    "len": 9355,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2- Judgment Day (Open Matte)Tc.Hybridrip (1991) [1]_new.mp4",
+    "len": 8317,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2- Judgment Day (Open Matte)TC HybridRip (1991) [1].mp4",
+    "len": 8317,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [2]_new.mp4",
+    "len": 8259,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [5]_new.mp4",
+    "len": 8270,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [3] [1].mp4",
+    "len": 8267,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [1]_new.mp4",
+    "len": 8267,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [1] [2].mp4",
+    "len": 8289,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [CZ Dabing] [1].mp4",
+    "len": 8302,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [4].mp4",
+    "len": 8302,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [1] [1].mp4",
+    "len": 8335,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991).mp4",
+    "len": 9398,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [1]_new.mp4",
+    "len": 9443,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991)_new.mp4",
+    "len": 9458,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing].mp4",
+    "len": 9428,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [1080p] [CZ Dabing].mp4",
+    "len": 9235,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day (Extended)(Remastered)(Max (1991) [1080p] [CZ Dabing] [1]_new.mp4",
+    "len": 9460,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2- Judgment Day (Open Matte)TC HybridRip (1991).mp4",
+    "len": 8332,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2- Judgment Day (Open Matte)Tc.Hybridrip (1991)_new.mp4",
+    "len": 8347,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [2] [1].mp4",
+    "len": 8372,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day - 1950's Super Panavision 70",
+    "len": 98,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [2].mp4",
+    "len": 9233,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [6]_new.mp4",
+    "len": 9398,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [1080p] [CZ Dabing]_new.mp4",
+    "len": 9310,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [3]_new.mp4",
+    "len": 8303,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Den zú_tování.Terminator 2-Judgment Day.CZ.ENG.1991.1080p.BluRay.Special Edition.x264.DTS.AC3 ErwinRommel 1944 TonyHD",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [2].mp4",
+    "len": 8365,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [1].mp4",
+    "len": 8260,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [3].mp4",
+    "len": 8257,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [CZ Dabing].mp4",
+    "len": 8257,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Judgment Day - 1950's Super Panavision 70,",
+    "len": 98,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [4]_new.mp4",
+    "len": 8280,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing]_new.mp4",
+    "len": 8287,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [CZ Dabing]_new.mp4",
+    "len": 8287,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [CZ Dabing] [2].mp4",
+    "len": 8332,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [CZ Dabing] [5].mp4",
+    "len": 8349,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Soudný den-Den zůčtování (Terminator 2-Judgment Day) CZ Dabing (1991) 720p-HDDVDRip Director's cut mkv",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování CZ (Terminator 2 - Judgment Day 1991)",
+    "len": 8812,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [1] [1].mp4",
+    "len": 8337,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [1]_new.mp4",
+    "len": 8259,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [4K] [1].mp4",
+    "len": 8276,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování - Terminator 2 Judgment Day (1991) [2]_new.mp4",
+    "len": 9428,
+    "ok": true
+   },
+   {
+    "n": "#Terminátor 2 Den zúčtování - Judgment Day (1991)",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zůčtování - Judgment Day (1991)",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování 4K CZ",
+    "len": 8247,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování bon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování ned",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování semtam",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování jed",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování Judgment Day (1991)  10.26",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování yemon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování temon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování Judgment Day (1991)  Mixam",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování  MuMu",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "~Terminátor 2 Den zúčtování - Judgment Day (1991) ",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": " Terminátor 2 Den zúčtování - Judgment Day (1991) 10.26",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "~Terminátor 2 Den zúčtování Judgment Day (1991)",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991) CZ Dabing",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "+Terminátor 2 Den zúčtování",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor_2_Den_zúčtování",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "- Terminátor_2_Den_zúčtování",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 - Den zúčtování (1991) CZ.Dab mkv",
+    "len": 8245,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování bertrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování-UP-",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování lemon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování hertrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "=Terminátor-2-Den-zúčtování Judgment-Day-(1991)=",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "#Terminátor 2 Den zúčtování Judgment Day (1991) (SUPER)#",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování  LumiX",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor-2-Den-zúčtování Judgment-Day-(1991)",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování chemon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování  Mixam",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování sertrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování mnemon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování demon",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování katrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování matrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor-2-Den-zúčtování (HDR10)",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor-2-Den-zúčtování",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování Dop.",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (Kvalitni)",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování jertrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování ROY",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování tetrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování fertrag",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování OGGY",
+    "len": 9368,
+    "ok": false
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování 1991 CZ EN MarcelCu",
+    "len": 9355,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zůčtování (1991) CZ Dabing 2160p",
+    "len": 8227,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Den zúčtování-1991-(1080p.h264.AC3.6ch)-CZsrt.CZ.mkv",
+    "len": 9355,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2_ Den zúčtování 1991 CZ dabing HD (1).mp4",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor+2+Den+zúčtování+(1991)+CZ+Dabing",
+    "len": 9368,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování 1991 CZ Dabing 1080p",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2: Den zúčtování (1991) CZ Dabing",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminator 2 Den Zúčtování - FullHD - ( 5 1 Audio) - TW1NKY (1991) [1080p] [CZ Dabing].mp4",
+    "len": 9236,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování (1991), CZ dabing",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991) CZ DABING",
+    "len": 8985,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2_ Den zúčtování 1991 CZ dabing HD.mp4",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Den zúčtování (Arnold Schwarzenegger, Linda Hamilton-1991 Akční Sci-Fi Thriller-Bdrip 1080p.) Cz dabing",
+    "len": 9205,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - den zůčtování (1991) CZ",
+    "len": 8815,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování 1991 CZ dab 400p",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den zúčtování 1991 CZ dab",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování -  CZ (1991)",
+    "len": 8812,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den zúčtování (1991) CZ DABING (MirkoDrizi)",
+    "len": 8985,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 - Den Zúčtování (1991) CZ Dabing",
+    "len": 8813,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 den zúčtování ~ (1991) cz",
+    "len": 8197,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 den zúčtování ~ (1991) cz.avi",
+    "len": 8197,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Den zúčtování (1991) CZ-dabing_fv_",
+    "len": 8812,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2 Den Zúčtování  1991 CZ",
+    "len": 8812,
+    "ok": true
+   },
+   {
+    "n": "Terminátor 2-Den zúčtování (1991) CZ-dabing",
+    "len": 8812,
+    "ok": true
+   }
+  ],
+  "at": "2026-11-08T12:02:37.861Z"
  }
 ]

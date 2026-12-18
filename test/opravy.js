@@ -437,4 +437,32 @@ assert.deepStrictEqual([...S.durationFilter(beast, beastItems).keys()], []);
 const deathNote = named('movie', [['The Death Note']], { year: 2017, runtime: 100 });
 assert.deepStrictEqual([...S.durationFilter(deathNote, lenItems([['Death Note - 01.avi', null], ['Death Note - 02.avi', null], ['Death Note - 16.avi', null]], 'dn')).keys()].length, 3);
 
+// ── report 2026-12-18 ──
+// 1) jiný náš název před názvem neplatí, když mezi ním a značkou dílu stojí cizí slovo
+const zaLinii = named('series', [['Druhá světová válka: Za nepřátelskou linií'],
+    ['Druhá světová válka', 'franchise', { short: true, full: 'Druhá světová válka: Za nepřátelskou linií' }], ['Za nepřátelskou linií']],
+    { year: 2026, season: 1, episode: 1 });
+no(zaLinii, '2 světová válka Ženy v první linii S01E01 Za nepřátelskou linií');
+ok(zaLinii, 'Druhá světová válka Za nepřátelskou linií S01E01 CZ.mkv');
+const vietnamWar = named('series', [['Válka ve Vietnamu'], ['The Vietnam War']], { year: 2017, season: 1, episode: 1 });
+ok(vietnamWar, 'Válka ve Vietnamu The Vietnam War S01E01 CZ.mkv');                       // jiný náš název, žádné cizí slovo
+ok(vietnamWar, 'Válka ve Vietnamu 2017 S01E01 The Vietnam War.mkv');                     // rok mezi názvem a značkou nevadí
+const t2 = named('movie', [['Terminátor 2: Den zúčtování'], ['Terminátor 2: Deň zúčtovania'], ['Terminator 2: Judgment Day'],
+    ['Terminátor 2', 'franchise', { short: true }], ['Den zúčtování', 'franchise', { short: true }], ['Judgment Day', 'franchise', { short: true }]],
+    { year: 1991 });
+ok(t2, 'Terminátor 2 Den zúčtování - Terminator 2 Judgment Day  (1991) USA Akčni Cz dab.avi');   // bez značky dílu beze změny
+
+// 2) jazykové značky před názvem se nepočítají
+const nedokonale = named('series', [['Nedokonalé ženy'], ['Imperfect Women']], { year: 2026, season: 1, episode: 1 });
+ok(nedokonale, 'tit.cz Nedokonalé ženy_S01E01_Eleanor');
+const mccabe = named('movie', [['McCabe a paní Millerová'], ['McCabe and Mrs Miller']], { year: 1971 });
+ok(mccabe, 'western cz tit-McCabe and Mrs Miller (1971)-cz tit.mkv');
+
+// 3) hudební klipy = bonus / ukázka; slovo z našeho názvu ne
+const vHlave = named('movie', [['V hlavě'], ['Inside Out']], { year: 2015 });
+no(vHlave, 'Culture Beat - Inside Out (Official Video).mp4', 'bonus / ukázka');
+no(named('movie', [['Sexbomba od vedle'], ['The Girl Next Door']], { year: 2004 }), 'Bobby Brown - Girl Next Door (Official Music Video).mp4', 'bonus / ukázka');
+ok(named('movie', [['Music Video']], { year: 2020 }), 'Music Video (2020) CZ.mkv');
+ok(named('movie', [['Lyrics']], { year: 2021 }), 'Lyrics 2021 1080p.mkv');
+
 console.log('opravy: ✓');

@@ -88,6 +88,8 @@ function stripLeadingGroups(fileName) {
             s = rest;
         } else if ((m = s.match(LEAD_PAREN)) && uploaderParen(m[1]) && s.slice(m[0].length).trim()) {
             s = s.slice(m[0].length);
+        } else if ((m = s.match(/^\s*-[A-Za-z]-\s+/)) && s.slice(m[0].length).trim()) {
+            s = s.slice(m[0].length);                // značka uploadera "-H- [Himitsu] Koe no Katachi …"
         } else break;
     }
     return s;
@@ -167,12 +169,19 @@ function titleMatches(fileName, name, others, year, maxYear = year ? year + 1 : 
     const hit = afterName(fileName, name);
     if (!hit) return false;
     if (hit.start === 0) return true;
+    // "vs" / "versus" před naším názvem = crossover ("Fredy-vs-Jason-X" × Jason X); normalizace z "vs" dělá "v"
+    // (římskou pětku), proto podle původních slov; ne když "vs" je v našem názvu ("Alien vs. Predator")
+    const VS = t => /^(vs|versus)$/i.test(t);
+    if (rawTokens(stripLeadingGroups(fileName)).slice(0, hit.startAll).some(VS) && !rawTokens(name).some(VS)) return false;
     const prefix = ft.filter(t => !STOPWORDS.has(t)).slice(0, hit.start);
     const words = prefix.filter(t => !PREFIX_OK.test(t) && !ROMAN_ANY.test(t) && !PREFIX_NOISE.has(t));
     if (!words.length) return true;
     // jedno slovo před názvem ("Batman 5 Temný rytíř", "HNS_Rokudenashi…") – kromě dokumentárních;
-    // název začínající předložkou je za cizím slovem skoro vždy konec jiného názvu ("Právník na doživotí", "Veganka na útěku")
-    if (words.length === 1 && !PREFIX_BAD.has(words[0]) && !PREPOSITIONS.has(nt[0])) return true;
+    // název začínající předložkou je za cizím slovem skoro vždy konec jiného názvu ("Právník na doživotí", "Veganka na útěku");
+    // ne když mezi tím slovem a naším názvem stojí značka dílu – náš název je pak název dílu cizího seriálu
+    // ("The Watcher S01E02 Blood Sacrifice" × Krvavá oběť, "HoT - 6x06. Krev mé krve" × Cizinka: Krev mé krve)
+    if (words.length === 1 && !PREFIX_BAD.has(words[0]) && !PREPOSITIONS.has(nt[0])
+        && !(/[a-z]/.test(words[0]) && prefix.slice(prefix.indexOf(words[0]) + 1).some(t => /^(s\d{1,2}e\d{1,4}|\d{1,2}x\d{1,4})$/.test(t)))) return true;
     // celý náš (víceslovný) název v závorce a přesně náš rok ("Miska_komárov_(The_Mosquito_Bowl)_2026",
     // "Siete francotiradores (Seven Snipers) (2026)") – slovenský / španělský název souboru
     const years = year ? fileYears(fileName, { noRanges: true }) : [];
@@ -459,7 +468,7 @@ function afterName(fileName, name) {
             }
             pos = k;
         }
-        if (ok) return { start: i, rest: ft.slice(pos + 1), endAll: pos2all[pos] };
+        if (ok) return { start: i, rest: ft.slice(pos + 1), endAll: pos2all[pos], startAll: pos2all[i] };
     }
     return null;
 }
@@ -485,6 +494,18 @@ function sequelSeason(rest) {
     if (m) return +m[1];
     if (/^[2-9]$/.test(a) && b && /^\d{1,4}$/.test(b)) return +a;
     return null;
+}
+
+// "Haikyuu 1 - 02", "Dobrodruzi z vesmíru 10 - 50": A - BB hned za názvem (A 1–2 číslice bez nuly, BB 2–3 číslice,
+// mezi nimi pomlčka) = sezóna A, díl BB jako "AxBB"; 2–9 i bez pomlčky řeší sequelSeason, "01 - 12" (rozsah) a roky ne.
+// hit = výsledek afterName (rest bez členů, endAll = konec názvu ve všech tokenech)
+function dashSeason(fileName, hit) {
+    const a = hit && hit.rest[0], b = hit && hit.rest[1];
+    if (!/^[1-9]\d?$/.test(a || '') || !/^\d{2,3}$/.test(b || '')) return null;
+    const x = stripLeadingGroups(fileName), all = tokens(x), seps = tokenSeps(x);
+    const ia = all.indexOf(a, hit.endAll + 1);
+    if (ia < 0 || all[ia + 1] !== b) return null;
+    return /[-–—]/.test(seps[ia + 1] || '') ? +a : null;
 }
 
 // Zkrácený název ("Druhá světová válka" z "Druhá světová válka: Cena říše") je šum,
@@ -821,7 +842,7 @@ function repairAbsolute(raw, names, eps) {
 
 module.exports = {
     repairName, episodeTitleYears, partNumber, partNumberInfo, nameNumbers, hasPartNumber,
-    spinoffAbbrev, rawTokens, wordBeforeOf, tokenSeps, unescapePct, oneWordOff,
+    spinoffAbbrev, rawTokens, wordBeforeOf, tokenSeps, unescapePct, oneWordOff, dashSeason,
     stripLeadingGroups, subtitleNoise,
     isNonVideo, afterName, sequelSeason, shortNameIsNoise, subTitle,
     normalize, tokens, nameTokens, queryText, isLatin, shortTitle,

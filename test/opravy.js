@@ -465,4 +465,48 @@ no(named('movie', [['Sexbomba od vedle'], ['The Girl Next Door']], { year: 2004 
 ok(named('movie', [['Music Video']], { year: 2020 }), 'Music Video (2020) CZ.mkv');
 ok(named('movie', [['Lyrics']], { year: 2021 }), 'Lyrics 2021 1080p.mkv');
 
+// ── report 2026-12-20 ──
+// 1) "Název A - BB" = sezóna A, díl BB
+const haikyuu = named('series', [['Haikyu!!'], ['Haikyuu']], { year: 2014, season: 1, episode: 1 });
+no(haikyuu, 'Haikyuu 1 - 02 CZ tit (Lena).mp4');
+ok(haikyuu, 'Haikyuu 1 - 01 CZ tit (Lena).mp4');
+const dobro = n => named('series', [['Dobrodruzi z vesmíru']], { year: 2003, season: 1, episode: n });
+no(dobro(1), 'Dobrodruzi z vesmíru 1 - 04 - Létající hadi.avi');
+ok(dobro(4), 'Dobrodruzi z vesmíru 1 - 04 - Létající hadi.avi');
+no(dobro(10), 'Dobrodruzi z vesmíru 10 - 50.avi');
+ok(named('series', [['Show']], { year: 2020, season: 1, episode: 1 }), 'Show 01 - 12.mkv');    // rozsah s nulou beze změny
+ok(named('series', [['Haikyu!!'], ['Haikyuu']], { year: 2014, season: 7, episode: 41 }), 'Haikyuu 7 - 41.mkv');   // 2–9 jako dřív
+
+// 2) Webshare bez délky převezme vyřazení od stejnojmenné kopie na Hellspy / Fastshare (stejná velikost)
+const friday = named('movie', [['Pátek třináctého'], ['Friday the 13th']], { year: 2009, runtime: 97 });
+const fItems = [
+    { f: { ident: 'w1', name: 'Kavej 23 (Piatok trinásteho).mp4', size: 90e6 }, info: null },
+    { f: { ident: 'hs:1', hs: true, name: 'Kavej 23 (Piatok trinásteho)', size: 91e6 }, info: { len: 540 } },
+    { f: { ident: 'w2', name: 'The Dark Knight.mp4', size: 1828e6 }, info: null },                       // jiná velikost
+    { f: { ident: 'hs:2', hs: true, name: 'The.Dark.Knight.cd2', size: 734e6 }, info: { len: 4304 } },
+    { f: { ident: 'w3', name: 'Pátek třináctého 2009 CZ.mkv', size: 1e9 }, info: null },
+    { f: { ident: 'fs:3', fs: true, name: 'Pátek třináctého 2009 CZ.mkv', size: 1e9 }, info: { len: 540 } },
+    { f: { ident: 'hs:4', hs: true, name: 'Pátek třináctého 2009 CZ', size: 1e9 }, info: { len: 5820 } }   // jiná kopie prošla
+].map(it => ({ ...it, why: 'název' }));
+const fBad = S.durationFilter({ ...friday, names: friday.names }, fItems);
+assert.ok(fBad.get('w1') && /podle stejnojmenné kopie/.test(fBad.get('w1')));
+assert.ok(!fBad.has('w2'), 'jiná velikost → jiný soubor');
+assert.ok(!fBad.has('w3'), 'jiná stejnojmenná kopie délkou prošla');
+
+// 3) slovo + značka dílu + náš název = díl cizího seriálu; číslo místo slova beze změny
+const krvava = named('series', [['Krvavá oběť'], ['Blood Sacrifice']], { year: 2026, season: 1, episode: 2 });
+no(krvava, 'The Watcher S01E02 Blood Sacrifice 2160p Netflix WEB-DL.mkv');
+ok(krvava, 'Blood Sacrifice S01E02 2160p Netflix WEB-DL.mkv');
+ok(named('series', [['Její vina'], ['Her Fault']], { year: 2025, season: 1, episode: 2 }), '373006 - 1x02. Její vina (WEBRip-Cz SS23 bt).avi');
+
+// 4) "vs" / "versus" před naším názvem = crossover; "vs" v našem názvu ne
+const jasonX = named('movie', [['Jason X']], { year: 2001 });
+no(jasonX, 'Fredy-vs-Jason-X CZ Dabing 1080p. Be.20.8.', 'název nesedí');
+no(jasonX, 'Freddy versus Jason X.avi', 'název nesedí');
+ok(jasonX, 'Jason X (2001) CZ.avi');
+ok(named('movie', [['Alien vs. Predator']], { year: 2004 }), 'Vetřelec vs Predátor - Alien vs. Predator (2004).mkv');
+
+// 5) značka uploadera "-H-" před skupinou
+ok(named('movie', [['Koe no katači'], ['Koe no Katachi']], { year: 2016 }), '-H- [Himitsu] Koe no Katachi - MOVIE BD 1080p.mp4');
+
 console.log('opravy: ✓');

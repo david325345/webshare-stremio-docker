@@ -15,7 +15,7 @@ for(const id of process.argv[3].split(',')){
   const SH=new Set((process.env.SH||'').split(',').map(t=>M.nameTokens(t).join(' ')).filter(Boolean));
   const shadowed=r.shadowed||(r.type==='series'?names.filter(n=>n.short).map(n=>M.nameTokens(n.text).join(' ')).filter(k=>SH.has(k)):[]);
   const plan={sameName:r.sameName||null,coll:r.coll||null,...(shadowed.length?{shadowed}:{}),type:r.type,id:r.id,isAnime:!!r.anime,names,allow,year:r.year,season:r.season,episode:r.episode,alEpisode:r.alEpisode,alSeason:r.alSeason,runtime:r.runtime||null,epRuntime:r.epRuntime||null};
-  const seen=new Set();const files=r.files.filter(f=>!seen.has(f.n)&&seen.add(f.n)).map(f=>({n:f.n,...(f.len?{len:f.len}:{}),ok:false}));
+  const seen=new Set();const key=f=>f.n+'|'+(f.src||'');const files=r.files.filter(f=>!seen.has(key(f))&&seen.add(key(f))).map(f=>({n:f.n,...(f.src&&f.src!=='ws'?{src:f.src}:{}),...(f.len?{len:f.len}:{}),ok:false}));
   const c={plan,files,...(r.t?{at:r.t}:{})};   // at = datum hledání (pravidlo „nový film“ závisí na roce)
   const i=cases.findIndex(c=>c.plan.id===id); if(i>=0) cases[i]=c; else cases.push(c);
   console.log('přidáno',id,files.length);

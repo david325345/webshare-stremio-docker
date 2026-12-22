@@ -509,4 +509,52 @@ ok(named('movie', [['Alien vs. Predator']], { year: 2004 }), 'Vetřelec vs Pred�
 // 5) značka uploadera "-H-" před skupinou
 ok(named('movie', [['Koe no katači'], ['Koe no Katachi']], { year: 2016 }), '-H- [Himitsu] Koe no Katachi - MOVIE BD 1080p.mp4');
 
+// ── report 2026-12-22 ──
+// 1) Fastshare: délka v celých hodinách = neznámá
+const incred2 = named('movie', [['Úžasňákovi 2'], ['Incredibles 2']], { year: 2018, runtime: 118 });
+const iItems = [
+    { f: { ident: 'fs:1', fs: true, name: 'Úžasňákovi 2 (2018) CZ Dabing.mp4' }, info: { len: 3600 } },
+    { f: { ident: 'fs:2', fs: true, name: 'Úžasňákovi 2 2018 CZ EN.mkv' }, info: { len: 7200 } },
+    { f: { ident: 'fs:3', fs: true, name: 'Úžasňákovi 2 2018 CZ.mkv' }, info: { len: 3000 } },     // jiná délka platí dál
+    { f: { ident: 'w1', name: 'Úžasňákovi 2 2018 1080p.mkv' }, info: { len: 3600 } }               // Webshare 3 600 s platí
+].map(it => ({ ...it, why: 'název' }));
+assert.deepStrictEqual([...S.durationFilter(incred2, iItems).keys()].sort(), ['fs:3', 'w1']);
+
+// 2) soubor bez délky převezme vyřazení od kopie se stejnou velikostí na bajt (libovolný zdroj, ne Fastshare)
+const hpS = named('series', [['Harry Potter']], { year: 2026, season: 1, episode: 1 });
+const sItems = [
+    { f: { ident: 'w1', name: '1.Harry-Potter-a-Kamen-mudrcu.avi', size: 734083068 }, info: null },
+    { f: { ident: 'w2', name: '1-Harry-Potter-a-Kamen-mudrcu-cz-dabing.avi', size: 734083068 }, info: { len: 8639 } },
+    { f: { ident: 'w3', name: 'Harry Potter S01E01 2026.mkv', size: 2e9 }, info: null },
+    { f: { ident: 'w4', name: 'Harry Potter S01E01 2026 CZ.mkv', size: 2e9 }, info: { len: 3659 } },
+    { f: { ident: 'w5', name: 'Harry Potter S01E01 2026 1080p.mkv', size: 3e9 }, info: null },
+    { f: { ident: 'w6', name: 'Harry Potter S01E01 EN.mkv', size: 3e9 }, info: { len: 9000 } },
+    { f: { ident: 'w7', name: 'Harry Potter S01E01 CZ.mkv', size: 3e9 }, info: { len: 3650 } },    // jiná kopie té velikosti prošla
+    { f: { ident: 'fs:8', fs: true, name: 'Harry Potter 1 Fastshare.avi', size: 734083068 }, info: null }
+].map(it => ({ ...it, why: 'název' }));
+const sBad = S.durationFilter(hpS, sItems);
+assert.ok(/podle kopie stejné velikosti/.test(sBad.get('w1') || ''));
+assert.ok(!sBad.has('w3') && !sBad.has('w5') && !sBad.has('fs:8'));
+
+// 3) herci za pomlčkou: shoda ±0,2 % s ≥ 2 kopiemi → na TMDB stačí ±3 %
+const vjj = named('movie', [['Ve jménu jiného']], { year: 2026, runtime: 126 });
+const vjjRej = [{ f: { ident: 'r1', name: 'Ve jménu jiného - Eduard Fernández, Mario Casas 2026 Cz Dab mkv' }, info: { len: 7727 } }]
+    .map(it => ({ ...it, why: S.judgeFile(it.f, vjj).reason }));
+assert.strictEqual(vjjRej[0].why, 'jiný podtitul');
+const vjjOk = [7727, 7727, 7728].map((len, i) => ({ f: { ident: `o${i}`, name: `Ve jménu jiného 2026 CZ ${i}.mkv` }, info: { len } }));
+assert.deepStrictEqual(S.rescueFiles(vjj, vjjOk, vjjRej).map(it => it.f.ident), ['r1']);
+assert.deepStrictEqual(S.rescueFiles(vjj, vjjOk.slice(0, 1), vjjRej), [], 'jen 1 kopie → ±1,5 % na TMDB');
+
+// 4) "(1)" na konci názvu se stejnou délkou jako jiná kopie
+const koe = named('movie', [['Koe no katači'], ['Koe no Katachi']], { year: 2016, runtime: 130, olderSame: 3 });
+const koeItems = [['[AKT] Koe no Katachi (1).mp4', 7804], ['[TT] Koe no Katachi 1080p.mkv', 7804], ['Koe no Katachi (2).mkv', 6000]]
+    .map(([name, len], i) => ({ f: { ident: `k${i}`, name }, info: { len }, why: 'název' }));
+assert.deepStrictEqual([...S.durationFilter(koe, koeItems).keys()], ['k2']);
+
+// 5) seriál bez délky dílu: krátká ukázka vypadne; ne anime
+const hpShort = [['1. Harry Potter a kámen Mudrců.avi', 115], ['Harry Potter S01E01 2026', 3659], ['Harry Potter 2026 S01E01 CZ', 3650]]
+    .map(([name, len], i) => ({ f: { ident: `u${i}`, name }, info: { len }, why: 'název' }));
+assert.deepStrictEqual([...S.durationFilter(hpS, hpShort).keys()], ['u0']);
+assert.deepStrictEqual([...S.durationFilter({ ...hpS, isAnime: true }, hpShort).keys()], []);
+
 console.log('opravy: ✓');

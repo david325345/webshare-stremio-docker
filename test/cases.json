@@ -124793,7 +124793,7 @@
    {
     "n": "1. Harry Potter a kámen Mudrců.avi",
     "len": 115,
-    "ok": true
+    "ok": false
    },
    {
     "n": "1-Harry Potter a kámen mudrců.avi",
@@ -125673,6 +125673,2029 @@
    }
   ],
   "at": "2026-12-14T13:32:57.529Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt13918446:1:1",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Harry Potter",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Harry Potter and the Philosopher's Stone",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Harry Potter a Kámen mudrců",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "harry",
+    "potter",
+    "philosophers",
+    "stone",
+    "kamen",
+    "mudrcu"
+   ],
+   "year": 2026,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Harry Potter Bradavicky turnaj ctyr koleji s01e01  CZ dabing.mkv",
+    "src": "fs",
+    "len": 2536,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2026) S01E01 NOVINKA serial.mp4",
+    "src": "fs",
+    "len": 3660,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2026) S01E01",
+    "src": "hs",
+    "len": 3659,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců S01E01 CZ",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2026) S01E01 NOVINKA serial",
+    "src": "hs",
+    "len": 3659,
+    "ok": true
+   },
+   {
+    "n": "Icons꞉ Harry Potter S01E01.mkv",
+    "len": 2558,
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.Hogwarts.Tournament.of.Houses.S01E01.Gryffindor.v.Hufflepuff.HDTV.x264-CRiMSON.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Bradavicky turnaj ctyr koleji s01e01  CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Wizards of Baking S01E01 Platform 9 3&4 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Order of the Phoenix 2007 1080p Blu-ray Multisub Remux VC-1 LPCM 5.1 - KRaLiMaRKo - Harry Potter a Fénixův řád - 1080p - ultimátní edice + CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 20 let filmové magie_Návrat do Bradavic-Harry Potter 20th Anniversary_Return to Hogwarts (2022) WEBRip Eng_Cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3. Harry Potter a vězeň z Azkabanu.avi",
+    "ok": false
+   },
+   {
+    "n": "8.Harry Potter a Dary smrti - 2.-Harry Potter a Relikvie smrti - část 2-Dobrodružný  Drama  Rodinný  Fantasy-Velká Británie  USA, 2011, 125 min-CZ Dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 a Princ dvojí krve - Harry Potter and the Half-Blood Prince (2009) BFMP 77 CZ 528p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 a Tajemná komnata   Harry Potter and the Chamber of Secrets 2002 (960 kb h264  CZ EN 96 kb AAC (FFmpeg))   PeacE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7  Harry Potter a Relikvie smrti 2  cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Dary smrti   1  Harry Potter a Relikvie smrti   část 1 (2010)  cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajomná komnata  Harry Potter a Tajemná komnata (2002) cz dabing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Half Blood Prince 2009 1080p Blu ray Multisub Remux VC 1 TrueHD 5 1   KRaLiMaRKo   Harry Potter a Princ dvojí krve   1080p   ultimátní edice   CZ titulky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone 2001 Ultimate Extended Edition 1080p Blu ray Multisub Remux VC 1 DTS HD MA 5 1   KRaLiMaRKo   Harry Potter a kámen mudrců   1080p   ultimátní prodloužená edice.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivy pohar   Harry Potter and the Goblet of Fire (2005)(2160p 4K BRRip)   CZ SK dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Ohnivy.pohar-Harry.Potter.and.the.Goblet.of.Fire.2005.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Princ.dvoji.krve-Harry.Potter.and.the.Half-Blood.Prince.2009.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Relikvie.smrti-cast.1-Harry.Potter.and.the.Deathly.Hallows.Part.1.2010.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Relikvie.smrti-cast.2-Harry.Potter.and.the.Deathly.Hallows.Part.2.2011.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Tajemna.komnata-Harry.Potter.and.the.Chamber.of.Secrets.2002.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 a vězeň z Azkabanu - Harry Potter and the Prisoner of Azkaban (2004) FPBM 86 CZ EN 528p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 a Tajemná komnata - Harry Potter and the Chamber of Secrets (2002) FPBM 78 CZ 480p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Polovicny.Princ.[Harry.Potter.and.the.Half.Blood.Prince].2009.1080p.AVC.CZ.AC3[5.1].EN.AC3[5.1].SK.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Vazen.z.Azkabanu.[Harry.Potter.and.the.Prisoner.of.Azkaban].2004.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Tajomna.Komnata.[Harry.Potter.and.the.Chamber.of.Secrets].2002.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Ohniva.Casa.[Harry.Potter.and.the.Golbet.of.Fire].2005.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.Mudrcov.[Harry.Potter.and.the.Philospohers.Stone].2001.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Fenixov.Rad.[Harry.Potter.and.the.Order.of.the.Phoenix].2007.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Dary.Smrti.2.[Harry.Potter.and.the.Deathly.Hallows.Part.2].2011.1080.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Dary.Smrti.1.[Harry.Potter.and.the.Deathly.Hallows.Part.1].2010.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Harry Potter a Tajemná komnata.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 a Kámen mudrců - Harry Potter and the Philosopher's Stone (2001) FPBM 80 CZ SK EN 720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 a Fénixův řád - Harry Potter and the Order of the Phoenix (2007) FPBD 80 CZ 720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Fenixuv.rad-Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.mudrcu-Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.vezen.z.Azkabanu-Harry.Potter.and.the.Prisoner.of.Azkaban.2004.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - Harry Potter a kamen mudrcu.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone 2001 Ultimate Extended Edition 1080p Blu ray Multisub Remux VC 1 DTS HD MA 5 1 KRaLiMaRKo Harry Potter a kámen mudrců 1080p ultimátní prodloužená edice.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Kámen-mudrců---CZ-(A)---H264--720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "1.Harry-Potter-a-Kamen-mudrcu.avi",
+    "len": 8639,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců - 1.avi",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a kámen Mudrců by P!.avi",
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců BRRip 720p",
+    "ok": false
+   },
+   {
+    "n": "1-Harry-Potter-a-Kamen-mudrcu-cz-dabing-2001.avi",
+    "ok": false
+   },
+   {
+    "n": "1.Harry-Potter-a-Kamen-mudrcu CZ.avi",
+    "len": 9146,
+    "ok": false
+   },
+   {
+    "n": "1-Harry-Potter-a-Kamen-mudrcu-cz-dabing.avi",
+    "len": 8639,
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců 2001.avi",
+    "ok": false
+   },
+   {
+    "n": "1.-Harry-Potter-a-kamen-mudrcu.avi",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a kámen mudrců cz avi Rihy.mkv",
+    "ok": false
+   },
+   {
+    "n": "01 Harry_Potter_A_Kamen_Mudrcu_2001_CZ_ii_mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "3.Harry-Potter-a-Kamen-mudrcu-cz-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a kámen mudrců.avi",
+    "ok": false
+   },
+   {
+    "n": "1. Harry Potter a kámen Mudrců.avi",
+    "len": 115,
+    "ok": false
+   },
+   {
+    "n": "1-Harry Potter a kámen mudrců.avi",
+    "len": 8778,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kameň Mudrcov (2001) SK Dabing!!!.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001).avi",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.a.Kámen.mudrců.2001.MULTi.COMPLETE.UHD.BLURAY-NIMA4K.mka",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu 1080p - CZ dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "1-Harry-Potter-a-kamen-mudrcu-cz.avi",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 BRrip CZ dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Kamen-mudrcu-(2001)--cz-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.mkv",
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a kámen mudrců (2001) CZ dab by Majky776.avi",
+    "ok": false
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců (2001).avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí S01E01 - Nebelvír proti Mrzimoru 1080p CZ Dabing",
+    "src": "hs",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Kouzelné pečení - S1E1 EN",
+    "src": "hs",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí - S1E1 Gryffindor vs",
+    "src": "hs",
+    "len": 2534,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Bradavický turnaj čtyř kolejí S01E01",
+    "src": "hs",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí - S1E1 Gryffindor V Hufflepuff EN",
+    "src": "hs",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí - S1E1 Gryffindor V Hufflepuff CS",
+    "src": "hs",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Kouzelné pečení - S1E1 CS",
+    "src": "hs",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí S01E01 - Nebelvír proti Mrzimoru CZ Dabing",
+    "src": "hs",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter： Kouzelné Pečení - S1E1 Platform 9 3 4 Cs_new.mp4",
+    "src": "hs",
+    "len": 5081,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Bradavický turnaj čtyř kolejí S01E01 CZtitulky",
+    "src": "hs",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter_ Čarodejníci v pečení S01E01 CZ dabing HD.mp4",
+    "src": "hs",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Bradavický turnaj čtyř kolejí S01E01 - Nebelvír proti Mrzimoru 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter: Kouzelné pečení - S1E1 Platform 9 3 4 CS",
+    "src": "hs",
+    "len": 5051,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone  - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone (2001) UHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher’s Stone (Full-Cast Edition).m4b",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone 2001 YupiterZone.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter [1] and the Philosopher's Stone (2001).mp4",
+    "ok": false
+   },
+   {
+    "n": "7HitMovies.tours - Harry Potter and the Sorcerer's Stone 2001 Part 01 Hindi 480p BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "7HitMovies.tours - Harry Potter and the Sorcerer's Stone 2001 Part 01 Hindi 720p BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone - Revisited [Ultimate Edition].mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone - Revisited 12m ver.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.The.Sorcerer's.Stone.(Extended).2160p.TMAX.DTS-HD.MA.7.1.H.265.HDR-TrueMAX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Philosophers.Stone.Extended.EXTENDED.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.BDRip.XviD.AC3.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 720p MAX WEB-DL DDP5 1 H 264 DUAL-NeX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 Extended 1080p BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.EXTENDED.BluRay.1080p.DTS-HD.MA.5.1.VC-1.REMUX-FraMeSToR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.The.Philosophers.Stone.2001.1080p.BluRay.AV1.10-Bit.Opus-FELIX12345.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 1080p NF WEB-DL AAC5 1 AV1-Saon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.Open.Matte.1080p.Ai Enhanced.WEBRip.30FPS.H265.SDR.AAC5.1.EngSubs_Marjenbo  .mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.1.BluRay.1080p.x264.5.1.Judas.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.2.BluRay.1080p.x264.5.1.Judas.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.2001.BluRay.1080p.x264.TrueHD.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.1.2010.BluRay.1080p.x264.DTS-HD.MA.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.2.2011.BluRay.1080p.x264.DTS-HD.MA.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Goblet.of.Fire.2005.BluRay.1080p.x264.TrueHD.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Chamber.Of.Secrets.2002.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Goblet.Of.Fire.2005.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_and_the_Half_Blood_Prince_2009.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.1.2010.BRRip.720p.Bluray.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.2.2011.720p.BrRip.264.YIFY.mkv-muxed.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.2005.720p.LowerQuality.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.2005.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Chamber.of.Secrets.2002.720p.LowerQuality.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.EXTENDED.2005.360p.x264man.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Chamber.Of.Secrets.EXTENDED.2002.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Order.of.the.Phoenix.EXTENDED.2007.360p.x264man.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.Extended.EXTENDED.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.2.2011.UHD.2160p.BluRay.HEVC.DTS-X.7.1.CZ.SK-SUPERSIZE (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Deathly Hallows Part 2 (2011) Open Matte (1080p AMZN WEB-DL x265 MONOLITH).mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter A Kamen Mudrcov (01 (2001)_new.mp4",
+    "src": "fs",
+    "len": 9217,
+    "ok": false
+   },
+   {
+    "n": "01. Harry Potter a kameň mudrcov (2000) (SK,CZ,EN).mkv",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata (2002) CZ Dabing 2160p (Nahráno 01.10.2026).mp4",
+    "src": "fs",
+    "len": 9659,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - Harry Potter a kamen mudrcu.avi",
+    "src": "fs",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.mkv",
+    "src": "fs",
+    "len": 8763,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Harry Potter a Tajemná komnata.avi",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár.mkv",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6. Harry Potter a Princ dvojí krve.avi",
+    "src": "fs",
+    "len": 8833,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajomná komnata  Harry Potter a Tajemná komnata HD (cz).mp4",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.mp4",
+    "src": "fs",
+    "len": 9531,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7. Harry Potter a Relikvie smrti 1. cz.avi",
+    "src": "fs",
+    "len": 8766,
+    "ok": false
+   },
+   {
+    "n": "Harry+Potter 3 cz.avi",
+    "src": "fs",
+    "len": 8066,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Princ dvojí krve.mp4",
+    "src": "fs",
+    "len": 8821,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5. Harry Potter a Fénixův řád cz.avi",
+    "src": "fs",
+    "len": 8295,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata.mkv",
+    "src": "fs",
+    "len": 10465,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a väzeň z Azkabanu  Harry Potter a vězeň z Azkabanu (2004) cz dabing.mp4",
+    "src": "fs",
+    "len": 8503,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 - Ohnivý Pohár.mp4",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter-3,Remastered,CZdab.mp4",
+    "src": "fs",
+    "len": 8503,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kameň mudrcov  Harry Potter a Kámen mudrců (2001) cz dabing.mp4",
+    "src": "fs",
+    "len": 8639,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Fénixův řád.mkv",
+    "src": "fs",
+    "len": 8291,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 Doporučuji_new.mp4",
+    "src": "fs",
+    "len": 8345,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův Řád.mp4",
+    "src": "fs",
+    "len": 8295,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 cz .avi",
+    "src": "fs",
+    "len": 8730,
+    "ok": false
+   },
+   {
+    "n": "Relikvie smrti (1) - Harry Potter.mkv",
+    "src": "fs",
+    "len": 8766,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 - Ohnivý pohár.mp4",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Tajemna komnata.avi",
+    "src": "fs",
+    "len": 9264,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata - Harry Potter and the Chamber of Secrets (2002)_new.mp4",
+    "src": "fs",
+    "len": 9749,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár.mp4",
+    "src": "fs",
+    "len": 8272,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Fénixuv řád.mp4",
+    "src": "fs",
+    "len": 7954,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - Kámen mudrců.mp4",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "HARRY POTTER 1.avi",
+    "src": "fs",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 - Relikvie Smrti 1.avi",
+    "src": "fs",
+    "len": 8287,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata (2002).mp4",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 Kámen mudrců.mkv",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a vězeň z Azkabanu.mp4",
+    "src": "fs",
+    "len": 8152,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3. Harry Potter a vězeň z Azkabanu.avi",
+    "src": "fs",
+    "len": 8152,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár - Harry Potter and the Goblet of Fire (2005)_new.mp4",
+    "src": "fs",
+    "len": 9486,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6.avi",
+    "src": "fs",
+    "len": 8832,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6. Harry Potter a Princ dvojí krve cz.avi",
+    "src": "fs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "2009 - Harry Potter 6 - Harry Potter a Princ Dvoji Krve.avi",
+    "src": "fs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 Harry Potter a Relikvie smrti ČÁST 1.avi",
+    "src": "fs",
+    "len": 8766,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter but in Jamaica - Rasta Potter.mp4",
+    "src": "fs",
+    "len": 77,
+    "ok": false
+   },
+   {
+    "n": "HARRY-POTTER-1-CZ.avi",
+    "src": "fs",
+    "len": 8422,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2,CZdab.mp4",
+    "src": "fs",
+    "len": 9262,
+    "ok": false
+   },
+   {
+    "n": "Kámen mudrců - Harry Potter.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Fénixův řád - Harry Potter.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Tajemná komnata - Harry Potter.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Ohnivý pohár - Harry Potter.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4-sk.mp4",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Ohniva Čaša.mkv",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Fénixov Rád.mkv",
+    "src": "fs",
+    "len": 7371,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Kameň Mudrcov.mp4",
+    "src": "fs",
+    "len": 8296,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001) CZ - 1 díl Harryho Pottera.avi",
+    "src": "fs",
+    "len": 9025,
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Tajemná-komnata-(2002)-CZ---2-díl-Harryho-Pottera.avi",
+    "src": "fs",
+    "len": 9146,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter But A Barbie Trailer (Barbie Potter).mp4",
+    "src": "fs",
+    "len": 79,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivá čaša  Harry Potter a Ohnivý pohár cz dabing(2005).mp4",
+    "src": "fs",
+    "len": 9039,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 - Ohnivý pohár.avi",
+    "src": "fs",
+    "len": 9037,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter_1 Kámen mudrců.avi",
+    "src": "fs",
+    "len": 8767,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a tajomná komnata.avi",
+    "src": "fs",
+    "len": 9262,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemna komnata.avi",
+    "src": "fs",
+    "len": 4869,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata.avi",
+    "src": "fs",
+    "len": 8729,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata.mp4",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Tajomná komnata.avi",
+    "src": "fs",
+    "len": 9262,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná Komnata.mp4",
+    "src": "fs",
+    "len": 9261,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 Fénixův řád.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Relikvie smrti 2.avi",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_8_sk_2011.mkv",
+    "src": "fs",
+    "len": 7827,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_7_sk_2010.mkv",
+    "src": "fs",
+    "len": 8766,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 Ohnivý pohár.mkv",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata.mkv",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Kámen-mudrců.avi",
+    "src": "fs",
+    "len": 8767,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata.avi",
+    "src": "fs",
+    "len": 9262,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 Kámen mudrců.avi",
+    "src": "fs",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Princ dvojí krve - Harry Potter.mkv",
+    "src": "fs",
+    "len": 9212,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_6_sk_2009.mkv",
+    "src": "fs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-fénixův-řád.avi",
+    "src": "fs",
+    "len": 7804,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Tajemná Komnata.mp4",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - Kámen Mudrců.mp4",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Relikvie smrti (2) - Harry Potter.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_5_sk_2007.mkv",
+    "src": "fs",
+    "len": 8295,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_4_sk_2005.mkv",
+    "src": "fs",
+    "len": 9426,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_1_sk_2001.mkv",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_2_sk_2002.mkv",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Relikvie smrti 1.avi",
+    "src": "fs",
+    "len": 8766,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 (r. 2001).avi",
+    "src": "fs",
+    "len": 8768,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Bydobby_new.mp4",
+    "src": "fs",
+    "len": 9707,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Supr_new.mp4",
+    "src": "fs",
+    "len": 9717,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Dobrá_new.mp4",
+    "src": "fs",
+    "len": 9687,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Super_new.mp4",
+    "src": "fs",
+    "len": 9777,
+    "ok": false
+   },
+   {
+    "n": "Harry★Potter★3★Dobrá★_new.mp4",
+    "src": "fs",
+    "len": 8578,
+    "ok": false
+   },
+   {
+    "n": "Harry★Potter★2★Dobrá★_new.mp4",
+    "src": "fs",
+    "len": 9747,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 Doporučuji_new.mp4",
+    "src": "fs",
+    "len": 8533,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 Super_new.mp4",
+    "src": "fs",
+    "len": 8563,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 Supr_new.mp4",
+    "src": "fs",
+    "len": 8608,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 Doporučuji_new.mp4",
+    "src": "fs",
+    "len": 9546,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 Super_new.mp4",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 Top_new.mp4",
+    "src": "fs",
+    "len": 9546,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 Dobrá_new.mp4",
+    "src": "fs",
+    "len": 8543,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 Bydobby_new.mp4",
+    "src": "fs",
+    "len": 8533,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Top_new.mp4",
+    "src": "fs",
+    "len": 9707,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter but in Miami.mp4",
+    "src": "fs",
+    "len": 75,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Fenixův řád.avi",
+    "src": "fs",
+    "len": 8295,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Dary Smrti 2.mkv",
+    "src": "fs",
+    "len": 7827,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Dary Smrti 1.mkv",
+    "src": "fs",
+    "len": 8766,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Väzeň z Azkabanu.mkv",
+    "src": "fs",
+    "len": 7464,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 3 REMASTERED EDICE.mp4",
+    "src": "fs",
+    "len": 8503,
+    "ok": false
+   },
+   {
+    "n": "- Harry_Potter_a_Kámen_mudrců.mkv",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fenixuv rad.avi",
+    "src": "fs",
+    "len": 7931,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Tajemná komnata (2002) cz dab S.mkv",
+    "src": "fs",
+    "len": 9657,
+    "ok": false
+   },
+   {
+    "n": "Testujem Najlepší Harry Potter Simulátor.mp4",
+    "src": "fs",
+    "len": 817,
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-vězeň-z-Azkabanu-(2004)-CZ---3-díl-Harryho-Pottera.avi",
+    "src": "fs",
+    "len": 8152,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 4 - Ohnivá ?aša (Harry Potter and the Goblet of Fire) (2005) SK.avi",
+    "src": "fs",
+    "len": 9038,
+    "ok": false
+   },
+   {
+    "n": "1)-Harry Potter a Kámen Mudrců (Harry Potter and The Philosopher&#39;s Stone, 2001).mkv",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter Bradavický turnaj čtyř kolejí - Harry Potter Hogwarts Tournament of Houses (2021)_new.mp4",
+    "src": "fs",
+    "len": 2689,
+    "ok": false
+   },
+   {
+    "n": "6)-Harry Potter a Princ dvojí krve (Harry Potter and The Half-Blood Prince, 2009).mkv",
+    "src": "fs",
+    "len": 9213,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná komnata - Harry Potter and the Chamber of Secrets (2002) [4K]_new.mp4",
+    "src": "fs",
+    "len": 9719,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Princ dvojí krve - Harry Potter and the Half-Blood Prince (2009)_new.mp4",
+    "src": "fs",
+    "len": 9327,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár - Harry Potter and the Goblet of Fire (2005) [4K]_new.mp4",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 Princ dvojí krve.mp4",
+    "src": "fs",
+    "len": 9212,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 - Princ dvojí krve.mp4",
+    "src": "fs",
+    "len": 8832,
+    "ok": false
+   },
+   {
+    "n": "6. Harry Potter - Princ dvojí krve.avi",
+    "src": "fs",
+    "len": 8832,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 Kameň mudrcov SKdab.mkv",
+    "src": "fs",
+    "len": 9144,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 - Kamen Mudrcov SK .mkv",
+    "src": "fs",
+    "len": 9142,
+    "ok": false
+   },
+   {
+    "n": "#Harry_P0tter 1_CZ Dabing 4K_HD_harry.mp4mkv",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 11. díl - 10 detailů, které jste ve filmu Harry Potter a Princ dvojí krve přehlédli",
+    "src": "hs",
+    "len": 513,
+    "ok": false
+   },
+   {
+    "n": "-Harry-Potter-1-CZ-4K-HD- K.",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD KnuT",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Hedwig's Theme _ SLOW BEGINNER PIANO TUTORIAL   SHEET MUSIC by Betacustic.mp4",
+    "src": "hs",
+    "len": 81,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD KurT",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajemná Komnata II (2)  (2002) 720p. (CZE, SK, ENG)",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  -OK-",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Filmová sedmička - co dělají dnes - 01. díl - Co dnes dělají herci ze série Harry Potter",
+    "src": "hs",
+    "len": 527,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD MoBo",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 21. díl - 7 momentů, které z filmu Harry Potter a Kámen mudrců neznáte!",
+    "src": "hs",
+    "len": 499,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 07. díl - 10 detailů, které jste ve filmu Harry Potter a Tajemná komnata přehlédli",
+    "src": "hs",
+    "len": 620,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD Br0",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 1_CZ Dabing 4K HD harry",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Chamber of Torture   AI Video",
+    "src": "hs",
+    "len": 113,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD   F0X",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD  P.",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 02. díl - Všechna úmrtí v sérii Harry Potter",
+    "src": "hs",
+    "len": 1296,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD   LOTR",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "05. Harry Potter a Fénixov rád (2007) (SK,CZ,EN)",
+    "src": "hs",
+    "len": 8294,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 09. díl - 10 detailů, které jste ve filmu Harry Potter a Ohnivý pohár přehlédli",
+    "src": "hs",
+    "len": 510,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 12. díl - 10 detailů, které jste ve filmech Harry Potter a Relikvie smrti přehlédli",
+    "src": "hs",
+    "len": 566,
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.1.a.Kámen.mudrců. .By.mina",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "#Harry_P0tter+1_CZ+Dabing+4K_HD_harry.mp4mkv",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 06. díl - 10 detailů, které jste ve filmu Harry Potter a Kámen mudrců přehlédli",
+    "src": "hs",
+    "len": 648,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Vazeň z Azkabanu SK  10.26",
+    "src": "hs",
+    "len": 8502,
+    "ok": false
+   },
+   {
+    "n": "01. Harry Potter a kameň mudrcov (2000) (SK,CZ,EN)",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "-Harry-Potter-1-CZ-4K-HD SAM.",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  V.poho",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ 4K HD",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  Luky",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD  Great",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "What If AI Ruined Harry Potter 4",
+    "src": "hs",
+    "len": 254,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD GroB",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 1_CZ Dabing 4K HD harry.mkv",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD  Kent",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 51. díl - Jak dobře znáš film Harry Potter a Relikvie smrti - část 2",
+    "src": "hs",
+    "len": 867,
+    "ok": false
+   },
+   {
+    "n": ".Harry.Potter.1.CZ.4K.HD. j.r.",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD   eLSa",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD ROB",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Say Hello To My Little Wand (80s Miami Parody Music Viceo)",
+    "src": "hs",
+    "len": 168,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 1 CZ Dabing 4K HD",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.1.a.Kámen.mudrců .By.mina",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD  Ghost",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 10. díl - 10 detailů, které jste ve filmu Harry Potter a Fénixův řád přehlédli",
+    "src": "hs",
+    "len": 571,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ 4K HD MoU",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Teorie ze světa kouzel - 21. díl - Jediný způsob, jak může Harry Potter seriál uspět",
+    "src": "hs",
+    "len": 397,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Tajomná komnata SK  10.26",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 1 CZ Dabing 4K HD   ByAKR",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Caged dragon - 08. díl - 10+ detailů, které jste ve filmu Harry Potter a vězeň z Azkabanu přehlédli",
+    "src": "hs",
+    "len": 565,
+    "ok": false
+   },
+   {
+    "n": "4.Harry Potter a Ohnivý Pohár,Prodloužená verze,Czdab",
+    "src": "hs",
+    "len": 9946,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 - Princ dvoji krve CZ Dabing 4K HD. Be2026",
+    "src": "hs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "-Harry-potter-4-Ohnivý-pohár-CZ-Dabing-4K-HD SAM.",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "#Harry_Potter 3 Vězen z Azkabanu+2004+CZ+DAbing",
+    "src": "hs",
+    "len": 8503,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD ceez",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter 7 Relikvie smrti 2 část CZ Dabing 4K HD  LOTR",
+    "src": "hs",
+    "len": 7826,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD. BeHe",
+    "src": "hs",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING jed",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 - Princ dvojí krve  CZ DAbing TOPKVALITA",
+    "src": "hs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  frejeedy         ",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING          semtam ja",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  -OK-",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD",
+    "src": "hs",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 - Tajemná komnata CZ Dabing 4K HD. HDR.DDP5.1",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD   LOTR",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter  2 -  Tajemná komnata CZ Dabing TOPKVALITA",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  Kent",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD GroB",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD heex",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD MoU",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  sed         ",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 CZ Dabing REMASTERED EDICE",
+    "src": "hs",
+    "len": 8765,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 Relikvie smrti 2 část CZ Dabing 4K HD GroB",
+    "src": "hs",
+    "len": 7826,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  fajred         ",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING          koukej",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 -Princ dvojí krve CZ DAbing TOPPPKVALIta mkv",
+    "src": "hs",
+    "len": 8835,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 Relikvie smrti 2 část CZ Dabing 4K HD KurT",
+    "src": "hs",
+    "len": 7826,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD KurT",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD   ByAKR",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 - Relikvie smrti 2.část CZ Dabing 4K HD. Be2026",
+    "src": "hs",
+    "len": 7826,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  Great",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  Luky",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD MoBo",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD    MaUx",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Ohnivý pohár (2005) CZ DABING TOPKVALITA",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 6 CZ Dabing REMASTERED EDICE.",
+    "src": "hs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": ".Harry.potter.4.Ohnivý.pohár.CZ.Dabing.4K.HD. j.r.",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "#Harry potter 4 Ohnivý pohár CZ Dabing 4K HD.mkv",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "#Harry Potter 5 - Fénixův řád CZ Dabing 4K HD_TOPKVALITA",
+    "src": "hs",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD   Luky",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 a Tajemná komnata (2002) CZ Dabing",
+    "src": "hs",
+    "len": 9658,
+    "ok": false
+   },
+   {
+    "n": "#Harry potter 4 Ohnivý pohár CZ Dabing 4K HD",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD KnuT",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 - Princ dvoji krve CZ Dabing 4K HD. HDR.DDP5.1",
+    "src": "hs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD. HDR.DDP5.1",
+    "src": "hs",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": "-Harry-potter-4-Ohnivý-pohár-CZ-Dabing-4K-HD- K.",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter - Relikvie smrti 1.část (2010) - CZ DABING 4K",
+    "src": "hs",
+    "len": 8765,
+    "ok": false
+   },
+   {
+    "n": "#Harry+Potter+5 Fénixův+řád+CZ+Dabing+4K+HD_TOPKVALITA.mkv",
+    "src": "hs",
+    "len": 8293,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD   F0X",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  trek",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry potter 4 - Ohnivý pohár CZ Dabing 4K HD. CHill",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 Relikvie smrti 2 část CZ Dabing 4K HD KnuT",
+    "src": "hs",
+    "len": 7826,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  fredy         ",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD   Ghost",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 7 - Relikvie smrti 2.část CZ Dabing 4K HD. HDR.DDP5.1",
+    "src": "hs",
+    "len": 7826,
+    "ok": false
+   },
+   {
+    "n": " Harry potter 4 Ohnivý pohár CZ Dabing 4K HD  Ghost",
+    "src": "hs",
+    "len": 9425,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING cindy",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  sandman         ",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 6 - Princ dvoji krve CZ Dabing 4K HD. (bySubNaut)",
+    "src": "hs",
+    "len": 9211,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 2 Tajemná komnata CZ DABING  frejdy         ",
+    "src": "hs",
+    "len": 9656,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a tajemná komnata (2002) 1080p CZ DABING",
+    "src": "hs",
+    "len": 9634,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter 5 - Fénixův řád CZ Dabing 4K HD. Be2026",
+    "src": "hs",
+    "len": 8293,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-21T20:20:05.684Z"
  },
  {
   "plan": {
@@ -141649,7 +143672,7 @@
    {
     "n": "[AKT] Koe no Katachi (1).mp4",
     "len": 7804,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Koe no Katachi,A Silent Voice.2016.BDRip.1080p.CZ.mkv",
@@ -142461,5 +144484,4825 @@
    }
   ],
   "at": "2026-12-19T20:30:22.701Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 2,
+    "n": 3,
+    "w": [
+     "incredibles",
+     "uzasnakovi",
+     "3"
+    ]
+   },
+   "type": "movie",
+   "id": "tt3606756",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Úžasňákovi 2",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Rodinka Úžasných 2",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Incredibles 2",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "uzasnakovi",
+    "2",
+    "rodinka",
+    "uzasnych",
+    "incredibles"
+   ],
+   "year": 2018,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 118,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Rodinka Uzasnych 2 (2018) CZ, SK dabing.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "rodinka_uzasnych_2_2018_sk.mkv",
+    "src": "fs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných 2    .avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka uzasnych 2 2018 (sk).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka_Uzasnych_2_sk_2018.mkv",
+    "src": "fs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných 2 [Úžasňákovi 2] (SK) 2018.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2 2018 SK dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 - Rodinka Úžasných 2 (2018) SK dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2 (2018) CZ, SK dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 - Rodinka Uzasnych 2 (Incredibles 2 2018) CZ SK dabing.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Sk dabing.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Cz dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Sk dabing.avi",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The Incredibles 2 (2018).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "5 Incredible Gang Bangs 2 [Doghouse Digital] (2022) HD 720p.mp4",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "Incredibles 2 - Úžasňákovi 2 (2018) CZ dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 [Incredibles 2] (2018) CZ dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "uzasnakovi 2 (2018 cz 1080p) [incredibles 2].mkv",
+    "src": "fs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 (2018)(CZSK)[HEVC][2160pHD].mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (The Incredibles 2) (anim 2018 Cz).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 - Incredibles 2  1080p CZ,SK dab.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 - Incredibles 2 2018 CZ EN h265.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 - Incredibles 2 2018 CZ EN h264.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 2018 (Úžasňákovi 2) třetí cam CZ dabing.mkv",
+    "src": "fs",
+    "len": 6626,
+    "ok": false
+   },
+   {
+    "n": "Úžas?ákovi 2  Incredibles 2 (2018)(CZ.SK.EN)[720pHD].mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "The Incredibles 2 2018 (Úžasňákovi 2) 1080p.BluRay.x265-RARBG.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 - The Incredibles 2 2018 CZ,SK,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 - Incredibles 2 2018 CZ,SK,EN H264 Ezio 1.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi.2-Incredibles.2.2018.720p.BluRay.x264.DD5.1.CZ-SK-EN.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 3D (Incredibles 2 2018) 1080p 5.1 CZ SK EN H-SBS.mkv",
+    "src": "fs",
+    "len": 7077,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2-Incredible 2-2018-3D-Half-SBS-HD-1080p-CZ dab-Alien007.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": false
+   },
+   {
+    "n": "Incredibles.2.2018.720p.BluRay.DD5.1.x264-TnP.CZ.SK-FTU.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2.(2018) 1080p 5.1 .CZ dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2   (2018) cz.avi",
+    "src": "fs",
+    "len": 6626,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) cz.avi",
+    "src": "fs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Užasnákovi 2 cz avi.avi",
+    "src": "fs",
+    "len": 6408,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 CZ 2018.mkv",
+    "src": "fs",
+    "len": 6626,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2  2018                                                            (50).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 BDRip CZ.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 2018 CZ.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 CZ Dabing.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2005 Cz).avi",
+    "src": "fs",
+    "len": 272,
+    "ok": false
+   },
+   {
+    "n": "Užasňakovi 2 (2018) CZ Dabing.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) CZ dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) CZ Dabing.mp4",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "=Užasňakovi-2-(2018)-CZ-Dabing=.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 CZ dabing (2018).avi",
+    "src": "fs",
+    "len": 7066,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 cz dabing (1).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 - 2018 animovaný CZdab..mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi_2_2018_1080p_h265.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ dab.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) CZ DABING.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing   - .mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing    .mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing .mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "+Užasňakovi 2 (2018) [CZ Dabing].mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "+Užasňakovi 2 2018 [CZ Dabing].mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) CZ Dabing - Animovaný.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) Cz,Sk dab..mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "2018 - Úžasňákovi 2 CZ dab leg.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) 4K CZ Dabing.mkv",
+    "src": "fs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing    MaUx.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 (2018)(CZ.SK)[1080p.HD].mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovy 2 (2018) 1080p CZ dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": false
+   },
+   {
+    "n": "Úžasňákovi 2 2018 1080p BluRay 6CH x264 CZ dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "2018 - Úžasňákovi 2. - Animovaný  Sci-Fi  Dobrodružný  Akční  Komedie  Rodinný - 77% (1).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný Akční Dobrodružný Rodinný Bdrip.-1080p.) Sk dabing+cz forced.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný Akční Dobrodružný Rodinný Bdrip.-1080p.) Sk dabing+cz forced.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný Akční Dobrodružný Rodinný Bdrip.-1080p.) Sk dabing+cz forced.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný Akční Dobrodružný Rodinný Bdrip.-1080p.) Cz-Sk dabing+cz forced.mkv",
+    "src": "fs",
+    "len": 54935,
+    "ok": false
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný-Bdrip.-1080p.) Sk dabing.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný-Bdrip.-1080p.) Sk dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný-Bdrip.-1080p.) Sk dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný Akční Dobrodružný Rodinný Bdrip.-1080p.) Cz-Sk dabing+cz forced.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný Akční Dobrodružný Rodinný Bdrip.-1080p.) Cz-Sk dabing+cz forced.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný-Bdrip.-1080p.) Cz Sk dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný-Bdrip.-1080p.) Cz Sk dabing.mp4",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (-2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný-Bdrip.-1080p.) Cz Sk dabing.avi",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2  (2018 ) CZ dabing.mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ (2GB) (Animované).mkv",
+    "src": "fs",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných  2 (r.2018 - 1920x804)",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných 2",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Úžasných 2 [CZ dabing, 2018, animovany] Incredibles 2",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných 2 GO",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka.úžasných.2.TOP.Kvalita XD ",
+    "src": "hs",
+    "len": 7070,
+    "ok": false
+   },
+   {
+    "n": "Rodinka Úžasných 2 film 2018  - animovane cz dabing cely film_HIGH",
+    "src": "hs",
+    "len": 4710,
+    "ok": false
+   },
+   {
+    "n": "Incredibles 2-Úžasňákovi 2-Rodinka Úžasných 2 (2018) CZ SK dabing",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "THIS LOOKS INCREDIBLE! - Reacting to Incredibles 2 - Olympics Sneak Peek  (Charmx)",
+    "src": "hs",
+    "len": 277,
+    "ok": false
+   },
+   {
+    "n": "Incredibles.2.2018.mHD.BluRay.AAC2.0.x264-TRiM.CZ.SK-FTU",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "IT'S GONNA BE INCREDIBLE! - Reacting to Incredibles 2 Official Trailer  (Charmx)",
+    "src": "hs",
+    "len": 357,
+    "ok": false
+   },
+   {
+    "n": "Incredibles 2 - Úžasňákovi 2 (2018) CZ dabing",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 2018 (Úžasňákovi 2) CZ dabing,Animovaný ,Akční ,Dobrodružný",
+    "src": "hs",
+    "len": 6407,
+    "ok": true
+   },
+   {
+    "n": "LEGO The Incredibles 2 - Jack Jack VS Racoon Full Fight",
+    "src": "hs",
+    "len": 393,
+    "ok": false
+   },
+   {
+    "n": "Incredibles 2 4K CZ Dabing",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "★ Úžasňákovi 2 - Incredibles 2 - 2018 CZ Dabing - BDRip ★.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (The Incredibles 2) (anim 2018 Cz).mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 3D (Incredibles 2 2018) 1080p 5.1 CZ SK EN H-SBS.mkv",
+    "len": 7077,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 [Incredibles 2 2018] (cz 1080p).mkv",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ (2GB) (Animované).mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 cz dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 1080p 5.1 CZ dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2.(2018) 1080p 5.1 .CZ dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 (cz dab).mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) 2160p 4K UHD HDR CZ dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 1080p CZ,SK dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 CZ 2018.mkv",
+    "len": 6626,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 2018 cz dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Úžasňakovi 2 - FUllHD CZ.mkv",
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2-cz dabing.csfd 81--animovaný 2018.avi",
+    "len": 7066,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi_2_2018  FHD 1080p CZ  [90].mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasňákovi 2 (2018) 1080p CZ .....93......mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 (2010).mp4",
+    "ok": false
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ dab.mp4",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Uzasnakovi 2 New (2026).mp4",
+    "ok": false
+   },
+   {
+    "n": "Uzasnakovi 2 (2010),Locháč,přes Covid - 19 a pořád.mp4",
+    "ok": false
+   },
+   {
+    "n": "ÚŽASŇÁKOVI 2 (2018,cz,dabing,HQ)ddd.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Úžasných 2  Úžasňákovi 2 (2018CZ Dub HD.mp4",
+    "ok": true
+   },
+   {
+    "n": "5.Úžasňákovi 2 (2018) Cz,Sk dab..mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "20. Úžasňákovi 2 2018 CZ (2GB) (Animované).mkv",
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Cz dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Sk dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Cz dabing.mp4",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Sk dabing.mp4",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Cz dabing.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi 2 (2018 Animovaný-Sci-Fi-Dobrodružný-Akční-Komedie-Rodinný) Sk dabing.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "20. Úžasňákovi 2.mkv",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Cars.2.2011.PLDUB.DVDRip.XviD-AdBlock-18.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Rytmus - Obraz doby pt. 2_720p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rallye smrti 2 (Death Race 2 - 2010).Picaso11.avi",
+    "ok": false
+   },
+   {
+    "n": "96-hodin-Odplata--Taken-2-2012.mkv",
+    "ok": false
+   },
+   {
+    "n": "Prci, prci, prcicky 2 (American Pie 2 - 2001).Picaso11.avi",
+    "ok": false
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing 0RL",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "_Úžasňákovi_2_2018_CZ_Dabing_  MOV",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": ".Úžasňákovi.2.2018.CZ.Dabing. j.r.",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "-Úžasňákovi-2-2018-CZ-Dabing- K.",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing   F0X",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing teez",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing ROB",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing          semtam ja",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing R0L0",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 (2018) CZ Dabing. HDR.DDP5.1",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 (2018) CZ Dabing",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing GroB",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing ceez",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing    LOTR",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 (2018) CZ Dabing. Be2026",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing   Ghost",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  frejdy         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing  Great",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing KnuT",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  sandman         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing          koukej",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 sed",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing rest",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  fred         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  frejeedy         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 (2018) 4K CZ Dabing.mkv",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing KurT",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing tex",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing    26",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing    ByAKR",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  dred         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  sed         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing MoBo",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  red         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "-Úžasňákovi 2 2018 CZ Dabing",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing freez",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing   Kent",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  fired         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  frejed         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing    MooN",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing Br0",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Úžasňákovi 2 2018 CZ Dabing   -OK-",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "-Úžasňákovi-2-2018-CZ-Dabing SAM.",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 sandman",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing   eLSa",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing  P.",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  fajfred         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing treex",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných 2 (2018 Animovaný-Akční-Dobrodružný-Rodinný) Cz Sk dabing-partner-23637728.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka.Uzasnych.2.[The.Incredibles.2].2018.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Úžasných 2 CZ SK Dabing.mkv",
+    "ok": true
+   },
+   {
+    "n": "Rodinka Úžasných 2 (2018) animovaný sk dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka úžasných  2 (r.2018 - 1920x804).avi",
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2 (2018) CZ, SK dabing.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2 (2018) CZ, SK dabing.mp4",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2 (2018) CZ, SK dabing.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Uzasnych 2 (2018) CZ, SK dabing-partner-23637728.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Rodinka Úžasných 2 (2018) CZ, SK.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "The Incredibles - 2 - Rodinka uzasnych - 2 - 4KUHD - SK-CZ-EN.mkv",
+    "ok": true
+   },
+   {
+    "n": "RODINKA ÚŽASNÝCH DVDr.CZ.DAB ANIM..avi",
+    "ok": false
+   },
+   {
+    "n": "Doktor z hor - Nové příběhy 10x04 - Rodinná horečka 2.část.avi",
+    "ok": false
+   },
+   {
+    "n": "Rodinny ranc 2-(western)-(2020)--cz-dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných  (1920x804).avi",
+    "ok": false
+   },
+   {
+    "n": "Rodinný ranč 2 CZ 2020.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných (2004 Animovaný-Akční-Dobrodružný-Rodinný) en+Cz+Sk dabing.mkv",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných (2004 Animovaný-Akční-Dobrodružný-Rodinný) en-Cz+Sk dabing.mp4",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných (2004 Animovaný-Akční-Dobrodružný-Rodinný) en+Cz+Sk dabing.avi",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka uzasnych (2004) CZ, SK, ENG dabing.mkv",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka uzasnych (2004) CZ, SK, ENG dabing.mp4",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka uzasnych (2004) CZ, SK, ENG dabing.avi",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka.Uzasnych.[The.Incredibles].2004.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "len": 6926,
+    "ok": false
+   },
+   {
+    "n": "Rodinka uzasnych (2004) CZ, SK, ENG dabing-partner-23637728.avi",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných (2004 Animovaný-Akční-Dobrodružný-Rodinný) en Cz Sk dabing-partner-23637728.avi",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "My Little Pony - Ukaž se, S03E03 - Rodinný strom - 2 část (2023) Animovaný, CZ Dabing, 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rodinka Úžasných.avi",
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi (2004 Animovaný-Akční-Dobrodružný-Rodinný) en CZ Sk dabing.mkv",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi (2004 Animovaný-Akční-Dobrodružný-Rodinný) CZ dabing.mp4",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi (2004 Animovaný-Akční-Dobrodružný-Rodinný) Sk dabing.mp4",
+    "len": 6634,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi (2004 Animovaný-Akční-Dobrodružný-Rodinný) CZ dabing.avi",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi (2004 Animovaný-Akční-Dobrodružný-Rodinný) Sk dabing.avi",
+    "len": 6634,
+    "ok": false
+   },
+   {
+    "n": "Rodinka úžasných-Úžasňákovi (2004 Animovaný-Akční-Dobrodružný-Rodinný) CZ dabing.mkv",
+    "len": 6635,
+    "ok": false
+   },
+   {
+    "n": "Incredibles.2.2018.mHD.BluRay.AAC2.0.x264-TRiM.CZ.SK-FTU.mp4",
+    "ok": true
+   },
+   {
+    "n": "Incredibles.2.2018.CZ.SK.1080p.BluRay.x264.DD5.1-BST.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 (2018).mp4",
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 (2018) 7.6 (Artard).mkv",
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 2018 1080p WEB-DL DD5 1 H264-FGT.mkv",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 2018 1080p BluRay x265-YAWNTiC.mkv",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Incredibles 2 (2018) (1080p DS4K BluRay x265 10-bit HDR AAC 7.1) [WeSLeY].mkv",
+    "ok": true
+   },
+   {
+    "n": "The.Incredibles.2.2018.BDRip.XviD.AC3.CZ,SK-Ex.avi",
+    "len": 7071,
+    "ok": true
+   },
+   {
+    "n": "Bleach movie - 2 .mp4",
+    "ok": false
+   },
+   {
+    "n": "Stmivani-rozbresk-2.cast-horor-scifi-novinky-2012-titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "2-blbouni-v-parizi-super-cz-dabing-2009-novinky-super-komedie.avi",
+    "ok": false
+   },
+   {
+    "n": "Elite.Squad.2.2011_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Taken.2.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Taking.of.Pelham.1.2.3.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Critters.2_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Grave.Encounters.2.ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "96 hodin_Odplata_Taken 2 (2012).avi",
+    "ok": false
+   },
+   {
+    "n": "Velkovlak-(2).Velkovlak-S01E02.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "AFro samurai BRip 720p -Episode 2.  Okiku.mp4",
+    "ok": false
+   },
+   {
+    "n": "Mad.Max.2-The.Road.Warrior[1981]AabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "H.P.2-Chamber.Of.Secrets[2002]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Blade 2 (2002).avi",
+    "ok": false
+   },
+   {
+    "n": "Tajemstvi.pohlavi.2_Pritazlivost.tvrip.2006.cz.AVI",
+    "ok": false
+   },
+   {
+    "n": "Cube 2-Hypercube[2002]_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Blade 2[2002]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Cars.2.2011_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.2-The.Meltdown[2006]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Madagascar-Escape.2.Africa[2008]ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Home Alone 2_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "A.jeg.fogsagaban.2.avi",
+    "ok": false
+   },
+   {
+    "n": "Cyborg.2.Uvegarnyek.1993.DVDRip.Hun.Xvid-viner.avi",
+    "ok": false
+   },
+   {
+    "n": "X-Men-2-CZ¨.avi",
+    "ok": false
+   },
+   {
+    "n": "navrat do budoucnosti - 2.avi",
+    "ok": false
+   },
+   {
+    "n": "Scary movie 2.avi",
+    "ok": false
+   },
+   {
+    "n": "Childs Play 2_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "04 - Detektív Dušo (1.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "518 - Moja mama vari lepsie ako tvoja (1.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "519 - Moja mama vari lepsie ako tvoja (2.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "520 - Moja mama vari lepsie ako tvoja (5.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "17 - Heslo (5.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Šťastny domov HD (6.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "521 - Moja mama vari lepsie ako tvoja (6.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Chart Show - Tanečné hity 2 (7.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "522 - Moja mama vari lepsie ako tvoja (7.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "05 - Detektív Dušo (8.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dobre vedieťt HD (8.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "523 - Moja mama vari lepsie ako tvoja (8.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "524 - Moja mama vari lepsie ako tvoja (9.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "10.2.2018 lítání na zahradě.mp4",
+    "ok": false
+   },
+   {
+    "n": "525 - Moja mama vari lepsie ako tvoja (12.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "18 - Heslo (12.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "526 - Moja mama vari lepsie ako tvoja (13.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Chart Show - Piesne o láske 2 (14.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "527 - Moja mama vari lepsie ako tvoja (14.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "528 - Moja mama vari lepsie ako tvoja (15.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "29 - Sedem (15.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "12 - Silne reči (15.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "06 - Detektív Dušo (15.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "529 - Moja mama vari lepsie ako tvoja (16.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "02 - Oktagon MMA - Oktagon Majk (17.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "V siedmom nebi HD (18.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "19 - Heslo (19.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "530 - Moja mama vari lepsie ako tvoja (19.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "30 - Oktagon - MMA vyzva (Magazin) (19.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Šťastny domov HD (20.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "531 - Moja mama vari lepsie ako tvoja (20.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "11 - Praz (21.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "532 - Moja mama vari lepsie ako tvoja (21.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Chart Show - Hity 80-tych rokov 2 (21.2. 2018).mp4",
+    "ok": false
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  fredy         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  fajred         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing  faxred         ",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing MoU",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": " Úžasňákovi 2 2018 CZ Dabing    MaUx",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   },
+   {
+    "n": "Užasňakovi 2 2018 CZ Dabing areed",
+    "src": "hs",
+    "len": 7070,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-20T21:43:26.991Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt33311069",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "The Furious",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "furious"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 113,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "The.Furious.2026.1080p.CAM.x264-DKS.mkv",
+    "len": 6482,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2025.1080p.CAM.cz+titulky.mp4",
+    "len": 6464,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.CAM.x264.ENG.AAC-EaZy.sample.mkv",
+    "len": 158,
+    "ok": false
+   },
+   {
+    "n": "The.Furious.2026.1080p.CAM.x264.ENG.AAC-EaZy.mkv",
+    "len": 6481,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.720p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p AMZN WEB-DL DDP5 1 H 264-KyoGo.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.WEBRip.10bit.DDP5.1.X265-NeoNoir.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2025.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2025 1080p WEBRip 10Bit DDP5 1 x265-NeoNoir.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 720p AMZN WEB-DL DDP5 1 H 264-KyoGo.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.2160p.iT.WEB-DL.DDP5.1.Atmos.H.265-OGGY.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.A.K.A.Huo.zhe.yan.2025.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Furious (2025) [WEB-DL m1080p]Latino.mkv",
+    "len": 6749,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p AMZN WEB-DL DDP5 1 H 265-KyoGo.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 720p MA WEB-DL DDP5 1 Atmos H 264-DUDU.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious (Huo zhe yan) 2025 1080p (DUAL) BluRay HEVC x265 5.1 BONE.mkv",
+    "len": 6793,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [4k 2160p][Esp].mkv",
+    "len": 6793,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [HDTV 1080p][Esp].mkv",
+    "len": 6793,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.Pertaruhan.Maruah.2026.720p.WEBRip.x264.AAC-[YTS.GG - YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Furious.Pertaruhan.Maruah.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "The Furious Sem Piedade.2026.1080p.WEB-DL.x264.DUAL.5.1.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 7    Furious 7    Rychle a zběsile 7  2015 HD 1080p ang cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 7. - Furious 7. - Rychle a zběsile 7. 2015 HD 1080p ang+cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Flash.s05.e10 - The Flash and the furious.mkv",
+    "ok": false
+   },
+   {
+    "n": "G-Eazy & Kehlani - Good Life (from The Fate of the Furious_ The Album) [MUSIC VIDEO] (1080p_24fps_H264-128kbit_AAC).mp4",
+    "ok": false
+   },
+   {
+    "n": "Kehlani & G-Eazy - Good Life (from The Fate of the Furious_ The Album) [Official Music Video].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Rychle a zběsile 5]The.Fast.And.The.Furious.V.2011.Fast.Five.1080p.Extended.Version.BluRay.DTS.x264-DON.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rýchlo a zbesilo 1 (The Fast and the Furious) (2001) CZ.AVI",
+    "ok": false
+   },
+   {
+    "n": "The.Fast.and.the.Furious.Tokyo.Drift.2011.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Fast.and.The.Furious.2001.720p.HDDVD.x264.DTS.CZ-FWG.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Fast.and.the.Furious.2001.DVDRip.x264.AC3-VAiN.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Fast.and.the.Furious.Tokyo.Drift.2006.DVDRip.x264.AC3-VAiN.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Fast.and.the.Furious.2001.DVDRip.x264.AC3-VAiN.sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Fate of the Furious (2017) CZ-Titulky",
+    "ok": false
+   },
+   {
+    "n": "The-Fate-of-the-Furious-2017-1080p-HC-HDRip-CZ-tit.-v-obraze.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.720p.HDTC.x264.ShAaNiG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rychle-a-zbesile---Fast-and-the-Furious-The-BRrip-CZ-EN-dabing-2001.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile_ Tokijská jízda _ The Fast and the Furious_ Tokyo Drift 2006, CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious.mkv",
+    "ok": false
+   },
+   {
+    "n": "3.Rychle a zběsile_Tokijská jízda_cz_Fast and the Furious_The Tokyo Drift.avi",
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile  Tokijská jízda - The Fast and the Furious Tokyo  Drift (2006) USA Akčni Cz dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.Theatrical.Cut.Open.Matte.1080p.WEB-DL.DD 5.1.H.264-spartanec163.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Furious (2026) 1080p ENG CZ titulky v obrazu.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p CZ titulky Dop. ⌿.mp4",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2026) EN+CZtit.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2026) CZ,SKtit V OBRAZE 1080p.mkv",
+    "src": "fs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p CZ subs =52=.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.-CZ.titulky ABC.mp4",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious - Jeduuu (2026) [1080p] [CZ Tit].mp4",
+    "src": "fs",
+    "len": 6897,
+    "ok": false
+   },
+   {
+    "n": "The Furious 2026 1080p DUBBED WEB-DL HEVC x265 5.1 CZtitl.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.-CZ.titulky (Nej. dostupná kvalita).mp4",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious IT DDP5 1 Atmos HDR10P -DepWeb (2026) [4K].mp4",
+    "src": "fs",
+    "len": 6852,
+    "ok": false
+   },
+   {
+    "n": "The.Furious.2026.2160p.DDP5.1.Atmos.H.265 (CZ tit).mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p AMZN WEB-DL DDP5 1 H 264-KyoGo.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious (Huo zhe yan 2026) 1080p h264 5.1 ENG CZ tit.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious (Huo zhe yan 2026) 1080p h265 5.1 ENG CZ titulky.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.2160p.iT.WEB-DL.DDP5.1.Atmos.HDR10P.H.265-DepWeb.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious, Huo zhe yan (2026) Akční, Thriller, EN-DDP5.1-Atmos, Titulky CZ, EN, HDR10P, H265, 2160p.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "Huo.zhe.yan.AKA.The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "Huo.zhe.yan.AKA.The.Furious.2026.2160p.iT.WEB-DL.DDP5.1.Atmos.H.265-OGGY.mkv",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "Prometheus - The Furious Gods 2012 BDRip 720p [MP4-AAC](oan).mp4",
+    "ok": false
+   },
+   {
+    "n": "Kung-Fu-Panda-Secrets-of-the-Furious-Five-2008-TVrip-SK.avi",
+    "ok": false
+   },
+   {
+    "n": "Fast.and.the.Furious.2001.m720p.BDRip.x264.DD5.1.ENG.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Fast.and.the.Furious.Tokyo.Drift.2006.m720p.BDRip.x264.DD5.1.ENG.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile _ The Fast and the Furious 2001, CZ tit - CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Super drbna S05 - 05 The Fasting and the Furious (CZ) by_UgarE.m4v",
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8 The Fate of the Furious CZ titulky HDrip 2017.avi",
+    "ok": false
+   },
+   {
+    "n": "The Furious (2026) CZ,SKtit V OBRAZE 1080p.mkv",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "- The_Furious_2026_1080p_CZ_titulky",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The_Furious_2026_1080p_CZ_titulky",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The_Furious_2026_1080p_CZ_titulky O.G.",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The_Furious_2026_1080p_CZ_titulky OGGY",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The_Furious_2026_1080p_CZ_titulky Top-Verze",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The_Furious_2026_1080p_CZ_titulky Dop.",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "Rychle a zběsile . The.Fast.and.the.Furious.Tokyo.Drift.2006.CZ.EN.1080p.10bit.BluRay.x265.DTS.BY.RES",
+    "src": "hs",
+    "len": 6254,
+    "ok": false
+   },
+   {
+    "n": "The Furious 2026 CZ titulky-Akční pecka",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2026) CZ TITULKY",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.2160p.iT.WEB-DL.DDP5.1.Atmos.HDR10P.H",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.H",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p CZ titulky OGGY",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p CZ titulky  T.O.P-M-",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2026 1080p CZ titulky",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p CHill",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p (15.8.)",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p TopKvalita",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p TopCZ",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [CZ Tit].mp4",
+    "src": "hs",
+    "len": 6866,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [1080p] [CZ Tit].mp4",
+    "src": "hs",
+    "len": 6821,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p-V.2.",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p-BeDobi",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p-To.p.",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p Aktální TOP (16.8.)",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p Top.Kvalita.",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p-TOP.nov.V2",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p BeKubino",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p Vod",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p - (T.o.P)",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p ByVoda",
+    "src": "hs",
+    "len": 6463,
+    "ok": true
+   },
+   {
+    "n": "The Fast and the Furious (2001)",
+    "src": "hs",
+    "len": 6411,
+    "ok": false
+   },
+   {
+    "n": "The Fate of the Furious.2017.CZ.02160p.BRRip.kom",
+    "src": "hs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The Furious - The Furious (2025) CZ Titulky 1080p ",
+    "src": "hs",
+    "len": 6791,
+    "ok": true
+   },
+   {
+    "n": "Rychle a zběsile 03-The Fast and the Furious Tokyo drift-2006-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "src": "hs",
+    "len": 6254,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 01-The Fast and the Furious-2001-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "src": "hs",
+    "len": 6411,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious Tokyo Drift (2006)",
+    "src": "hs",
+    "len": 6253,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 08-The Faté of the Furious 2017-(1080p.h264.AC3.6ch)-CZtit.CZ.mkv",
+    "src": "hs",
+    "len": 8156,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 01-The Fast and the Furious 2001-(1080p.h264.AC3.6ch)-CZtit.CZ.mkv",
+    "src": "hs",
+    "len": 6411,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 08-The Faté of the Furious-2017-(1080p.h264.AC3.6ch)-CZtit.CZ",
+    "src": "hs",
+    "len": 8156,
+    "ok": false
+   },
+   {
+    "n": "The.Fast.and.the.Furious.Tokyo.Drift.2006 CZ 1080p",
+    "src": "hs",
+    "len": 6254,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile . The.Fate.of.the.Furious.2017.CZ.EN.1080p.10bit.BluRay.x265.DTS.BY.RES",
+    "src": "hs",
+    "len": 8157,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 2. - 2 Fast 2 Furious - Rychle a zběsile 2. 2003 ang cz",
+    "src": "hs",
+    "len": 6455,
+    "ok": false
+   },
+   {
+    "n": "Rycle a zběsikle 8 - The Fate of the Furious 8 (2017) CZ TITULKY SRT,H2O",
+    "src": "hs",
+    "len": 8157,
+    "ok": false
+   },
+   {
+    "n": "The Furious - 2025 ZH",
+    "src": "hs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.1080p.BluRay.CZ.EN.6CH",
+    "src": "hs",
+    "len": 8159,
+    "ok": false
+   },
+   {
+    "n": "The Furious (2025).mp4",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The Fate of the Furious.mp4",
+    "src": "fs",
+    "len": 8165,
+    "ok": false
+   },
+   {
+    "n": "The Furious - Huo zhe yan (2025) - SkTonline-cz tit.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious.mp4",
+    "src": "fs",
+    "len": 6416,
+    "ok": false
+   },
+   {
+    "n": "The Furious  2025 Cz Titulky.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The Fast and the Furious 4. - Fast &amp; Furious 1080p. ENG CZ x264.mkv",
+    "src": "fs",
+    "len": 6406,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 6. - Furious 6. 1080p.ENG CZ x264.mkv",
+    "src": "fs",
+    "len": 7863,
+    "ok": false
+   },
+   {
+    "n": "Fast &amp; Furious 1 - The Fast And The Furious 2001 CZ EN h265.mkv",
+    "src": "fs",
+    "len": 6415,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 6. - Furious 6. 1080p.ENG CZ x264.mp4",
+    "src": "fs",
+    "len": 7863,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 4. - Fast &amp; Furious 1080p. ENG CZ x264.mp4",
+    "src": "fs",
+    "len": 6406,
+    "ok": false
+   },
+   {
+    "n": "The Furious (2025) 4K CZ titulky.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious 2025 CZ Titulky.mkv",
+    "src": "fs",
+    "len": 6464,
+    "ok": true
+   },
+   {
+    "n": "The Furious  2025 CZ TIT°.mp4",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [CZ Tit].mp4",
+    "src": "fs",
+    "len": 6867,
+    "ok": true
+   },
+   {
+    "n": "Rychle A Zbesile 2 - The Fast And The Furious 2 - 2 Fast 2 Furious 2003 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 6456,
+    "ok": false
+   },
+   {
+    "n": "The Fast And The Furious  2_h265.mkv",
+    "src": "fs",
+    "len": 6462,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious_ Tokyo Drift.mp4",
+    "src": "fs",
+    "len": 6252,
+    "ok": false
+   },
+   {
+    "n": "S02E07- The Furious and the Fast (Dallas).avi",
+    "src": "fs",
+    "len": 2414,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 2. - 2 Fast 2 Furious 1080p.ENG CZ x264.mkv",
+    "src": "fs",
+    "len": 6456,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 2. - 2 Fast 2 Furious 1080p.ENG CZ x264.mp4",
+    "src": "fs",
+    "len": 6456,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 3. - Tokyo Drift 1080p.ENG CZ x264.mkv",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "The.Simpsons.The.Past.and.the.Furious.2025.1080p.mp4",
+    "src": "fs",
+    "len": 1332,
+    "ok": false
+   },
+   {
+    "n": "The Furious (2025) [1080p] [CZ Tit] [2].mp4",
+    "src": "fs",
+    "len": 6911,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p.mkv",
+    "src": "fs",
+    "len": 6464,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [1080p] [CZ Tit].mp4",
+    "src": "fs",
+    "len": 6822,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [CZ Tit] [2].mp4",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The.Furious.Huo.zhe.yan.2025.mp4",
+    "src": "fs",
+    "len": 6792,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 8 - The Fast And The Furious 8 - The Fate Of The Furious 2017 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "The Flash S05E10 - The Flash &amp; the Furious (CZ tit.) 1080p.mkv",
+    "src": "fs",
+    "len": 2550,
+    "ok": false
+   },
+   {
+    "n": "The Flash S05E10 The Flash &amp; The Furious CZ Titulky 2019.avi",
+    "src": "fs",
+    "len": 2513,
+    "ok": false
+   },
+   {
+    "n": "The Curious case of Tianjin 扁鹊神针传人偷尸越.mkv",
+    "src": "fs",
+    "len": 4934,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 6 - The Fast And The Furious 6 - Furious 6 2013 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 7863,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 7 - The Fast And The Furious 7 - Furious Seven 2015 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 8395,
+    "ok": false
+   },
+   {
+    "n": "The Furies (2019) CZ Titulky.mp4",
+    "src": "fs",
+    "len": 4960,
+    "ok": false
+   },
+   {
+    "n": "Fast and the furious 1 SK,CZ.avi",
+    "src": "fs",
+    "len": 6157,
+    "ok": false
+   },
+   {
+    "n": "The.Furious.2025.1080p.CAM.cz+titulky.mp4",
+    "src": "fs",
+    "len": 6464,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) [1080p] [CZ Tit] [1].mp4",
+    "src": "fs",
+    "len": 6822,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) CZ-Titulky 1080p-BeDobi.mkv",
+    "src": "fs",
+    "len": 6464,
+    "ok": true
+   },
+   {
+    "n": "The Furies (2019).mkv",
+    "src": "fs",
+    "len": 4960,
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.PL.BDRip.XviD-KiT.avi",
+    "src": "fs",
+    "len": 8156,
+    "ok": false
+   },
+   {
+    "n": "1. Rychlo a zbesilo - The Fast and the Furious (2001)_GYA.avi",
+    "src": "fs",
+    "len": 6155,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 1. 1080p.ENG CZ x264.mkv",
+    "src": "fs",
+    "len": 6411,
+    "ok": false
+   },
+   {
+    "n": "Gold Rush - S11E03 - The Fast and the Furious WEBDL-1080p.mkv",
+    "src": "fs",
+    "len": 2641,
+    "ok": false
+   },
+   {
+    "n": "Fast and the Furious 7 - 2015 - cz-dab.avi",
+    "src": "fs",
+    "len": 8395,
+    "ok": false
+   },
+   {
+    "n": "The Furious - akční Hongkong-Čína (2025) CZtit.UHDR.mkv",
+    "src": "fs",
+    "len": 3600,
+    "ok": true
+   },
+   {
+    "n": "The Furious (2025) EN-Dabing CZ-Titulky 1080p.mkv",
+    "src": "fs",
+    "len": 6464,
+    "ok": true
+   },
+   {
+    "n": "Rychle a zbesile 8  The Fate of the Furious (2017) CZ.avi",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile - The Fast and the Furious - CZ + EN - 1080p.mkv",
+    "src": "fs",
+    "len": 6418,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile - The Fast and the Furious (2001)(CZ) - SkTonline.mp4",
+    "src": "fs",
+    "len": 6418,
+    "ok": false
+   },
+   {
+    "n": "Furies_S02E05_The Lie.mp4",
+    "src": "fs",
+    "len": 2843,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 4 - Rychli A Zbesili - The Fast And The Furious 4 - Fast And Furious 2009 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 6406,
+    "ok": false
+   },
+   {
+    "n": "The Furious - Huo zhe yan (2025) CZ-Titulky 1080p.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": false
+   },
+   {
+    "n": "The Furious - akční Hongkong-Čína (2025) CZtit.1080p.BluRay.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "Rychle A Zbesile 10 - The Fast And The Furious 10 - Fast X 2023 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 8452,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8 [The Fate Of The Furious] (2017) CZ dabing.avi",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.WEB-DL.x264.MP3-FGT.CZTIT.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile-The Fast and the Furious CZ dabing 2001 TOP.avi",
+    "src": "fs",
+    "len": 5796,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile (2001) The Fast and the Furious FullHD CZ Dabing.avi",
+    "src": "fs",
+    "len": 6411,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 8 The Fate of the Furious 2017 cz da.avi",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 4 (2009) The Fast and the Furious 4 CZ.avi",
+    "src": "fs",
+    "len": 6144,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 8 - The Fast and the Furious 8 HD (cz).mkv",
+    "src": "fs",
+    "len": 8157,
+    "ok": false
+   },
+   {
+    "n": "Rýchlo a zbesilo 8 _ The Fate of the Furious 2017.CZ-DABING.avi",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle-a-zběsile-8-(The-Fate-of-the-Furious)-2017-CZ-dabing.avi",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8 - The Fate of the Furious (2017)(CZ) - SkTonline.mp4",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious Tokyo Drift (2006) 1080p h264 CZ dabing.mkv",
+    "src": "fs",
+    "len": 6254,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 3. - Tokyo Drift 1080p.ENG CZ x264.mp4",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8 _ The Fate of the Furious (CZ)(2017)_360p.mp4",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 9 - Rychla Saga - The Fast And The Furious 9 - F9 - The Fast Saga 2021 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 8572,
+    "ok": false
+   },
+   {
+    "n": "The.Curious.Case.of.Natalia.Grace.S02E02.1080p.HEVC.x265-MeGusta.mkv",
+    "src": "fs",
+    "len": 2393,
+    "ok": false
+   },
+   {
+    "n": "The Furious 2025 1080p WEBRip 10Bit DDP5 1 x265-NeoNoir.mkv",
+    "src": "fs",
+    "len": 6792,
+    "ok": true
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.720p.WEB-DL.x264.MP3-FGT.CZTIT.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8 - The Fate of the Furious (2017)(1080p.) (titul.CZ).mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8_The Fate of the Furious_2017_titulky.CZ_1080p.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8_The Fate of the Furious_2017_titulky.CZ_HDCAM.mkv",
+    "src": "fs",
+    "len": 7593,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 6 (2013) The Fast and the Furious 6 HD CZ.mkv",
+    "src": "fs",
+    "len": 7807,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8 (The Fate of the Furious) 2017 CZ WEBRip bombuj.mp4",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 5 (2011) The Fast and the Furious 5 HD CZ.mkv",
+    "src": "fs",
+    "len": 7171,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 10 - The fast and the furious (2023) CZ DABING 1080p.mkv",
+    "src": "fs",
+    "len": 8452,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 9 - The fast and the furious (2021) CZ DABING 1080p.mkv",
+    "src": "fs",
+    "len": 7200,
+    "ok": false
+   },
+   {
+    "n": "MINIMAL TECHNO - The Fckng Serious After.mp4",
+    "src": "fs",
+    "len": 5492,
+    "ok": false
+   },
+   {
+    "n": "Are You Afraid of the Dark S03E11 - The Tale of the Curious Camera.avi",
+    "src": "fs",
+    "len": 1429,
+    "ok": false
+   },
+   {
+    "n": "Rychle.a.zběsile.8.The.Fate.of.the.Furious.(2017)(CZ.EN)[HEVC][2160p].mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8  The.Fate.of.the.Furious.2017.1080p.BluRay cz dabing.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.1080p.WEB-DL.AAC2.0.x264-FGT.CZTIT.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.1080p.BluRay.x264.CZ.DTS.AC3.DD5.1.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The Fast and the Furious 4 (Rychlo a zbesilo 4)Brip Cz,Eng+titulky.mkv",
+    "src": "fs",
+    "len": 6406,
+    "ok": false
+   },
+   {
+    "n": "3.Rychle a zběsile_Tokijská jízda_cz_Fast and the Furious_The Tokyo Drift.avi",
+    "src": "fs",
+    "len": 5992,
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.720p.BluRay.x264.CZ.DTS.AC3.DD5.1.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 6 - The fast and the furious (2013) EN+CZ DABING UHDR.mkv",
+    "src": "fs",
+    "len": 7856,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 2 - The fast and the furious (2003) EN+CZ DABING 1080p.mkv",
+    "src": "fs",
+    "len": 6455,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 1 - The Fast And The Furious 2001 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 6415,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 7 -  The fast and the furious (2015) EN+CZ DABING UHDR.mkv",
+    "src": "fs",
+    "len": 8341,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 3 Tokijská jízda (2006) The Fast and the Furious 3 CZ.avi",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Fast.and.Furious.F9.The.Fast.Saga (2021)CZtit V OBRAZE.mkv",
+    "src": "fs",
+    "len": 8572,
+    "ok": false
+   },
+   {
+    "n": "Furies_S01E07_Where are the knives_.mp4",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "The.Flash.2014.S05E10.The.Flash.and.The.Furious.720p.NF.WEB-DL.DDP5.1.x264-NTb.mkv",
+    "src": "fs",
+    "len": 2493,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 3 - Tokijská jízda = The Fast and the Furious - Tokyo Drift (2006)(CZ).avi",
+    "src": "fs",
+    "len": 5992,
+    "ok": false
+   },
+   {
+    "n": "Rychle.A.Zbesile.8-The.Fate.of.the.Furious.2017.720p.BDRip.AC3.CZ-dabing.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The.Fate.of.the.Furious.2017.1080p.BluRay.x264.DTS-HD.MA.7.1-FGT.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "The Fast And The Furious 2001 2160p 4K BluRay x265 10bit AAC5 1 [YTS MX].mkv",
+    "src": "fs",
+    "len": 6412,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile- Tokijská jízda - The Fast and the Furious- Tokyo Drift (2006)(CZ) - SkTonline.mp4",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Furies_S02E03_You Missed the Deal of the Century.mp4",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "Fast and Furious 9 F9 The Fast Saga 2021.1080p.WEBRip.x264.mp4",
+    "src": "fs",
+    "len": 8572,
+    "ok": false
+   },
+   {
+    "n": "The.Flash.2014.S05E10.The.Flash.and.The.Furious.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv",
+    "src": "fs",
+    "len": 2542,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 3 Tokijská jízda - The Fast and the Furious Tokyo Drift - 2006 DVDrip CZdabing.avi",
+    "src": "fs",
+    "len": 5946,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 8  The.Fate.of.the.Furious.2017.720p.BluRay.DD5.1 cz dabing.mkv",
+    "src": "fs",
+    "len": 8158,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 3 - Tokijska jizda - The Fast and the Furious - Tokyo Drift - CZ + EN - 1080p.mkv",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile  3 - The fast and the furious - Tokijská jízda (2006) EN+CZ DABING UHDR.mkv",
+    "src": "fs",
+    "len": 6259,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile  5 - The fast and the furious - Fast five (2011) EN+CZ DABING UHDR.mkv",
+    "src": "fs",
+    "len": 7819,
+    "ok": false
+   },
+   {
+    "n": "Furies_S01E04_The Fury is like scabies.mp4",
+    "src": "fs",
+    "len": 2827,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile  4 - Fast and the Furious (2009) EN+CZ DABING UHDR.mkv",
+    "src": "fs",
+    "len": 6424,
+    "ok": false
+   },
+   {
+    "n": "Angelica&#39;s employer gets furious at her because she didn&#39;t.mp4",
+    "src": "fs",
+    "len": 302,
+    "ok": false
+   },
+   {
+    "n": "american.dad.s19e09.the.curious.case.of.the.old.hole.720p.webrip.hevc.x265.mkv",
+    "src": "fs",
+    "len": 1264,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile  Tokijská jízda - The Fast and the Furious Tokyo  Drift (2006) USA Akčni Cz dab.mkv",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zběsile 3 Tokijská jízda (The Fast and the Furious Tokyo Drift) 2006 CZ WEBRip bombuj.mp4",
+    "src": "fs",
+    "len": 5869,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 5 - The Fast And The Furious 5 - Fast Five 2011 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 7822,
+    "ok": false
+   },
+   {
+    "n": "The.Curious.Case.of.Natalia.Grace.S02E06.1080p.HEVC.x265-MeGusta.mkv",
+    "src": "fs",
+    "len": 2534,
+    "ok": false
+   },
+   {
+    "n": "The.Curious.Case.of.Natalia.Grace.S03E04.1080p.WEB.h264-FREQUENCY.mkv",
+    "src": "fs",
+    "len": 2485,
+    "ok": false
+   },
+   {
+    "n": "Flash (2022) S08E16 CZtit 1080p - The Curious Case of Bartholomew Allen.mkv",
+    "src": "fs",
+    "len": 2499,
+    "ok": false
+   },
+   {
+    "n": "Podivuhodný případ Benjamina Buttona - The Curious Case of Benjamin Button (2008).mkv",
+    "src": "fs",
+    "len": 9554,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 9 - Fast.and.Furious.F9.The.Fast.Saga.2021.CZ Tit..mkv",
+    "src": "fs",
+    "len": 8572,
+    "ok": false
+   },
+   {
+    "n": "Fast.and.Furious.9.The.Fast.Saga.Directors.Cut.2021.HDRip.XviD.AC3-EVO.avi",
+    "src": "fs",
+    "len": 8994,
+    "ok": false
+   },
+   {
+    "n": "Fast.and.the.Furious.Tokyo.Drift.2006.m720p.BDRip.x264.DD5.1.ENG.CZ.mkv",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Furious S01E01 The Gorgon 1080p DSNP WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "src": "fs",
+    "len": 2980,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_5_The_Fast_and_Furious_5_(2011)_CZ_dabing_by_Tyrian.mp4",
+    "src": "fs",
+    "len": 7820,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_9_The_Fast_a_Furious_9_(2021)_CZ_dabing_by_Tyrian.avi",
+    "src": "fs",
+    "len": 8573,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_8_The_Fast_and_Furious_8_(2017)_CZ_dabing_by_Tyrian.mp4",
+    "src": "fs",
+    "len": 8157,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_4_The_Fast_and_Furious_4_(2009)_CZ_dabing_by_Tyrian.mkv",
+    "src": "fs",
+    "len": 6406,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_5_The_Fast_and_Furious_5_(2011)_CZ_dabing_by_Tyrian.avi",
+    "src": "fs",
+    "len": 7821,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zbesile_10_The_Fast_and_Furious_10_(2023)_CZ_dabing_by_Tyrian.avi",
+    "src": "fs",
+    "len": 8452,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_9_The_Fast_and_Furious_9_CZ_dabing_(2021)_by_Tyrian.mp4",
+    "src": "fs",
+    "len": 6413,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_9_The_Fast_and_Furious_9_CZ_dabing_(2021)_by_Tyriann.mp4",
+    "src": "fs",
+    "len": 8573,
+    "ok": false
+   },
+   {
+    "n": "Rychle_a_zběsile_1_The_Fast_and_Furious_1_(2001)_CZ_dabing_by_Tyrian.mp4",
+    "src": "fs",
+    "len": 6412,
+    "ok": false
+   },
+   {
+    "n": "Furies_S01E02_Broken heart _ Bullet in the head.mp4",
+    "src": "fs",
+    "len": 3060,
+    "ok": false
+   },
+   {
+    "n": "3) The.Fast.and.the.Furious.Tokyo.Drift.2006.CZ.EN.1080p.10bit.BluRay.x265.DTS.BY.RES.mkv",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Rychle a zbesile 9 - Hobs a Shaw (2019) The Fast and the Furious 9 HD 1080p CZ dabing.avi",
+    "src": "fs",
+    "len": 8203,
+    "ok": false
+   },
+   {
+    "n": "Rychle A Zbesile 3 - Tokijska Jizda - The Fast And The Furious - Tokyo Drift 2011 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 6255,
+    "ok": false
+   },
+   {
+    "n": "Podivuhodný případ Benjamina Buttona The Curious Case of Benjamin Button 2008 CZ.avi",
+    "src": "fs",
+    "len": 9554,
+    "ok": false
+   },
+   {
+    "n": "Fast.and.Furious.9.The.Fast.Saga.2021.WEB-DL.DDP5.1.Atmos.H264-EVO.mkv",
+    "src": "fs",
+    "len": 8572,
+    "ok": false
+   },
+   {
+    "n": "Rychle.a.zbesile.1.Fast.and.the.Furious.1.2001.FullHD.1080p.cesky.dabing.CZ.mkv",
+    "src": "fs",
+    "len": 6418,
+    "ok": false
+   },
+   {
+    "n": "The Furies (2019)CZtit V OBRAZE (Ešče větší NOVINKA).avi",
+    "src": "fs",
+    "len": 4960,
+    "ok": false
+   },
+   {
+    "n": "The.Furies.2019.1080p.WEBRip.x264-RARBG-cz tit.mkv",
+    "src": "fs",
+    "len": 4960,
+    "ok": false
+   },
+   {
+    "n": "[Rychle a zběsile 5]The.Fast.And.The.Furious.V.2011.Fast.Five.1080p.Extended.Version.BluRay.DTS.x264-DON.mkv",
+    "src": "fs",
+    "len": 7896,
+    "ok": false
+   }
+  ],
+  "at": "2026-11-22T16:17:35.916Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt38973703",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Ve jménu jiného",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Proxies",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "En nombre de otro",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "ve",
+    "jmenu",
+    "jineho",
+    "proxies",
+    "en",
+    "nombre",
+    "de",
+    "otro"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 126,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Proxies (2026) CZ DABING",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Proxies (2026) CZ Dab.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Proxies (2026) CZ Dab",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro 2026 BDRip 1080p AC3 2.0",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro (2026) 1080p",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro (2026) 4K",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 1080p CZ",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného - Eduard Fernández, Mario Casas 2026 Cz Dab mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 2026 CZ Dabing. EAC3 5.1 H264 AVC 1080p",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 2026 CZ dabing 1080p FHD",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) CZ Dab 5.1 h265 HEVC 4K UHD HDR10 Dolby Vision 2160p",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného - En nombre de otro (2026) CZ-ES Dabing 5.1 + forced 1080p.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného - 2026 cz dabing.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného HD 2026 CZ 1080p.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 2026 CZ Dabing EAC3 5.1 H264 AVC 1080p",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného novinka 2026 Cz dabing 2160p .mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) 1080p CZ.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) CZ-DABING 5.1. 1080 px.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného novinka 2026 Cz dabing 720p.mp4",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného _ En nombre de otro (2026)(CZ)",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) krimi mysteriózní thriller czdab.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 4K CZ",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 4K. 2026 CZ DABING",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) 1080p CZ",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného CZ dabing (2026)",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného(2026) 2160p 4K HDR10+ Dolby Vision CZ Dabing",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) - CZ",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "#Ve_jménu_jiného_2026_CZ_DABING_1080p_HD mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného _ En nombre de otro (2026)(CZ).mp4",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) UHD 4K 2160p CZ",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného CZ Dab (2026)HD HD",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) 4K",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného CZ Dab (2026) HD HD",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 2026 CZ Dabing EAC3 5.1 H265 HEVC SDR 1080p",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného novinka 2026 Cz dabing 1080p.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "-Ve jménu jiného 2026 CZ DABING 1080p HD",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) CZ Dab 5.1 h264 AVC HQ+ AVC 1080p",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 4K (2026) CZ.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "#Ve_jménu_jiného_2026_CZ_DABING_1080p_HD",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) CZ-ES Dabing 5.1 + forced 1080p.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) CZ Dabing 1080p.mkv",
+    "src": "hs",
+    "len": 7727,
+    "ok": true
+   },
+   {
+    "n": "Proxies (2026) CZ Dab.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Proxies.2026.1080p.ITA-SPA-ENG.MULTI.WEBRip.x265.AAC-V3SP4EV3R.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Proxies (2026) 1080p H265 HDR10 iTA EnG Spa AC3 Sub iTA EnG Spa-MIRCrew.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Proxies 2026 1080p (DUAL) WEB HEVC x265-RMTeam.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Proxies.2027.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264.HuN-Mafi10.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Proxies.2026.WEB-DLRip.h264.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "12. Prototyping Case Study Proxi.mp4",
+    "ok": false
+   },
+   {
+    "n": "83 Proxies, Sprav Si špióna, Zostaneš čistý (1080p With 60fps).mp4",
+    "ok": false
+   },
+   {
+    "n": "26 Proxies, Sprav Si špióna, Zostaneš čistý (1080p With 60fps).mp4",
+    "ok": false
+   },
+   {
+    "n": "127 - Nmap Relay Proxies.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu jiného - CZ dab.2026.720p.mp4",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného  Cz dabing  2026.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného (2026) x265 UHD CZ ES dab.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného CZ  2026.mp4",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 2026 1080p FHD CZ .....mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného - 2026 cz.mp4",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného 2026 cz dab..mp4",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Ve jménu jiného  - Eduard Fernández, Mario Casas 2026 Cz Dab.-",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu jiného 2026 CZ Dabing.mp4",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Útěk z Vězení 07-Ve jménu Ďábla (Část2).avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S01E04.Verny.sobe.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S01E12E13.Marine.One.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kapitán Klos - 10. Ve jménu Polska (DVDRip-Cz SS23 bt,čb).avi",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 2 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 3 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 4 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 6 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 7 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 8 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 9 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - S1E11 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Inga Lindström - 36. Ve jménu lásky (TVRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 12 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - díl 13 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti (Homeland) - S2E1 - HD_TVrip_CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_02x02_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_02x03_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S02E04.Vune.noveho.auta.BRRip.x264.1280x720.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S02E05.Otazky.a.odpovedi.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_02x05_cz_dub.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_02x05_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_02x06_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Útěk z vězení.S01E06.Ve jménu ďábla, část první.BRrip.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S02E09.Dve.role.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S02E10.Zlomena.srdce.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_02x10_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S02E11.In.memoriam.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S02E12.Volba.BRRip.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Vraždy v kruhu (díl 7) - Ve jménu otce - HDTVrip.mkv",
+    "ok": false
+   },
+   {
+    "n": "14 Ve jménu dědy.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E02.A...e...i...WEB-DL.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E03.Davidova.vez.WEB-DL.x264.720x404.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E03.Davidova.vez.WEB-DL.x264.1280x720.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_03x03_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_03x01_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Prison Break s01e06 - Ve jmenu dabla (1.cast).avi",
+    "ok": false
+   },
+   {
+    "n": "Prison Break s01e07 - Ve jmenu dable (2.cast).avi",
+    "ok": false
+   },
+   {
+    "n": "Ve.jmenu.vlasti.HOMELAND.S03E04.Jde.se.na.to.WEB-DL.x264.1280x720.CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ve_jmenu_vlasti_03x04_cz.avi",
+    "ok": false
+   },
+   {
+    "n": "En.nombre.de.otro.WEB-DL.CZ.5.1.ES.5.1.2026.1080p.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro (2026) [Bluray 720p][Esp].mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro (2026) [4k 2160p][Esp].mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro 2026 BDRip 1080p AC3 2.0.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "En nombre de otro.2027.NF.WEB-DL.1080p.mkv",
+    "len": 7728,
+    "ok": true
+   },
+   {
+    "n": "Tania Hermida - En el nombre de la hija.mkv",
+    "ok": false
+   },
+   {
+    "n": "En cas de malheur (Claude Autant-Lara, 1958)PdB.avi",
+    "ok": false
+   },
+   {
+    "n": "Cromwell (1970)_1080p_H.264_audio CZ,EN_subtitles CZ,PL,EN,FR,DE,IT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Labyrinth.1986.2160p.2xCZ.EN.FR.DE.HU.IT.KO.PL.RU.ES.TR.BluRay.HDR.DV.REMUX.HEVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Arizona Colt_Man.from.Nowhere.1966.en.it.de.1080p.BRRip.x264.ac3.mkv",
+    "ok": false
+   },
+   {
+    "n": "En Brazos de un Asesino ESP EN titulky 15 .mkv",
+    "ok": false
+   },
+   {
+    "n": "Pretty in Pink  1986 - Dziewczyna w Różowej Sukience  -10Bit SDR 2160p EN PL DE ES FR IT sbt 19.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zámek ve Švédsku; Château en Suède; 1963; CZ (DD5.1, AAC), FR (AAC); CZ subtitles.mkv",
+    "ok": false
+   },
+   {
+    "n": "OSS.117.Murder.for.Sale.1968.EN.FR.DE.720p.CZsub.mkv",
+    "ok": false
+   },
+   {
+    "n": "OSS.117.Mission.to.Tokyo.1966.EN.FR.DE.720p.CZsub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Volání.divočiny.1972.EN.ES.DE.720p.CZsub.(Michèle Mercier).mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Champ.1931.BluRay.Remux.1080p.RUS.ENG.and.En.Es.De.Fr.Pt.sub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S06x03  FHD 1080p CZ En Co dela Kate .mkv",
+    "ok": false
+   },
+   {
+    "n": "Pád domu Usherů S01E01 FHD 1080p CZ En Půlnoční děs.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lucifer S03E08 1080p CZ En Chloe dělá Lucifera.mkv",
+    "ok": false
+   },
+   {
+    "n": "Náhlá smrt (1995).BDREmux.1080p.DTS-HD.MA.,AC3-5.1.EN.,AC3-2.0.CZ,SK.,-EN,CZ,DE.sub.Er01.mkv",
+    "ok": false
+   },
+   {
+    "n": "06 - Ce type est mon rival - Examen d amour en fin de trimestre.mkv",
+    "ok": false
+   },
+   {
+    "n": "10 - Un reve inquietant - Hikaru est en train de mourir.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jishou.Akuyaku.Reijou.na.Konyakusha.no.Kansatsu.Kiroku.E02.Debut.en.Societat.de.l'Auto-Proclamada.Dolenta.WEBRip.cS.x264-H3AsO3.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sniper En Tierra de Nadie (2026) [CLYON].mkv",
+    "ok": false
+   },
+   {
+    "n": "054 - Kaori menacee - Des adieux en guise de mot d amour - Partie 1.mkv",
+    "ok": false
+   },
+   {
+    "n": "055 - Kaori menacee - Des adieux en guise de mot d amour - Partie 2.mkv",
+    "ok": false
+   },
+   {
+    "n": "Marvel's The Punisher S01E07 En Ligne de mire.mkv",
+    "ok": false
+   },
+   {
+    "n": "El sapito en stream de Twitch - - Minynaranja - #SHORTS.mp4",
+    "ok": false
+   },
+   {
+    "n": "A gauche en sortant de l'ascenseur - Налево от лифта.1988.DVD_4K_slp_iris1.mkv",
+    "ok": false
+   },
+   {
+    "n": "[T1GGR] Black Rock Shooter Dawn Fall - S01E01 - [The Good, The Bad & The Mechanics (001)] - [Bluray-1080p][AV1][AAC-2.0][EN+JA][53DE51E5].mkv",
+    "ok": false
+   },
+   {
+    "n": "[T1GGR] Ikki Tousen - S00E23 - [Western Wolves (2) Rain Fog Frost Snow] - [Bluray-1080p][AV1][AAC-2.0][EN+JA][93DE915F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[T1GGR] Granblue Fantasy The Animation - S01E08 - [A Pair Apart (08)] - [Bluray-1080p][AV1][Opus-2.0][EN+JA][1DE8EF07].mkv",
+    "ok": false
+   },
+   {
+    "n": "[T1GGR] Mobile Suit Gundam 00 - S01E19 - [Bonds (19)] - [Bluray-1080p][AV1][Opus-2.0][EN+JA][85DE71D3].mkv",
+    "ok": false
+   },
+   {
+    "n": "A Ojos De Otros (2025) [Bluray 720p][Esp].mkv",
+    "ok": false
+   },
+   {
+    "n": "Des.za.zdi.2010.DVDRip.XviD.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Giganti Patagonie 3D SBS(CZ-EN 2007) (1)-002.mkv",
+    "ok": false
+   },
+   {
+    "n": "Superstition-(1982)-DVD-rip-EN.avi",
+    "ok": false
+   },
+   {
+    "n": "[ASCT]-Chuunibyou-demo-Koi-ga-Shitai!-Lite-5.mkv",
+    "ok": false
+   },
+   {
+    "n": "[ASCT]-Chuunibyou-demo-Koi-ga-Shitai!-Lite-6.mkv",
+    "ok": false
+   },
+   {
+    "n": "mwt-de.rouille.et.dos.avi",
+    "ok": false
+   },
+   {
+    "n": "Underworld.Awakening.2012.BRrip.XviD.AC3.EN.avi",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x10 - Tango De Los Pistoleros.avi",
+    "ok": false
+   },
+   {
+    "n": "Gossip.Girl.S03E04.Dan.de.Fleurette.720p.WEB-DL.h.264.DD5.1-LP.mkv",
+    "ok": false
+   },
+   {
+    "n": "Plastická chirurgie - 4x11. Conor McNamara 2026 (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "How to reset ricoh aficio 2026, 2018, 2020 error code sc542.mp4",
+    "ok": false
+   },
+   {
+    "n": "ANASZTÁZIA (2025) (HU Audio) UK Rip DVD Rip Buena Vista Figyelmeztetés Screen 2026 (16.9).mkv",
+    "ok": false
+   },
+   {
+    "n": "Los evropské kvalifikace MS 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pepe Escobar- Trumpův mocenský tah proti Zelenskému! Tahle válka klidně může pokračovat do roku 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e15 mp4.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e17 mp4.mp4",
+    "ok": false
+   },
+   {
+    "n": "Srv.2026.S04e17.SKCZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Devět těl v mexické márnici (2026) S01E03 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e22.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e22 (1).mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e22.avi",
+    "ok": false
+   },
+   {
+    "n": "Magazín kvalifikácie MS 2026.2025-03-17.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 1. zápas] ČR - Faerské ostrovy.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 2. zápas] Gibraltar - ČR.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 3. zápas] ČR - Černá Hora.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 4. zápas] Chorvatsko - ČR.mp4",
+    "ok": false
+   },
+   {
+    "n": "Magazín.kvalifikácie.MS.2026).2025-06-02.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hellraiser III Peklo na Zemi (1992) FHD 1080p CZ {2026}.mkv",
+    "ok": false
+   },
+   {
+    "n": "Highlighty Niké Liga 2025-2026 (1. kolo).mp4",
+    "ok": false
+   },
+   {
+    "n": "Highlighty Niké Liga 2025-2026 (2. kolo).mp4",
+    "ok": false
+   },
+   {
+    "n": "Highlighty Niké Liga 2025-2026 (3. kolo).mp4",
+    "ok": false
+   },
+   {
+    "n": "Nip.tuck.S04E11.Conor.McNamara.2026.720p.WEB-DL.AAC2.0.H.264.CZ-GHDC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kygo - Raging ft. Kodaline (Official Lyric Video) 2026 - 2030.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kygo - Raging ft. Kodaline (Official Video) 2026 - 2030.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kygo_-_Raging_ft._Kodaline_(Official_Lyric_Video)_2026_-_2030.avi",
+    "ok": false
+   },
+   {
+    "n": "Kygo_-_Raging_ft._Kodaline_(Official_Video)_2026_-_2030.avi",
+    "ok": false
+   },
+   {
+    "n": "Ell_Nikki_-_Running_Scared_(Official_Video) World_2026,Očko TV.avi",
+    "ok": false
+   },
+   {
+    "n": "R3HAB, Mufasa & Hypeman, RANI - Believe (Shooting Stars) Fast & Furious World 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hodiny_-_Jízdní_řád_World_Očko_TV_2026_2036.avi",
+    "ok": false
+   },
+   {
+    "n": "MORTAL KOMBAT 2 Extended Trailer (4K ULTRA HD) 2026 (2160p_60fps_VP9-128kbit_AAC).mkv",
+    "ok": false
+   },
+   {
+    "n": "ONEMANSHOW Foundation  - Cizí zeď (prod. Fiedlerski) 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "RPL 2025-2026. Matchday 14. Zenit St. Petersburg - Lokomotiv Moscow HDTVRip 720p rgfootball.net.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-21T21:35:18.832Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt9213874",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Breeder",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "breeder"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 97,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Breeders.1986.1080p.BluRay.H264.AAC-RARBG.mp4",
+    "ok": false
+   },
+   {
+    "n": "Breeder (2020) HDrip CZtitl.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders.1986.1080p.BluRay.H264.AAC-RARBG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders 1986 CZ dab 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders 1986 CZ dabing 1080p FHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders.1986.1080p.BluRay.x264-GETiT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E09 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E06 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E10 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E03 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E04 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E07 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E01 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E05 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E02 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E08 2020 2160p DSNP WEB-DL DDP5 1 HDR H 265-HHWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeder.2026.WEB-DL.360p.mp4",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.720p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.480p.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.WEBRip.10Bit.DDP5.1.x265.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.720p.WEBRip.x264.AAC-[YTS.GG - YTS.BZ].mp4",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.2160p.AMZN.WEB-DL.DDP5.1.H.265-CHORTLE.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) 1080p WEB-DL HEVC ⁺ odkaz na ƈƶ titulky.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) Horor, Thriller, EN-DDP5.1, Titulky CZ, EN, H265, 10bit, 1080p.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) Horor, Thriller, EN-DDP5.1, Titulky CZ, EN, H265, 10bit, 2160p.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.WEBRip.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ titulky.mkv",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "LaO.4x13.Breeder.XviD.DVB-HyKR.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Pokemon - 0171 - JL053 - Beauty and the Breeder [DVDrip][Multidab][Scoby-x264-AC3].mkv",
+    "ok": false
+   },
+   {
+    "n": "07x08.Mimozemsti.krizenci - Aliens Breeders.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dirty Jobs S02E05 Bug Breeder 1080p AMZN WEB DL DDP2 0 H 264 TEPES.mkv",
+    "ok": false
+   },
+   {
+    "n": "Breeder (2026) CZ tit.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 CZ titulky.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026).mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ titulky.mp4",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) Horor, Thriller - USA, Kanada - CZ titulky.mp4",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ titulky.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZtit V OBRAZE 1080p.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZtit V OBRAZE 2160p.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.480p.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.360p.WEB-DL.x264.AAC.mp4",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) 4K.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ-Titulky 1080p.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.WEBRip.x264.AAC5.1.mp4",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder - hroror-thriller USA-Kanada (2026) CZtit.2160p.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) 1080p WEB-DL HEVC ⁺ odkaz na ƈƶ titulky.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder - hroror-thriller USA-Kanada (2026) CZtit.1080p.BD.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.720p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.720p.WEBRip.x264.AAC-[YTS.GG - YTS.BZ].mp4",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) - (tt9213874) - [ENdab+CZtit].WEBDL-1080p.x265 EAC3 - 5.1.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.2160p.AMZN.WEB-DL.DDP5.1.H.265-CHORTLE.mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+    "src": "fs",
+    "len": 5909,
+    "ok": true
+   },
+   {
+    "n": "Kleine.Bruder.2026.1080p.WEBRip.MULTi.x264-MAJO.mkv",
+    "src": "fs",
+    "len": 6020,
+    "ok": false
+   },
+   {
+    "n": "Blade II (2002) Cast Then vs Now (2026) 🩸 The Night Has a New Breed.avi",
+    "src": "fs",
+    "len": 191,
+    "ok": false
+   },
+   {
+    "n": "Plastická chirurgie - 4x11. Conor McNamara 2026 (DVDRip-Cz SS23).avi",
+    "ok": false
+   },
+   {
+    "n": "How to reset ricoh aficio 2026, 2018, 2020 error code sc542.mp4",
+    "ok": false
+   },
+   {
+    "n": "ANASZTÁZIA (2025) (HU Audio) UK Rip DVD Rip Buena Vista Figyelmeztetés Screen 2026 (16.9).mkv",
+    "ok": false
+   },
+   {
+    "n": "03x19 Parazit-The breeder.avi",
+    "ok": false
+   },
+   {
+    "n": "Los evropské kvalifikace MS 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pepe Escobar- Trumpův mocenský tah proti Zelenskému! Tahle válka klidně může pokračovat do roku 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e15 mp4.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e17 mp4.mp4",
+    "ok": false
+   },
+   {
+    "n": "Srv.2026.S04e17.SKCZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Devět těl v mexické márnici (2026) S01E03 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e22.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e22 (1).mp4",
+    "ok": false
+   },
+   {
+    "n": "Sur CZ,SK (2026) S04e22.avi",
+    "ok": false
+   },
+   {
+    "n": "Magazín kvalifikácie MS 2026.2025-03-17.1080p.WEB-DL.SK.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 1. zápas] ČR - Faerské ostrovy.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 2. zápas] Gibraltar - ČR.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 3. zápas] ČR - Černá Hora.mp4",
+    "ok": false
+   },
+   {
+    "n": "[MS 2026, kvalifikace - 4. zápas] Chorvatsko - ČR.mp4",
+    "ok": false
+   },
+   {
+    "n": "Breeder.2026.CZ.Subs.1080p.MP4 (H.264)",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ titulky.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.WEBRip.10Bit.DDP5.1.x265.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 CZ Titulky H265 HEVC 4K UHD 2160p",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 CZ TITULKY NOVINKA.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ tit.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) Horor, Thriller, EN-DDP5.1, Titulky CZ, EN, H265, 10bit, 1080p.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ titulky",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) Horor, Thriller, EN-DDP5.1, Titulky CZ, EN, H265, 10bit, 2160p.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ tit",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 CZ Titulky.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder HD (2026) CZ Titulky.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) EN.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder (2026) CZ-Titulky 1080p.mkv",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 2160p CZ Titulky",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeder 2026 CZ Titulky H264 AVC 1080p",
+    "src": "hs",
+    "len": 5908,
+    "ok": true
+   },
+   {
+    "n": "Breeders (2020) - S01E06 - No Talking EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1324,
+    "ok": false
+   },
+   {
+    "n": "Breeder (2020) 1080p CZ Titulky",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "BREEDER 2020 SK titulky 1080p Horor Thriller",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E03 No Connection 1080p CZ Dabing",
+    "src": "hs",
+    "len": 1302,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S02E02 - No Fear EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1302,
+    "ok": false
+   },
+   {
+    "n": "Breeder 2020 SK titulky 1080p Horor Thriller(1)",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeder.2020.NORDiC.1080p.WEB-DL.H.264.AAC5.1-TWA",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeder (DK)(2020) CZ titulky",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S02E07 - No Excuses ENCZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1374,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E09 - No Cure (1) EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1410,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S02E03 - No Connection EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1353,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E10 No Power (2) 1080p CZ Dabing",
+    "src": "hs",
+    "len": 1381,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E10 - No Cure (2) EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1359,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E07 - No Exit EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1317,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E02 - No Places EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1575,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S02E04 - No Faith EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1409,
+    "ok": false
+   },
+   {
+    "n": "Breeder (2020) SKtitulky",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E05 - No Dad EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1489,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E05 No Baby 1080p CZ Dabing",
+    "src": "hs",
+    "len": 1247,
+    "ok": false
+   },
+   {
+    "n": "Chovatel / Breeder 2020, DK - CZ tit.mkv",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeders 1080p CZ Dabing",
+    "src": "hs",
+    "len": 4628,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S02E05 - No Baby EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1295,
+    "ok": false
+   },
+   {
+    "n": "The.Breeder.2011",
+    "src": "hs",
+    "len": 5486,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E08 - No Honeymoon EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1490,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E03 - No Accident EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1325,
+    "ok": false
+   },
+   {
+    "n": "Breeder 2020 SK titulky 1080p Horor Thriller",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeders (2020) - S01E01 - No Sleep EN.CZ (1080p AMZN WEB-DL x265 Ghost)",
+    "src": "hs",
+    "len": 1646,
+    "ok": false
+   },
+   {
+    "n": "Breeder.2020-cz tit",
+    "src": "hs",
+    "len": 6185,
+    "ok": false
+   },
+   {
+    "n": "Breeder (2020) CZ Titulky",
+    "src": "hs",
+    "len": 6186,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E07 No Excuses 1080p CZ Dabing",
+    "src": "hs",
+    "len": 1323,
+    "ok": false
+   },
+   {
+    "n": "Breeder.mkv",
+    "src": "fs",
+    "len": 6187,
+    "ok": false
+   },
+   {
+    "n": "Breeder.avi",
+    "src": "fs",
+    "len": 6451,
+    "ok": false
+   },
+   {
+    "n": "Breeder (2020) CZ Titulky.mp4",
+    "src": "fs",
+    "len": 6187,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E07 CzTit.mp4",
+    "src": "fs",
+    "len": 1431,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E01 CzTit.mp4",
+    "src": "fs",
+    "len": 1485,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E02 CzTit.mp4",
+    "src": "fs",
+    "len": 1315,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E03 CzTit.mp4",
+    "src": "fs",
+    "len": 1366,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E05 CzTit.mp4",
+    "src": "fs",
+    "len": 1306,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E06 CzTit.mp4",
+    "src": "fs",
+    "len": 1480,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E07 CzTit.mp4",
+    "src": "fs",
+    "len": 1386,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E08 CzTit.mp4",
+    "src": "fs",
+    "len": 1604,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E01 CzTit.mp4",
+    "src": "fs",
+    "len": 1777,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E02 CzTit.mp4",
+    "src": "fs",
+    "len": 1706,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E03 CzTit.mp4",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E06 CzTit.mp4",
+    "src": "fs",
+    "len": 1448,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E05 CzTit.mp4",
+    "src": "fs",
+    "len": 1616,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E09 CzTit.mp4",
+    "src": "fs",
+    "len": 1399,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E10 CzTit.mp4",
+    "src": "fs",
+    "len": 1448,
+    "ok": false
+   },
+   {
+    "n": "Breeders S01E08 CzTit.mp4",
+    "src": "fs",
+    "len": 1599,
+    "ok": false
+   },
+   {
+    "n": "Breeders S02E04 CzTit.mp4",
+    "src": "fs",
+    "len": 1421,
+    "ok": false
+   },
+   {
+    "n": "Breeders (1986) CZ Dabing.mp4",
+    "src": "fs",
+    "len": 4628,
+    "ok": false
+   },
+   {
+    "n": "Bleeder (1999) SK Titulky.mp4",
+    "src": "fs",
+    "len": 5616,
+    "ok": false
+   },
+   {
+    "n": "Breeder 2020 SK titulky 1080p Horor Thriller.mkv",
+    "src": "fs",
+    "len": 6187,
+    "ok": false
+   },
+   {
+    "n": "SKT_Bourák _ Breaker! Breaker! (1977)(CZ)_720p.mp4",
+    "src": "fs",
+    "len": 5106,
+    "ok": false
+   },
+   {
+    "n": "Breeders.1986.480p.bluray.x264.mkv",
+    "src": "fs",
+    "len": 4626,
+    "ok": false
+   },
+   {
+    "n": "08 - Mimozemští kříženci - (Alien Breeders).mkv",
+    "src": "fs",
+    "len": 2643,
+    "ok": false
+   },
+   {
+    "n": "Breeder 2020 SK titulky 1080p Horor Thriller(1).mkv",
+    "src": "fs",
+    "len": 6187,
+    "ok": false
+   },
+   {
+    "n": "Reader CD1.avi",
+    "src": "fs",
+    "len": 3653,
+    "ok": false
+   },
+   {
+    "n": "Reader CD2.avi",
+    "src": "fs",
+    "len": 3786,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-05T22:57:28.923Z"
  }
 ]

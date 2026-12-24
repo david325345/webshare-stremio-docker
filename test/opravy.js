@@ -557,4 +557,22 @@ const hpShort = [['1. Harry Potter a kámen Mudrců.avi', 115], ['Harry Potter S
 assert.deepStrictEqual([...S.durationFilter(hpS, hpShort).keys()], ['u0']);
 assert.deepStrictEqual([...S.durationFilter({ ...hpS, isAnime: true }, hpShort).keys()], []);
 
+// ── report 2026-12-24 ──
+// 1) film z kolekce: "jiný podtitul" se vrátí při shodě ±0,2 % na ≥ 3 kopie a ±5 % na TMDB, bez slova z kolekce
+const cliffW = [...new Set(M.nameTokens('Once Upon a Time... in Hollywood Tenkrát v Hollywoodu'))];
+const cliff = named('movie', [['Další (ne)zdary Cliffa Boothe'], ['The Adventures of Cliff Booth']],
+    { year: 2026, runtime: 141, coll: { i: 2, n: 2, w: cliffW } });
+const cliffRej = [['Další (ne)zdary Cliffa Boothe.. Brad Pitt..(2026).Dabing CZ..mkv', 8744],
+    ['Další (ne)zdary Cliffa Boothe - Brad Pit (2026) CZdab.1080p.BluRay.mkv', 8737]]
+    .map(([name, len], i) => ({ f: { ident: `c${i}`, name }, info: { len } }))
+    .map(it => ({ ...it, why: S.judgeFile(it.f, cliff).reason }));
+assert.deepStrictEqual(cliffRej.map(it => it.why), ['jiný podtitul', 'jiný podtitul']);
+const cliffOk = [8744, 8744, 8737, 8740].map((len, i) => ({ f: { ident: `o${i}`, name: `Další (ne)zdary Cliffa Boothe 2026 CZ ${i}.mkv` }, info: { len } }));
+assert.deepStrictEqual(S.rescueFiles(cliff, cliffOk, cliffRej).map(it => it.f.ident), ['c0', 'c1']);
+assert.deepStrictEqual(S.rescueFiles(cliff, cliffOk.slice(0, 2), cliffRej), [], 'u kolekce aspoň 3 kopie');
+assert.deepStrictEqual(S.rescueFiles({ ...cliff, runtime: 130 }, cliffOk, cliffRej), [], 'TMDB mimo ±5 %');
+assert.deepStrictEqual(S.rescueFiles({ ...cliff, coll: { i: 2, n: 2 } }, cliffOk, cliffRej), [], 'bez slov kolekce nic');
+const cliffHw = [{ f: { ident: 'h', name: 'Další (ne)zdary Cliffa Boothe - Hollywood (2026) CZ.mkv' }, info: { len: 8744 }, why: 'jiný podtitul' }];
+assert.deepStrictEqual(S.rescueFiles(cliff, cliffOk, cliffHw), [], 'slovo z jiného dílu kolekce');
+
 console.log('opravy: ✓');

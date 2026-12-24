@@ -144722,7 +144722,7 @@
     "n": "Uzasnakovi 2-Incredible 2-2018-3D-Half-SBS-HD-1080p-CZ dab-Alien007.mkv",
     "src": "fs",
     "len": 7071,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Incredibles.2.2018.720p.BluRay.DD5.1.x264-TnP.CZ.SK-FTU.mkv",
@@ -149304,5 +149304,3276 @@
    }
   ],
   "at": "2026-12-05T22:57:28.923Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 2,
+    "n": 2,
+    "w": [
+     "once",
+     "upon",
+     "time",
+     "in",
+     "hollywood",
+     "tenkrat",
+     "v",
+     "hollywoodu"
+    ]
+   },
+   "type": "movie",
+   "id": "tt36408401",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Další (ne)zdary Cliffa Boothe",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "dalsi",
+    "ne",
+    "zdary",
+    "cliffa",
+    "boothe",
+    "further",
+    "mis",
+    "adventures",
+    "cliff",
+    "booth"
+   ],
+   "year": 2026,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 141,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026) CZ.mkv",
+    "src": "fs",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth.mkv",
+    "src": "fs",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis-Adventures.of.Cliff.Booth.WEB-DL.CZ.EN.2026.1080p.mkv",
+    "src": "fs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "THE.FURTHER.MIS.ADVENTURES.OF.CLIFF.BOOTH.2026.MULTi.1080p.WEB.H265-GL0P.mkv",
+    "src": "fs",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026).mkv",
+    "src": "fs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026) 2160p.mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe-The Further Mis-Adventures of Cliff Booth (2026-Drama  Komedie  Krimi) EAC3 5.1CZ ENG 2160p HEVC.mkv",
+    "src": "fs",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.1080p.10bit.WEBRip.6CH.x265.HEVC.PSA.mkv",
+    "src": "fs",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "THE.FURTHER.MIS-ADVENTURES.OF.CLIFF.BOOTH.2026.1080p.WEB.H264-CUPCAKES.mkv",
+    "src": "fs",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026).mp4",
+    "src": "fs",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH) (2026) - (tt36408401) - [CS+EN].WEBDL-1080p.h265 EAC3 - 5.1.mkv",
+    "src": "fs",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe - The Further Mis-Adventures of Cliff Booth (2026)(CZE-N).mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Dalsi (Ne)zdary Cliffa Boothe - The Further Mis-Adventures Of Cliff Booth 2026 CZ,EN H264 Ezio.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026) 1080p_CZ+SK.TIT.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis.Adventures.of.Cliff.Booth (2026)CZ,SKtit V OBRAZE 1080p.mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe.mkv",
+    "src": "fs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe CZ dabing (2026).mkv",
+    "src": "fs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe.1080p.CZ-EN - 2026.mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe.. Brad Pitt..(2026).Dabing CZ..mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe - Brad Pit (2026) CZdab.1080p.BluRay.mkv",
+    "src": "fs",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe 2026 CZ.mp4",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) CZ.mkv",
+    "src": "fs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe - Brad Pit (2026) CZdab.UHDR.mkv",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEBRip DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEBDL DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF HEVC DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEB-DL DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEBRip HEVC DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEB HEVC DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 4K NF WEB-DL DV DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEB-DL VF2 DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 4K NF WEBRip DV HDR DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 4K NF WEB-DL SDR DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 4K NF WEB-DL HDR DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 1080p NF WEB-DL HEVC DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) 4K NF WEB-DL DV HDR DDP5.1 Atmos CZ DABING.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe 2026.mkv",
+    "src": "fs",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026) 1080p.mkv",
+    "src": "fs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Dalsi (ne)zdary Cliffa Boothe (2026) HD Novinka.mkv",
+    "len": 5642,
+    "ok": false
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe CZ dabing (2026).mkv",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) CZ dabing.mkv",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) CZ EN dabing.mkv",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe - CZ dab.2026.720p.mp4",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe (2026) x265 UHD CZ EN dab.mkv",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "06 Zdálo sa ně zdálo.wma",
+    "ok": false
+   },
+   {
+    "n": "Dalsi nezdary Cliffa Boothe - drama,komedie,krimi - 2026 - cz dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Ne-přátelé - komedie.mp4",
+    "ok": false
+   },
+   {
+    "n": "Má mě rád, nemá mě rád (2010) - CZ dabing - Kom.,Dr.,Romant., USA 2010, 90 min.avi",
+    "ok": false
+   },
+   {
+    "n": "13 Nápověda, ne.avi",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E05 Školu ne (Got No Class).AVI",
+    "ok": false
+   },
+   {
+    "n": "S10E08 - Věnuj se lásce, ne Warcraftu.mkv",
+    "ok": false
+   },
+   {
+    "n": "21. Ne apokalypsu.avi",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci-z-Waverly-Place-S02E19-Na-Justinově-přehlídce-nesmí-pršet-(Dont-Rain-On...).AVI",
+    "ok": false
+   },
+   {
+    "n": "30 minut nebo mene-30.Minutes.or.Less.2011-Cz Dub super obraz i zvuk.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x02 - Hiíchy otcu 02. neco si prej.avi",
+    "ok": false
+   },
+   {
+    "n": "Western-Mrtvý nebo živý USA 1988 cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Sladký život Zacka a Codyho S02E10 Ne tak sladkých šestnáct (Not So Sweet 16).AVI",
+    "ok": false
+   },
+   {
+    "n": "Dr. House S07E10 Cukr nebo bic.avi",
+    "ok": false
+   },
+   {
+    "n": "Kouzelníci z Waverly Place S02E27 Na Justinovu přehlídku nesmí pršet (Don't Rain On Justin's Parade - Earth).avi",
+    "ok": false
+   },
+   {
+    "n": "JAG S08E08 - Připraveni, nebo ne CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Jak jsem poznal vaši matku - 05x15 - Králík nebo kachna.avi",
+    "ok": false
+   },
+   {
+    "n": "Jak jsem poznal vaši matku - 05x17 - Ne.avi",
+    "ok": false
+   },
+   {
+    "n": "Jak jsem poznal vaši matku - 05x19 - Pravda nebo zvěř.avi",
+    "ok": false
+   },
+   {
+    "n": "Stůj,-nebo-se-netrefím-(1998)-(ceske-filmy).AVI",
+    "ok": false
+   },
+   {
+    "n": "Policajti z predmesti 11.Na.holou.ne.avi",
+    "ok": false
+   },
+   {
+    "n": "H2O Stačí přidat vodu S03E24 Ne tak blízko prosím (Too Close For Comfort).avi",
+    "ok": false
+   },
+   {
+    "n": "Zbohatni nebo chcípni CZ Dabing 2005.avi",
+    "ok": false
+   },
+   {
+    "n": "Nightwish - Nemo.mkv",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.4x21.ne.ne.godota.dvb.xvid-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "04x10 - Neco o hrdinech.avi",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.06x18.neco.stareho.neco.modreho.dvb.xvid-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "kutil.tim.7x22 Verte tomu nebo ne.avi",
+    "ok": false
+   },
+   {
+    "n": "Útěk z Vězení 05-English,Fitc nebo Percy.avi",
+    "ok": false
+   },
+   {
+    "n": "Útěk z Vězení 011-Další do Hry.avi",
+    "ok": false
+   },
+   {
+    "n": "12x16 - Kriminalka nema stavu.avi",
+    "ok": false
+   },
+   {
+    "n": "Bad.Ass.2012.BRRip.XviD.CZ-NEXUS869.avi",
+    "ok": false
+   },
+   {
+    "n": "Řekni kdo tě zabil 02x05 Něco získat, něco ztratit.avi",
+    "ok": false
+   },
+   {
+    "n": "30 minut nebo méně - 2011 CZ dabing BRrip Rabrdabr Super kvalita.avi",
+    "ok": false
+   },
+   {
+    "n": "Hop-nebo-trop---01x01---Na-lyžích.avi",
+    "ok": false
+   },
+   {
+    "n": "Hop-nebo-trop---4.díl---Na-koních.avi",
+    "ok": false
+   },
+   {
+    "n": "Hop-nebo-trop---5.díl---Memoriál.avi",
+    "ok": false
+   },
+   {
+    "n": "Hop-nebo-trop---6.díl---Pelech.avi",
+    "ok": false
+   },
+   {
+    "n": "Hop-nebo-trop---01x02---Na-vodě.avi",
+    "ok": false
+   },
+   {
+    "n": "Star Trek Bohemia 5 - Další ztráty.avi",
+    "ok": false
+   },
+   {
+    "n": "Život nebo něco takového cz dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "TV reklama Teta drogerie od 27. 3. 2026 - slevové kupony na produkty Cif, Domestos nebo Lenor Radio Reklama 2026.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ty ne poverish_. 13.06.2026.avi",
+    "ok": false
+   },
+   {
+    "n": "Proč (ne)vystoupit z EU_2026_CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "Úkryt nebo past CZ dabing (2026).mkv",
+    "ok": false
+   },
+   {
+    "n": "07 Fakta z KFC - Salmonela, bakterie a další prošlé maso!(18.1.2026).mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.camrip.360p.mp4",
+    "len": 8132,
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis.Adventures.of.Cliff.Booth.2026.camrip.720p.mp4",
+    "len": 8132,
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis-Adventures.Of.Cliff Booth.2026.1080p.CAM.x264-h00drat.mkv",
+    "len": 8108,
+    "ok": true
+   },
+   {
+    "n": "Válečné monstrum War Machine 2026 CZ Dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ne Fakt. 19.12.2026.avi",
+    "ok": false
+   },
+   {
+    "n": "THE.FURTHER.MIS-ADVENTURES.OF.CLIFF.BOOTH.2026.1080p.WEB.H264-CUPCAKES.mkv",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis Adventures of Cliff Booth (2026) 1080p WEBRip x265 DDP 5.1 [ Hin , Eng ]  ESub.mkv",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis.Adventures.Of.Cliff.Booth.2026.MULTi.1080p.WEB.H265-GL0P.mkv",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "THE.FURTHER.MIS-ADVENTURES.OF.CLIFF.BOOTH.2026.1080p.NF.WEB-DL.H.264-EniaHD.mkv",
+    "len": 8745,
+    "ok": true
+   },
+   {
+    "n": "The.Further.Mis.Adventures.Of.Cliff.Booth.2026.AD.MULTi.VF2.1080p.WEB.EAC3.5.1.Atmos.H264-FRQC.mkv",
+    "len": 8737,
+    "ok": true
+   },
+   {
+    "n": "Le Nuove Disavventure Di Cliff Booth (2026) iTA-ENG.WEBDL.1080p.x264-Dr4gon.mkv",
+    "ok": false
+   },
+   {
+    "n": "Le.nuove.disavventure.di.Cliff.Booth.2026.1080p.NF.WEB-DL.ITA.ENG.DDP5.1.Atmos.H.264-FHC.mkv",
+    "ok": false
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe / The Further Mis-Adventures of Cliff Booth (2026) cz dabing",
+    "src": "hs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis Adventures of Cliff Booth (2026) CZ Dabing 1080p.mkv",
+    "src": "hs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth 2026 1080p CZ Dabing",
+    "src": "hs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth",
+    "src": "hs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "The Further Mis-Adventures of Cliff Booth (2026)",
+    "src": "hs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "Další_Ne zdary_Cliffa_Boothe_2026_CZ_DABING_TOPKVALITAA",
+    "src": "hs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další (Ne)zdary Cliffa Boothe 2026 1080p CZ Dabing",
+    "src": "hs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Dalsi (ne)zdary Cliffa Boothe (2026) ",
+    "src": "hs",
+    "len": 5641,
+    "ok": false
+   },
+   {
+    "n": "Dalsi (ne)zdary Cliffa Boothe (2026) CZ",
+    "src": "hs",
+    "len": 5641,
+    "ok": false
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe CZ dabing (2026)",
+    "src": "hs",
+    "len": 8735,
+    "ok": true
+   },
+   {
+    "n": "Další ne zdary Cliffa Boothe 2026 CZ Dabing x264 AVC SDR 1080p",
+    "src": "hs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Dalsi (ne)zdary Cliffa Boothe (2026) HD Novinka",
+    "src": "hs",
+    "len": 5641,
+    "ok": false
+   },
+   {
+    "n": "Další (ne)zdary Cliffa Boothe CZ dabing (2026).mkv",
+    "src": "hs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "#Další (Ne)zdary_Cliffa_Boothe_2026_CZ_DABING_TOPKVALITAA",
+    "src": "hs",
+    "len": 8744,
+    "ok": true
+   },
+   {
+    "n": "Další ne zdary Cliffa Boothe 2026 CZ Dabing x264 AVC 1080p",
+    "src": "hs",
+    "len": 8736,
+    "ok": true
+   },
+   {
+    "n": "The Life and Adventures of Nicholas Nickleby (Alberto Cavalcanti, 1947)PdB.avi",
+    "ok": false
+   },
+   {
+    "n": "Swedish.Dicks.S01E03.The.Very.Brief.Adventures.of.Maintenance.Guy.and.Plant.Man.1080p.AMZN.WEB-DL.DDP5.1.H265.mkv",
+    "ok": false
+   },
+   {
+    "n": "07x07 The Totally Excellent Adventures of Mack and the D (CZ Titulky).mkv",
+    "ok": false
+   },
+   {
+    "n": "Doba ledová Buckova dobrodružství - The.Ice.Age.Adventures.of.Buck.Wild (2022) 1080p CZ-SK Dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Buckova dobrodruzstvi - The.Ice.Age.Adventures.of.Buck.Wild.2022.1080p.WEBRip.CZ-SK.dabing.5.1",
+    "ok": false
+   },
+   {
+    "n": "Doba ledová-Buckova dobrodružství - The Ice Age Adventures of Buck Wild 2022 CZ dabing 1080p Animovaný Akční Dobrodružný Komedie Rodinný.mkv",
+    "ok": false
+   },
+   {
+    "n": "Buckova dobrodruzstvi   The Ice Age Adventures of Buck Wild 2022 1080p WEBRip CZ SK dabing 5 1 MIKI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Buckova dobrodruzstvi   The Ice Age Adventures of Buck Wild 2022 480p WEBRip CZ SK dabing 5 1 MIKI.mkv",
+    "ok": false
+   },
+   {
+    "n": "The ice age adventures of buck wild 2022 480p webrip cz sk 5 1.avi",
+    "ok": false
+   },
+   {
+    "n": "Doba.Ladova.Dobrodruzstvo.s.Buckom.Wildom.[The.Ice.Age.Adventures.of.Buck.Wild].2022.1080p.AVC.CZ.EAC3[5.1].SK.EAC3[5.1].EN.EAC3[5.1].mkv",
+    "ok": false
+   },
+   {
+    "n": "Doc & Mharti 1 - The Real Animated Adventures Of Doc And Mharti.mkv",
+    "ok": false
+   },
+   {
+    "n": "Buckova dobrodruzstvi - The.Ice.Age.Adventures.of.Buck.Wild.2022.1080p.WEBRip.CZ-SK.dabing.5.1.MIKI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Doba ledová 6 - The Ice Age Adventures of Buck Wild 2022 CZ, SK dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Life.and.Adventures.of.Nicholas.Nickleby.1947.1080p.NF.WEB-DL.DDP2.0.H264-SPRITE.mp4",
+    "ok": false
+   },
+   {
+    "n": "Buckova dobrodruzstvi - The.Ice.Age.Adventures.of.Buck.Wild.2022.480p.WEBRip.CZ-SK.dabing.5.1.MIKI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Doba ledova 6 Dobrodruzstvi s Buckem Wildem [The Ice Age Adventures of Buck Wild 2022] (cz sk 1080p).mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Life.And.Adventures.Of.Nicholas.Nickleby.1947.1080p.NF.WEB.DL.AAC2.0.H.264.GPRS.mkv",
+    "ok": false
+   },
+   {
+    "n": "Agents of S.H.I.E.L.D. S07E07 The Totally Excellent Adventures of Mack and The D.mkv",
+    "ok": false
+   },
+   {
+    "n": "The All New Adventures of Mr. T.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Ice Age Adventures of Buck Wild (2022)(CZ-SK)[WebRip][1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Doba ledova 6 Dobrodruzstvi s Buckem Wildem [The Ice Age Adventures of Buck Wild 2022 Us] (cz sk 1080p).mkv",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E14 (Chilly Woods).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E02 (The Birth of Wolfboy, Mowgli - pt2).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E03 (Alexander's Son).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E04 (The Jungle Law).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E05 (The New Friends a New Friend).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E06 (Solitary Kichi Kichi is Alone).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E07 (The Cold Fang).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E08 (Sorry, Baloo!).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E09 (More Precious than the Law).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E10 (The Lone Wolf Visitor).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E11 (The Devil in the Mind).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Jungle Book - Adventures of Mowgli - E12 (Adventurous Journey).mp4",
+    "ok": false
+   },
+   {
+    "n": "Untold.The.Death.and.Life.of.Lamar.Odom.2026.720p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Untold.The.Death.and.Life.of.Lamar.Odom.2026.1080p.AV1.10bit-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "Untold.The.Death.and.Life.of.Lamar.Odom.2026.1080p.HEVC.x265-MeGusta.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Truth.And.Tragedy.Of.Moriah.Wilson.2026.720p.WEBRip.x264.AAC-[YTS.BZ].mp4",
+    "ok": false
+   },
+   {
+    "n": "Untold The Death and Life of Lamar Odom 2026 1080p NF WEB-DL DD 5 1 Atmos H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Mad Monk Legend of Shadow Friend 2026 1080p WEB-DL DDP5 1 H 264-HDSWEB.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-23T22:00:10.075Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 1,
+    "n": 3,
+    "w": [
+     "chainsaw",
+     "man",
+     "compilation",
+     "part",
+     "1",
+     "2"
+    ]
+   },
+   "type": "movie",
+   "id": "tt30472557",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Chainsaw Man – Film: Reze Arc",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Chainsaw Man - The Movie: Reze Arc",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Chainsaw Man",
+     "kind": "franchise",
+     "short": true,
+     "full": "Chainsaw Man – Film: Reze Arc"
+    },
+    {
+     "text": "Chainsaw Man Movie: Reze-hen",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "CSM: Reze-hen",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Chainsaw Man Movie",
+     "kind": "anime",
+     "short": true,
+     "full": "Chainsaw Man Movie: Reze-hen"
+    },
+    {
+     "text": "CSM",
+     "kind": "anime",
+     "short": true,
+     "full": "CSM: Reze-hen"
+    },
+    {
+     "text": "CSM – The Movie: Reze Arc",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Chainsaw Man - Il Film: La Storia di Reze",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "chainsaw",
+    "man",
+    "film",
+    "reze",
+    "arc",
+    "movie",
+    "hen",
+    "csm",
+    "il",
+    "storia",
+    "di"
+   ],
+   "year": 2025,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 100,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "SKT_Chainsaw Man – Film_ Reze Arc _ Gekijouban Chainsaw Man_ Reze Hen (2025)(CZ)_480p.mp4",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man Movie - Reze-hen (720p) [30CD15AB].mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man Movie - Reze-hen (1080p) [0066A2DD].mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "[ASW] Chainsaw Man Movie - Reze-hen [1080p HEVC][512C8340].mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "Ukrajina v ohni - SK titulky vo filme režia Oliver Stone.mp4",
+    "ok": false
+   },
+   {
+    "n": "chainsaw.man.s01e01.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man - 01 (720p) [88C94187].mkv",
+    "ok": false
+   },
+   {
+    "n": "chainsaw.man.s01e02.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 02 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "chainsaw.man.s01e03.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 03 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "chainsaw.man.s01e04.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 04 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 05 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 06 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 07 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man.S01E08.1080p.WEB.H264-NOGRP.mkv",
+    "ok": false
+   },
+   {
+    "n": "chainsaw.man.s01e09.1080p.web.h264-senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 03.mkv",
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 02 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 09 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man.S01E05.1080p.HEVC.x265-MeGusta[eztv.re].mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man.S01E06.1080p.HEVC.x265-MeGusta[eztv.re].mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - S01E07 [1080p x264 AAC][English Subtitles].mp4",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - S01E08 [1080p x264 AAC][English Subtitles].mp4",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 11 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "[NC-Raws] 电锯人  Chainsaw Man - 04 (B-Global 3840x2160 HEVC AAC MKV) [A4860980].mkv",
+    "ok": false
+   },
+   {
+    "n": "[NC-Raws] 电锯人  Chainsaw Man - 02 (B-Global 3840x2160 HEVC AAC MKV) [2D4CDC58].mkv",
+    "ok": false
+   },
+   {
+    "n": "[NC-Raws] 电锯人  Chainsaw Man - 03 (B-Global 3840x2160 HEVC AAC MKV) [59233F4F].mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 12 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E02 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E03 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E04 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E05 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E06 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E07 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E08 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E09 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E10 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E11 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E12 1080p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man   02 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man   03 CZ TITULKY mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "chainsaw man s01e02 1080p web h264 senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "chainsaw man s01e01 1080p web h264 senpai.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man   03 CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 02 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 03 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01EP01 - Dog & Chainsaw HYD 1080p 10BITS SDR JPN BDRip AV1 MULTi [ Japanese + GBR BD English + Org Unt. CR Hindi ] ESUBS — MΔD MΔX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01EP12 - Katana vs. Chainsaw HYD 1080p 10BITS SDR JPN BDRip AV1 MULTi [ Japanese + GBR BD English + Org Unt. CR Hindi ] ESUBS — MΔD MΔX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - S1E01 - DOG & CHAINSAW.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - S1E12 - KATANA VS. CHAINSAW.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.A.K.A.Gekijo-ban.Chenso.Man.Reze-hen.2025.DUAL-AUDIO.JAP-ENG.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - 06 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 07 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 08 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 09 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 10 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 12 (1080p) cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie - Reze Arc (2025) CZ dabing.mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie: Reze Arc (2025) CZ Titulky.mp4",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man-The Movie Reze Arc (2025) akční-anim.Japonsko CZdab.UHD.mkv",
+    "src": "fs",
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man-The Movie Reze Arc (2025) akční-anim.Japonsko CZdab.B.Rip.1080p.mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc (2025) CZ (WEB-DL 2160p HEVC EAC3 5.1).mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.JAP-ENG.1080p.10bit.WEBRip.Jap.cz.tit.mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man The Movie Reze Arc 2025 1080p.mp4",
+    "len": 5452,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.-.The.Movie.Reze.Arc.2025.1080p.AMZN.WEBRip.DUAL.AAC5.1.x265-Jadoo.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man The Movie Reze Arc 2025 1080p AMZN WEBRip DUAL AAC5.1 x265-Jadoo.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-Kitsune.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-Kitsune.CZsubs.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.WEB.h264-ETHEL.mkv",
+    "len": 6000,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man The Movie Reze Arc 2025 1080p AMZN WEB-DL DUAL DDP5 1 H 264-WADU.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 1080p MA WEB-DL DUAL DDP5 1 Atmos H 264-BYNDR.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.-.The.Movie.Reze.Arc.2025.2160p.4K.WEB.x265.10bit.AAC5.1-WORLD.mkv",
+    "len": 6000,
+    "ok": true
+   },
+   {
+    "n": "[FLE] Chainsaw Man - The Movie Reze Arc (2025) (WEB 1080p HEVC E-AC-3) [Dual Audio] [421C863C].mkv",
+    "len": 6000,
+    "ok": true
+   },
+   {
+    "n": "[chasa] Chainsaw Man - The Movie Reze Arc (2025) (WEB-DL 2160p HEVC EAC3 5.1) [Dual Audio].mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "[chasa] Chainsaw Man - The Movie Reze Arc (2025) (WEB-DL 2160p HEVC EAC3 5.1 Atmos) [Dual Audio].mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man The Movie Reze Arc 2025 MULTi 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raws.mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.CR.WEB-DL.DUAL.AAC2.0.H.264.MSubs-ToonsHub.mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.CR.WEB-DL.MULTi.AAC2.0.H.264.MSubs-ToonsHub.mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "[Yameii] Chainsaw Man the Movie - Reze Arc (2025) [English Dub] [CR WEB-DL 720p H264 AAC] [3F07513E].mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "CHAINSAW.MAN.THE.MOVIE.REZE.ARC.2025.1080p.CR.WEB-DL.MULTi.AAC2.0.H.264-VARYG.mkv",
+    "len": 5998,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie - Reze Arc (2025) CZ dabing.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "[NEST] Chainsaw Man The Movie Reze Arc 2025 [MA WEB-DL 1080p AVC DDP5.1 Atmos][JPSC_JPTC].mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "[NEST] Chainsaw Man The Movie Reze Arc 2025 [MA WEB-DL 2160p HEVC DDP5.1 Atmos][JPSC_JPTC].mkv",
+    "len": 6001,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc (2025) [1080p AMZN WEB-DL H.264 DDP 5.1] [BA4614B0] [best-raws].mkv",
+    "len": 5967,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.JPN.DDP5.1.H.264.MSubs-ToonsHub.mkv",
+    "len": 5967,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw.Man.The.Movie.Reze.Arc.2025.German.Dubbed.ML.EAC3.1080p.MA.Webrip.10bit.x265-BogarD.mkv",
+    "len": 6000,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man – Reze Arc (2025) CZ DABING FHD 1080p.mkv",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man Film - Reze Arc.mkv",
+    "src": "hs",
+    "len": 5999,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - Reze Arc (2025) CZ Dabing 1080p ",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man Film Reze Arc CZ",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw_Man_Film_Reze_Arc_2025_HD_cz_dab",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man Film Reze Arc 1080p ENtit",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man Film Reze Arc 1080p CZ",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man – Film: Reze Arc - 2025 JA",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "[Greek-Nakama] Chainsaw Man The Movie - Reze Arc (WEB 1080p EAC-3) [4F248A9E].mkv",
+    "len": 6000,
+    "ok": true
+   },
+   {
+    "n": "[UHA-WINGS][Chainsaw Man - The Movie Reze Arc][x264 1080p webrip][CHS].mp4",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man The Movie 2025 1080p CZ.mkv",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "S01E07 Chainsaw Man - The Taste of a Kiss.mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man - The Compilation - 02 (1080p) [B2F0304B].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man - The Compilation - 01 (1080p) [39BF1CBB].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man - The Compilation - 02 (720p) [EABDCC9A].mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsPlease] Chainsaw Man - The Compilation - 01 (720p) [8E650940].mkv",
+    "ok": false
+   },
+   {
+    "n": "psam071_-_Chainsaw Man - Denji x Reze - Not Your Fault.mp4",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man the Stage.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sex.And.The.City-The.Movie[2008]_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Cowboy Bebop The movie.avi",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc III - The Descent.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ip.Man.The.Final.Fight.2013.BluRay.720p.x264.Ganool.mkv",
+    "ok": false
+   },
+   {
+    "n": "AKA Voodoo Man   The Rhythm od Martina.V).mp4",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc Movie 1 (BD 1280x544 x264 DualAAC(2ch+5.1ch) JP+ENSub[534B700D].mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc Movie 2 (BD 1280x544 x264 DualAAC(2ch+5.1ch) JP+ENSub[945652D0].mkv",
+    "ok": false
+   },
+   {
+    "n": "Berserk The Golden Age Arc Movie 3 (BD 1280x544 x264 DualAAC(2ch+5.1ch) JP+ENSub[AA69E8EE].mkv",
+    "ok": false
+   },
+   {
+    "n": "Scooby Doo And The Movie Monsters .2013.DVDRip.Xvid.AC3.CZ.Nn.avi",
+    "ok": false
+   },
+   {
+    "n": "Scooby Doo a filmové příšery  SD & the Movie Monsters (2012 dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Dick Figures - The Movie (2013) 720p Eng Cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "LEGO Batman - The Movie - DC Superheroes Unite.mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man 2025 1080p CZ.mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - 01.mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man-S01E05 .mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man-S01E12-KATANA.VS.CHAINSAW.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw_Man_02.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw_Man_01.mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw.Man.The.Reze.Arc.2025.CZ.Dabing.mkv",
+    "src": "fs",
+    "len": 6016,
+    "ok": true
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 04 CZ.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 10 CZ titulky.mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 02 CZ.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 03 CZ.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 01 CZ.mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 01 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1527,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 08 CZ Tit. (Behe) ⭐.mkv",
+    "src": "fs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 11 CZ Tit. (Behe) ⭐.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 07 CZ Tit. (Behe) ⭐.mkv",
+    "src": "fs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 06 CZ titulky.mkv",
+    "src": "fs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 12 CZ titulky.mkv",
+    "src": "fs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "[Judas] Chainsaw Man - 09 CZ titulky.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "[EMBER] Chainsaw Man - 05 CZ titulky.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 02 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1438,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 01 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 07 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1438,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 08 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1437,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 06 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1437,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 05 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1437,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 04 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1437,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 10 (BD 3840x2160 x265-10Bit FLAC).mkv",
+    "src": "fs",
+    "len": 1527,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 08 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 04 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 03 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 02 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 06 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 07 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 12 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 05 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 11 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 09 CZ Tit. (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 03 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 04 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 02 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 09 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 06 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 05 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 08 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 01 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 10 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1526,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 11 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 12 CZ Tit. (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1436,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e02 CZ- Arrival In Tokyo.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E02 - 2. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 02 byDejv",
+    "src": "hs",
+    "len": 1437,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie: Reze Arc (2025) 4K CZ Dabing",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie - Reze Arc (2025) CZ dabing",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - 09 CZ Tit. (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e07 CZ- Taste Of A Kiss.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e05 CZ- Gun Devil.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e04 CZ- Rescue.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc (2025) CZ (WEB-DL 2160p HEVC EAC3 5.1).mkv",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man The Movie Reze Arc FILM CZ",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc (2025) CZ (WEB-DL 2160p HEVC EAC3 5",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw_Man_The_Movie_Reze_Arc_2025_CZ_dabing Dop.",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man The Movie Reze Arc 2025 CZ.mkv",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01E05 - 5. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 03 byDejv",
+    "src": "hs",
+    "len": 1437,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 05 CZ Tit. (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 10 CZ Tit. (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 1525,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E07 - 7. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e08 CZ- Gunfire.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc (2025) CZ (WEB-DL 2160p HEVC EAC3 5.1)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01E11 - 11. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw_Man_The_Movie_Reze_Arc_2025_CZ_dabing OGGY",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - 03 CZ Tit. (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e06 CZ- Kill Denji.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01E04 - 4. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E12 - 12. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man – The Movie: Reze Arc 4K CZ Dabing",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - 04 CZ Tit. (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 01 byDejv",
+    "src": "hs",
+    "len": 1527,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw_Man_The_Movie_Reze_Arc_2025_CZ_dabing O.G.",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01e11 CZ- Mission Start.LS.",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). Top2026",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - 06 CZtitulky",
+    "src": "hs",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw_Man_The_Movie_Reze_Arc_2025_CZ_dabing",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01E03 - 3. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man – The Movie: Reze Arc 4K CZ Dabing.mkv",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01e10 CZ- Bruised &amp; Battered.LS.",
+    "src": "hs",
+    "len": 1525,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - 05 CZtitulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie: Reze Arc (2025) CZ (WEB-DL 2160p HEVC EAC3 5.1).mkv",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man S01E06 - 6. epizoda 1080p CZ titulky",
+    "src": "hs",
+    "len": 1434,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw+Man+S01E02+CZTit+1080p",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01E09 - FROM KYOTO 1080p CZ titulky",
+    "src": "hs",
+    "len": 1435,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man S01e01 CZ- Dog & Chainsaw.LS.",
+    "src": "hs",
+    "len": 1525,
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit  )ARM(",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit [BEHE]",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit ) (",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit (B.H.)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). BeRaff",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK) To.p.",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZtitulky",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). (Baby.M.)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). DvD",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (BeHe)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit (Arma.1)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit.  (Arma)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). beBeHe",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). BeHe",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. [Anime CZ SK]",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit (Fikky)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit [Pls Like]",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit (Lazarus)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. [Anime CZ SK] (TOP KVALITA)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). SubNaut",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Sub)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. 2026",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Naut)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. [Anime CZ SK] TOP",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). Love",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). ByArm",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). TopCZ",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). ByMef",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). (SuB)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). HDR.DDP5.1",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. Be.Behe",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). ByAr",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). CHill",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Henry_Danger__The_Movie_-cz-dabing-2025(M).mp4",
+    "ok": false
+   },
+   {
+    "n": "F1 The Movie [CS-EN 2025 CAMRip].mkv",
+    "ok": false
+   },
+   {
+    "n": "F1 The Movie - Il Film (2025) 1080p WEB-DL H265 Ita Eng AC3 5.1 Multisub iDN_CreW.mkv",
+    "ok": false
+   },
+   {
+    "n": "Demon Slayer -Kimetsu no Yaiba- The Movie_ Infinity Castle (2025) SUBTITLE INDONESIA [CAM] [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "F1 - The movie - sportovni,drama - 2025 - cz dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "F1 - The movie - sportovni,drama - 2025 - cz dab. by Delimera.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokyo MER The Movie Nankai Mission 2025 1080p Japanese BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": false
+   },
+   {
+    "n": "GIRLS BAND CRY The Movie Youth Rhapsody (2025).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Angelico] Demon Slayer Kimetsu no Yaiba The Movie Infinity Castle 2025 2160p 4K WEB-DL (Audio Multi-Español, Sub Multi-Español).mkv",
+    "ok": false
+   },
+   {
+    "n": "Demon Slayer - Kimetsu no Yaiba - The Movie - Infinity Castle (2025) v2 [CR WEB-DL 1080p AVC Opus 5.1] [Dual Audio] [Multi Subs] [8B17098C] [triple117].mkv",
+    "ok": false
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (RaFf)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit TOP KVALITA",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit 4K,HD,CZ,SK",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit (Mefistofel)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK).",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK). (M)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. CZ",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (Anime CZ SK) TOP.nov.V2",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   },
+   {
+    "n": "Chainsaw Man - The Movie Reze Arc 2025 CZ Tit. (B.ehe)",
+    "src": "hs",
+    "len": 6015,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-23T09:21:15.378Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 1,
+    "n": 8,
+    "w": [
+     "harry",
+     "potter",
+     "chamber",
+     "secrets",
+     "tajemna",
+     "komnata",
+     "prisoner",
+     "azkaban",
+     "vezen",
+     "z",
+     "azkabanu",
+     "goblet",
+     "fire",
+     "ohnivy",
+     "pohar",
+     "order",
+     "phoenix",
+     "fenixuv",
+     "rad",
+     "half",
+     "blood",
+     "prince",
+     "princ",
+     "dvoji",
+     "krve",
+     "deathly",
+     "hallows",
+     "part",
+     "1",
+     "relikvie",
+     "smrti",
+     "cast",
+     "2"
+    ]
+   },
+   "type": "movie",
+   "id": "tt0241527",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Harry Potter a Kámen mudrců",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Harry Potter a Kameň mudrcov",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Harry Potter and the Philosopher's Stone",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "harry",
+    "potter",
+    "kamen",
+    "mudrcu",
+    "mudrcov",
+    "philosophers",
+    "stone"
+   ],
+   "year": 2001,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 152,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Harry.Potter.a.Kamen.Mudrcov.[Harry.Potter.and.the.Philospohers.Stone].2001.1080p.AVC.SK.AC3[5.1].EN.AC3[5.1].mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.mudrcu-Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.8bit.BluRay.AC3.x264-CzAudio.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry-Potter-a-Kámen-mudrců---CZ-(A)---H264--720p.mp4",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců - 1.avi",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců.avi",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen Mudrců by P!.avi",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.avi",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců BRRip 720p",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců cz avi Rihy.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců.avi",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců cz.avi",
+    "len": 8768,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kameň Mudrcov (2001) SK Dabing!!!.mkv",
+    "len": 9144,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001).avi",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.a.Kámen.mudrců.2001.MULTi.COMPLETE.UHD.BLURAY-NIMA4K.mka",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu 1080p - CZ dab..mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 BRrip CZ dabing.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry-Potter-a-Kamen-mudrcu-(2001)--cz-dabing.avi",
+    "len": 9025,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu.avi",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter A Kamen Mudrcu 2001.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců 2001 cz dabing.avi",
+    "len": 8295,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců 2001 1080p.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry_Potter_a_Kamen_mudrcu_(2001)_cz_4K.mp4",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu (2001) cz 4K.mp4",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (Full HD).mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001, CZ dab.).mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001).mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001) CZ+EN + (Henry Proper CZ).mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001).WEB-DL.1080p.OPEN.MATTE.Version_CZ.SK.EN.dab + CZ.SK.tit. + CZ.SK.forced.tit.mkv",
+    "len": 9135,
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.mudrcov.2001.BRRip.1080p.x264.SK.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 CZ dab.avi",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců 2001 CZ, SK.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry-Potter-a-Kámen-mudrců-(2001)-sk-dab.divx",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců   (2002) CZ  Vorek29xxMS.mp4",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu (2001)  FHD 1080p CZ [520].mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců (2001).avi",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.a.Kámen.mudrců.2001.2160p.UHD.BluRay.REMUX.HEVC.HDR.DD.5.1.DTS-X.7.1.CZ.EN-Chollerick.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001) 1080p CZ .....530.....mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.a.Kamen.mudrcu.2001.2160p.BDRemux.HEVC.HDR10.DV.DTS-HD.MA.7.1.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců (2001) 1080p, cz.mp4",
+    "len": 9124,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců (2001) 1080p, en, cz, sk dab.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kámen mudrců (2001) 1080p, cz dab.mp4",
+    "len": 9126,
+    "ok": true
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců 2001.avi",
+    "ok": true
+   },
+   {
+    "n": "01 Harry_Potter_A_Kamen_Mudrcu_2001_CZ_ii_mkv.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "1 Harry Potter a kámen mudrců (2001) CZ dab by Majky776.avi",
+    "len": 8768,
+    "ok": true
+   },
+   {
+    "n": "1 Harry Potter a Kámen mudrců (2001).avi",
+    "ok": true
+   },
+   {
+    "n": "1. Harry.Potter.A.Kamen.Mudrcu.2001.1080p.Blu-ray.x264.CZ.SK-FWG.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "1. Harry.Potter.A.Kamen.Mudrcu.2001.720p.Blu-ray.x264.CZ.SK-FWG.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter 1 a Kámen mudrců - Harry Potter and the Philosopher's Stone (2001) FPBM 80 CZ SK EN 720p",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone (2001)",
+    "src": "hs",
+    "len": 8767,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone  - 1950's Super Panavision 70",
+    "src": "hs",
+    "len": 78,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone 4K CZ Dabing",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone - 1950's Super Panavision 70",
+    "src": "hs",
+    "len": 74,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Kámen mudrců CZ    MooN",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "1. Harry.Potter.A.Kamen.Mudrcu.2001.1080p.Blu-ray.x264.CZ.SK-FWG",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 HD CZdab (Ghul)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců - 2001 CS",
+    "src": "hs",
+    "len": 8766,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a kamen mudrců (2000) (SK,CZ,EN)   MooN",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing  trek",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing tex",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing  tex",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen Mudrců .avi",
+    "src": "hs",
+    "len": 8638,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a kamen mudrců (2000) (SK,CZ,EN)   MaUx",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a kamen mudrců (2000) (SK,CZ,EN)   26",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kamen mudrců (2000) (SK,CZ,EN)  -OK-",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing    MaUx",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a kamen mudrců (2000) (SK,CZ,EN)  P.",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu - CZ DABING (2001)",
+    "src": "hs",
+    "len": 8767,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001)",
+    "src": "hs",
+    "len": 8767,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kamen mudrců (2000) (SK,CZ,EN)  Luky",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ  heex",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing treex",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing  veex",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001) 1080p CZ dabing.mkv",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a Kámen mudrců CZ   Ghost",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ GroB",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001) 1080p CZ dabing",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a kamen mudrců (2000) (SK,CZ,EN)   LOTR",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ  (PVIO)",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing  heex",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu (2001) (prodlouzena verze)",
+    "src": "hs",
+    "len": 9530,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kamen mudrcu-2001,USA,GB-rodinny,mysteriozny,dobrodruzny,fantasy",
+    "src": "hs",
+    "len": 8767,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ  trek",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing heex",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kamen mudrců (2000) (SK,CZ,EN) Br0",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "_Harry_Potter_a_kamen_mudrců_(2000)_(SK,CZ,EN)_  MOV",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců.mp4",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kamen mudrců (2000) (SK,CZ,EN)  V.poho",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kamen mudrců (2000) (SK,CZ,EN) GroB",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry+Potter+a+Kámen+mudrců+2001+HD+CZdab+(Ghul).mp4",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ Br0",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing    LOTR",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (1).mkv",
+    "src": "hs",
+    "len": 8762,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ tex",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 CZ dab",
+    "src": "hs",
+    "len": 8767,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců (2001) 2160p.BRRip - CZ SK dabing.kom.mkv",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing   -OK-",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců 2001 HD CZdabing (Ghul)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a Kámen mudrců CZ    ByAKR",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců CZ   -OK-",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter A Kámen Mudrců - Toppkvalita (2001) [CZ Dabing]_new.mp4",
+    "src": "hs",
+    "len": 9246,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a kamen mudrců (2000) (SK,CZ,EN)   ByAKR",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone  - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone - 1950's Super Panavision 70.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone (2001) UHD.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosopher’s Stone (Full-Cast Edition).m4b",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Philosopher's Stone 2001 YupiterZone.mkv",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter 1 a Kámen mudrců - Harry Potter and the Philosopher's Stone (2001) FPBM 80 CZ SK EN 720p.mp4",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone 2001 Ultimate Extended Edition 1080p Blu ray Multisub Remux VC 1 DTS HD MA 5 1   KRaLiMaRKo   Harry Potter a kámen mudrců   1080p   ultimátní prodloužená edice.mkv",
+    "ok": false
+   },
+   {
+    "n": "7HitMovies.tours - Harry Potter and the Sorcerer's Stone 2001 Part 01 Hindi 480p BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "7HitMovies.tours - Harry Potter and the Sorcerer's Stone 2001 Part 01 Hindi 720p BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone 2001 Ultimate Extended Edition 1080p Blu ray Multisub Remux VC 1 DTS HD MA 5 1 KRaLiMaRKo Harry Potter a kámen mudrců 1080p ultimátní prodloužená edice.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone - Revisited [Ultimate Edition].mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Sorcerer's Stone - Revisited 12m ver.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.The.Sorcerer's.Stone.(Extended).2160p.TMAX.DTS-HD.MA.7.1.H.265.HDR-TrueMAX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.And.The.Philosophers.Stone.Extended.EXTENDED.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.BDRip.XviD.AC3.CZ.avi",
+    "len": 9142,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 720p MAX WEB-DL DDP5 1 H 264 DUAL-NeX.mkv",
+    "len": 9138,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter [1] and the Philosopher's Stone (2001).mp4",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 Extended 1080p BluRay HEVC x265 5.1 BONE.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.EXTENDED.BluRay.1080p.DTS-HD.MA.5.1.VC-1.REMUX-FraMeSToR.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.and.The.Philosophers.Stone.2001.1080p.BluRay.AV1.10-Bit.Opus-FELIX12345.mp4",
+    "ok": true
+   },
+   {
+    "n": "Harry Potter and the Philosophers Stone 2001 1080p NF WEB-DL AAC5 1 AV1-Saon.mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.and.the.Philosophers.Stone.2001.Open.Matte.1080p.Ai Enhanced.WEBRip.30FPS.H265.SDR.AAC5.1.EngSubs_Marjenbo  .mkv",
+    "ok": true
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.1.BluRay.1080p.x264.5.1.Judas.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.2.BluRay.1080p.x264.5.1.Judas.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.2001.BluRay.1080p.x264.TrueHD.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.1.2010.BluRay.1080p.x264.DTS-HD.MA.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.2.2011.BluRay.1080p.x264.DTS-HD.MA.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Goblet.of.Fire.2005.BluRay.1080p.x264.TrueHD.5.1-evill-sample.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Chamber.Of.Secrets.2002.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Goblet.Of.Fire.2005.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry_Potter_and_the_Half_Blood_Prince_2009.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Sorcerers.Stone.2001.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.1.2010.BRRip.720p.Bluray.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Deathly.Hallows.Part.2.2011.720p.BrRip.264.YIFY.mkv-muxed.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.2005.720p.LowerQuality.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.2005.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Chamber.of.Secrets.2002.720p.LowerQuality.YIFY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Order.of.the.Phoenix.2007.1080p.BrRip.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Goblet.of.Fire.EXTENDED.2005.360p.x264man.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Chamber.Of.Secrets.EXTENDED.2002.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Order.of.the.Phoenix.EXTENDED.2007.360p.x264man.mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.And.The.Sorcerers.Stone.Extended.EXTENDED.2001.UEE.1080p.Bluray.x264.anoXmous_.mp4",
+    "ok": false
+   },
+   {
+    "n": "Harry.Potter.and.the.Deathly.Hallows.Part.2.2011.UHD.2160p.BluRay.HEVC.DTS-X.7.1.CZ.SK-SUPERSIZE (1).mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter and the Deathly Hallows Part 2 (2011) Open Matte (1080p AMZN WEB-DL x265 MONOLITH).mkv",
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kameň Mudrcov (2001) SKdab",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kameň mudrcov SK",
+    "src": "hs",
+    "len": 8294,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a kameň mudrcov (2000) (SK,CZ,EN)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "01. Harry Potter a kameň mudrcov (2000) (SK,CZ,EN)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "harry-potter-a-kamen-mudrcov",
+    "src": "hs",
+    "len": 8638,
+    "ok": true
+   },
+   {
+    "n": "Harry+Potter+a+Kameň+mudrcov+SK",
+    "src": "hs",
+    "len": 8294,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter A Kamen Mudrcov (2001)(01)(H265)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing   (Ghul)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců - 2001 SK",
+    "src": "hs",
+    "len": 8767,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdab    LOTR",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing rest",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing   LX",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing (BOU)",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "1+Harry+Potter+a+Kámen+mudrců+(CZ+dabing 2001)+1080p",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrcůů 2001 HD CZdabing Br0",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdab    MaUx",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdab    MooN",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdabing    MaUx",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrcůů 2001 HD CZdabing GroB",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "1. Harry Potter a Kámen mudrců - 2001.mp4",
+    "src": "hs",
+    "len": 9143,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrcůů 2001 HD CZdab Br0",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdabing    MooN",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrcůů 2001 HD CZdabing   -OK-",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrcůů 2001 HD CZdab GroB",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrcůů 2001 HD CZdab   -OK-",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců Harry Potter and the Sorcerers Stone 2001 2160p BRRip CZ SK dabing   JAGGER",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": "Harry Potter a Kámen mudrců - 2001 EN",
+    "src": "hs",
+    "len": 9141,
+    "ok": true
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdab    ByAKR",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   },
+   {
+    "n": " Harry Potter a Kámen mudrcůů 2001 HD CZdabing    ByAKR",
+    "src": "hs",
+    "len": 9141,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-14T13:35:10.073Z"
  }
 ]

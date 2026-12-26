@@ -42,7 +42,7 @@ for (const r of byId.values()) {
     }
     const allow = new Set(nm.flatMap(n => M.nameTokens(n.full || n.text)));
     return { type: r.type, id: r.id, isAnime: !!r.anime, names: nm, allow, year: r.year, season: r.season, episode: r.episode,
-             alEpisode: r.alEpisode, alSeason: r.alSeason, runtime: r.runtime || RT[r.id.split(':')[0]] || null, epRuntime: r.epRuntime || null, sameName: r.sameName || SN[r.id.split(':')[0]] || null, coll: r.coll || null,
+             alEpisode: r.alEpisode, alSeason: r.alSeason, runtime: r.runtime || RT[r.id.split(':')[0]] || null, epRuntime: r.epRuntime || null, sameName: r.sameName || SN[r.id.split(':')[0]] || null, coll: r.coll || null, alW: r.alW || null,
              shadowed: r.shadowed || (r.type === 'series' ? nm.filter(n => n.short).map(n => M.nameTokens(n.text).join(' ')).filter(k => SH.has(k)) : null) };
   };
   const out = [];

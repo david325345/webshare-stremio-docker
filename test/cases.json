@@ -142630,7 +142630,7 @@
     "n": "Pátek třináctého 10-Jason X (Kane Hodder, Lexa Doig, Chuck Campbell-2001 Akční-Horor-Sci-Fi-Thriller-Bdrip 1080p.) Cz dabing",
     "src": "hs",
     "len": 5268,
-    "ok": false
+    "ok": true
    },
    {
     "n": "Jason X - 2001 EN",
@@ -152575,5 +152575,3035 @@
    }
   ],
   "at": "2026-12-14T13:35:10.073Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt3225270:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Noragami",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Noragami Aragoto OVA",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Noragami: Stray God",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Stray God",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "noragami",
+    "aragoto",
+    "ova",
+    "stray",
+    "god"
+   ],
+   "year": 2014,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 24
+  },
+  "files": [
+   {
+    "n": "[jaaj] Noragami S01E01 (2014) (BD 1080p AV1 OPUS).mkv",
+    "ok": true
+   },
+   {
+    "n": "[WOR] Noragami S01E01 [BD HEVC FLAC THD].mkv",
+    "len": 1455,
+    "ok": true
+   },
+   {
+    "n": "Noragami 2014 S01E01-[1080p][BDRIP][AV1.OPUS].mkv",
+    "len": 1456,
+    "ok": true
+   },
+   {
+    "n": "Noragami 2014 S01E01-[1080p][BDRIP][x265.OPUS].mkv",
+    "len": 1456,
+    "ok": true
+   },
+   {
+    "n": "01x01 Ieneko to Noragami to Shippo (CZ Titulky).mkv",
+    "ok": false
+   },
+   {
+    "n": "[SubsNoJutsu] Noragami - S00E03 - The Yatogami Serial Murder Incident Noragami Suspense Theatre (1080p WEB x265 EAC3) [837FFC10].mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---01-(CZ).mkv",
+    "len": 1471,
+    "ok": true
+   },
+   {
+    "n": "Noragami---02-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---03-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---04-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---05-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---06-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---09-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---10-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami---11-(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 01 A Housecat, a Stray God, and a Tail (2014) [ENsubs] [HDTV-720p].mkv",
+    "len": 1472,
+    "ok": true
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 03 Bidden Calamity (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 02 Snow-like (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 04 Where Happiness Lies (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 05 Borderline (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 06 Scary Person (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 07 Uncertainty & Destiny (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 08 Over the Line (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 09 Name (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 10 Regarded with Hate (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 12 Scrap of a Memory (2014) [ENsubs] [HDTV-720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami - Before the Storm.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami - I Don't Wanna Be In Love.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami - Love Like War.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami - Narcissistic Cannibal.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami - Superhero.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami - Yσυ & I.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Noragami .mp4",
+    "ok": false
+   },
+   {
+    "n": "Noragami_Aragoto_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Libyan Subs] noragami aragoto-8-1080p-arabic-mohamed-finner (1).mp4",
+    "ok": false
+   },
+   {
+    "n": "Noragami_Aragoto_08.mp4",
+    "ok": false
+   },
+   {
+    "n": "Noragami_Aragoto_09.mp4",
+    "ok": false
+   },
+   {
+    "n": "Noragami_Aragoto_10.mp4",
+    "ok": false
+   },
+   {
+    "n": "[T-S] Noragami Aragoto 02 .mp4",
+    "ok": false
+   },
+   {
+    "n": "Noragami_Aragoto_11.mp4",
+    "ok": false
+   },
+   {
+    "n": "Noragami_Aragoto_12.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 01 [720p].mkv",
+    "len": 1474,
+    "ok": true
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 02 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 03 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 04 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 05 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 06 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 07 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami - 08 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 01 [720p].mkv",
+    "len": 1471,
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 02 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 03 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 04 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 05 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 06 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 07 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 08 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 09 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 10 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 11 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 12 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Noragami Aragoto - 13 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - NCOP (BD 1920x1080 10bit FLAC) [9F9A53D6].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - NCED (BD 1920x1080 10bit FLAC) [DFD975F2].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - OAD 01 (DVD 1024x576 10bit AC3) [C6576E66].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 01v2 [1280x720 AAC][84237397].mp4",
+    "len": 1450,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 02 [1280x720 AAC][05102139].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 03 [1280x720 AAC][F3112319].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 04 [1280x720 AAC][1CDD5617].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 05 [1280x720 AAC][095D8218].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 06 [1280x720 AAC][52282E11].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 07 [1280x720 AAC][5C588F76].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 08 [1280x720 AAC][B5966DF5].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 09 [1280x720 AAC][DC6663D4].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 10 [1280x720 AAC][FE12760C].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 11 [1280x720 AAC][5135DEEB].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 12 [1280x720 AAC][06857546].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi Subs] Noragami Aragoto - 13 [1280x720 AAC][616FBF76].mp4",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 02 (BD 1920x1080 10bit FLAC) [9BA68A1F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 01 (BD 1920x1080 10bit FLAC) [7C0B7DFF].mkv",
+    "len": 1451,
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 03 (BD 1920x1080 10bit FLAC) [CEB3B17F].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 06 (BD 1920x1080 10bit FLAC) [13A350E3].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 04 (BD 1920x1080 10bit FLAC) [BE684FEE].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 05 (BD 1920x1080 10bit FLAC) [4566D097].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 07 (BD 1920x1080 10bit FLAC) [FC7DF416].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 09 (BD 1920x1080 10bit FLAC) [3E4B97A8].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 08 (BD 1920x1080 10bit FLAC) [15C7618C].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 10 (BD 1920x1080 10bit FLAC) [CB0342C1].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 11 (BD 1920x1080 10bit FLAC) [B2A54530].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 12 (BD 1920x1080 10bit FLAC) [932306B0].mkv",
+    "ok": false
+   },
+   {
+    "n": "[Kashikoi] Noragami Aragoto - 13 (BD 1920x1080 10bit FLAC) [42F4CB71].mkv",
+    "ok": false
+   },
+   {
+    "n": "Noragami Aragoto 1x1",
+    "src": "hs",
+    "len": 1470,
+    "ok": false
+   },
+   {
+    "n": "Noragami - Aragoto - S1E1 EN",
+    "src": "hs",
+    "len": 1470,
+    "ok": false
+   },
+   {
+    "n": "Noragami S01E01 - A Housecat, a Stray God, and a Tail - JA",
+    "src": "hs",
+    "len": 1469,
+    "ok": true
+   },
+   {
+    "n": "[Judas] Noragami - S01E01",
+    "src": "hs",
+    "len": 1453,
+    "ok": true
+   },
+   {
+    "n": "Noragami - S1E1 A Housecat, A Stray God, And A Tail EN",
+    "src": "hs",
+    "len": 1454,
+    "ok": true
+   },
+   {
+    "n": "Takegami War God 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Tanime ne mund] Bungou Stray Dogs - 01 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "bungou_stray_dogs2_01.mp4",
+    "ok": false
+   },
+   {
+    "n": "Bungou Stray Dogs - 01 CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tower of God - 01 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tower of God - 01 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "Bungou Stray Dogs - 01 CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tower of God - 01 [720p] CZ Sub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bu Mie Shen Wang (The Rich God) 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[YueHuang] Against the Gods - 01 (1080p) [5ADC2981].mkv",
+    "ok": false
+   },
+   {
+    "n": "Titanic (2012) 01 DVB-TRip CZ - SvE.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.Continental.Drift.2012.PLDUB.MD.TS.XviD-BiDA-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm-s1-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-01.d",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "Str",
+    "ok": false
+   },
+   {
+    "n": "01. Zloduch Mollache.rm",
+    "ok": false
+   },
+   {
+    "n": "01.Prorok ktery zmenil Svet (A Propeth changes the World).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 01.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-01- Rozšiřující se spirála.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-01- Potmě.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Hodlate se s tim smirit.avi",
+    "ok": false
+   },
+   {
+    "n": "Zaklinac 01 - Detstvi.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_01_[0B164A9D].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.1).avi",
+    "ok": false
+   },
+   {
+    "n": "Cestománie 01 - Indonesie-sumatra.neni kam spechat.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape [1x06] - Thank God It's Friday. Again.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Experiment Kolonie I.avi",
+    "ok": false
+   },
+   {
+    "n": "01. Po líbánkách.avi",
+    "ok": false
+   },
+   {
+    "n": "6_01-Valkyry_z_Vallhaly_1.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "Hitstory - 21. díl - Clash – Should I Stay or Should I Go",
+    "src": "hs",
+    "len": 336,
+    "ok": false
+   },
+   {
+    "n": "Maťo Ďurinda feat. Richard Müller - Should I Stay Or Should I Go (Clash AI Cover).mkv",
+    "src": "hs",
+    "len": 189,
+    "ok": false
+   },
+   {
+    "n": "21. díl - Clash – Should I Stay or Should I Go",
+    "src": "hs",
+    "len": 336,
+    "ok": false
+   },
+   {
+    "n": "Origami - 01. Mluvící liška z papíru.mp4",
+    "src": "fs",
+    "len": 397,
+    "ok": false
+   },
+   {
+    "n": "Origami - 32. Vyrobte si originální origami obálku.mp4",
+    "src": "fs",
+    "len": 173,
+    "ok": false
+   },
+   {
+    "n": "Origami - 12. Jak vyrobit origami ptáčka z papíru.mp4",
+    "src": "fs",
+    "len": 361,
+    "ok": false
+   },
+   {
+    "n": "Origami - 03. Skládanka za pár minut. Vytvořte jednoduchou origami loďku.mp4",
+    "src": "fs",
+    "len": 313,
+    "ok": false
+   },
+   {
+    "n": "Origami - 06. Vánoční origami skládanka - Jak vyrobit stromeček z papíru.mp4",
+    "src": "fs",
+    "len": 707,
+    "ok": false
+   },
+   {
+    "n": "Origami - 09. Parádní origami stíhačka z papíru. Zkuste si ji poskládat.mp4",
+    "src": "fs",
+    "len": 836,
+    "ok": false
+   },
+   {
+    "n": "Origami - 19. Létající Cikáda.mp4",
+    "src": "fs",
+    "len": 300,
+    "ok": false
+   },
+   {
+    "n": "Origami - 22. Siamská kočka.mp4",
+    "src": "fs",
+    "len": 466,
+    "ok": false
+   },
+   {
+    "n": "Origami - 07. Jednoduchá origami vrána, se kterou si hravě poradí i začátečník.mp4",
+    "src": "fs",
+    "len": 206,
+    "ok": false
+   },
+   {
+    "n": "Origami - 15. Jak vyrobit ninja hvězdici z papíru - Poskládejte si svůj origami shuriken.mp4",
+    "src": "fs",
+    "len": 415,
+    "ok": false
+   },
+   {
+    "n": "Origami - 26. Kachna v letu.mp4",
+    "src": "fs",
+    "len": 365,
+    "ok": false
+   },
+   {
+    "n": "Jackie Chan Adventures - S02E14 (Origami).mp4",
+    "src": "fs",
+    "len": 1274,
+    "ok": false
+   },
+   {
+    "n": "Origami - 13. Nejlepší vlaštovka z papíru.mp4",
+    "src": "fs",
+    "len": 647,
+    "ok": false
+   },
+   {
+    "n": "Origami - 36. Skákací žába z papíru.mp4",
+    "src": "fs",
+    "len": 338,
+    "ok": false
+   },
+   {
+    "n": "Origami - 21. Jak vyrobit pejska z papíru.mp4",
+    "src": "fs",
+    "len": 325,
+    "ok": false
+   },
+   {
+    "n": "Origami - 25. Jak vyrobit papouška z papíru.mp4",
+    "src": "fs",
+    "len": 335,
+    "ok": false
+   },
+   {
+    "n": "Origami - 34. Jak vyrobit srdce z papíru.mp4",
+    "src": "fs",
+    "len": 285,
+    "ok": false
+   },
+   {
+    "n": "Origami - 28. Jak vyrobit mrože z papíru.mp4",
+    "src": "fs",
+    "len": 427,
+    "ok": false
+   },
+   {
+    "n": "Origami - 29. Jak vyrobit velrybu z papíru.mp4",
+    "src": "fs",
+    "len": 301,
+    "ok": false
+   },
+   {
+    "n": "Origami - 30. Jak vyrobit slepici z papíru.mp4",
+    "src": "fs",
+    "len": 429,
+    "ok": false
+   },
+   {
+    "n": "Origami - 04. Jak vyrobit 3D papírový vánoční stromeček.mp4",
+    "src": "fs",
+    "len": 290,
+    "ok": false
+   },
+   {
+    "n": "Origami - 20. Racek - jak vyrobit racka z papíru.mp4",
+    "src": "fs",
+    "len": 344,
+    "ok": false
+   },
+   {
+    "n": "Origami - 10. Bumerang z papíru Ano, jde to!.mp4",
+    "src": "fs",
+    "len": 573,
+    "ok": false
+   },
+   {
+    "n": "Origami - 24. Jak složit pandu červenou z papíru.mp4",
+    "src": "fs",
+    "len": 484,
+    "ok": false
+   },
+   {
+    "n": "Origami - 02. Postavte si roztomilou chodící myšku z papíru.mp4",
+    "src": "fs",
+    "len": 380,
+    "ok": false
+   },
+   {
+    "n": "Origami - 33. Mávající motýl - Jak vyrobit motýlka z papíru.mp4",
+    "src": "fs",
+    "len": 178,
+    "ok": false
+   },
+   {
+    "n": "Origami - 27. Jednoduchý návod, jak vyrobit kraba z papíru.mp4",
+    "src": "fs",
+    "len": 388,
+    "ok": false
+   },
+   {
+    "n": "Separ - Origami ft. Ben Cristovao (prod. Skeptikk)  Official audio.mp4",
+    "src": "fs",
+    "len": 230,
+    "ok": false
+   },
+   {
+    "n": "Origami Fox_Blood Is Blood_2016_titulky.CZ_1080p.HD.mkv",
+    "src": "fs",
+    "len": 4804,
+    "ok": false
+   },
+   {
+    "n": "Origami - 05. Vločky z papíru - Jak jsme vyráběli vánoční dekorace.mp4",
+    "src": "fs",
+    "len": 264,
+    "ok": false
+   },
+   {
+    "n": "Origami - 17. Kvákající žába Jak vyrobit mluvícího obojživelníka z papíru.mp4",
+    "src": "fs",
+    "len": 424,
+    "ok": false
+   },
+   {
+    "n": "Origami - 18. Sumec - Jak vyrobit sen každého rybáře z papíru.mp4",
+    "src": "fs",
+    "len": 231,
+    "ok": false
+   },
+   {
+    "n": "Origami - 23. Jak vyrobit dárkovou obálku na poukazy nebo peníze.mp4",
+    "src": "fs",
+    "len": 278,
+    "ok": false
+   },
+   {
+    "n": "Origami - 08. Veverka skoro jako živá. Poskládejte si ji z papíru.mp4",
+    "src": "fs",
+    "len": 600,
+    "ok": false
+   },
+   {
+    "n": "Origami - 14. Může žába z papíru skákat - Poskládejte ji a přesvědčte se.mp4",
+    "src": "fs",
+    "len": 456,
+    "ok": false
+   },
+   {
+    "n": "Origami - 16. Ozdobná dárková obálka z papíru. Darujte přání nebo peníze stylově.mp4",
+    "src": "fs",
+    "len": 310,
+    "ok": false
+   },
+   {
+    "n": "Origami - 11. Vraťte se do dětských let. Pamatujete si, jak složit vlaštovku.mp4",
+    "src": "fs",
+    "len": 253,
+    "ok": false
+   },
+   {
+    "n": "Origami - 35. Stojan na mobil z papíru za pár minut! Stačí jedna A4.mp4",
+    "src": "fs",
+    "len": 641,
+    "ok": false
+   },
+   {
+    "n": "Origami - 31. Jak vyrobit kočku z papíru Stačí vám jedna čtvrtka a 10 minut času.mp4",
+    "src": "fs",
+    "len": 484,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-25T13:51:29.324Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt3741634:1:1",
+   "isAnime": true,
+   "names": [
+    {
+     "text": "Tokijský Ghúl",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Tokyo Ghoul",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Tokyo Ghoul:re",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Tokyo Kushu",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Ngạ quỷ vùng Tokyo",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Toukyou Ghoul",
+     "kind": "anime",
+     "short": false
+    },
+    {
+     "text": "Toukyou Kushu",
+     "kind": "anime",
+     "short": false
+    }
+   ],
+   "allow": [
+    "tokijsky",
+    "ghul",
+    "tokyo",
+    "ghoul",
+    "re",
+    "kushu",
+    "nga",
+    "quy",
+    "vung",
+    "toukyou"
+   ],
+   "year": 2014,
+   "season": 1,
+   "episode": 1,
+   "alEpisode": 1,
+   "alSeason": 1,
+   "runtime": null,
+   "epRuntime": 26
+  },
+  "files": [
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK)..mkv",
+    "src": "fs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK).-BeDobi.mkv",
+    "src": "fs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokijský Ghúl S01E01 - Higeki CZ Titulky",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokijský Ghúl S01E01 - Higeki 720p CZ titulky",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokijský ghúl - Tokyo Ghoul 2017-CZ TITULKY.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokijský ghúl - Tokyo Ghoul 2017-CZ TITULKY.mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Hart.of.Dixie.S01E01.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Finder.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E01.New.Kid.HDTV.XviD-2HD.avi",
+    "ok": false
+   },
+   {
+    "n": "Surface.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Motive S01E01.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E01.S01E01.Tezky.pripad.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "Cult-S01E01-WEBRip-[You're-Next].mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.CZ.titulky.avi",
+    "ok": false
+   },
+   {
+    "n": "Bates.Motel.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E01.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E01.WebRip.XviD.EngSub-Bruzsy.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Wilfred.US.S01E01.iNTERNAL.BDRip.XviD-INQUISITION.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Perception.S01E01.HDTV.XviD-PTpOWeR.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.x264-COMPULSiON.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Last.Resort.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Raising.Hope.S01E01.Unaired.Network.Pilot.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Made.in.Jersey.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Animal.Practice.S01E01.1080p.WEB-DL.DD5.1.H.264-ECI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Beauty.and.the.Beast.2012.S01E01.PROPER.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suburgatory.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "Tron.Uprising.S01E01.Becks.Beginning.1080p.WEB-DL.DD5.1.H264-iT00NZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tron.Uprising.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.S01E01.Pilot.1080p.WEB-DL.DD5.1.H.264.-.HoodBag.mkv",
+    "ok": false
+   },
+   {
+    "n": "Deception.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Deception.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Following.S01E01.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ripper.Street.S01E01.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Transporter.The.Series.S01E01.BDRip.XViD-PSiG.avi",
+    "ok": false
+   },
+   {
+    "n": "Dallas.2012.S01E01.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Americans.S01E01.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Lying.Game.S01E01.Pilot.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul: re - S1E1 Tragedy EN",
+    "src": "hs",
+    "len": 1450,
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul:Re 1x1",
+    "src": "hs",
+    "len": 1450,
+    "ok": false
+   },
+   {
+    "n": "Tokyo.Ghoul.S01E01.720p-EN-tit",
+    "len": 1563,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul - S01E01 - Tragedy.mkv",
+    "len": 1565,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 MULTi 1080p 10bits BluRay x265 AAC -Punisher694.mkv",
+    "len": 1565,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul 2014 S01E01-[1080p][BDRIP][AV1.OPUS].mkv",
+    "len": 1565,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul 2014 S01E01-[1080p][BDRIP][x265.OPUS].mkv",
+    "len": 1565,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul - S01E12 - Ghoul.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokyo-Ghoul---02.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yakudzuke] Tokyo Ghoul Root A - 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "[JKP] Tokyo Ghoul A - 3.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yakudzuke] Tokyo Ghoul A - 03.mp4",
+    "ok": false
+   },
+   {
+    "n": "[JKP] Tokyo Ghoul A - 4.mp4",
+    "ok": false
+   },
+   {
+    "n": "[JKP] Tokyo Ghoul A - 1.mp4",
+    "len": 1471,
+    "ok": true
+   },
+   {
+    "n": "[JKP] Tokyo Ghoul A - 2.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 06 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 07 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 08 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 09 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 10 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 11cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[AS] Tokyo Ghoul Root A - 12 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "[Shiroiookami]Tokyo Ghoul - 01.avi",
+    "len": 1563,
+    "ok": true
+   },
+   {
+    "n": "[Shiroiookami]Tokyo Ghoul - 02.avi",
+    "ok": false
+   },
+   {
+    "n": "[2PS] Tokyo ghoul 01[BD].mp4",
+    "len": 1563,
+    "ok": true
+   },
+   {
+    "n": "Tokyo ghoul Amv - On My Own.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - 8dawn - This Is Why I Was Born.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - 12 Stones - The One Thing.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Above Only - Evil Never Sleeps.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Asking Alexandria - Killing You.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Awaken The Giant - I Fooled You.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Blue Stahli - Corner.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Bob Bailey And The Hustle Standart - Hungry.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Bring Me The Horiton - Can You Feel My Heart.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Bring Me The Horizon - Sleepwalking.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Broken Iris - Broken Inside.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Cashmere Cat - With Me.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Celldweller - So Long Sentiment.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Cold Driven - Kingdom Come.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Disturbed - The Animal.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - EvansBlue - Destroy the Obvious.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Fort Minor - Remember The Name.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - From Ashes To New - Stay This Way.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Linkin Park - Breaking The Habit.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Linkin Park - In The End.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Marilyn Manson - This is Halloween.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Maroon 5 - Animals.mp4",
+    "ok": false
+   },
+   {
+    "n": "AMV - Tokyo Ghoul - Nine Lashes - Break The World.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 01 [720p].mkv",
+    "len": 1451,
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 01 [720p].mp4",
+    "len": 1451,
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 01.mp4",
+    "len": 1470,
+    "ok": false
+   },
+   {
+    "n": "Tokyo-Ghoul_re-Episode-2.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 02.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 02 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul re - 02 [720p] CZ (bav se).mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 02 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 03 [1080p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 03 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 03.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 04 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 04 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 04.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul re - 03 [720p] CZ Bav se.mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 05 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 05.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 05 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 06.mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 06 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul Re 06 cz tit",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 06 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 07 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 07 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 08.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul re - 07 [720p] CZ Bav se.mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 08 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 08 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul re - 08 [720p] CZ Bav se.mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 09 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 10 [720p].mkv",
+    "ok": false
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul re - 10 [720p].mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 09.mp4",
+    "ok": false
+   },
+   {
+    "n": "[OoyamanekoSubs]Tokyo Ghoul Re - 10.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tokyo ESP 01",
+    "ok": false
+   },
+   {
+    "n": "tokyo_babylon_01[h.264-aac][ssp-corp][2f5cf9e6].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul 01.mp4",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "[HorribleSubs] Tokyo Ghoul - 01 [1080p].mkv",
+    "len": 1569,
+    "ok": true
+   },
+   {
+    "n": "[Rildas]Tokyo Ghoul - 01.mkv",
+    "ok": true
+   },
+   {
+    "n": "[NG] Tokyo Ravens - 01.mkv",
+    "ok": false
+   },
+   {
+    "n": "[AnimeOut] Tokyo Ghoul - 01 [BD-720p][BlurayDesuYo][Henz].mkv",
+    "len": 1563,
+    "ok": true
+   },
+   {
+    "n": "[Erai-raws] Tokyo Revengers - 01 [720p][Multiple Subtitle].mkv",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul 01 (Cz.tit).mkv",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.05.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.06.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.07.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.08.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.08.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.09.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.13.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.13.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.14.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.14.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.15.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.15.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.16.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.16.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.20.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.21.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.22.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.23.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.23.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.27.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.28.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.28.1080p.HDTV.H264-DARKFLiX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Newsroom.Tokyo.2026.01.29.1080p.HDTV.H264-DARKFLiX[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "[DB]Tokyo Ghoul_-_01_(Dual Audio_10bit_BD1080p_x265).mkv",
+    "len": 1565,
+    "ok": true
+   },
+   {
+    "n": "[T1GGR] Concrete Revolutio Superhuman Phantasmagoria - S01E01 - [The Tokyo Witch (01)] - [Bluray-1080p][AV1][AAC-2.0][EN+JA][79718345].mkv",
+    "ok": false
+   },
+   {
+    "n": "Titanic (2012) 01 DVB-TRip CZ - SvE.avi",
+    "ok": false
+   },
+   {
+    "n": "Ice.Age.Continental.Drift.2012.PLDUB.MD.TS.XviD-BiDA-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Street.Dance.2.2012.PLSUBBED.BRRip.XviD-J25-9-01.08.2012.avi",
+    "ok": false
+   },
+   {
+    "n": "Grimm-s1-01.avi",
+    "ok": false
+   },
+   {
+    "n": "Hatfieldovi a McCoyovi-01.d",
+    "ok": false
+   },
+   {
+    "n": "Tokijske gangy (Inside Tokyo's Gangland) 2011.avi",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-01-02.avi",
+    "ok": false
+   },
+   {
+    "n": "farcry2 2013-01-23 00-11-24-92.AVI",
+    "ok": false
+   },
+   {
+    "n": "01. Zloduch Mollache.rm",
+    "ok": false
+   },
+   {
+    "n": "01.Prorok ktery zmenil Svet (A Propeth changes the World).avi",
+    "ok": false
+   },
+   {
+    "n": "mala velka britanie 01.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_2-01- Rozšiřující se spirála.avi",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). CHill",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). beBeHe",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Arma)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK).",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). Aktální TOP (16.8.)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 . Be.Behe",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). TopKvalitka",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014  Behe",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 . BeBehe",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe TOP KVALITA",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Lazarus)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). (M)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). Top2026",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). BeRaff",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). HDR.DDP5.1",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (100%)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (BH)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). (21.12)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK) To.p.",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). ByAr",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Behe). ",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). TopKvalita",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). Be2026",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Mefistofel)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). TopCZ",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe. (Sub)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014  Behe. 4K,HD,CZ,SK,ENG,XD",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 . (Meff)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 [Anime CZ SK]",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 . (RaFf)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe.",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 [Anime CZ SK] TOP",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). - (T.o.P)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe ) (",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (FiK)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). BeHe",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). ByMef",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 [Pls Like]",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). (Baby.M.)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Raf)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 [Anime CZ SK].",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). SubNaut",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe. Like",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 Behe. (BeHe)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). BeKubino",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). Be.20.8.",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). CZ-SK-(CZ)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). ByArm",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul S01E01 CZ tit. 2014 (Anime CZ SK). (SuB)",
+    "src": "hs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Angelique__Kokoro_no_Mezameru_Toki__01.mkv",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-01- Potmě.avi",
+    "ok": false
+   },
+   {
+    "n": "andromeda_3-01.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Hodlate se s tim smirit.avi",
+    "ok": false
+   },
+   {
+    "n": "Zaklinac 01 - Detstvi.avi",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_01_[0B164A9D].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Cinska kapitalisticka revoluce (China's Capitalist Revolution part.1).avi",
+    "ok": false
+   },
+   {
+    "n": "Cestománie 01 - Indonesie-sumatra.neni kam spechat.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Experiment Kolonie I.avi",
+    "ok": false
+   },
+   {
+    "n": "01. Po líbánkách.avi",
+    "ok": false
+   },
+   {
+    "n": "6_01-Valkyry_z_Vallhaly_1.cast.avi",
+    "ok": false
+   },
+   {
+    "n": "01 - V hadim hnizde .avi",
+    "ok": false
+   },
+   {
+    "n": "11 - Tok'rove I .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Pod palbou .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Navrat ztraceneho syna .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Avalon, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Z masa a kosti .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 01. díl - BUŠENÍ SRDCE.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 01 Hasičák Burák (Rescue Squad Mater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 04 (Tokyo Mater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Zla krev_1986_01_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Trestny-prapor_Shtrafbat_2004_cz_dil_01.avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.01] Do-Over.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_01_(6F68CC7E).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_01_[720p][F64F0332].mkv",
+    "ok": false
+   },
+   {
+    "n": "[joseole99][Frostii] K-On! - 01 (1280x720 h264 AC3 AAC) [72C908C7].mkv",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_01[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "01.Okna do sveta (Windows on the World).avi",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-01.Vandrovník.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-01-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_01_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "P90X+ 01 - Interval X Plus.mp4",
+    "ok": false
+   },
+   {
+    "n": "Hannibal-01---04-CZ-dabing---axn.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x01 - Hrichy otcu 01. doktor Divny.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x09 - Tajne valky 01. prichod.mp4",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 05x12 - Spider valky 01. klony vazne  nemam v lasce.mp4",
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul - 01 [1080p].mkv",
+    "src": "fs",
+    "len": 1565,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul 01.mkv",
+    "src": "fs",
+    "len": 1470,
+    "ok": true
+   },
+   {
+    "n": "Tokyo Ghoul re  01.mkv",
+    "src": "fs",
+    "len": 1451,
+    "ok": false
+   },
+   {
+    "n": "Tokyo Ghoul A 01 (CZ).mp4",
+    "src": "fs",
+    "len": 1471,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-24T21:59:23.342Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": {
+    "i": 2,
+    "n": 2,
+    "w": [
+     "good",
+     "soldier",
+     "svejk",
+     "dobry",
+     "vojak"
+    ]
+   },
+   "type": "movie",
+   "id": "tt0050853",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Poslušně hlásím",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "I Dutifully Report",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Dobrý voják Švejk - II. Díl",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "poslusne",
+    "hlasim",
+    "i",
+    "dutifully",
+    "report",
+    "dobry",
+    "vojak",
+    "svejk",
+    "2",
+    "dil"
+   ],
+   "year": 1958,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 92,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "I Dutifully Report (Poslušně hlásím) 1080p CZ Titulky",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím - Komedie 1957 CZ film",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím    .avi",
+    "src": "hs",
+    "len": 5469,
+    "ok": true
+   },
+   {
+    "n": "Dobrý voják Švejk 2, Poslušně hlásím (1957) UP UHD cz",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957) CZ dabing",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslušně Hlásím FHD.mp4",
+    "src": "hs",
+    "len": 5763,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím,český film+Švejk.avi",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "31-Poslušně hlásím-cz film-1956-jad",
+    "src": "hs",
+    "len": 5479,
+    "ok": false
+   },
+   {
+    "n": "Poslušně hlásím 1957 CZ-SK dabing 1080p",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím - 1958 CS",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslusne hlasim 1957 REMUX byDejv",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957).1080p.MasterCopy.mkv",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím.mp4",
+    "src": "hs",
+    "len": 5523,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím JK český film Švejk 1957",
+    "src": "hs",
+    "len": 5475,
+    "ok": false
+   },
+   {
+    "n": "Poslušně hlásím byDejv",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím 1080p FullHD TVRip",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Dobry-vojak-Svejk-II Poslusne-hlasim",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím - 1957 CS",
+    "src": "hs",
+    "len": 5470,
+    "ok": true
+   },
+   {
+    "n": "Dobrý voják Švejk a Poslušně hlásím 720p  .mp4",
+    "src": "hs",
+    "len": 11603,
+    "ok": false
+   },
+   {
+    "n": "Poslušně hlásím (1957)",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně+hlásím+ok",
+    "src": "hs",
+    "len": 5474,
+    "ok": false
+   },
+   {
+    "n": "Poslušně hlásím_1957_CZ-SK dabing_1080p_HEVC-AVC_by_PHDTeam",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně.hlásím.že.jsem.opět.zde.1957.Remaster.NFA.ČT.2016.1080p.HDTV.H.264.DD2.0.CZE_h265",
+    "src": "hs",
+    "len": 5529,
+    "ok": false
+   },
+   {
+    "n": "Dobry vojak Svejk 2 Poslusne hlasim [1957 Cz] (cz 1080p)",
+    "src": "hs",
+    "len": 5529,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím 1957 CZ dab 540p",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "1957_Poslušně hlásím  - 2. díl",
+    "src": "hs",
+    "len": 5704,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím byDejv_1",
+    "src": "hs",
+    "len": 5474,
+    "ok": false
+   },
+   {
+    "n": "1.Dobry vojak Svejk-2.Poslusne hlasim,1957,Cz.ts",
+    "src": "hs",
+    "len": 5529,
+    "ok": false
+   },
+   {
+    "n": "Poslušně hlásím JK",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím Komedie CZ film",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Dobrý voják Švejk a Poslušně hlásím HD (16-9)",
+    "src": "hs",
+    "len": 11603,
+    "ok": false
+   },
+   {
+    "n": "Poslušně hlásím 1957 CZ dab",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957)(CZ)[TvRip][1080p]",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslusne Hlasim.1957.BDRip.CZ.1080p",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím JK český film Švejk (Laco)",
+    "src": "hs",
+    "len": 5475,
+    "ok": false
+   },
+   {
+    "n": "Poslušne hlásim (1957) CZdabing",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Acer Poslušně hlásím",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím 4K CZ",
+    "src": "hs",
+    "len": 5764,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím 1957 - 1080p byDejv",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslusne hlasim Svejk produkcny.mp4",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1958) CZ",
+    "src": "hs",
+    "len": 5763,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1958) 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím 1958.mkv",
+    "src": "hs",
+    "len": 5474,
+    "ok": true
+   },
+   {
+    "n": "Dobrý voják Švejk - Poslušně hlásím 1957 CZ, Komedie, Válečný CSFD-85% (Top Quality)",
+    "src": "hs",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957 remast.2016) FHD 1920x1080 4.3 HB4560, 256mp2 (ts.androm.rmx) (2pass encoding - Spark) s.mkv",
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (ČSSR 1957, 1080p) JackRIPper.mp4",
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957).mkv",
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím 1080p FullHD TVRip.mkv",
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957)(CZ)[TvRip][1080p].avi",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím  H.265 HEVC.mkv",
+    "len": 5765,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím BD.mkv",
+    "len": 5765,
+    "ok": true
+   },
+   {
+    "n": "Poslusne Hlasim.avi",
+    "len": 5476,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (r.1957 - 1080p).avi",
+    "len": 5475,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím (1957).mp4",
+    "len": 5765,
+    "ok": true
+   },
+   {
+    "n": "Poslušně hlásím_1957_CZ-SK dabing_1080p_HEVC-AVC_by_PHDTeam.mkv",
+    "len": 5476,
+    "ok": true
+   },
+   {
+    "n": "Dobrý voják Švejk a Poslušně hlásím HD (16-9).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 2, Poslušně hlásím (1957) UP UHD cz.mkv",
+    "ok": true
+   },
+   {
+    "n": "Dobrý voják Švejk 2, Poslušně hlásím (1957) UHD.mkv",
+    "ok": true
+   },
+   {
+    "n": "Dobry vojak Svejk 2 Poslusne hlasim [1957 Cz] (cz 1080p WEBRip).mkv",
+    "ok": true
+   },
+   {
+    "n": "MIRO JAROŠ-Pesničky pre (ne)poslušné deti 2015.avi",
+    "ok": false
+   },
+   {
+    "n": "ČT3 – Takoví jsme byli my, dobří rodáci aneb Z letopisů Máselné Lhoty (1949 - Poslušni svých zákonů).mkv",
+    "ok": false
+   },
+   {
+    "n": "Poslušné panenky 2021 Cz dab..mkv",
+    "ok": false
+   },
+   {
+    "n": "Poslusne panenky - Girl.Next.2021.1080p.WEBRip.CZ.dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Poslusne panenky - Girl.Next.2021.480p.WEBRip.CZ.dabing.MIKI.mkv",
+    "ok": false
+   },
+   {
+    "n": "Poslušné panenky 2021 CZ .mp4",
+    "ok": false
+   },
+   {
+    "n": "Poslušné panenky CZ 2021.mp4",
+    "ok": false
+   },
+   {
+    "n": "Miro Jaroš-  Pre (Ne)Poslušné Deti 2.avi",
+    "ok": false
+   },
+   {
+    "n": "Profesor Tempest 01 x 06 Poslušné dítě.mp4",
+    "ok": false
+   },
+   {
+    "n": "Poslušné panenky (2021) cz 1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "Z letopisů Máselné Lhoty 1949  Poslušni svých zákonů  odboj skautů 1080p JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Poslusne panenky (WEBRip) (CZ dabing) (HOROR).avi",
+    "ok": false
+   },
+   {
+    "n": "Rejčka Eliška Královna, která zbořila středověký mýtus poslušné manželky.m4a",
+    "ok": false
+   },
+   {
+    "n": "Western-Bravados (1958) cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Útěk v řetězech-Akční USA 1958.avi",
+    "ok": false
+   },
+   {
+    "n": "Indiscreet.1958.720p.BRRip.H264-MAJO.mp4",
+    "ok": false
+   },
+   {
+    "n": "29.Bogancs.1958.HunDub.DVDRip.XviD-Jollyjoker.avi",
+    "ok": false
+   },
+   {
+    "n": "Gigi-USA-muzikal-1958-CZ+titulky-TVrip.avi",
+    "ok": false
+   },
+   {
+    "n": "Vertigo.1958.720p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Vertigo.1958.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Touch.Of.Evil.Reconstructed.WS.1958.720p.BluRay.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dej si pozor, La Toure! CZ dabing.Jean Marais.1958.mkv",
+    "ok": false
+   },
+   {
+    "n": "Bídníci 1958 Cz Dab 1a2 část.- .avi",
+    "ok": false
+   },
+   {
+    "n": "Šťastie.príde.v.nedeľu.1958.1080i.HDTV.x264.SK(by.Marecek).mkv",
+    "ok": false
+   },
+   {
+    "n": "Bídníci 2 (Les Misérables 2, 1958, 576p, Cze).mkv",
+    "ok": false
+   },
+   {
+    "n": "Le.Beau.Serge.1958.TRUEFRENCH.BDRip.AC3.x264-R1.mkv",
+    "ok": false
+   },
+   {
+    "n": "Touch.Of.Evil.1958.1080p.BRRip.x265.HEVC-zsewdc.mkv",
+    "ok": false
+   },
+   {
+    "n": "Piesocne  more  vojnovy cz ☼   1958.avi",
+    "ok": false
+   },
+   {
+    "n": "Nevidano neslychano cz ☼   1958.avi",
+    "ok": false
+   },
+   {
+    "n": "Mon.Oncle.1958.1080p.FR.x264.ac3.mHDgz.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hvězda jede na jih (1958).avi",
+    "ok": false
+   },
+   {
+    "n": "Žižkovská romance (1958).avi",
+    "ok": false
+   },
+   {
+    "n": "Vertigo 1958 Remastered BDRip 1080p DTS multisub HighCode-PHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Osamely jezdec Buchanan 1958 DVDrip_CZdub.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Defiant.Ones.1958.1080p.WEBRip.DD2.0.x264-SbR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kovboj (1958.western)-TVRip-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nevidano.neslychano.1958-CZ-(nomad1205).avi",
+    "ok": false
+   },
+   {
+    "n": "Kovboj-(western-1958---G.Ford)cz---IRISA.avi",
+    "ok": false
+   },
+   {
+    "n": "Dunkirk.1958.1080p.WEBRip.AAC2.0.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hvězda-jede-na-jih-(1958)-české-filmy-CS-(78PT).avi",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk.avi",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1956, 1080p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk CZ anim.mp4",
+    "len": 4442,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (pozri aj na KUKNI.TO).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (pozri aj na.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (r.1956 - 1080p).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 1080p FullHD TVRip.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 1956 CZ dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1956)(CZ)[TvRip][1080p].avi",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 1956 720p x264 TVRip.mp4",
+    "ok": false
+   },
+   {
+    "n": "Dobrý.voják.Švejk.1956.BluRay.AI.Upscale.2160p-1min.ukázka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk H.265 HEVC.mkv",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1956) UP UHD cz.mkv",
+    "len": 6611,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1956) UHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk BD.mkv",
+    "len": 6611,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (The Good Soldier Schweik) 1957 CZ WEB bombuj.mp4",
+    "len": 6303,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 2.avi",
+    "ok": false
+   },
+   {
+    "n": "Dobry Vojak Svejk.avi",
+    "len": 6281,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 01 1956 (UHD) cz By LII .mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk 02 1957 (UHD) cz By LII .mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1965)(CZ).mkv",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1965)(CZ).mp4",
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1956).mkv",
+    "len": 6281,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (r.1956 - 1080p).avi",
+    "len": 6303,
+    "ok": false
+   },
+   {
+    "n": "Dobrý vojak Švejk.avi",
+    "len": 6281,
+    "ok": false
+   },
+   {
+    "n": "Dobry vojak Svejk 1 [1956 Cz] (cz 1080p WEBRip).mkv",
+    "len": 6344,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk (1956).mp4",
+    "len": 6611,
+    "ok": false
+   },
+   {
+    "n": "Dobrý voják Švejk_1956_CZ-SK dabing_1080p_HEVC-AVC_by_PHDTeam.mp4",
+    "len": 6341,
+    "ok": false
+   },
+   {
+    "n": "Grimm - 3x11. Dobrý voják (WEBRip-Cz SS23 bt).avi",
+    "ok": false
+   },
+   {
+    "n": "Skin.I.Live.In.2011.BDRip.XviD.AC3.CZ-LEADERs.avi",
+    "ok": false
+   },
+   {
+    "n": "Tower.Prep.S01E06.Book.Report.XviD-MADHACKER.avi",
+    "ok": false
+   },
+   {
+    "n": "Minority Report_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "Jackie Chans- Who Am I_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "07x21 - Kozel i zahradnik.avi",
+    "ok": false
+   },
+   {
+    "n": "The Lone Gunmen 1x06 - Madam, I-'m Adam.avi",
+    "ok": false
+   },
+   {
+    "n": "Parenthood.S03E01.I.Dont.Want.to.Do.This.Without.You.720p.WEB-DL.DD5.1.H.264-NT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tron.Uprising.S01E02.The.Renegade.Part.I.1080p.WEB-DL.DD5.1.H264-iT00NZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "G.I.Joe.2013.READNFO.HDCam.Xvid.HUNSUB-crtv.avi",
+    "ok": false
+   },
+   {
+    "n": "I Am Number Four (2011_ArabMoviez.org.avi",
+    "ok": false
+   },
+   {
+    "n": "So.I.Married.an.Axe.Murderer.1993.x264.AC3-WAF.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dva a pul chlapa I.(8).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (12).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (13).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (15).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (17).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (18).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (21).avi",
+    "ok": false
+   },
+   {
+    "n": "Farma R.A.K. S01E21 Muzikál (you're the one that I wANT).avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa I. (22).avi",
+    "ok": false
+   },
+   {
+    "n": "I.Spit.On.Your.Grave.2010.1080p.BrRip.x264.bitloks.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S01E02 Chci dát všem ránu (I Wanna Punch Stuff).AVI",
+    "ok": false
+   },
+   {
+    "n": "Jsem v kapele S02E01 Nejsem v kapele, 1. část (I'm Out of the Band, part 1).AVI",
+    "ok": false
+   },
+   {
+    "n": "Farscape [1x02] - I, E.T.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape [2x11] - Look at the Princess Part 2 - I Do, I Think.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape [4x08] - I Shrink Therefore I Am.avi",
+    "ok": false
+   },
+   {
+    "n": "bily-tesak-2-1994-czdub-super-obraz-i-zvuk.avi",
+    "ok": false
+   },
+   {
+    "n": "01 Experiment Kolonie I.avi",
+    "ok": false
+   },
+   {
+    "n": "Charmed-6x15-I Dream of Phoebe-MultiCZ-DVDRip-SAiNTS.avi",
+    "ok": false
+   },
+   {
+    "n": "11 - Tok'rove I .avi",
+    "ok": false
+   },
+   {
+    "n": "01Spása I.avi",
+    "ok": false
+   },
+   {
+    "n": "11 - Evoluce, cast I. z.avi",
+    "ok": false
+   },
+   {
+    "n": "16 - Posledni boj, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "19 - Moebius, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "01 - Avalon, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "10 - Ctvrty jezdec Apokalypsy, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "10 - Vyprava, cast I. .avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy 1x08 I Robot, You Jane.avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy - 2x19-I Only Have Eyes For You.avi",
+    "ok": false
+   },
+   {
+    "n": "Navrat do budoucnosti I.avi",
+    "ok": false
+   },
+   {
+    "n": "cerna-maska-1996-czdub-super-obraz-i-zvuk.avi",
+    "ok": false
+   },
+   {
+    "n": "Fighter-2010-Cz-Dub-super-obraz-i-zvuk.avi",
+    "ok": false
+   },
+   {
+    "n": "Zhave-vystrely-I-(Hot-Shots-I)-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Dva a půl chlapa - 6x16 - Bude mrtvá i o poločase.avi",
+    "ok": false
+   },
+   {
+    "n": "Lebkouni. I..avi",
+    "ok": false
+   },
+   {
+    "n": "30 Rock S04 E22 - I Do Do.avi",
+    "ok": false
+   },
+   {
+    "n": "i-love-you-phillip-morris-komedie-drama-cz-xvid.avi",
+    "ok": false
+   },
+   {
+    "n": "123 - Stridani strazi I .avi",
+    "ok": false
+   },
+   {
+    "n": "133 - Olympiada v M.A.S.H.i.avi",
+    "ok": false
+   },
+   {
+    "n": "43. epizoda - Mohl jsem být obžalovaný (I Coulda Been A Defendant) CZ EN.avi",
+    "ok": false
+   },
+   {
+    "n": "Zmýlená neplatí_I Soliti Ignoti_1958_CZ tit..mkv",
+    "ok": false
+   },
+   {
+    "n": "I.Soliti.Ignoti.1958.(Mario.Monicelli).1080p.BRRip.x264-Classics.mkv",
+    "ok": false
+   },
+   {
+    "n": "Zmýlená neplatí_I Soliti Ignoti_1958_ITA_hardsubsCZE_1080p.mkv",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-25T09:32:14.176Z"
  }
 ]

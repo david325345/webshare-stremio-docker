@@ -575,4 +575,48 @@ assert.deepStrictEqual(S.rescueFiles({ ...cliff, coll: { i: 2, n: 2 } }, cliffOk
 const cliffHw = [{ f: { ident: 'h', name: 'Další (ne)zdary Cliffa Boothe - Hollywood (2026) CZ.mkv' }, info: { len: 8744 }, why: 'jiný podtitul' }];
 assert.deepStrictEqual(S.rescueFiles(cliff, cliffOk, cliffHw), [], 'slovo z jiného dílu kolekce');
 
+// ── report 2026-12-26 ──
+// 1) anime: alias pokračování ("Noragami Aragoto OVA", "Tokyo Ghoul:re") u 1. řady
+const anS1 = { isAnime: true, season: 1, episode: 1, alEpisode: 1, alSeason: 1 };
+const nora = named('series', [['Noragami'], ['Noragami Aragoto OVA'], ['Noragami: Stray God', 'anime'], ['Stray God', 'anime']], { ...anS1, year: 2014 });
+no(nora, '[HorribleSubs] Noragami Aragoto - 01 [720p].mkv', E.SEQUEL_ALIAS);
+no(nora, 'Noragami - Aragoto - S1E1 EN', E.SEQUEL_ALIAS);
+no(nora, 'Noragami Aragoto OVA - 01.mkv', E.SEQUEL_ALIAS);
+ok(nora, '[HorribleSubs] Noragami - 01 [720p].mkv');
+ok(nora, '[HorribleSubs] Noragami - 01 A Housecat, a Stray God, and a Tail (2014).mkv');
+ok({ ...nora, alW: ['noragami', 'aragoto'] }, '[HorribleSubs] Noragami Aragoto - 01 [720p].mkv');   // AniList sezóny má "aragoto"
+const ghoulNames = [['Tokijský Ghúl'], ['Tokyo Ghoul'], ['Tokyo Ghoul:re'], ['Toukyou Ghoul', 'anime']];
+const ghoul = named('series', ghoulNames, { ...anS1, year: 2014 });
+no(ghoul, '[HorribleSubs] Tokyo Ghoul re - 01 [720p].mkv', E.SEQUEL_ALIAS);
+no(ghoul, 'Tokyo Ghoul:Re 1x1', E.SEQUEL_ALIAS);
+ok(ghoul, 'Tokyo Ghoul - S01E01 - Tragedy.mkv');
+// AniList název sezóny splynul s franšízovým ("Tokyo Ghoul:re" jako 3. řada) → slova z AniList záznamu, ne ze seznamu
+ok({ ...ghoul, alW: ['tokyo', 'ghoul', 're'] }, '[HorribleSubs] Tokyo Ghoul re - 01 [720p].mkv');
+// zkrácený kratší název ("Naruto" z "Naruto: Shippūden") ne; značky sezóny a obecná slova ne
+assert.deepStrictEqual(E.sequelAliases(named('series', [['Naruto: Shippūden'], ['Naruto', 'franchise', { short: true, full: 'Naruto: Shippūden' }]],
+    { ...anS1, alW: ['naruto', 'shippuuden'] })), []);
+assert.deepStrictEqual(E.sequelAliases(named('series', [['Cyberpunk: Edgerunners'], ['Cyberpunk: Edgerunners II'], ['Mushoku Tensei: Jobless Reincarnation'],
+    ['Mushoku Tensei: Jobless Reincarnation Part 2'], ['Hellsing Ultimate'], ['Hellsing Ultimate Series']], { ...anS1, alW: ['cyberpunk', 'hellsing'] })), []);
+assert.deepStrictEqual(E.sequelAliases({ ...nora, isAnime: false }), [], 'jen anime');
+assert.deepStrictEqual(E.sequelAliases({ ...nora, names: nora.names.filter(n => n.kind === 'franchise') }), [], 'bez AniList názvů nic');
+
+// 2) film z kolekce: "<název kolekce> <naše pořadí>, <náš název>"
+const svejkW = ['good', 'soldier', 'svejk', 'dobry', 'vojak'];
+const svejk2 = named('movie', [['Poslušně hlásím'], ['I Dutifully Report'], ['Dobrý voják Švejk - II. Díl']], { year: 1958, coll: { i: 2, n: 2, w: svejkW } });
+assert.strictEqual(j(svejk2, 'Dobrý voják Švejk 2, Poslušně hlásím (1957) UP UHD cz.mkv').reason, E.COLL_PREFIX);
+ok(svejk2, 'Dobry vojak Svejk 2 Poslusne hlasim [1957 Cz] (cz 1080p WEBRip).mkv');
+ok(svejk2, 'Dobry-vojak-Svejk-II Poslusne-hlasim');
+no(svejk2, 'Dobrý voják Švejk 02 1957 (UHD) cz By LII .mkv');        // za pořadím není náš název
+no(svejk2, 'Dobrý voják Švejk 1, Poslušně hlásím (1957).mkv');       // jiné pořadí
+no(svejk2, 'Dobrý voják Švejk 2, Poslušně hlásím (1965).mkv');       // rok nesedí
+no({ ...svejk2, coll: { i: 2, n: 2 } }, 'Dobrý voják Švejk 2, Poslušně hlásím (1957).mkv');   // bez slov kolekce nic
+const hpW = ['harry', 'potter', 'philosophers', 'stone', 'kamen', 'mudrcu', 'chamber', 'secrets', 'tajemna', 'komnata', 'part', '1', 'cast', '2'];
+const hp3 = named('movie', [['Harry Potter a vězeň z Azkabanu'], ['Harry Potter and the Prisoner of Azkaban']], { year: 2004, coll: { i: 3, n: 8, w: hpW } });
+ok(hp3, 'Harry Potter 3. Harry Potter a vězeň z Azkabanu.avi');
+no(hp3, 'Harry Potter 2. Harry Potter a Tajemná komnata.avi');
+// číslo v coll.w ("Part 2") se nepočítá jako slovo názvu kolekce
+const hp2 = named('movie', [['Harry Potter a Tajemná komnata'], ['Harry Potter and the Chamber of Secrets']], { year: 2002, coll: { i: 2, n: 8, w: hpW } });
+ok(hp2, 'Harry Potter 2. Harry Potter a Tajemná komnata.avi');
+assert.strictEqual(E.collPrefixRest('2 Harry Potter 2 Harry Potter a Tajemná komnata', hp2), null);
+
 console.log('opravy: ✓');

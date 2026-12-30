@@ -155605,5 +155605,6252 @@
    }
   ],
   "at": "2026-12-25T09:32:14.176Z"
+ },
+ {
+  "plan": {
+   "sameName": [
+    {
+     "y": 2021,
+     "v": 20,
+     "c": "kr",
+     "n": [
+      "lost"
+     ]
+    },
+    {
+     "ours": true,
+     "v": 5585,
+     "c": "us"
+    }
+   ],
+   "coll": null,
+   "type": "series",
+   "id": "tt0411008:1:9",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Ztraceni",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Nezvestní",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Lost",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "ztraceni",
+    "nezvestni",
+    "lost"
+   ],
+   "year": 2004,
+   "season": 1,
+   "episode": 9,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 44
+  },
+  "files": [
+   {
+    "n": "Magnum (Magnum P.I.) S01E09 - Nezvěstní.mkv",
+    "ok": false
+   },
+   {
+    "n": "JAG S05E22 - Nezvěstné plavidlo CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "sga-04x07-Nezvestne_-_Missing.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nezvestné (Gone Missing) Cz.avi",
+    "ok": false
+   },
+   {
+    "n": "SGA-S04E07 Nezvěstné 720p CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "4x07.Nezvěstné (Missing).avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní v boji 2 CZ Dabing 2.0 (1985).mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvestni v boji 1984.CZ.EN.mp4",
+    "ok": false
+   },
+   {
+    "n": "Nezvestni.v.boji.1-Missing.in.Action(1984).1080p.CZ.Vykonavatel.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvestni.v.boji.2-Missing.in.Action.2.The.Beginning(1985).1080p.CZ.Vykonavatel.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvestni.v.boji.3-Ztracen.v.boji-Missing.in.Action.3(1988).1080p.CZ.Vykonavatel.mkv",
+    "ok": false
+   },
+   {
+    "n": "SGA-S04E07-Nezvestne-720p-CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x02.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x02.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x03.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x04.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x04.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x05.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x05.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x06.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x07.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x07.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x08.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x08.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x01.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x02.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x04.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x05.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x06.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x07.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.01x08.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x01.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x02.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x03.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x03.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x04.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x04.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x05.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x05.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x06.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x06.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x07.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x07.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x08.1080i.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x08.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x01.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x02.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x03.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x04.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nezvěstní.02x05.1080i.HEVC.HDTV.CZ.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost.S01E09.720p.5.1Ch.BluRay.ReEnc-DeeJayAhmed.mkv",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 - Solitary.avi",
+    "ok": true
+   },
+   {
+    "n": "Lost.S01E09.Solitary.720p.BluRay.x265 HEVC-FKY .mkv",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 - Solitary.mkv",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "lost.s01e09.dvdrip.xvid-wat.avi",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Lost.1x09.Solitudine.ITA.ENG.1080p.AMZN.WEBRip.AAC.x265-Pir8.mkv",
+    "len": 2634,
+    "ok": true
+   },
+   {
+    "n": "lost.girl.s01e09.CZ.tit.mp4",
+    "ok": false
+   },
+   {
+    "n": "Lost.in.Oz.S01E09.1080p.Amazon.WEB-DL.DD 5.1.x264-QOQ.mkv",
+    "len": 1379,
+    "ok": false
+   },
+   {
+    "n": "Lost.in.Space.S01E09.Resurrection.1080.NF.WEB-DL.DDP5.1.H.264-SiGMA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost.in.Space.S01E09.1080p.CZ.K0F0LA.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost--Ztraceni.s01e09.x265.mp4",
+    "ok": true
+   },
+   {
+    "n": "Lost in Space-S01E09-cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "Lost in Space S01E09 cz.mp4",
+    "ok": false
+   },
+   {
+    "n": "Lost.Girl.S01E09.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost in Space (2018) - S01E09 - Resurrection CZ EN 1080p (Artard).mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost in Space 2018 S01E09 Resurrection 1080p NF WEBRip DD5 1 x264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost.and.Found.in.the.Lakes.S01E09.Search.at.Bowness.Bay.1080p.WEBRip.x264-CBFM[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Lost Girl 1x9.avi",
+    "ok": false
+   },
+   {
+    "n": "01x09 Ztracené děvčátko-Little girl lost-Stratené dievčatko.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni.ve.vesmiru-Lost.in.Space.S01E09.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "dan.browns.the.lost.symbol.s01e09.720p.web.h264-glhf.mkv",
+    "ok": false
+   },
+   {
+    "n": "The.Lost.Symbol.S01E09.Order Eight.1080p.WEB.H264 CZ tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dan.Browns.The.Lost.Symbol.S01E09.CZ.SK.1080p.PCOK.WEB-DL.DDP5.1.H.264-NOSiViD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dan Browns The Lost Symbol S01E09 1080p 10bit PCOK WEB DL E AC3 x265 HEVC jDM (CzAudio).mkv",
+    "ok": false
+   },
+   {
+    "n": "Cosmos S01E09 The Lost Worlds of Planet Earth.mkv",
+    "ok": false
+   },
+   {
+    "n": "Vanished History - S01E09 - Tesla's Lost Archives & Missing Statue Of Zeus.mkv",
+    "ok": false
+   },
+   {
+    "n": "Castle.2009.S01E09.Little.Girl.Lost.REPACK.1080p.DSNP.WEB-DL.DDP5.1.H.264-FLUX.mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Stilt Walkers 1080p AMZN WEB-DL DDP5 1 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Stilt Walkers 720p AMZN WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Stilt Walkers 720p AMZN WEB-DL DDP5 1 H 264-RAWR.mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Stilt Walkers 1080p AMZN WEB-DL DDP5 1 H 264-RAWR[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Good Mitch Spiking 1080p AMZN WEB-DL DDP5 1 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Stilt Walkers 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Regular.Show.The.Lost.Tapes.S01E09.Stilt.Walkers.1080p.AMZN.WEB-DL.DD+5.1.H.264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Lost Symbol S01E09 ORDER EIGHT 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Sarah Jane Adventures - S01E09 The Lost Boy Part 1 [1080p h264] en-ro sub.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Resident S01E09 Lost Love 720p DSNP WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Resident S01E09 Lost Love 1080p DSNP WEB-DL DD 5 1 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Yogi's Treasure Hunt - S01E09 (Merlin's Lost Book of Magic).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Care Bears Family - S01E09 (The Long Lost Care Bears).mp4",
+    "ok": false
+   },
+   {
+    "n": "The Charlie Brown and Snoopy Show - S01E09 - The Lost Ballpark.mkv",
+    "ok": false
+   },
+   {
+    "n": "Charlie Brown-Snoopy S01E09 (The Lost Ballpark).mp4",
+    "ok": false
+   },
+   {
+    "n": "FormatFactory Mux The Care Bears Family - S01E09 (The Long Lost Care Bears)~1 00_00_00-00_23_18.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ztraceny_Symbol-Dan_Browns_The_Lost_Symbol_S01E09_CZ_WebDL-1080p.mp4",
+    "ok": false
+   },
+   {
+    "n": "[T1GGR] Angel Heart - S01E09 - [Shan-In~Lost Name~ (009)] - [Bluray-1080p][AV1][AC3-2.0][JA][C72E4A51].mkv",
+    "ok": false
+   },
+   {
+    "n": "The Resident S01E09 Lost Love.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Lost World - S1E09 - Paradise Found.avi",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni-S01E09-cz.mp4",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 Samotarka CZdab CZsub Forced.mkv",
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Cz dabing.avi",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 1x09 - Solitary.avi",
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 1x09 - Solitary CZ by_UgarE.avi",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 1x09 Samotářka.avi",
+    "len": 2485,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni  1x09 - Samotarka.avi",
+    "ok": true
+   },
+   {
+    "n": "Ztracené hračky S01E09.Hračky.v.nemocnici.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmiru S01E09.mp4",
+    "ok": false
+   },
+   {
+    "n": "1x09 - Ztracené děvčátko.avi",
+    "ok": false
+   },
+   {
+    "n": "Kosmos---časoprostorová-odysea.S01E09---Ztracené-světy-plenety-Země_cz.mkv",
+    "ok": false
+   },
+   {
+    "n": "2. světová válka Ztracené filmy s01e09.mkv",
+    "ok": false
+   },
+   {
+    "n": "Starostlivi_medvidci_S01E09_Dlouho_ztraceni.mp4",
+    "ok": false
+   },
+   {
+    "n": "Castle-01x09-Ztracene-devcatko-dvdrip-xvid-multidub-cz-en.avi",
+    "ok": false
+   },
+   {
+    "n": "01.Heuréka - město divů V (01) - Ztraceni.Heureka - mesto divu S05E01 - Ztraceni.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ztracene civilizace  Inkove Ztracene mesto zlata.avi",
+    "ok": false
+   },
+   {
+    "n": "Heuréka - město divů V (1) - Ztraceni.Heureka - mesto divu S05E01 - Ztraceni.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ztracene Svety Ztracene Mesto Aphrodite.avi",
+    "ok": false
+   },
+   {
+    "n": "Ztracené hračky S01E01.Zapomenutí.a.ztracení.mkv",
+    "ok": false
+   },
+   {
+    "n": "2 Herkules a ztracené království Herkules a ztracene kralovstvi dabing 2013 Lovok DVB T x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni 01 (17) - Ztraceni v prekladu (2005) 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E17 Ztraceni v prekladu CZdab CZsub Forced.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01x17 FHD 1080p CZ EN Ztraceni v prekladu.mkv",
+    "ok": false
+   },
+   {
+    "n": "Nagi no Asu kara - 19 CZ - Ztracené dítě, ztracené....mkv",
+    "ok": false
+   },
+   {
+    "n": "Ztraceni  1x17 - ...Ztraceni v prekladu.avi",
+    "ok": false
+   },
+   {
+    "n": "Eureka.501.Ztraceni.dvdrip.xvid.cz.bm.avi",
+    "ok": false
+   },
+   {
+    "n": "10x07 - Ztracene divky.avi",
+    "ok": false
+   },
+   {
+    "n": "21 - 22 - Ztracene mesto .avi",
+    "ok": false
+   },
+   {
+    "n": "Herkules-a-ztracene-kralovstvi-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Sladký život Zacka a Codyho S02E23 Ztraceni v překladu (Lost in Translation).avi",
+    "ok": false
+   },
+   {
+    "n": "Otec Braun 11 Ztracené dědictví.avi",
+    "ok": false
+   },
+   {
+    "n": "Xena-s01e18-Navrat-ztracene-sestry-CZ-pep.avi",
+    "ok": false
+   },
+   {
+    "n": "Ztracení v hlubinách.avi",
+    "ok": false
+   },
+   {
+    "n": "11 Dlouho ztracení medvídci.avi",
+    "ok": false
+   },
+   {
+    "n": "Battlestar-Galactica---S02E01--CZ--Ztraceni-(Scattered).avi",
+    "ok": false
+   },
+   {
+    "n": "SG1 07x21-22- Ztracené město.avi",
+    "ok": false
+   },
+   {
+    "n": "novinka_Nezvěstná+S01E09-10+2017+CZ+dab+1080p_Dětská+hra",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná+S01E09-10+2017+CZ+dab+1080p Dětská+hra.mkv",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná+S01E09-10+2017+CZ+dab+1080p Dětská+hra",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná S01E09 - Dětská hra 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná (Absentia) S01E09.CZ.WebRip.1080p.10b.HEVC.C4U",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná - S1E9 9",
+    "src": "hs",
+    "len": 2581,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná S01E09 - Dětská hra CZ Titulky",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna Absentia S01E09 CZ EN 1080p H264",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna (Absentia) S01E09 CZ Dabing.mp4",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná S01E09 - Dětská hra CZ Dabing",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná S01E09-10 2017 CZ dab 1080p - Dětská hra",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "2026_Nezvěstná+S01E09-10+2017+CZ+dab+1080p_Dětská+hra",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná - S1E9 Child's Play CS",
+    "src": "hs",
+    "len": 2581,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná (Absentia) S01E09 CZ DABING - TOP",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna (Absentia) S01E09 CzDab",
+    "src": "hs",
+    "len": 2597,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná - S1E9 Child's Play EN",
+    "src": "hs",
+    "len": 2544,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná (Absentia) S01E09 CZ DABING",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna  Absentia  S01E09 Child s Play CZ dabing.mp4",
+    "src": "hs",
+    "len": 2597,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna - Absentia S01E09 CZ titulky.mp4",
+    "src": "hs",
+    "len": 2544,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná - S01E09 - Child's Play",
+    "src": "hs",
+    "len": 2581,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná+S01E09-10+2017+CZ+dab+1080p_Dětská+hra",
+    "src": "hs",
+    "len": 2607,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná S01E09 CZ Dabing.avi",
+    "src": "fs",
+    "len": 2582,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna (Absentia) S01E09 CzDab.avi",
+    "src": "fs",
+    "len": 2598,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna (Absentia) S01E09 CzDab.mp4",
+    "src": "fs",
+    "len": 2598,
+    "ok": false
+   },
+   {
+    "n": "Nezvěstná (2017) S01E09 1080p CZ Dabing.mkv",
+    "src": "fs",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Nezvestna Absentia S01E09 CZ EN 1080p H264.mkv",
+    "src": "fs",
+    "len": 2608,
+    "ok": false
+   },
+   {
+    "n": "Magnum S01E09 (009) (1981 HD) Nezvěstný (SƊ).mp4",
+    "src": "fs",
+    "len": 2858,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni-01x09-Samotářka-apu-",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 CZ Dabing 2160p UHD",
+    "src": "hs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol S01E09-10 2021 CZ dabing 1080p FHD - Řád 8",
+    "src": "hs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09.CZ.WebRip.1080p.10b.HEVC.C4U_Samotarka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing. BeDev2026",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni_01x09_Samotářka Top-Verze",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni-01x09-Samotářka-[X]",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing. (Sub)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Ztracený svět S01E09 - 9. epizoda CZ Titulky",
+    "src": "hs",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09-25 2004 CZ dab 1080p - Samotářka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka GT",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09.CZ.WebRip.1080p.10b.HEVC",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni_01x09_Samotářka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 SamotářkaBy DRAGOUN",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka Boyd",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni.S01E09",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka GG",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztracený svět S01E09-22 1999 CZ dab 1080p - Nalezený ráj",
+    "src": "hs",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni s01e09 - Samotarka (2004) 1080p",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka ~",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni.01x09.Samotářka MUI",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztracený svět S01E09-22 1999 CZ dabing 1080p FHD - Nalezený ráj",
+    "src": "hs",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni.01x09.Samotářka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing 1080p FULL HD",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing 2.0 h264 AVC 1080p",
+    "src": "hs",
+    "len": 2590,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 - Vzkříšení 4K CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni-01x09-Samotářka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni-S01E09-(-Samotka- )-CZ-dabing-FHD-H-265-(-2004-)-Lost-01x09 mp4",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01x09 - Samotarka",
+    "src": "hs",
+    "len": 2596,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol -S01E09.1080p.CZ,EN by_UgarE",
+    "src": "hs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing. Be2026",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka CZ MarcelCu",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09-25 2004 CZ dab - Samotářka",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01x09 FHD 1080p CZ EN Samotarka",
+    "src": "hs",
+    "len": 2596,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka   ByDejvy",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztracený symbol S01E09 CZ Dabing H264 AVC 1080p",
+    "src": "hs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol S01E09 - Order Eight CZ Titulky",
+    "src": "hs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing. Top2026",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Ztracený svět S01E09 - 9. epizoda 1080p CZ Dabing",
+    "src": "hs",
+    "len": 2591,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni-01x09-Samotářka [OK]",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka Top-od-Draculy",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 CZ DABING",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni-01x09-Samotářka-[X]Vše-OK",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 - Samotarka (2004) 1080p",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni 01x09 Samotářka +SaŠa+",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. CZ-SK-(CZ)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. TopKvalitka",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space S01E09 CZ Dabing 2160p UHD",
+    "src": "hs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. Top.Kvalita.",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing TOP.nov.V2",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. Love",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. Be2026",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (Baby.M.)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing.",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space (2018) S01E09 Resurrection 2160p HDR Netflix WEBRip DD+ Atmos 5",
+    "src": "hs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. BeRaff",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space S01E09 - 9. epizoda CZ Dabing",
+    "src": "hs",
+    "len": 2878,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CzDab",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. BeHe",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 Solitary 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. ByMef",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. SubNaut",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. CHill",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (15.8.)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. BeDev2026",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. BeKubino",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost - S1E9 Solitary CZ",
+    "src": "hs",
+    "len": 2596,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing To.p.",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space S01E09 Resurrection 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2878,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (M)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space S01E09 - Resurrection - CZ",
+    "src": "hs",
+    "len": 2878,
+    "ok": false
+   },
+   {
+    "n": "lost.s01e09.Samotářka",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing BeDobi",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. DvD",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (bySubNaut)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. Be.20.8.",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (T.K.)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (SuB)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. ByArm",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. TopKvalita",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. Aktální TOP (16.8.)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space S01E09 - 9. epizoda 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2879,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (BabyMetal)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": " #Lost S01E09 CZ Dabing.",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. TopCZ",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. - (T.o.P)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. beBeHe",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. HDR.DDP5.1",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. ByAr",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (21.12)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. Top2026",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. (S)",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing. S",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing V.2.",
+    "src": "hs",
+    "len": 2591,
+    "ok": true
+   },
+   {
+    "n": "Lost in Space (2018) S01E09 Resurrection 2160p HDR Netflix WEBRip DD+ Atmos 5.1 x265-TrollUHD",
+    "src": "hs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09 Samotářka.mp4",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 CZdab.avi",
+    "src": "fs",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09.mkv",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09.mp4",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 Vzkříšení.mkv",
+    "src": "fs",
+    "len": 2888,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmiru S01E09.avi",
+    "src": "fs",
+    "len": 2693,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing..avi",
+    "src": "fs",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Ztracený svět s01e09.avi",
+    "src": "fs",
+    "len": 2592,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni Lost S01E09 CZ dab.mkv",
+    "src": "fs",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 - Vzkříšení.mkv",
+    "src": "fs",
+    "len": 2880,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 - Vzkříšení.mp4",
+    "src": "fs",
+    "len": 2888,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru_S01E09_Vzkříšení.mkv",
+    "src": "fs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmiru S01E09 Vzkříšení.mp4",
+    "src": "fs",
+    "len": 2875,
+    "ok": false
+   },
+   {
+    "n": "Starostlivi_medvidci_S01E09_Dlouho_ztraceni.mp4",
+    "src": "fs",
+    "len": 1422,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni S01E09 CZ Dabing.-BeDobi.avi",
+    "src": "fs",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Doktoři S01E09 Ztracená láska.avi",
+    "src": "fs",
+    "len": 2524,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 Vzkříšení (2018) 1080p CZdab H264.mkv",
+    "src": "fs",
+    "len": 2893,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol S01E09 CZ 1080p.mp4",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "S01E09 - Ztracené světy planety Země.mkv",
+    "src": "fs",
+    "len": 2493,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 - Vzkříšení CZ Dab.mkv",
+    "src": "fs",
+    "len": 2887,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni - S01E09 - Samotářka - CZ FHD H265 - deadinside.mkv",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09 (009) (2004 FHD) Samotářka (SƊ).mp4",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni S01E09-25 2004 CZ dab 1080p - Samotářka.mkv",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Ztracený symbol-2021-S01E09-CZdab-1080p-Kaskáda.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 (009) (2018 FHD) Vzkříšení (SƊ).mp4",
+    "src": "fs",
+    "len": 2814,
+    "ok": false
+   },
+   {
+    "n": "Star Wars The Bad Batch S01E09 (Ztracená odměna).mkv",
+    "src": "fs",
+    "len": 1481,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol _ The Lost Symbol _ S01E09 _ CZ_720p.mp4",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "Tajemství odhalená z výšky S01E09-Ztraceno v moři_480p.mp4",
+    "src": "fs",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol S01E09-10 2021 CZ dab - Řád 8.mp4",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "S ledovým klidem_S01E09_Útěk Ze Zatracený Hory.mp4",
+    "src": "fs",
+    "len": 3556,
+    "ok": false
+   },
+   {
+    "n": "Castle na zabití S01E09 (009) (2009 SD) Ztracené děvčátko (SD).mp4",
+    "src": "fs",
+    "len": 2586,
+    "ok": false
+   },
+   {
+    "n": "Ztracený svět S01E09-22 1999 CZ dab 1080p - Nalezený ráj.mp4",
+    "src": "fs",
+    "len": 2592,
+    "ok": false
+   },
+   {
+    "n": "Jesse Stone S01E09 (009) (2015 FHD) Ztracen v Paradise (SƊ).mp4",
+    "src": "fs",
+    "len": 5009,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru 2018 S01E09 1080p WEBRip 6CH x265-MUJ CZ dabing.mkv",
+    "src": "fs",
+    "len": 2879,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru 2018 S01E09 720p WEBRip 2CH x265-PSA CZ dabing.mkv",
+    "src": "fs",
+    "len": 2876,
+    "ok": false
+   },
+   {
+    "n": "Ztraceny_Symbol-Dan_Browns_The_Lost_Symbol_S01E09_CZ_WebDL-1080p.mp4",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "Ztracený symbol S01E09-10 2021 CZ dabing 1080p FHD - Řád 8.mkv",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "Castle na zabití S01E09-10 2009 CZ dabing 1080p FHD - Ztracené děvčátko.mkv",
+    "src": "fs",
+    "len": 2476,
+    "ok": false
+   },
+   {
+    "n": "Tajemstvi odhalena z vysky S01E09 Ztraceno v mori [Lost at Sea] (cz en 576p).mkv",
+    "src": "fs",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "Lost S01e09.mkv",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 720p CZ.mkv",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Lost S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Most (Bron-Broen) S01E09.CZ..mkv",
+    "src": "fs",
+    "len": 3456,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing..avi",
+    "src": "fs",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Ztraceni - Lost - Samotářka (S01E09) CZ.mkv",
+    "src": "fs",
+    "len": 2597,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZ Dabing.-BeDobi.avi",
+    "src": "fs",
+    "len": 2592,
+    "ok": true
+   },
+   {
+    "n": "Most (Bron) • S01E09.avi",
+    "src": "fs",
+    "len": 3456,
+    "ok": false
+   },
+   {
+    "n": "Lost.in.Space.S01E09.1080p.CZ.mkv",
+    "src": "fs",
+    "len": 2880,
+    "ok": false
+   },
+   {
+    "n": "FBI Most Wanted s01e09.avi",
+    "src": "fs",
+    "len": 2435,
+    "ok": false
+   },
+   {
+    "n": "Příběh služebnice S01E09_Most.mkv",
+    "src": "fs",
+    "len": 2875,
+    "ok": false
+   },
+   {
+    "n": "FBI Most Wanted s01e09.mp4",
+    "src": "fs",
+    "len": 2460,
+    "ok": false
+   },
+   {
+    "n": "Lost.In.Space.S01E09.WEBRip.x264-ION10.mp4",
+    "src": "fs",
+    "len": 2876,
+    "ok": false
+   },
+   {
+    "n": "Lost S01E09 CZtit V OBRAZE.BluRay.720p.avi",
+    "src": "fs",
+    "len": 2597,
+    "ok": true
+   },
+   {
+    "n": "Dan Browns The Lost Symbol S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "Příběh služebnice S01E09 Most [juraison+].mp4",
+    "src": "fs",
+    "len": 3003,
+    "ok": false
+   },
+   {
+    "n": "Last of us S01e09 CZ .mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Most Dangerous Game S01E09 CzTit.avi",
+    "src": "fs",
+    "len": 501,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09.mp4",
+    "src": "fs",
+    "len": 2614,
+    "ok": false
+   },
+   {
+    "n": "Most Dangerous Game S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 501,
+    "ok": false
+   },
+   {
+    "n": "Last Man Standing S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 1290,
+    "ok": false
+   },
+   {
+    "n": "The Last Ship S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 2500,
+    "ok": false
+   },
+   {
+    "n": "The Last Frontier S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Dívka odjinud S01E09 Den Fae (Lost Girl) Cz.avi",
+    "src": "fs",
+    "len": 2650,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us_S01E09 CZ 1080p.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Most-Bron-Broen S01E09 (2011) Cz.mkv",
+    "src": "fs",
+    "len": 3459,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CzTit.mp4",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CzDab.mp4",
+    "src": "fs",
+    "len": 2614,
+    "ok": false
+   },
+   {
+    "n": "The Last Frontier -2025 S01E09 [ENG1080p].mp4",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Most.Bron.Broen S01E09 (2011) CZ.mkv",
+    "src": "fs",
+    "len": 3458,
+    "ok": false
+   },
+   {
+    "n": "Most (Bron-Broen) S01E09 CZ DABING.mkv",
+    "src": "fs",
+    "len": 3456,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us-S01E09-CZ Titulky.mp4",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us (S01E09) CZ dabing.mp4",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CZ DABING .avi",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09  CZ DABING.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09  CZ DABING.mp4",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 cz dabing..mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us_S01E09_Hledej světlo.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last Dance S01E09 CZ Titulky 1080p..mkv",
+    "src": "fs",
+    "len": 3018,
+    "ok": false
+   },
+   {
+    "n": "Most SW S01E09 - Bron - BRrip HD720p CZdabing.mkv",
+    "src": "fs",
+    "len": 3458,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CZ DABING.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 cz dabing.mp4",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CZ DABING .-.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 cz dabing.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 cz dabing..avi",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last Dance S01E09 CZtit V OBRAZE.mkv",
+    "src": "fs",
+    "len": 3018,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09 CZdab 1080p.mkv",
+    "src": "fs",
+    "len": 2614,
+    "ok": false
+   },
+   {
+    "n": "The Last Frontier 2025 (S01E09) CZ titulky.mp4",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 Hledej světlo.mkv",
+    "src": "fs",
+    "len": 2618,
+    "ok": false
+   },
+   {
+    "n": "Most Extreme Humans.S01E09.1080p.CZ.DABING.mkv",
+    "src": "fs",
+    "len": 2630,
+    "ok": false
+   },
+   {
+    "n": "Most Extreme Humans Extrémní těla S01E09 CZ.mp4",
+    "src": "fs",
+    "len": 2630,
+    "ok": false
+   },
+   {
+    "n": "Ztraceni ve vesmíru S01E09 (Lost in Space) Cz Dabing 1080p.mkv",
+    "src": "fs",
+    "len": 2887,
+    "ok": false
+   },
+   {
+    "n": "Válečná jeptiška_S01E09_Druhý list Korintským 10_4.mp4",
+    "src": "fs",
+    "len": 2249,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09-Hledej svetlo.cz.mkv",
+    "src": "fs",
+    "len": 2489,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us - S01E09 - CZ Dab 2023.mp4",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last Dance S01E09 (2020) CZtit V OBRAZE.avi",
+    "src": "fs",
+    "len": 3018,
+    "ok": false
+   },
+   {
+    "n": "Válečná jeptiška_S01E09_Druhý list Korintským 10_4.mkv",
+    "src": "fs",
+    "len": 2241,
+    "ok": false
+   },
+   {
+    "n": "Poslední loď (The Last Ship) S01E09, CZ dabing.avi",
+    "src": "fs",
+    "len": 2423,
+    "ok": false
+   },
+   {
+    "n": "The Last Dance S01E09 (2020) CZtit V OBRAZE.mkv",
+    "src": "fs",
+    "len": 3018,
+    "ok": false
+   },
+   {
+    "n": "Most S01E09 (009) (2011 HD) Epizoda 9 (SƊ).mp4",
+    "src": "fs",
+    "len": 3457,
+    "ok": false
+   },
+   {
+    "n": "Y.The.Last.Man.S01E09 CZtit V OBRAZE.mkv",
+    "src": "fs",
+    "len": 3023,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 720p CZ SK.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Last King of the Cross - S01E09 - Episode 9.mkv",
+    "src": "fs",
+    "len": 3369,
+    "ok": false
+   },
+   {
+    "n": "Příběh služebnice (2017) S01E09 CZ dab 720p - Most.mkv",
+    "src": "fs",
+    "len": 3003,
+    "ok": false
+   },
+   {
+    "n": "Euphoria S01E09 Trouble Don’t Last Always CZ.mkv",
+    "src": "fs",
+    "len": 3428,
+    "ok": false
+   },
+   {
+    "n": "Příběh služebnice S01E09 (009) (2017 FHD) Most (SƊ).mp4",
+    "src": "fs",
+    "len": 2875,
+    "ok": false
+   },
+   {
+    "n": "Cestovatelia v čase S01E09 - Last Ride of Bonnie &amp; Clyde.mkv",
+    "src": "fs",
+    "len": 2407,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CZ HD (Hledej světlo).mkv",
+    "src": "fs",
+    "len": 2489,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 (2023) 1080p CZ dabing.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us - S01E09 - Look for the Light.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The.Last.Frontier.2025.S01E09.720p.HEVC.x265-MeGusta.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "The.Last.Frontier.2025.S01E09.1080p.WEB.h264-ETHEL.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "Přísaha - The Oath S01E09 - The Loss (2018) krimi czdab.avi",
+    "src": "fs",
+    "len": 2578,
+    "ok": false
+   },
+   {
+    "n": "The Last Frontier 2025 S01E09 1080p CZ SK Titulky.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "The.Last.Frontier.2025.S01E09 CZtit V OBRAZE 1080p.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "The.Last.Frontier.2025.S01E09 CZtit V OBRAZE 2160p.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 Hledej světlo CZ Dabing..mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09.WEBRip.AC3.x264-ION10 (CzAudio).mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 (2023) 4K DV CZ dabing.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Poslední loď - The Last Ship S01E09 - Testy (CZ)(TvRip)_xvid.avi",
+    "src": "fs",
+    "len": 2428,
+    "ok": false
+   },
+   {
+    "n": "Všechny velké a malé bytosti cz - s01e09 - The Last Furlong.mkv",
+    "src": "fs",
+    "len": 2886,
+    "ok": false
+   },
+   {
+    "n": "The Last Of Us S01E09 CZ,SK,EN H264 Ezio.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last Frontier 2025 S01E09 1080p x265 CZ SK Titulky.mkv",
+    "src": "fs",
+    "len": 2410,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 (2023 HD) Hledej světlo (SD).mp4",
+    "src": "fs",
+    "len": 2605,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 Hledej světlo CZ Dabing.-BeDobi.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last Oath S01E09 (Hong Kong, 2026, BL) CZ Titulky.mp4",
+    "src": "fs",
+    "len": 917,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 Hledej svetlo 2023 CZ dabing 1080p.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Most--Bron--The Bridge.2011.S01E09.720p.BluRay.x264.CZ dabing.mkv",
+    "src": "fs",
+    "len": 3459,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 (2023) 1080p x264 CZ dab -serial.mkv",
+    "src": "fs",
+    "len": 2604,
+    "ok": false
+   },
+   {
+    "n": "Hříšníci S01E09 - But at Last Came a Knock (2011) komedie czdab.mkv",
+    "src": "fs",
+    "len": 3048,
+    "ok": false
+   },
+   {
+    "n": "Jmenuju se Earl S01E09 Earlův otec kandiduje (Cost Dad The Election).mkv",
+    "src": "fs",
+    "len": 1246,
+    "ok": false
+   },
+   {
+    "n": "Lost.in.Space.S01E09.Resurrection.1080p.NF.WEB-DL.DD+5.1.H.264-SiGMA.mkv",
+    "src": "fs",
+    "len": 2876,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 720p 10bit WEBRip 6CH x265 CZ dabing.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Válečná jeptiška_S01E09_Druhý list Korintským 10_4_CZ dabing_by_PHDTeam.mp4",
+    "src": "fs",
+    "len": 2249,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA-CZdab.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 Hledej světlo (2023) 2160p CZ a SK Dabing.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09.720p.WEB.h264-KOGi SK a CZ Titulky.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 1080p 10bit WEBRip DDP5.1 x265 CZ dabing.mkv",
+    "src": "fs",
+    "len": 2614,
+    "ok": false
+   },
+   {
+    "n": "Posledni z nas.The Last of Us S01E09 Hladaj svetlo (2023) 1080p CZ.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "Válečná jeptiška S01E09-10 2020 CZ dab 1080p - Druhý list Korintským 10-4.mkv",
+    "src": "fs",
+    "len": 2241,
+    "ok": false
+   },
+   {
+    "n": "Zákon a pořádek - Los Angeles S01E09 (09) (2011 SD) Zumský kaňon (SD).mp4",
+    "src": "fs",
+    "len": 2428,
+    "ok": false
+   },
+   {
+    "n": "NCIS - Los Angeles S01E09-24 2009 CZ dabing 352p SD - Úmyslná náhoda.avi",
+    "src": "fs",
+    "len": 2530,
+    "ok": false
+   },
+   {
+    "n": "NCIS - Los Angeles S01E09-24 2009 CZ dabing 720p HD - Úmyslná náhoda.mp4",
+    "src": "fs",
+    "len": 2521,
+    "ok": false
+   },
+   {
+    "n": "Regular Show The Lost Tapes S01E09 Stilt Walkers 1080p AMZN WEB-DL DDP5 1 H 264-RAWR.mkv",
+    "src": "fs",
+    "len": 678,
+    "ok": false
+   },
+   {
+    "n": "The.Last.Dance.S01E09.Episode.IX.1080p.NF.WEB-DL.DDP5.1.x264-NTb.mkv",
+    "src": "fs",
+    "len": 3018,
+    "ok": false
+   },
+   {
+    "n": "Avatar The Last Airbender (2005) - S01E09 - The Waterbending Scroll (1080p WEB-DL x265 RCVR).mkv",
+    "src": "fs",
+    "len": 1480,
+    "ok": false
+   },
+   {
+    "n": "Ztraceny symbol Dan Brown Strateny symbol Dan Browns The Lost Symbol S01E09 HD 5.1 CZ SK dabing.mkv",
+    "src": "fs",
+    "len": 2411,
+    "ok": false
+   },
+   {
+    "n": "Letní seznam - The A List S01E09 - Vše, čím jsi bývala (2018) krimi mysteriózní thriller cztit.mkv",
+    "src": "fs",
+    "len": 1570,
+    "ok": false
+   },
+   {
+    "n": "FormatFactory Mux The Care Bears Family - S01E09 (The Long Lost Care Bears) 1 00_00_00-00_23_18.mp4",
+    "src": "fs",
+    "len": 1398,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CZ SK.Look.For.The.Light.2160p.WEB-DL.DDP5.1.HDR.H.265.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09.Look.for.the.Light.1080p.HMAX.WEBRip.10Bit.DDP5.1.x265-SK a CZ Titulky.mkv",
+    "src": "fs",
+    "len": 2614,
+    "ok": false
+   },
+   {
+    "n": "The Last of Us S01E09 CZ SK.Look.for.the.Light.2160p.HMAX.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-WEB.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09.Look.for.the.Light.2160p.CRAV.WEB-DL.DDP5.1.H.265-NTb SK a CZ Tituky.mkv",
+    "src": "fs",
+    "len": 2614,
+    "ok": false
+   },
+   {
+    "n": "The.Last.of.Us.S01E09.Look.for.the.Light.2160p.HMAX.WEB-DL.DDP5.1.HDR.x265-NTb SK a CZ Tituky.mkv",
+    "src": "fs",
+    "len": 2615,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-29T20:34:17.895Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "series",
+   "id": "tt11280740:1:7",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Odloučení",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Oddelenie",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Severance",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "odlouceni",
+    "oddelenie",
+    "severance"
+   ],
+   "year": 2022,
+   "season": 1,
+   "episode": 7,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 53
+  },
+  "files": [
+   {
+    "n": "01x07 Šest stupňů odloučení-Six degrees of separation.mkv",
+    "ok": false
+   },
+   {
+    "n": "Battlestar.Galactica.S01E07.CZ-Sest.stupnu.odlouceni.avi",
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica S01E07 - Šest stupňů odloučení (CZ dab.) 720p.mkv",
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica  S01E07 Šest stupňů odloučení CZdab.avi",
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica CZ - 01x07 - Šest stupňů odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica CZ - 01x07 - Šest stupňů odloučení-ARM.avi",
+    "ok": false
+   },
+   {
+    "n": "Nové trable staré Christine II (5) - Strach z odloučení.Nove trable stare Christine S02E05 - Strach z odlouceni.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Pokémon - 10x02.Dva stupně odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "606 - Odlouceni.avi",
+    "ok": false
+   },
+   {
+    "n": "S06E06 - Odlouceni.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S11E14 Ferove odlouceni     CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie.velkeho.tresku.S10E21.Frustrace.z.odlouceni.WEB-DL.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S10E21 - Frustrace z odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S11E14 - Férové odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "S11E14 - Férové odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie.velkeho.tresku.S11E14.Ferove.odlouceni.WEB-DL.XviD.cz-iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "S10E21 - Frustrace z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "10x21 Frustrace z odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "11x14 Férové odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "03x02 Odloučení.mp4",
+    "ok": false
+   },
+   {
+    "n": "Šest stupňů odloučení (1993) 1080p cz dab.mkv",
+    "ok": false
+   },
+   {
+    "n": "21. Frustrace z odlouceni .avi",
+    "ok": false
+   },
+   {
+    "n": "14. Ferove odlouceni .avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie.velkého.třesku.10x21.Frustrace.z.odloučení.HDTV.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "06x06 - Odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie.velkeho.tresku.S10E21.Frustrace.z.odlouceni.WEB-DL.XviD.cz-iNG by_UgarE.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie.velkeho.tresku.S11E14.Ferove.odlouceni.WEB-DL.XviD.cz-iNG by_UgarE.avi",
+    "ok": false
+   },
+   {
+    "n": "Pohotovost s15e11   Strach z odlouceni.avi",
+    "ok": false
+   },
+   {
+    "n": "S11E14   Férové odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkeho tresku S10E21 Frustrace z odlouceni WEB DL XviD cz iNG by UgarE.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkeho tresku S11E14 Ferove odlouceni WEB DL XviD cz iNG.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkeho tresku S11E14 Ferove odlouceni.avi",
+    "ok": false
+   },
+   {
+    "n": "Temné nebe E08 - Potřeba odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Policie Hamburk 16x25 - Bolest z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "15x11 Strach z odloučení-Separation anxienty.avi",
+    "ok": false
+   },
+   {
+    "n": "03x02 Helena - odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku CZdab 11x14 - Férové odloučení .avi",
+    "ok": false
+   },
+   {
+    "n": "S10E02 - Dva stupně odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "Ženské.oddelenie.1991.720p.HDTV.x264.SK(by.Marecek).mkv",
+    "ok": false
+   },
+   {
+    "n": "Oddelenie Q - 1. Žena v klietke.mp4",
+    "ok": false
+   },
+   {
+    "n": "Oddelenie Q - 2. Zabijaci.mkv",
+    "ok": false
+   },
+   {
+    "n": "Oddelenie Q - 3. Odkaz vo flaši.avi",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160907_00000050.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160907_09501045.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160909_00000050.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160909_10001055.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160912_09551050.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160919_23300020.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160921_23500040.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160922_23400030.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160923_10001050.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160926_23400030.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160927_23450030.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160929_00100100.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20160929_23350025.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20161001_01550245.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20161003_10001050.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20161005_23550045.mkv",
+    "ok": false
+   },
+   {
+    "n": "Jednotka HD_Policajné oddelenie_20161006_23350025.mkv",
+    "ok": false
+   },
+   {
+    "n": "Siedme oddelenie.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ženské oddelenie (r.1991).avi",
+    "ok": false
+   },
+   {
+    "n": "Válečné záběry Ukrajina - Booom_80 video_2023-09-08_17-22-45 Zábery z raketového útoku na oddelenie mestskej polície v Krivoj Rogu.mp4",
+    "ok": false
+   },
+   {
+    "n": "booom_80 video_2023-09-08_17-22-45 Zábery z raketového útoku na oddelenie mestskej polície v Krivoj Rogu.mp4",
+    "ok": false
+   },
+   {
+    "n": "Grimm.S01E07.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Dexter.S01E07.Circle.Of.Friends.DVDRip.XviD-SAiNTS.avi",
+    "len": 3144,
+    "ok": false
+   },
+   {
+    "n": "underemployed.s01e07.hdtv.x264-2hd.mp4",
+    "ok": false
+   },
+   {
+    "n": "Transporter.s01e07-tr0d4t.avi",
+    "ok": false
+   },
+   {
+    "n": "VP.E07.S01E07.Nezapomen.na.mne.DVDrip.XviD.CZ-BiO.avi",
+    "ok": false
+   },
+   {
+    "n": "The Americans S01E07.avi",
+    "ok": false
+   },
+   {
+    "n": "men_in_trees_cz_s01e07.avi",
+    "ok": false
+   },
+   {
+    "n": "Alcatraz.S01E07.HDTV.XviD-LOL.avi",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Awake.S01E07.Rickys.Tacos.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Touch.S01E07.Noosphere.Rising.HDTV.XviD-FQM.avi",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E07.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Continuum.S01E07.HDTV.XviD-AFG.avi",
+    "ok": false
+   },
+   {
+    "n": "Hell.on.Wheels.S01E07.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Middle.S01E07.DVDRip.XviD-REWARD.avi",
+    "ok": false
+   },
+   {
+    "n": "The.Inbetweeners.US.S01E07.720p.HDTV.x264-EVOLVE.mkv",
+    "ok": false
+   },
+   {
+    "n": "World.Without.End.S01E07.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.New.Normal.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Go.On.S01E07.Any.Given.Birthday.720p.WEB-DL.DD5.1.H.264-ScT.mkv",
+    "ok": false
+   },
+   {
+    "n": "Tron.Uprising.S01E07.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Revolution.2012.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Neighbors.2012.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "666.Park.Avenue.S01E07.HDTV.x264-LOL.mp4",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E07.Defiant.Jazz.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "len": 2997,
+    "ok": true
+   },
+   {
+    "n": "Severance.S01E07.Defiant.Jazz.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "len": 2997,
+    "ok": true
+   },
+   {
+    "n": "Severance S01E07 Defiant Jazz REPACK 2160p ATVP WEB-DL DDP5 1 Atmos HDR HEVC-TEPES.mkv",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance.S01E07.WEB-DLRip.RGzsRutracker.[Wentworth_Miller].avi",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance.2006.1080p.BluRay.x264-[YTS.AM].mp4",
+    "ok": false
+   },
+   {
+    "n": "Severance.2006.1080p.BluRay.DL.DTS.x264-MAJO.mkv",
+    "ok": false
+   },
+   {
+    "n": "Izolace-Severance.2006.1080p.BluRay.H264.DD.5.1.CZ-MIKI.mkv",
+    "ok": false
+   },
+   {
+    "n": "LaO.2x13.Severance.XviD.DVB-HyKR.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Severance.Mountain.2024.P.WEB-DLRip.14OOMB.avi",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x05 [HEVC, HDR10, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x01 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x02 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x03 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x04 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x05 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x06 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x07 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x08 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x09 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance 02x10 [HEVC, HDR10 , Dolby Vision, WEB-DL 2160p, 4k].mkv.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mad Men (2007) - S07E08 - Severance (1080p BluRay x265 Silence).mkv",
+    "ok": false
+   },
+   {
+    "n": "Horror Comedy-Izolace - Severance - Velká Británie - Německo, 2006, 90 min - SkTonline.mp4",
+    "ok": false
+   },
+   {
+    "n": "Toilet-bound.Hanako-kun.S02E18.Severance.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.MSubs-ToonsHub.mkv",
+    "ok": false
+   },
+   {
+    "n": "Toilet.bound.Hanako.kun.S02E18.Severance.1080p.CR.WEB-DL.AAC2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E02.Half.Loop.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E01.Good.News.About.Hell.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E04.The.You.You.Are.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E03.In.Perpetuity.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E06.Hide.and.Seek.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "len": 2424,
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E05.The.Grim.Barbarity.Of.Optics.and.Design.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "len": 2621,
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E08.Whats.for.Dinner.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S01E09.The.We.We.Are.1080p.3D.SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E01.Hello.Ms.Cobel.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E02.Goodbye.Mrs.Selvig.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E03.Who.Is.Alive.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E05.Trojans.Horse.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E04.Woes.Hollow.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E06.Attila.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E07.Chikhai.Bardo.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E08.Sweet.Vitriol.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E09.The.After.Hours.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E10.Cold.Harbor.1080p.3D.FULL-SBS.HEVC.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E02.Goodbye.Mrs.Selvig.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E01.Hello.Ms.Cobel.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E03.Who.Is.Alive.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E04.Woes.Hollow.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E06.Attila.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E05.Trojans.Horse.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E07.Chikhai.Bardo.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Severance.S02E09.The.After.Hours.1080p.3D.FULL-SBS.HEVC.SBS-SUB.ENG.iFA-AI3D.mkv",
+    "ok": false
+   },
+   {
+    "n": "Prvé oddelenie S01E07",
+    "src": "hs",
+    "len": 1125,
+    "ok": false
+   },
+   {
+    "n": "Prvé oddelenie 1x7",
+    "src": "hs",
+    "len": 1166,
+    "ok": false
+   },
+   {
+    "n": "Severance S01e07 CZ- Defiant Jazz- Odloučení 2022",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Severance S01E07 1080p FULL HD",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Severance - S01E07 - Defiant Jazz CZ TITULKY",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Severance - S01E07 - Defiant Jazz",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Severance S01E07 CzTit",
+    "src": "hs",
+    "len": 2994,
+    "ok": true
+   },
+   {
+    "n": "Severance S01E07 - CZ/EN Titulky [1080p]",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Severance - S1E7 Defiant Jazz EN",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Prvé oddelenie S01E07.mp4",
+    "src": "fs",
+    "len": 1126,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q S01E07_480p.mp4",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q_S01E07_7_ díl.mkv",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q S01E07 1080p CZ Dabing.mkv",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q S01E07 (2025) 1080p CZdab.mkv",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Případy 1. oddělení S01E07 CZ Dabing..avi",
+    "src": "fs",
+    "len": 3560,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q Department Q S01E07 CZ 1080p.mkv",
+    "src": "fs",
+    "len": 3097,
+    "ok": false
+   },
+   {
+    "n": "Případy 1. oddělení S01E07 CZ Dabing.-BeDobi.avi",
+    "src": "fs",
+    "len": 3560,
+    "ok": false
+   },
+   {
+    "n": "Případy 1. oddělení S01E07 (07) (2014 Full HD) 48 hodin (SƊ).mp4",
+    "src": "fs",
+    "len": 3562,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q (2025) S01E07 CZ-5.1 (1).mkv",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q S01E07 2025 CZ dabing HD 1080p.mp4",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Dept. Q S01E07 (Oddelení Q 2025) 1080p CZ.mkv",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Kriminálka Oddělení kybernetiky S01E07 (07) (2015 SD) Kyberšikana (SD).mp4",
+    "src": "fs",
+    "len": 2563,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q S01E07 - Epizoda 7 (2025) krimi thriller czdab.mkv",
+    "src": "fs",
+    "len": 3098,
+    "ok": false
+   },
+   {
+    "n": "Department Q.Oddeleni Q S01E07 2025 FHD CZ dab.mp4",
+    "src": "fs",
+    "len": 3097,
+    "ok": false
+   },
+   {
+    "n": "Oddělení Q S01E07 (007) (2025 FHD) Epizoda 7 (SƊ).mp4",
+    "src": "fs",
+    "len": 2969,
+    "ok": false
+   },
+   {
+    "n": "Případy 1. oddělení S01E07 48 hodin 720p HEVC C4U.mp4",
+    "src": "fs",
+    "len": 3561,
+    "ok": false
+   },
+   {
+    "n": "Odloučení-S1E7 [OK]",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 TIT°",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 - Vzdorovitý jazz (2022) thriller mysteriózní Sci-Fi cztit.mkv",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení-S1E7-[X]",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení - S1E7 EN",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení.S1E7",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S1E7 GG",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S1E7 Boyd",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S1E7 GT",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení-S1E7",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S1E7",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S1E7 +SaŠa+",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S1E7By DRAGOUN",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 - Vzdorovitý jazz CZ Titulky",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení.S1E7 MUI",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení_S1E7 Top-Verze",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení_S1E7",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 - Vzdorovitý jazz 1080p CZ titulky (titulky čekají)",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 - Vzdorovitý jazz 1080p CZ Titulky",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení-S1E7-[X]Vše-OK",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 1080p CZtit",
+    "src": "hs",
+    "len": 2995,
+    "ok": true
+   },
+   {
+    "n": "Odloučení (Severance) S01E07 Cz Titulky.mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Odloučení S01E07 TIT°.mp4",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Battlestar Galactica - S01E07 - Šest stupňů odloučení.mkv",
+    "src": "fs",
+    "len": 2520,
+    "ok": false
+   },
+   {
+    "n": "Odloučení S01E07 - Vzdorovitý jazz (2022) thriller mysteriózní Sci-Fi cztit.mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Battlestar Galactica S01E07 Šest stupňů odloučení.mkv",
+    "src": "fs",
+    "len": 2627,
+    "ok": false
+   },
+   {
+    "n": "battlestar.galacticaCZ.s01e07_-Sest_stupnu_odlouceni.avi",
+    "src": "fs",
+    "len": 2520,
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica S01E07 - Šest stupňů odloučení.mkv",
+    "src": "fs",
+    "len": 2627,
+    "ok": false
+   },
+   {
+    "n": "Odloučení-Severance S01E07 (2022) EN CZ tit.mkv",
+    "src": "fs",
+    "len": 2998,
+    "ok": true
+   },
+   {
+    "n": "Battlestar.Galactica.S01E07.CZ-Sest.stupnu.odlouceni.avi",
+    "src": "fs",
+    "len": 2520,
+    "ok": false
+   },
+   {
+    "n": "2004 - Battlestar Galactica - (S01E07) - Šest stupňů odloučení.mkv",
+    "src": "fs",
+    "len": 2634,
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica S01E07 -  Šest stupňů odloučení (CZ dab.) 720p.mkv",
+    "src": "fs",
+    "len": 2627,
+    "ok": false
+   },
+   {
+    "n": "Angel S01E07 Loučení se svobodou CZdab.avi",
+    "src": "fs",
+    "len": 2535,
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica S01E07 (07) (2004 HD) Šest stupňů odloučení (SD).mp4",
+    "src": "fs",
+    "len": 2521,
+    "ok": false
+   },
+   {
+    "n": "Battlestar Galactica S01E07 Šest stupňů odloučení (2004) CZ - EN dabing.mkv",
+    "src": "fs",
+    "len": 2634,
+    "ok": false
+   },
+   {
+    "n": "První krev S01E07 První rozloučení 720p CZdab H264.mkv",
+    "src": "fs",
+    "len": 2727,
+    "ok": false
+   },
+   {
+    "n": "ODLOUČENÍ - Severance (2022)  s01e07 - Vzdorovitý jazz (EN 2.0 + title cz v obraze, žluté, AVC) 1080p - ludasj.mp4",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Černí baroni S01E07-11 2004 CZ dabing 1080p FHD - Loučení.mkv",
+    "src": "fs",
+    "len": 3118,
+    "ok": false
+   },
+   {
+    "n": "Cerni.baroni.S01E07.Louceni.2004.CZ.2.0AC3.x264.DVDRip-CzERT.mkv",
+    "src": "fs",
+    "len": 3121,
+    "ok": false
+   },
+   {
+    "n": "Severance - S01E07 - Defiant Jazz.mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance S01E07 CzTit.mp4",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance.S01E07 CZtit V OBRAZE.mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance (2022) - S01E07 - Defiant Jazz (1080p ATVP WEB-DL x265 t3nzin).mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance.S01E07.Defiant.Jazz.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "Severance.S01E07.Defiant.Jazz.720p.10bit.WEBRip.2CH.x265.HEVC-PSA.mkv",
+    "src": "fs",
+    "len": 2996,
+    "ok": true
+   },
+   {
+    "n": "The Lone Gunmen 1x07 - Planet of the Frohikes.avi",
+    "ok": false
+   },
+   {
+    "n": "1x07 Drop Dead Diva - Zázračná dieta.avi",
+    "ok": false
+   },
+   {
+    "n": "1x07 - Má tři slunce.avi",
+    "ok": false
+   },
+   {
+    "n": "Farscape [1x07] - PK Tech Girl.avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy 1x07-Angel.avi",
+    "ok": false
+   },
+   {
+    "n": "Krajní-meze-1x07---Volba.avi",
+    "ok": false
+   },
+   {
+    "n": "Cestovatel 1x07 sci-fi serial.cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Da Vincis Demons 1x07.avi",
+    "ok": false
+   },
+   {
+    "n": "halo.halo.1x07.tanec.hitlerovych.hochu.dvb.xvid.multidub.cz-bb.avi",
+    "ok": false
+   },
+   {
+    "n": "Skladiste 13 1x07.avi",
+    "ok": false
+   },
+   {
+    "n": "Jiste,-pane-premiere---1x07---Biskupske-sachy.avi",
+    "ok": false
+   },
+   {
+    "n": "Renegade.CZ.DAB. 1x07.Eye.of.the.Storm.dvd-rip.xvid.multidub.sportboom.avi",
+    "ok": false
+   },
+   {
+    "n": "Lokal TV 1x07 - Bryndza 1.mp4",
+    "ok": false
+   },
+   {
+    "n": "Muj pritel Monk - 1x07 - Pan Monk a miliardářský lupič.avi",
+    "ok": false
+   },
+   {
+    "n": "Buffy.1x07.Angel.x264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Hranice nemožného 1x07 - Poznáváme pana Jonese.avi",
+    "ok": false
+   },
+   {
+    "n": "Glee - 1x07 - Throwdown.avi",
+    "ok": false
+   },
+   {
+    "n": "Kutyil 1x07 - Večera (kukačky)  H.264 HB1500 (2-pass encoding!).mkv",
+    "ok": false
+   },
+   {
+    "n": "1x07-Dlouha-hra-Doctor-Who-Pan-casu-(sci-fi-serial)-CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Top Gear 1x07.avi",
+    "ok": false
+   },
+   {
+    "n": "roswell-1x07-ricni-pes-dvdrip-cz-warezfilm-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "skladiště 13-1x07. Saracenska pater.avi",
+    "ok": false
+   },
+   {
+    "n": "Zlatá sedmdesátá - 1x07 HD 1080p  HB1000-6ch384cz (2pass encoding).mkv",
+    "ok": false
+   },
+   {
+    "n": "Panství Downton 1x07 DVB-TRip CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Mrtví jako já 1x07 šílenství smrtonošů.avi",
+    "ok": false
+   },
+   {
+    "n": "Andromeda_1-07-Oslepující pouta.avi",
+    "ok": false
+   },
+   {
+    "n": "Zaklinac 07 - Udoli kvetin.avi",
+    "ok": false
+   },
+   {
+    "n": "6_07-Duse_v_ohrozeni.avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Zmrtvychvstani .avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Zprava v lahvi .avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Lovec Goa'uldu .avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Vodni brana .avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Nepratelsky dul .avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Sprizneni .avi",
+    "ok": false
+   },
+   {
+    "n": "07 - Navrat vyslouzileho boha .avi",
+    "ok": false
+   },
+   {
+    "n": "Angel - 3. série - 07. díl - POTOMEK.avi",
+    "ok": false
+   },
+   {
+    "n": "Lidstvo-Pribeh-o-nas-vsech-07-08 - Dokumentarne Filmy.avi",
+    "ok": false
+   },
+   {
+    "n": "gg_Shingeki_no_Kyojin_-_07_3F33870C.mkv",
+    "ok": false
+   },
+   {
+    "n": "[gg]_Shingeki_no_Kyojin_-_07_[3F33870C].mkv",
+    "ok": false
+   },
+   {
+    "n": "Sedmé-nebe-V-(07)-Sbohem.avi",
+    "ok": false
+   },
+   {
+    "n": "Autogrotesky 07 Bourák Burák (Monster Truck Mater).AVI",
+    "ok": false
+   },
+   {
+    "n": "Kakumeiki Valvrave 07.mkv",
+    "ok": false
+   },
+   {
+    "n": "30 Rock [3.07] Senor Macho Solo.avi",
+    "ok": false
+   },
+   {
+    "n": "Bakaláři-07 Lék, Maratón, Most.m4v",
+    "ok": false
+   },
+   {
+    "n": "columbo-07-jeji-prilezitost-1971.avi",
+    "ok": false
+   },
+   {
+    "n": "(B-A)Great_Teacher_Onizuka_-_Lesson_07_(0D1AAED3).mkv",
+    "ok": false
+   },
+   {
+    "n": "[Yellow-Flash]_Gungrave_-_07_[720p][A77F2AE5].mkv",
+    "ok": false
+   },
+   {
+    "n": "Hříšní lidé města pražského 07 - Lodní uzel.avi",
+    "ok": false
+   },
+   {
+    "n": "cowboy_bebop_remastered_07[h264.ac3][niizk].mkv",
+    "ok": false
+   },
+   {
+    "n": "Synové a dcery Jakuba skláře-07.Skrýš.avi",
+    "ok": false
+   },
+   {
+    "n": "zeman-07-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "zena-za-pultem-07-xvid-cz-bbb7.avi",
+    "ok": false
+   },
+   {
+    "n": "Cirkus Humberto_07_1988_DVDRip_CZ-Lt.avi",
+    "ok": false
+   },
+   {
+    "n": "Spiderman TAS 1994 03x07 - Hrichy otcu 07. neohrozeny.avi",
+    "ok": false
+   },
+   {
+    "n": "[joseole99][Frostii] K-On! - 07 (1280x720 h264 AC3 AAC) [E2034B9C].mkv",
+    "ok": false
+   },
+   {
+    "n": "Bokura ga Ita 07 CZ-titulky (by vahrner).avi",
+    "ok": false
+   },
+   {
+    "n": "Trestny-prapor_Shtrafbat_2004_cz_dil_07.avi",
+    "ok": false
+   },
+   {
+    "n": "07 Zesílené vzpomínky.mkv",
+    "ok": false
+   },
+   {
+    "n": "Star Trek -07- Generace.avi",
+    "ok": false
+   },
+   {
+    "n": "Bleach 07 CZ-titulky (by vahrner).mkv",
+    "ok": false
+   },
+   {
+    "n": "Soul Eater 07.avi",
+    "ok": false
+   },
+   {
+    "n": "(07)-Superkočky-(2010) cz dab. by Enrike.mp4",
+    "ok": false
+   },
+   {
+    "n": "vlc 2013-07-02 22-02-44-78.avi",
+    "ok": false
+   },
+   {
+    "n": "Frasier IV.-SK- 07.avi",
+    "ok": false
+   },
+   {
+    "n": "Frasier VI. - 07 Ako pochovat milionara.avi",
+    "ok": false
+   },
+   {
+    "n": "07 listka do kina Místo v životě.avi",
+    "ok": false
+   },
+   {
+    "n": "vandel_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "Saiyuki_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "Avenger_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "07.Iron.Maiden.-.Rock.Pop.In.Dortmund.1983.DVDRip.XviD.avi",
+    "ok": false
+   },
+   {
+    "n": "Kurokami_07.mp4",
+    "ok": false
+   },
+   {
+    "n": "Muteki Kanban Musume 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "Linebarrels of Iron - 07.mp4",
+    "ok": false
+   },
+   {
+    "n": "02x05 Strach z odloučení.mp4",
+    "ok": false
+   },
+   {
+    "n": "The Big Bang Theory - Teorie velkeho tresku S10E21 - Frustrace z odloučení CZ HEVC 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Big Bang Theory - Teorie velkeho tresku S11E14 - Férové odloučení CZ HEVC 1080p.mkv",
+    "ok": false
+   },
+   {
+    "n": "06x06 Odloučení.avi",
+    "ok": false
+   },
+   {
+    "n": "Guardian-01x17-Odlouceni-dvdrip-xvid-cz-en.avi",
+    "ok": false
+   },
+   {
+    "n": "Guardian-Ten-kdo-te-chrani-01x17-Odlouceni-dvdrip-xvid-cz-en.avi",
+    "ok": false
+   },
+   {
+    "n": "The-Big-Bang-Theory-10x21-Frustrace-z-odlouceni-web-dl-xvid-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "The-Big-Bang-Theory-11x14-Ferove-odlouceni-web-dl-xvid-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S10E21 1080p CZ - Frustrace z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S11E14 1080p CZ - Férové odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "21. Frustrace z odlouceni .mkv",
+    "ok": false
+   },
+   {
+    "n": "Zákon a pořádek (2022) S21E08-Odloučení 1080p.CZ,EN,HU_GreAndr.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S11E14-24 2017 CZ dab 1080p - Férové odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S10E21-24 2016 CZ dab 1080p - Frustrace z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Šest stupňů odloučení 1993 CZ dab 360p.avi",
+    "ok": false
+   },
+   {
+    "n": "Ve jménu vlasti S05E01 Úzkost z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S10E21 Frustrace z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Teorie velkého třesku S11E14 Férové odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Pohotovost.S15E11..1080p..CZ..Strach z odloučení.mkv",
+    "ok": false
+   },
+   {
+    "n": "Ptáci v trní Léta odloučení (1996)(SK).mp4",
+    "ok": false
+   },
+   {
+    "n": "07 Konečně! Chris a Manish se po týdnech odloučení potkali osobně. Jak to dopadlo(28.7.2020).mp4",
+    "ok": false
+   }
+  ],
+  "at": "2026-12-29T21:16:13.965Z"
+ },
+ {
+  "plan": {
+   "sameName": [
+    {
+     "y": 2018,
+     "v": 11,
+     "c": "jp",
+     "n": [
+      "suits"
+     ]
+    },
+    {
+     "y": 2022,
+     "v": 12,
+     "c": "eg",
+     "n": [
+      "suits"
+     ]
+    },
+    {
+     "y": 2025,
+     "v": 66,
+     "c": "us",
+     "n": [
+      "suits la",
+      "kravataci la"
+     ]
+    },
+    {
+     "ours": true,
+     "v": 6113,
+     "c": "us"
+    }
+   ],
+   "coll": null,
+   "type": "series",
+   "id": "tt1632701:1:5",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Kravaťáci",
+     "kind": "franchise",
+     "short": false
+    },
+    {
+     "text": "Suits",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "kravataci",
+    "suits"
+   ],
+   "year": 2011,
+   "season": 1,
+   "episode": 5,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": null,
+   "epRuntime": 42
+  },
+  "files": [
+   {
+    "n": "Suits (Kravaťáci) S01E05 CzTit.avi",
+    "src": "fs",
+    "len": 2484,
+    "ok": true
+   },
+   {
+    "n": "Suits - S01E05 - Bail Out.mkv",
+    "src": "fs",
+    "len": 2526,
+    "ok": true
+   },
+   {
+    "n": "Suits (Kravaťáci) S01E05 CzTit.mp4",
+    "src": "fs",
+    "len": 2484,
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05.720p.HDTV.x264.MIKY.mkv",
+    "src": "fs",
+    "len": 2484,
+    "ok": true
+   },
+   {
+    "n": "Kravataci Suits LA S01E05 CZ dabing HD 1080p.mp4",
+    "src": "fs",
+    "len": 2538,
+    "ok": false
+   },
+   {
+    "n": "Suits LA S01E05 eng tit 2025 1080p by PEFTO.mkv",
+    "src": "fs",
+    "len": 2538,
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam Seed S01E05 CZ Tit. 1080p (Anime CZ SK).-BeDobi.mp4",
+    "src": "fs",
+    "len": 1431,
+    "ok": false
+   },
+   {
+    "n": "The Suite Life on Deck (2008) S01E05 - Show &amp; Tell.480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "src": "fs",
+    "len": 1352,
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack &amp; Cody (2005) S01E05 - Grounded on the 23rd Floor.480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "src": "fs",
+    "len": 1358,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci S01E05 CZdab.mp4",
+    "src": "fs",
+    "len": 2411,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci (CZdabing) S01E05.mkv",
+    "src": "fs",
+    "len": 2527,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci-S01E05 - Výpomoc.avi",
+    "src": "fs",
+    "len": 2411,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci LA_S01E05_Jsi na to sám.mp4",
+    "src": "fs",
+    "len": 2538,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci LA_S01E05_Jsi na to sám.CZ.DABING.mkv",
+    "src": "fs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (5) - Výpomoc.Kravataci S01E05 - Vypomoc.Lovok.DVB-T.x264.mp4",
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci S01E05 - Výpomoc.avi",
+    "ok": true
+   },
+   {
+    "n": "Kravataci 01x05.avi",
+    "ok": true
+   },
+   {
+    "n": "Suits-Kravataci-01x05-Vypomoc-web-rip-cz.avi",
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci_-_Suits_S01E05_CZDAB.avi",
+    "len": 2410,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci LA_S01E05_Jsi na to sám.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci L.A. S01E05-13 2025 CZ dab 1080p - Jsi na to sám.mkv",
+    "len": 2538,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci (Suits) - 1x05. Výpomoc (WEBRip-Cz SS23).avi",
+    "len": 2524,
+    "ok": true
+   },
+   {
+    "n": "Suits S01e05 Kravataci FHD 1080p CZ.mkv",
+    "len": 2524,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci-I-(10)---Fiktivní-společnost.Kravataci-S01E10---Fiktivni-spolecnost.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(03)---Seznamte-se-s-novým-šéfem.Kravataci-S02E03---Seznamte-se-s-novym-sefem.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(05)---Bod-zlomu.Kravataci-S02E05---Bod-zlomu.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(06)---Risk,-nebo-zisk.Kravataci-S02E06---Risk,-nebo-zisk.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(08)---Zpátky-do-minulosti.Kravataci-S02E08---Zpatky-do-minulosti.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(10)---V-poslední-chvíli.Kravataci-S02E10---V-posledni-chvili.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(11)---Staré-rány.Kravataci-S02E11---Stare-rany.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(13)---Zaneová-versus-Zane.Kravataci-S02E13---Zaneova-versus-Zane.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(14)---Mstitelé.Kravataci-S02E14---Mstitele.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(15)---Normandie.Kravataci-S02E15---Normandie.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci-II-(16)---Válka.Kravataci-S02E16---Valka.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (1).Kravataci S01E01.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (2) - Omyly.Kravataci S01E02 - Omyly.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (3) - Vnitřní boj.Kravataci S01E03 - Vnitrni boj.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (4) - Malá hříšná tajemství.Kravataci S01E04 - Mala hrisna tajemstvi.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (6) - Obchodní finty.Kravataci S01E06 - Obchodni finty.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (8) - Krize identity.Kravataci S01E08 - Krize identity.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (9) - Neporažený.Kravataci S01E09 - Neporazeny.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (10) - Fiktivní společnost.Kravataci S01E10 - Fiktivni spolecnost.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (11) - Pravidla hry.Kravataci S01E11 - Pravidla hry.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci I (12) - Tvrdý souboj.Kravataci S01E12 - Tvrdy souboj.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (1) - Konec tajemství.Kravataci S02E01 - Konec tajemstvi.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (2) - Volba.Kravataci S02E02 - Volba.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (3) - Seznamte se s novým šéfem.Kravataci S02E03 - Seznamte se s novym sefem.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (4) - Objev.Kravataci S02E04 - Objev.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (5) - Bod zlomu.Kravataci S02E05 - Bod zlomu.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (6) - Risk, nebo zisk.Kravataci S02E06 - Risk, nebo zisk.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (8) - Zpátky do minulosti.Kravataci S02E08 - Zpatky do minulosti.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (9) - Nečekaný obrat.Kravataci S02E09 - Necekany obrat.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (10) - V poslední chvíli.Kravataci S02E10 - V posledni chvili.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (11) - Staré rány.Kravataci S02E11 - Stare rany.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (13) - Zaneová versus Zane.Kravataci S02E13 - Zaneova versus Zane.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (14) - Mstitelé.Kravataci S02E14 - Mstitele.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (15) - Normandie.Kravataci S02E15 - Normandie.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (16) - Válka.Kravataci S02E16 - Valka.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci II (13)   Zaneová versus Zane Kravataci S02E13   Zaneova versus Zane Lovok DVB T x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravataci_Suits_s02e09_Necekany_obrat_CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Kravataci_Suits_s02e10_V_posledni_chvili_CZdab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits.S01E05.DVDRip.XviD-REWARD.avi",
+    "len": 2525,
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05.Bail Out.720p.WEB-DL.DD5.1.H.264-TB.mkv",
+    "len": 2524,
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05.720p.HDTV.x264.mkv",
+    "len": 2484,
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05.720p.HDTV.x264.MIKY.mkv",
+    "len": 2484,
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05 (eng dub-eng sub).mkv",
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05.Bail.Out.720p.WEB-DL.DD5.1.H.264-TB.mkv",
+    "len": 2524,
+    "ok": true
+   },
+   {
+    "n": "Suits S01E05-1080p h.264 cz titulky.mkv",
+    "ok": true
+   },
+   {
+    "n": "Suits S01E05 Bail Out.mp4",
+    "len": 2526,
+    "ok": true
+   },
+   {
+    "n": "Suits.S01E05.Bail.Out.720p.10bit.BluRay.x265-budgetbits.mkv",
+    "len": 2520,
+    "ok": true
+   },
+   {
+    "n": "Suits-01x05-Vypomoc-web-rip-cz.avi",
+    "ok": true
+   },
+   {
+    "n": "Suits L A S01E05 Youre On Your Own 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv",
+    "len": 2528,
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam Unicorn Re0096 (2016) - S01E05 - Clash with the Red Comet.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile.Suit.V.Gundam.S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "[Cryon] Mobile Suit Gundam - Iron-Blooded Orphans - S01E05 - 1080p BluRay AV1 Opus 2.0 Dual Audio.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S01E05 - Grounded on the 23rd Floor.480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "[RX-78AL] Mobile Suit Gundam - The 08th MS Team - S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "[RX-78AL]  Mobile Suit Gundam Unicorn - S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam Wing S01E05 Relenas Secret REPACK 1080p CR WEB-DL DUAL DDP2 0 H 264-Kitsune.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam The Origin Advent of the Red Comet S01E05 SUBFRENCH 1080p CR WEB-DL AAC2.0 x264-Tsundere-Raws.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile.Suit.Gundam.Unicorn.S01E05.The.Black.Unicorn.1080p.BluRay.Opus5.1.AV1-Tasokare.mkv",
+    "ok": false
+   },
+   {
+    "n": "Roast My Rental S01E05 Suite Dreams 1080p AMZN WEB-DL AAC2 0 H 264-NTb[EZTVx.to].mkv",
+    "ok": false
+   },
+   {
+    "n": "Roast My Rental S01E05 Suite Dreams 1080p AMZN WEB-DL AAC2 0 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile Suit Gundam GQuuuuuuX S01E05 MULTi 1080p 10bits BluRay x265-GundamGuy.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile.Suit.Gundam.0080.War.in.the.Pocket.S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Roast My Rental S01E05 Suite Dreams REPACK 1080p AMZN WEB-DL DDP2 0 H 264-NTb.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile.Suit.Gundam.0083.Stardust.Memory.S01E05.mkv",
+    "ok": false
+   },
+   {
+    "n": "Mobile.Suit.Gundam.GQuuuuuuX.S01E05.Nyaan.Doesnt.Know.About.Kira-Kira.1080p.AMZN.WEB-DL.DUAL.DDP2.0.H.264-VARYG.mkv",
+    "ok": false
+   },
+   {
+    "n": "Dakota.Suite.-.Wintersong.A.Film.On.Dakota.Suite.2006.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S02E10 - Not So Suite 16.480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S02E15 - The Suite Smell of Excess.480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S02E20 - That's So Suite Life of Hannah Montana (II).480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S02E36 - The Suite Life Goes Hollywood (1).480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S02E37 - The Suite Life Goes Hollywood (2).480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S03E07 - Sleepover Suite.480p.H265.AAC.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "The Suite Life of Zack & Cody (2005) S03E20 - Doin' Time in Suite 2330.480p.H265.EAC3.2CH-MNKYDDL.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suits.S02E99.Suits.Recruits.webisodes.720p.10bit.WEBRip.x265-budgetbits.mkv",
+    "ok": false
+   },
+   {
+    "n": "Kamp Koral SpongeBobs Under Years S02E12 The Suit Suits You&Parasite Pals 1080p SKST WEB-DL DD 2 0 H 264-playWEB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Suits.S02E01.HDTV.XviD.KWS.avi",
+    "ok": false
+   },
+   {
+    "n": "Suits.s02e09-AMR.avi",
+    "ok": false
+   },
+   {
+    "n": "Suits.s02e10-AMR.avi",
+    "ok": false
+   },
+   {
+    "n": "Suits.S02E13.REPACK.HDTV.x264-2HD.mp4",
+    "ok": false
+   },
+   {
+    "n": "Suits LA S01E05 You're on Your Own 1080p CZ Dabing",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci (Suits) S01E05 CZ Dabing HD",
+    "src": "hs",
+    "len": 2526,
+    "ok": true
+   },
+   {
+    "n": "Suits - S1E5 Bail Out EN",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Suits S01E05 Bail Out byDejv",
+    "src": "hs",
+    "len": 2525,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci - Suits S01E05 Bail Out",
+    "src": "hs",
+    "len": 2525,
+    "ok": true
+   },
+   {
+    "n": "Suits S01E05",
+    "src": "hs",
+    "len": 2531,
+    "ok": true
+   },
+   {
+    "n": "Suits 1x5",
+    "src": "hs",
+    "len": 2410,
+    "ok": true
+   },
+   {
+    "n": "Suits (Kravaťáci) S01E05 CzTit",
+    "src": "hs",
+    "len": 2483,
+    "ok": true
+   },
+   {
+    "n": "Suits.L.A.S01E05.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb",
+    "src": "hs",
+    "len": 2527,
+    "ok": false
+   },
+   {
+    "n": "Suits - Kravaťáci - Přehraj.to - S01E05",
+    "src": "hs",
+    "len": 2523,
+    "ok": false
+   },
+   {
+    "n": "Suits - Kravaťáci S01E05",
+    "src": "hs",
+    "len": 2525,
+    "ok": true
+   },
+   {
+    "n": "Suits - s01e05",
+    "src": "hs",
+    "len": 2524,
+    "ok": true
+   },
+   {
+    "n": "Suits - S1E5 Bail Out CZ",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Suits S01e05 Kravataci",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Suits S01E05 Bail Out",
+    "src": "hs",
+    "len": 2525,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci S01E05-12 2011 CZ dabing 1080p FHD - Výpomoc",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci LA S01E05 CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci - S1E5 Bail Out EN",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci LA S01E05 - Jsi na to sám 1080p CZ Dabing.mkv",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci LA_S01E05_Jsi na to sám byDejv.mkv",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci LA S01E05 CZ DABING",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci L.A. S01E05-13 2025 CZ dab 1080p - Jsi na to sám.mkv",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci - S01E05 - Bail Out",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci LA S01E05 CZ Dabing - Jsi na to sám",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci S01E05 Výpomoc CZ ENG DABING 1080p.",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci LA_S01E05_Jsi na to sám",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci LA S01E05 - Jsi na to sám CZ Dabing",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravataci-L-A-S01E05-(-Jsi-na-to-sam-)-CZ-dabing-1080p-(-2025-)-01x05 mkv",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci LA S01E05 1080p CZ",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci L.A. S01E05-13 2025 CZ dab 1080p - Jsi na to sám",
+    "src": "hs",
+    "len": 2537,
+    "ok": false
+   },
+   {
+    "n": "Kravaťáci S01E05 - Výpomoc 1080p CZ Titulky",
+    "src": "hs",
+    "len": 2525,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci S01E05 - Výpomoc CZ Dabing",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   },
+   {
+    "n": "Kravaťáci - S1E5 Bail Out CS",
+    "src": "hs",
+    "len": 2523,
+    "ok": true
+   }
+  ],
+  "at": "2026-12-29T21:44:17.890Z"
+ },
+ {
+  "plan": {
+   "sameName": null,
+   "coll": null,
+   "type": "movie",
+   "id": "tt0067023",
+   "isAnime": false,
+   "names": [
+    {
+     "text": "Duel",
+     "kind": "franchise",
+     "short": false
+    }
+   ],
+   "allow": [
+    "duel"
+   ],
+   "year": 1971,
+   "season": null,
+   "episode": null,
+   "alEpisode": null,
+   "alSeason": null,
+   "runtime": 74,
+   "epRuntime": null
+  },
+  "files": [
+   {
+    "n": "Duel of the Iron Fist (1971) Chinese-The Duel cz dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "DUEL  1971  (Duel  86 min.  Dennis Weaver, Jacqueline Scott, Eddie Firestone).avi",
+    "len": 5138,
+    "ok": false
+   },
+   {
+    "n": "Duel Frost - Nixon ( 2008 , Dráma , CZ Dabing , XVID ).avi",
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu-(Drama-Western)CZ dab.2016(csfd 56-).avi",
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016) CZ-dabing.avi",
+    "ok": false
+   },
+   {
+    "n": "Duel Jaromíra Soukupa - prezidentský speciál - Miloš Zeman 22.1.2018.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel.In.The.Sun.1946.(Western).1080p.BRRip.x264-Classics.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel.-kung-fu-HG-1971.cz..avi",
+    "ok": false
+   },
+   {
+    "n": "Duel.The.Final.Round.2016.720p.WEBRip.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel in the Sun (King Vidor, 1946)BDRip (SD).mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel.1971.1080p.czdab.mkv",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel.1971.1080p.BluRay.x264.YIFY.cz.tit.mkv",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel 1971 1080p czdab.mkv",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016).mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016 Dráma-western-Bdrip.-1080p.) cz dabing.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel (1971-FullHD_CZ-dab).mkv",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel.avi",
+    "ok": false
+   },
+   {
+    "n": "Duel of the Droids.mkv",
+    "len": 422,
+    "ok": false
+   },
+   {
+    "n": "Duel (1972) Cz.mkv",
+    "len": 5357,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) 1080p.BDRip.x264.AC3.CZ. by DeeJay Snoopy77.mkv",
+    "ok": true
+   },
+   {
+    "n": "Duel 1971 1080p CZE.ENG.mkv",
+    "ok": true
+   },
+   {
+    "n": "Duel (2000) -mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel of the Iron Fist (1971) cz dab.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel At Forest [1974]x264VHSrip(KungFu.Classics).mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel H.265 HEVC.mkv",
+    "ok": true
+   },
+   {
+    "n": "DUEL OF MASTERS 1984 chinese vampire.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel in jungle 1954.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel (1972) Cz (78PT).mkv",
+    "ok": true
+   },
+   {
+    "n": "Duel on the Mississippi-Lex Barker-1955-HD-WR-westmen214-EN-new.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel v Pacifiku 00_08_36-00_58_39.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel to the Death 1983.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) cz.mp4",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804)  ().mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel.for.Gold.1971.DVDRip.XviD-SBunite.avi",
+    "ok": false
+   },
+   {
+    "n": "Duel.of.Fists.1971.DVDRiP.XviD-GREiD.avi",
+    "ok": false
+   },
+   {
+    "n": "Duel of the Century.avi",
+    "len": 5673,
+    "ok": false
+   },
+   {
+    "n": "Duel korunních princů (2022, 720p) JackRIPper.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel Of Fists (1971) [720p] [BluRay] [YTS.MX]-cz tit.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel Of Fists (1971) [720p] [BluRay] [YTS.MX]-Dual audio cz eng-cz tit-Balabolka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel of the 7 Tigers 1979 Dual audio cz eng -cz tit-Balabolka.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel Masters LOST Boukyaku no Taiyou S01E01 1080p UNEXT WEB-DL AAC2.0 H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel.1971.1080p.AMZN.WEB-DL.DDP5.1.H.264-GPRS.mkv",
+    "len": 5353,
+    "ok": true
+   },
+   {
+    "n": "Duel Masters LOST Boukyaku no Taiyou S01E02 1080p UNEXT WEB-DL AAC2.0 H.264.mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel in the Sun (1946).mkv",
+    "ok": false
+   },
+   {
+    "n": "Duel (1971).mkv",
+    "len": 5356,
+    "ok": true
+   },
+   {
+    "n": "Duel 1971 m1080p BluRay x264-GeneMige.mkv",
+    "len": 5359,
+    "ok": true
+   },
+   {
+    "n": "Duel 1971 720p BluRay x264-GeneMige.mkv",
+    "len": 5359,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) BluRay 1080p x265 (CZ-EN).mkv",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "LUTINEN 5 ✠  DUEL  1971  (Duel  86 min.  Dennis Weaver, Jacqueline Scott, Eddie Firestone).avi",
+    "ok": false
+   },
+   {
+    "n": "'Spielbergova-prvotina..je-skvělá'-Duel-(1971)-DabCz.avi",
+    "len": 5150,
+    "ok": false
+   },
+   {
+    "n": "The.Duel.1971.SB.DVDRip.XViD.GREiD.avi",
+    "len": 6317,
+    "ok": false
+   },
+   {
+    "n": "Staflik a Spagetka rozpravka ☼   1971.avi",
+    "ok": false
+   },
+   {
+    "n": "Kam slunce nechodi ☼   1971.avi",
+    "ok": false
+   },
+   {
+    "n": "Puf a Muf  maluju  rozpravka SR Viktor Kubal ☼   1971.avi",
+    "ok": false
+   },
+   {
+    "n": "columbo-05-seminko-pochyb-1971.avi",
+    "ok": false
+   },
+   {
+    "n": "columbo-06-prazdny-ram-1971.avi",
+    "ok": false
+   },
+   {
+    "n": "columbo-07-jeji-prilezitost-1971.avi",
+    "ok": false
+   },
+   {
+    "n": "38. epizoda - Souboj (The Duel) CZ EN.avi",
+    "ok": false
+   },
+   {
+    "n": "zatoka-krve-1971-cz.avi",
+    "ok": false
+   },
+   {
+    "n": "Kočka-r.Pierre-Granier---Deferre-1971.avi",
+    "ok": false
+   },
+   {
+    "n": "1971 No počkaj! - 4 Na štadione.mp4",
+    "ok": false
+   },
+   {
+    "n": "Jezdci-Akční USA 1971 cz tit.avi",
+    "ok": false
+   },
+   {
+    "n": "00x02 Vykupne za mrtveho (1971).mkv",
+    "ok": false
+   },
+   {
+    "n": "01x01 Vrazda podle knihy (1971).mkv",
+    "ok": false
+   },
+   {
+    "n": "01x02 Smrt nabizi pomocnou ruku (1971).mkv",
+    "ok": false
+   },
+   {
+    "n": "01x03 Seminko pochyb (1971).mkv",
+    "ok": false
+   },
+   {
+    "n": "01x04 Prazdny ram (1971).mkv",
+    "ok": false
+   },
+   {
+    "n": "01x05 Jeji prilezitost (1971).mkv",
+    "ok": false
+   },
+   {
+    "n": "Willy Wonka a jeho čokoládovna (1971,CZ tit.).avi",
+    "ok": false
+   },
+   {
+    "n": "Sabatův návrat-Western IT-FR 1971.avi",
+    "ok": false
+   },
+   {
+    "n": "Bazanti.1971.CZ.avi",
+    "ok": false
+   },
+   {
+    "n": "Batman The Brave & The Bold - S01E21 - Duel of the Double Crossers.mp4",
+    "ok": false
+   },
+   {
+    "n": "Rurouni Kenshin 56 - A Duel With An Extreme Moment.mkv",
+    "ok": false
+   },
+   {
+    "n": "Za.prigorshny.dinamita-L.Y.1971.x264.3xRus.Eng.5xSub.HDTVRip-AVC.720p.-HDCLUB.mkv",
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (6) - Duel a dualita.Cerna zmije S03E06 - Duel a dualita.Lovok.DVB-T.x264.mp4",
+    "ok": false
+   },
+   {
+    "n": "Sbohem,Sabato-1971.avi",
+    "ok": false
+   },
+   {
+    "n": "1971 -   Malý unavený Joe.avi",
+    "ok": false
+   },
+   {
+    "n": "Taking Off (Milos Forman, 1971).avi",
+    "ok": false
+   },
+   {
+    "n": "hellsing-07-Duel_CZ.mp4",
+    "ok": false
+   },
+   {
+    "n": "The.Andromeda.Strain.1971.1080p.BluRay.x264.YIFY.mp4",
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) CZ dabing FHD.mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971).mp4",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) cz.mp4",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel-1971 eng+cz dab., cz ttl..mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) CZ.mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971).mkv",
+    "src": "fs",
+    "len": 5150,
+    "ok": false
+   },
+   {
+    "n": "Duel © 1971 Eridanus #subCZ#.mkv",
+    "src": "fs",
+    "len": 5359,
+    "ok": true
+   },
+   {
+    "n": "Duel  (1971) thriller-drama USA CZdab 1080p.mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) UHDRDV cz en.mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "MARKÝZ DEL GRILLO, 1971,ALBERTO SORDI,.avi",
+    "src": "fs",
+    "len": 8359,
+    "ok": false
+   },
+   {
+    "n": "Duel of the Iron Fist (1971) Chinese-The Duel cz dab.mp4",
+    "src": "fs",
+    "len": 6344,
+    "ok": false
+   },
+   {
+    "n": "DUEL  1971  (Duel  86 min.  Dennis Weaver, Jacqueline Scott, Eddie Firestone).avi",
+    "src": "fs",
+    "len": 5138,
+    "ok": false
+   },
+   {
+    "n": "Duel 1971 (CZ EN) tit.cz en.mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "SKT_Duel (1971)(CZ) CSFD 81%_720p.mp4",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel  (1971) thriller-drama USA CZdab UHDR.mkv",
+    "src": "fs",
+    "len": 5356,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) thriller horor akční mysteriózní czdab.mkv",
+    "src": "fs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel For Gold [1971]x264DVDrip(ShawBros.Wuzia).mkv",
+    "src": "fs",
+    "len": 5607,
+    "ok": false
+   },
+   {
+    "n": "Babička (1971) CZ (2. diel).mkv",
+    "src": "fs",
+    "len": 4827,
+    "ok": false
+   },
+   {
+    "n": "Babička (1971) CZ (1. diel).mkv",
+    "src": "fs",
+    "len": 5125,
+    "ok": false
+   },
+   {
+    "n": "western cz tit-Il Giorno Del Giudizio [1971,DVDRip,-cz tit-Dual Audio.mkv",
+    "src": "fs",
+    "len": 5299,
+    "ok": false
+   },
+   {
+    "n": "Slepý-pistolník-(1971)-Dual-CZ-eng-DVDRip.x264-JrK.mkv",
+    "src": "fs",
+    "len": 6093,
+    "ok": false
+   },
+   {
+    "n": "western cz tit-In nome del padre, del figlio e della colt -1971.mkv",
+    "src": "fs",
+    "len": 4543,
+    "ok": false
+   },
+   {
+    "n": "Jménem italského lidu (In nome del popolo italiano, 1971, český dabing).mp4",
+    "src": "fs",
+    "len": 5935,
+    "ok": false
+   },
+   {
+    "n": "Kapsy-plné-dynamitu-(1971)-Dual-CZ-eng-DVDRip.x264-JrK.mkv",
+    "src": "fs",
+    "len": 9031,
+    "ok": false
+   },
+   {
+    "n": "SKT_Jménem italského lidu _ In nome del popolo italiano (1971)(CZ)_480p.mp4",
+    "src": "fs",
+    "len": 5935,
+    "ok": false
+   },
+   {
+    "n": "western cz tit-El más fabuloso golpe del Far-West 1971 cz tit.mkv",
+    "src": "fs",
+    "len": 5782,
+    "ok": false
+   },
+   {
+    "n": "western cz tit-They Call Him Cemetery-A Bullet for a Stranger (1971) Dual Ger-Ital DVDRip.CZsub.mkv",
+    "src": "fs",
+    "len": 5397,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804)",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) CZ",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel gigantů - 1976 CS",
+    "src": "hs",
+    "len": 6071,
+    "ok": false
+   },
+   {
+    "n": "Duel (2000) SD",
+    "src": "hs",
+    "len": 6343,
+    "ok": false
+   },
+   {
+    "n": "Duel 4K CZ",
+    "src": "hs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (2000)",
+    "src": "hs",
+    "len": 6343,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016) SD CZ Dabing",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel Frost-Nixon (2008) životopisný czdab.avi",
+    "src": "hs",
+    "len": 7030,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971)(CZ) = CSFD 81% - SkTonline",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804)  ()",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel at Diablo 1080p CZ Dabing",
+    "src": "hs",
+    "len": 6015,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971)(CZ)[1080pHD]",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel in the Sun (1946) CZdab",
+    "src": "hs",
+    "len": 7447,
+    "ok": false
+   },
+   {
+    "n": "Duel-v-poušti-(The-Road-Killers 1994)_dual_český-dabing_anglicky",
+    "src": "hs",
+    "len": 5149,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016) BDRip CZ dabing.avi",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016)",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) CZ-EN-HU-PL",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel v poušti (1994) SD",
+    "src": "hs",
+    "len": 5152,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804) by_UgarE (by_UgarE)",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) cz",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel Frost-Nixon (2008) DVD-CZ.avi",
+    "src": "hs",
+    "len": 7030,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) UHDRDV cz en.mkv",
+    "src": "hs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel v Mount Hermonu The Duel (2016) BDRip CZ dabing.avi-",
+    "src": "hs",
+    "len": 5510,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu 2016 cz dabing",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel.v.Mount.Hermonu.2016.1080p.x264.AC3.CZ",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel 4K CZ Dabing",
+    "src": "hs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel of the Titans (Romulus and Remus) SD CZ Dabing",
+    "src": "hs",
+    "len": 6266,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu 2016 byDejv",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) CZdab",
+    "src": "hs",
+    "len": 5352,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) thriller horor akční mysteriózní czdab.mkv",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel-v-Mount-Hermonu-The-Duel-2016-BDRip.XviD-cz",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) CZ Dabing 1080p.mkv",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel 1080p CZ",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) UHDRDV cz en",
+    "src": "hs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel v Mount Hermonu_The Duel_2016_titulky.CZ_1080p",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804) by_UgarE",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel 1971 CZ dabing 2160p UHD",
+    "src": "hs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971) 1080p.BDRip.x264.AC3.CZ. by DeeJay Snoopy77",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel - 2000 CS",
+    "src": "hs",
+    "len": 6343,
+    "ok": false
+   },
+   {
+    "n": "Duel.v.Mount.Hermonu.2016.1080p.x264.AC3.CZ.mkv",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804).mkv",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) CZ ",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel Frost/Nixon (2008) SD CZ Dabing",
+    "src": "hs",
+    "len": 7030,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu - 2016 CS",
+    "src": "hs",
+    "len": 6609,
+    "ok": false
+   },
+   {
+    "n": "Duel (2000) - online ke zhlédnutí a stažení - Přehraj.to",
+    "src": "hs",
+    "len": 6343,
+    "ok": false
+   },
+   {
+    "n": "Duel (1971) 4K CZ Dabing",
+    "src": "hs",
+    "len": 5355,
+    "ok": true
+   },
+   {
+    "n": "Duel of the Iron Fist (1971) Chinese-The Duel cz dab",
+    "src": "hs",
+    "len": 6343,
+    "ok": false
+   },
+   {
+    "n": "Duel of the Iron Fist (1971) cz dab",
+    "src": "hs",
+    "len": 6343,
+    "ok": false
+   },
+   {
+    "n": "The.Duel.1971.SB.DVDRip.XViD.GREiD",
+    "src": "hs",
+    "len": 6316,
+    "ok": false
+   },
+   {
+    "n": "DUEL  1971  (Duel  86 min.  Dennis Weaver, Jacqueline Scott, Eddie Firestone)",
+    "src": "hs",
+    "len": 5137,
+    "ok": false
+   },
+   {
+    "n": "Duel - 1971 CS",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel (1971)",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel For Gold [1971]x264DVDrip(ShawBros.Wuzia)",
+    "src": "hs",
+    "len": 5606,
+    "ok": false
+   },
+   {
+    "n": "LUTINEN 5 DUEL 1971 (Duel 86 min. Dennis Weaver, Jacqueline Scott, Eddie Firestone)",
+    "src": "hs",
+    "len": 5137,
+    "ok": false
+   },
+   {
+    "n": "Duel-(drama)-(1971) cz-dabing",
+    "src": "hs",
+    "len": 5137,
+    "ok": false
+   },
+   {
+    "n": "Duel of Fists 1971 Bluray cz tit",
+    "src": "hs",
+    "len": 6169,
+    "ok": false
+   },
+   {
+    "n": "Duel 1-1971",
+    "src": "hs",
+    "len": 6338,
+    "ok": false
+   },
+   {
+    "n": "Kung Fu Mkv-Duel For Gold [1971]x264DVDrip(ShawBros.Wuzia)",
+    "src": "hs",
+    "len": 5606,
+    "ok": false
+   },
+   {
+    "n": "Duel Of Fists (1971) CZtitulky",
+    "src": "hs",
+    "len": 6169,
+    "ok": false
+   },
+   {
+    "n": "Duel_1971.HC.titulky.CZ_720p",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "P.F. Kunf Fu Orig-Kung Fu-Duel For Gold [1971]x264DVDrip(ShawBros.Wuzia)",
+    "src": "hs",
+    "len": 5606,
+    "ok": false
+   },
+   {
+    "n": "Duel_1971.HC.titulky.CZ.1080p",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": " DUEL  1971  (Duel  86 min.  Dennis Weaver, Jacqueline Scott, Eddie Firestone)",
+    "src": "hs",
+    "len": 5137,
+    "ok": false
+   },
+   {
+    "n": "Kung Fu-Duel For Gold [1971]x264DVDrip(ShawBros.Wuzia)",
+    "src": "hs",
+    "len": 5606,
+    "ok": false
+   },
+   {
+    "n": "Duel Of Fists (1971) [720p] [BluRay] [YTS.MX]-cz tit",
+    "src": "hs",
+    "len": 6169,
+    "ok": false
+   },
+   {
+    "n": "Duel.for.Gold.1971.DVDRip.XviD-SBunite",
+    "src": "hs",
+    "len": 5600,
+    "ok": false
+   },
+   {
+    "n": "Duel Of Fists (1971) [720p] [BluRay] [YTS.MX]-Dual audio cz eng-cz tit-Balabolka",
+    "src": "hs",
+    "len": 6170,
+    "ok": false
+   },
+   {
+    "n": "Duel_1971.HC.titulky.CZ.720p",
+    "src": "hs",
+    "len": 5354,
+    "ok": true
+   },
+   {
+    "n": "Duel.of.Fists.1971.DVDRiP.XviD-GREiD",
+    "src": "hs",
+    "len": 6140,
+    "ok": false
+   },
+   {
+    "n": "Duel.avi",
+    "src": "fs",
+    "len": 2787,
+    "ok": false
+   },
+   {
+    "n": "1910 Duel.avi",
+    "src": "fs",
+    "len": 34,
+    "ok": false
+   },
+   {
+    "n": "Duel (2000).mp4",
+    "src": "fs",
+    "len": 6344,
+    "ok": false
+   },
+   {
+    "n": "Kartový duel.mp4",
+    "src": "fs",
+    "len": 661,
+    "ok": false
+   },
+   {
+    "n": "Farm 17x65 Duel.mp4",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "217-Duel Dilemmas.avi",
+    "src": "fs",
+    "len": 2631,
+    "ok": false
+   },
+   {
+    "n": "Duel korunních princů.mkv",
+    "src": "fs",
+    "len": 2651,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu_The Duel_2016_titulky.CZ_1080p.mkv",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu The Duel (2016) BDRip CZ dabing.avi",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu.avi",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "4 Afro Samurai-duel.mp4",
+    "src": "fs",
+    "len": 1572,
+    "ok": false
+   },
+   {
+    "n": "20x14 Duel v pustine.mkv",
+    "src": "fs",
+    "len": 2733,
+    "ok": false
+   },
+   {
+    "n": "Duel Frost-Nixon cz.avi",
+    "src": "fs",
+    "len": 7031,
+    "ok": false
+   },
+   {
+    "n": "Deathstalker 2 - Duel Titanu.avi",
+    "src": "fs",
+    "len": 5111,
+    "ok": false
+   },
+   {
+    "n": "Lazy town - Tanecni duel.avi",
+    "src": "fs",
+    "len": 1476,
+    "ok": false
+   },
+   {
+    "n": "Farm sk 17x55 Duel.mp4",
+    "src": "fs",
+    "len": 6935,
+    "ok": false
+   },
+   {
+    "n": "Farm SK 17x60 - Duel.mp4",
+    "src": "fs",
+    "len": 6665,
+    "ok": false
+   },
+   {
+    "n": "Ong Bak Záverečný duel.mp4",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "Farm S18E05 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6618,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E60 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6618,
+    "ok": false
+   },
+   {
+    "n": "1670_S01E06_The Duel.mkv",
+    "src": "fs",
+    "len": 2062,
+    "ok": false
+   },
+   {
+    "n": "5 - Duel v pustině.avi",
+    "src": "fs",
+    "len": 2738,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E65 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6705,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E15 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6467,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E20 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6891,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E25 Duel (2026).mkv",
+    "src": "fs",
+    "len": 6591,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E30 Duel (2026).mp4",
+    "src": "fs",
+    "len": 7141,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E10 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6936,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E35 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6874,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E40 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6598,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E55 Duel (2026).mp4",
+    "src": "fs",
+    "len": 7029,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E50 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6884,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E45 Duel (2026).mp4",
+    "src": "fs",
+    "len": 6939,
+    "ok": false
+   },
+   {
+    "n": "SGA S02E04 Duet-Duet.mkv",
+    "src": "fs",
+    "len": 2623,
+    "ok": false
+   },
+   {
+    "n": "western cz tit-I Due Sergenti Del Generale Custer 1964.mkv",
+    "src": "fs",
+    "len": 5572,
+    "ok": false
+   },
+   {
+    "n": "The Duel (2016) titul.CZ.mkv",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Kurýr S02E07 cz Duel (SD).avi",
+    "src": "fs",
+    "len": 2757,
+    "ok": false
+   },
+   {
+    "n": "Plamienok_S1.E3 ∙ Tool Duel.mp4",
+    "src": "fs",
+    "len": 1312,
+    "ok": false
+   },
+   {
+    "n": "Adidas a Puma - duel bratrů.mkv",
+    "src": "fs",
+    "len": 6955,
+    "ok": false
+   },
+   {
+    "n": "Duel at Diablo 1966 CZ.mkv",
+    "src": "fs",
+    "len": 6014,
+    "ok": false
+   },
+   {
+    "n": "Duel v poušti (1994) CZ.mp4",
+    "src": "fs",
+    "len": 5150,
+    "ok": false
+   },
+   {
+    "n": "1898 Duel to the Death..avi",
+    "src": "fs",
+    "len": 109,
+    "ok": false
+   },
+   {
+    "n": "Duel v Pousti 1994 cz.mp4",
+    "src": "fs",
+    "len": 5153,
+    "ok": false
+   },
+   {
+    "n": "Blackadder 3-6 Duel &amp; duality.mkv",
+    "src": "fs",
+    "len": 1801,
+    "ok": false
+   },
+   {
+    "n": "The Last Duel 1981-tit.mkv",
+    "src": "fs",
+    "len": 5390,
+    "ok": false
+   },
+   {
+    "n": "The Last Duel (2021) dabing fako.mkv",
+    "src": "fs",
+    "ok": false
+   },
+   {
+    "n": "Duel- 17. 09. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1623,
+    "ok": false
+   },
+   {
+    "n": "Adidas a Puma - duel bratrů 2016.mp4",
+    "src": "fs",
+    "len": 6956,
+    "ok": false
+   },
+   {
+    "n": "Kriminálka Montpellier S03E01 Poslední duel cz.mkv",
+    "src": "fs",
+    "len": 3115,
+    "ok": false
+   },
+   {
+    "n": "Anatomie lži S02E11 - Duel s ďáblem.avi",
+    "src": "fs",
+    "len": 2646,
+    "ok": false
+   },
+   {
+    "n": "Černá zmije -  S03E06 - Duel a dvojník.mkv",
+    "src": "fs",
+    "len": 1801,
+    "ok": false
+   },
+   {
+    "n": "Poslední.duel,(Drama,Historický,2022),CZdab.avi",
+    "src": "fs",
+    "len": 9164,
+    "ok": false
+   },
+   {
+    "n": "Pojedynek ; The Duel [2015] Lektor pl.avi",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Peaky Blinders S04E05 The Duel [juraison=].mkv",
+    "src": "fs",
+    "len": 3446,
+    "ok": false
+   },
+   {
+    "n": "Duel- 14. 09. 2026 Talk skow.mp4",
+    "src": "fs",
+    "len": 1723,
+    "ok": false
+   },
+   {
+    "n": "Duel- 15. 09. 2026 Talk skow.mp4",
+    "src": "fs",
+    "len": 1809,
+    "ok": false
+   },
+   {
+    "n": "Duel- 16. 09. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1663,
+    "ok": false
+   },
+   {
+    "n": "Duel- 18. 09. 2026  talk show.mp4",
+    "src": "fs",
+    "len": 1669,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016.avi",
+    "src": "fs",
+    "len": 6611,
+    "ok": false
+   },
+   {
+    "n": "Duel- 13. 11. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1768,
+    "ok": false
+   },
+   {
+    "n": "Duel- 30. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1752,
+    "ok": false
+   },
+   {
+    "n": "Duel- 09. 11. 2026   talk show.mp4",
+    "src": "fs",
+    "len": 1699,
+    "ok": false
+   },
+   {
+    "n": "Duel- 17. 11. 2026  Talk SJow.mp4",
+    "src": "fs",
+    "len": 1738,
+    "ok": false
+   },
+   {
+    "n": "Duel- 16. 11. 2026  Tlak show.mp4",
+    "src": "fs",
+    "len": 1762,
+    "ok": false
+   },
+   {
+    "n": "Duel- 18. 11. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1684,
+    "ok": false
+   },
+   {
+    "n": "Duel- 06. 11. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1703,
+    "ok": false
+   },
+   {
+    "n": "Duel- 04. 11. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1707,
+    "ok": false
+   },
+   {
+    "n": "Duel- 05. 11. 2026  Talk show.mp4",
+    "src": "fs",
+    "len": 1712,
+    "ok": false
+   },
+   {
+    "n": "Duel- 28. 10. 2026  Talk show.mp4",
+    "src": "fs",
+    "len": 1570,
+    "ok": false
+   },
+   {
+    "n": "Duel- 26. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1635,
+    "ok": false
+   },
+   {
+    "n": "Duel- 10. 11. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1704,
+    "ok": false
+   },
+   {
+    "n": "Duel- 27. 11. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1665,
+    "ok": false
+   },
+   {
+    "n": "Duel- 01. 12. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1715,
+    "ok": false
+   },
+   {
+    "n": "Duel- 02. 12. 2026  Takl show.mp4",
+    "src": "fs",
+    "len": 1577,
+    "ok": false
+   },
+   {
+    "n": "Duel- 04. 12. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1675,
+    "ok": false
+   },
+   {
+    "n": "DUEL OF MASTERS 1984 chinese vampire.mp4",
+    "src": "fs",
+    "len": 5918,
+    "ok": false
+   },
+   {
+    "n": "Duel- 25. 09. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1701,
+    "ok": false
+   },
+   {
+    "n": "Duel- 21. 09. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1706,
+    "ok": false
+   },
+   {
+    "n": "Duel- 22. 09. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1743,
+    "ok": false
+   },
+   {
+    "n": "Duel- 28. 09. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1771,
+    "ok": false
+   },
+   {
+    "n": "Duel- 29. 09. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1677,
+    "ok": false
+   },
+   {
+    "n": "Ong_bak_3_Zaverecny_duel-2010.mkv",
+    "src": "fs",
+    "len": 5292,
+    "ok": false
+   },
+   {
+    "n": "Duel- 01. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1792,
+    "ok": false
+   },
+   {
+    "n": "Duel- 30. 09. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1686,
+    "ok": false
+   },
+   {
+    "n": "Duel- 20. 10. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1675,
+    "ok": false
+   },
+   {
+    "n": "Duel- 21. 10. 2026   talk show.mp4",
+    "src": "fs",
+    "len": 1594,
+    "ok": false
+   },
+   {
+    "n": "Duel- 02. 10. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1630,
+    "ok": false
+   },
+   {
+    "n": "Duel- 05. 10. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1618,
+    "ok": false
+   },
+   {
+    "n": "Duel- 06. 10. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1728,
+    "ok": false
+   },
+   {
+    "n": "Duel- 12. 10. 2026   Talk Show.mp4",
+    "src": "fs",
+    "len": 1670,
+    "ok": false
+   },
+   {
+    "n": "Duel- 16. 10. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1702,
+    "ok": false
+   },
+   {
+    "n": "Duel- 15. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1761,
+    "ok": false
+   },
+   {
+    "n": "Duel- 08. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1722,
+    "ok": false
+   },
+   {
+    "n": "Duel- 09. 10. 2026   Talk show.mp4",
+    "src": "fs",
+    "len": 1679,
+    "ok": false
+   },
+   {
+    "n": "Duel- 07. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1731,
+    "ok": false
+   },
+   {
+    "n": "Duel- 19. 10. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1681,
+    "ok": false
+   },
+   {
+    "n": "Duel- 22. 10. 2026 Tlak show.mp4",
+    "src": "fs",
+    "len": 1632,
+    "ok": false
+   },
+   {
+    "n": "Duel- 23. 09. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1691,
+    "ok": false
+   },
+   {
+    "n": "Duel- 24. 09. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1719,
+    "ok": false
+   },
+   {
+    "n": "Duel- 24. 11. 2026 Tlak show.mp4",
+    "src": "fs",
+    "len": 1580,
+    "ok": false
+   },
+   {
+    "n": "Duel- 23. 11. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1694,
+    "ok": false
+   },
+   {
+    "n": "Duel- 19. 11. 2026  Talk sho.mp4",
+    "src": "fs",
+    "len": 1631,
+    "ok": false
+   },
+   {
+    "n": "Duel- 20. 11. 2026  Talk show.mp4",
+    "src": "fs",
+    "len": 1689,
+    "ok": false
+   },
+   {
+    "n": "Duel- 29. 10. 2026 Tlak show.mp4",
+    "src": "fs",
+    "len": 1716,
+    "ok": false
+   },
+   {
+    "n": "Duel- 27. 10. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1692,
+    "ok": false
+   },
+   {
+    "n": "Duel- 02. 11. 2026  Talk show.mp4",
+    "src": "fs",
+    "len": 1607,
+    "ok": false
+   },
+   {
+    "n": "Duel- 03. 11. 2026  Talk Show.mp4",
+    "src": "fs",
+    "len": 1575,
+    "ok": false
+   },
+   {
+    "n": "Duel- 25. 11. 2026  Talk show.mp4",
+    "src": "fs",
+    "len": 1761,
+    "ok": false
+   },
+   {
+    "n": "Duel- 26. 11. 2026 Tlak Sow.mp4",
+    "src": "fs",
+    "len": 1681,
+    "ok": false
+   },
+   {
+    "n": "Duel- 09. 12. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1651,
+    "ok": false
+   },
+   {
+    "n": "Duel- 10. 12. 2026 talk show.mp4",
+    "src": "fs",
+    "len": 1667,
+    "ok": false
+   },
+   {
+    "n": "Duel- 17. 12. 2026   Talk show.mp4",
+    "src": "fs",
+    "len": 1735,
+    "ok": false
+   },
+   {
+    "n": "Duel- 16. 12. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1723,
+    "ok": false
+   },
+   {
+    "n": "Duel- 15. 12. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1696,
+    "ok": false
+   },
+   {
+    "n": "Duel- 07. 12. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1661,
+    "ok": false
+   },
+   {
+    "n": "Duel- 14. 12. 2026 talk show.mp4",
+    "src": "fs",
+    "len": 1591,
+    "ok": false
+   },
+   {
+    "n": "Duel- 03. 12. 2026   Talk Show.mp4",
+    "src": "fs",
+    "len": 1594,
+    "ok": false
+   },
+   {
+    "n": "Duel- 30. 11. 2026  Talk show.mp4",
+    "src": "fs",
+    "len": 1626,
+    "ok": false
+   },
+   {
+    "n": "Duel- 08. 12. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1679,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E40 DUEL HD.SK 2026.mp4",
+    "src": "fs",
+    "len": 6598,
+    "ok": false
+   },
+   {
+    "n": "The Last Duel 2021 CZ titulky MarcelCu.mkv",
+    "src": "fs",
+    "len": 9235,
+    "ok": false
+   },
+   {
+    "n": "Ninja- The Final Duel [1986]x264DVDrip(MartialArtsClassics).mkv",
+    "src": "fs",
+    "len": 5366,
+    "ok": false
+   },
+   {
+    "n": "04. Duet.avi",
+    "src": "fs",
+    "len": 2518,
+    "ok": false
+   },
+   {
+    "n": "western cz tit-Ringo-del-Nebraska-(1966)-dual-Ita-Ger-DVDRip.XviD-cz tit-.mkv",
+    "src": "fs",
+    "len": 4990,
+    "ok": false
+   },
+   {
+    "n": "Adidas versus Puma _ Adidas a Puma - duel bratrů _ Duell der Brüder - Die Geschichte von Adidas und Puma 2016, CZ.avi",
+    "src": "fs",
+    "len": 6949,
+    "ok": false
+   },
+   {
+    "n": "Černá zmije III (6) - Duel a dualita.Cerna zmije S03E06 - Duel a dualita.Lovok.DVB-T.x264.mp4",
+    "src": "fs",
+    "len": 1799,
+    "ok": false
+   },
+   {
+    "n": "Sonic X 05 - Duel Sonic proti Knucklesovi.avi",
+    "src": "fs",
+    "len": 1203,
+    "ok": false
+   },
+   {
+    "n": "Plaminek a ctyrkolaci - Tool Duel S01E04 CZ.avi",
+    "src": "fs",
+    "len": 1276,
+    "ok": false
+   },
+   {
+    "n": "Rubber Duel - Sharon, QS (29.09.2012).mp4",
+    "src": "fs",
+    "len": 1748,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (r.2016 - 1920x804).mkv",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Souboj titánů - 01. díl - Duel v Pacifiku.mkv",
+    "src": "fs",
+    "len": 3012,
+    "ok": false
+   },
+   {
+    "n": "Deathstalker II – Duel Titánů (1987) CZ-dabing.mp4",
+    "src": "fs",
+    "len": 5113,
+    "ok": false
+   },
+   {
+    "n": "Deathstalker-2-Duel-Titanu-1987-CZ-dabing.mp4",
+    "src": "fs",
+    "len": 5113,
+    "ok": false
+   },
+   {
+    "n": "Sonic X - S01E05 - Duel Sonic proti Knucklesovi.mkv",
+    "src": "fs",
+    "len": 1202,
+    "ok": false
+   },
+   {
+    "n": "Duel junior- 19. 09. 2026  TALK SHOW.mp4",
+    "src": "fs",
+    "len": 1671,
+    "ok": false
+   },
+   {
+    "n": "Duel- 11. 11. 2026 - Televízny archív STVR.mp4",
+    "src": "fs",
+    "len": 1800,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E60-Duel (2026) 1080p.SK [GreAn].mkv",
+    "src": "fs",
+    "len": 6618,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E55-Duel (2026) 1080p.SK [GreAn].mkv",
+    "src": "fs",
+    "len": 7029,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E50-Duel (2026) 1080p.SK [GreAn].mkv",
+    "src": "fs",
+    "len": 6884,
+    "ok": false
+   },
+   {
+    "n": "Deathstalker-2-Duel-Titanu-1987-CZ-dabing.avi",
+    "src": "fs",
+    "len": 5113,
+    "ok": false
+   },
+   {
+    "n": "Death Duel Kung Fu (1979)-sk tit.mkv",
+    "src": "fs",
+    "len": 4862,
+    "ok": false
+   },
+   {
+    "n": "Duel v Mount Hermonu (2016) CZ Titulky.mp4",
+    "src": "fs",
+    "len": 6610,
+    "ok": false
+   },
+   {
+    "n": "Kurýr S02E07 (19) (2014 SD) Duel (SD).mp4",
+    "src": "fs",
+    "len": 2875,
+    "ok": false
+   },
+   {
+    "n": "Duel junior- 10. 10. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1716,
+    "ok": false
+   },
+   {
+    "n": "IRON FIST (Marvel) S02E10 Duel ENdab  CZsub.mkv",
+    "src": "fs",
+    "len": 3128,
+    "ok": false
+   },
+   {
+    "n": "Duel junior- 03. 10. 2026 Talk show.mp4",
+    "src": "fs",
+    "len": 1634,
+    "ok": false
+   },
+   {
+    "n": "Duel junior- 21. 11. 2026 Talk Show.mp4",
+    "src": "fs",
+    "len": 1726,
+    "ok": false
+   },
+   {
+    "n": "Duel At Forest [1974]x264VHSrip(KungFu.Classics).mp4",
+    "src": "fs",
+    "len": 5881,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E65-Duel (2026) 1080p.SK [GreAn].mkv",
+    "src": "fs",
+    "len": 6705,
+    "ok": false
+   },
+   {
+    "n": "Duel- 22. 12. 2026 Talk show sútaž.mp4",
+    "src": "fs",
+    "len": 1703,
+    "ok": false
+   },
+   {
+    "n": "Duel- 21. 12. 2026 Tlak show súťaž.mp4",
+    "src": "fs",
+    "len": 1732,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E45-Duel (2026) 1080p.SK [GreAn].mkv",
+    "src": "fs",
+    "len": 6939,
+    "ok": false
+   },
+   {
+    "n": "Farm S18E40-Duel (2026) 1080p.SK [GreAn].mkv",
+    "src": "fs",
+    "len": 6598,
+    "ok": false
+   },
+   {
+    "n": "Hniezdo 1.diel.mp4",
+    "src": "fs",
+    "len": 3204,
+    "ok": false
+   }
+  ],
+  "at": "2026-12-29T16:04:39.335Z"
  }
 ]

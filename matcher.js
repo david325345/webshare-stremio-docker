@@ -799,7 +799,12 @@ function repairName(fileName, names, season, episode, { anime = false, alEpisode
         const nc = nt.join('');
         if (nc.length < 4) continue;
         const same = compact === nc;
-        const near = !same && nc.length >= 9 && compact.slice(0, 3) === nc.slice(0, 3) &&
+        // jednoslovný název: jiné poslední písmeno není překlep, ale jiný tvar slova nebo přilepené písmeno
+        // ("Nezvěstná" × Nezvestní, "Oddělení Q" × Oddelenie, "Dinosauři" × Dinosaurs); záměna i↔y ano
+        // ("Nezvestný S01E01" = Nezvestní) – report 2026-12-30
+        const lastOnly = nt.length === 1 && compact.length === nc.length && compact.slice(0, -1) === nc.slice(0, -1) &&
+            !/^[iy]{2}$/.test(compact.slice(-1) + nc.slice(-1));
+        const near = !same && !lastOnly && nc.length >= 9 && compact.slice(0, 3) === nc.slice(0, 3) &&
             digits(compact) === digits(nc) && levOne(compact, nc);
         // jediná záměna c↔k nebo w↔v i u kratších názvů ("Cobra 11" = "Kobra 11")
         const ck = t => t.replace(/c/g, 'k').replace(/w/g, 'v');

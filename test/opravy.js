@@ -619,4 +619,47 @@ const hp2 = named('movie', [['Harry Potter a Tajemná komnata'], ['Harry Potter 
 ok(hp2, 'Harry Potter 2. Harry Potter a Tajemná komnata.avi');
 assert.strictEqual(E.collPrefixRest('2 Harry Potter 2 Harry Potter a Tajemná komnata', hp2), null);
 
+// ── report 2026-12-30 ──
+// 1) jednoslovný název: jiné poslední písmeno není překlep (Nezvěstná × Nezvestní, Oddělení Q × Oddelenie), i↔y ano
+const lost = named('series', [['Ztraceni'], ['Lost'], ['Nezvestní']], { year: 2004, season: 1, episode: 9, epRuntime: 43 });
+no(lost, "Nezvěstná - S1E9 Child's Play CS");
+no(lost, 'Nezvěstná S01E09 CZ Dabing.avi');
+no(lost, 'Nezvěstná+S01E09-10+2017+CZ+dab+1080p Dětská+hra.mkv');
+assert.strictEqual(M.repairName('Nezvěstná S01E09 CZ Dabing.avi', ['Nezvestní'], 1, 9), null);
+assert.strictEqual(M.repairName('Nezvestný S01E01 SKdab', ['Nezvestní'], 1, 1).how, 'překlep');
+assert.strictEqual(M.repairName('Simsonovci s01e01 - Vánoce u Simpsonových.mkv', ['Simpsonovci'], 1, 1).how, 'překlep');
+assert.strictEqual(M.repairName('Simps.novi S15E13  FHD 1080p CZ.mkv', ['Simpsonovi'], 15, 13).how, 'překlep');
+const sev = named('series', [['Odloučení'], ['Severance'], ['Oddelenie']], { year: 2022, season: 1, episode: 7 });
+no(sev, 'Oddělení Q S01E07 1080p CZ Dabing.mkv');
+no(sev, 'Oddělení Q_S01E07_7_ díl.mkv');
+assert.strictEqual(M.repairName('Dinosauři S01E01 Vzestup.mkv', ['Dinosaurs'], 1, 1), null);
+assert.strictEqual(M.repairName('Dinosaurus.1x01.Straslivy.megalosaurus.wmv', ['Dinosaurs'], 1, 1).how, 'překlep');
+
+// 2) delší název stejnojmenného seriálu před značkou dílu ("Kravaťáci L.A." × Kravaťáci)
+const suits = named('series', [['Kravaťáci'], ['Suits']], { year: 2011, season: 1, episode: 5,
+    sameName: [{ y: 2018, v: 11, c: 'jp', n: ['suits'] }, { y: 2025, v: 66, c: 'us', n: ['suits la', 'kravataci la'] }, { ours: true, v: 6113, c: 'us' }] });
+no(suits, 'Kravaťáci L.A. S01E05-13 2025 CZ dab 1080p - Jsi na to sám.mkv', 'jiný seriál (kravataci la 2025)');
+no(suits, 'Suits L A S01E05 Youre On Your Own 1080p AMZN WEB-DL DDP5 1 H 264-NTb.mkv', 'jiný seriál (suits la 2025)');
+no(suits, 'Suits.L.A.S01E05.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb');
+no(suits, 'Kravataci Suits LA S01E05 CZ dabing HD 1080p.mp4');
+ok(suits, 'Kravaťáci S01E05 CZ dabing 1080p.mkv');
+ok(suits, 'Suits.S01E05.Bail.Out.720p.WEB-DL.mkv');
+ok(suits, 'Kravaťáci S01E05 - Na kauci (L.A. Law parodie).mkv');      // "LA" až za značkou dílu
+assert.strictEqual(E.longerOtherName({ name: 'Kravaťáci L.A. - 05' }, suits, { others: suits.sameName.filter(o => !o.ours) }), null, 'bez značky dílu nic');
+
+// 3) film: TMDB má délku jiné verze (Duel 74 min TV × 89 min kino) – shluk ≥ 5 se známou délkou a naším rokem
+const duel = named('movie', [['Duel']], { year: 1971, runtime: 74, newerSame: 66 });
+const dl = (id, name, len) => ({ f: { ident: id, name }, info: { len } });
+const duelItems = [
+    ...[1, 2, 3, 4, 5].map(i => dl(`y${i}`, `Duel (1971) CZ Dabing ${i} 1080p.mkv`, 5355 + i)),
+    dl('ny', 'Duel 1080p CZ.mkv', 5350), dl('pal', 'Duel (1971) CZ PAL.avi', 5160), dl('long', 'Duel (1971) 4K.mkv', 6360)];
+const dBad30 = S.durationFilter(duel, duelItems);
+assert.deepStrictEqual([...dBad30.keys()].sort(), ['long', 'pal']);
+const duel4 = duelItems.filter(it => it.f.ident !== 'y5');
+assert.strictEqual(S.durationFilter(duel, duel4).size, duel4.length, 'shluk < 5');
+const duelNy = duelItems.map(it => /^y[1-3]$/.test(it.f.ident) ? dl(it.f.ident, `Duel CZ ${it.f.ident}.mkv`, it.info.len) : it);
+assert.strictEqual(S.durationFilter({ ...duel, newerSame: 0 }, duelNy).size, duelNy.length, 'méně než 5 s naším rokem');
+assert.strictEqual(S.durationFilter({ ...duel, runtime: 60 }, duelItems).size, duelItems.length, 'medián mimo ×1,3');
+assert.strictEqual(S.durationFilter(duel, [...duelItems, dl('ok', 'Duel (1971) TV verze.mkv', 74 * 60)]).size, 8, 'některá kopie délkou prošla');
+
 console.log('opravy: ✓');
